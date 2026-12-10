@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"lucentlink-hugo\" Hugo theme (https://github.com/cx48/LucentLink-Hugo), MIT",
  "url": "https://cx48.github.io/LucentLink-Hugo",
- "measuredAt": "2026-12-10T03:13:43.056Z",
+ "measuredAt": "2026-12-10T04:18:13.615Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 2.6,
@@ -123,6 +123,99 @@
    "linksVisible": 0,
    "linksAll": 0,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 2,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0.5,
+   "circle": 0.5,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0.5,
+   "gray": 0,
+   "tinted": 0.5,
+   "cutout": 0.5,
+   "shadow": 0.5,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0.5,
+   "landscape": 0.5,
+   "sizeContrast": 1,
+   "tags": [
+    "circle",
+    "rounded",
+    "overlay",
+    "cutout",
+    "shadow"
+   ],
+   "items": [
+    {
+     "w": 120,
+     "h": 120,
+     "kind": "img",
+     "ext": "jpg",
+     "radius": 0.5,
+     "shaped": false,
+     "shadow": false,
+     "frame": true,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.328,
+     "uniq": 0.157,
+     "top5": 0.343,
+     "hueR": 0.294,
+     "hueShare": 0.93,
+     "edgeSame": 0.667,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": true
+    },
+    {
+     "w": 366,
+     "h": 152,
+     "kind": "iframe",
+     "ext": "",
+     "radius": 0.079,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": true,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.269,
+     "uniq": 0.001,
+     "top5": 1,
+     "hueR": 1,
+     "hueShare": 1,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": false,
+     "gray": false,
+     "tinted": true,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "LucentLink",
@@ -526,7 +619,7 @@
   },
   "color": {
    "bg": "#333344",
-   "bgShare": 0.582,
+   "bgShare": 0.566,
    "bgLightness": 0.2,
    "dark": true,
    "imageShare": 0.067,
@@ -535,27 +628,23 @@
    "palette": [
     {
      "hex": "#333344",
-     "share": 0.582
+     "share": 0.566
     },
     {
      "hex": "#111122",
-     "share": 0.299
+     "share": 0.315
     },
     {
      "hex": "#cccccc",
      "share": 0.017
-    },
-    {
-     "hex": "#aaaaaa",
-     "share": 0.01
     }
    ],
-   "paletteSize": 4
+   "paletteSize": 3
   },
   "density": {
    "charsPerScreen": 396,
    "imageShare": 0.067,
-   "whitespace": 0.582
+   "whitespace": 0.566
   },
   "nav": {
    "linksVisible": 0,
@@ -581,7 +670,19 @@
   0.021,
   0.17,
   0,
-  0.093
+  0.093,
+  0,
+  0.5,
+  0.5,
+  0,
+  0,
+  0.5,
+  0.5,
+  0.5,
+  0,
+  0.5,
+  0,
+  0
  ],
  "warnings": []
 }

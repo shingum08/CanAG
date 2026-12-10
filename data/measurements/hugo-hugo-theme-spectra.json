@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"hugo-theme-spectra\" Hugo theme (https://github.com/JoeYang1412/hugo-theme-spectra), MIT",
  "url": "https://joeyang1412.github.io/hugo-theme-spectra/",
- "measuredAt": "2026-12-10T03:14:12.039Z",
+ "measuredAt": "2026-12-10T04:18:45.197Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 3.4,
@@ -134,6 +134,65 @@
    "linksVisible": 3,
    "linksAll": 3,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 1,
+   "gray": 1,
+   "tinted": 0,
+   "cutout": 1,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 1,
+   "portrait": 0,
+   "square": 1,
+   "landscape": 0,
+   "sizeContrast": 1,
+   "tags": [
+    "none",
+    "overlay"
+   ],
+   "items": [
+    {
+     "w": 236,
+     "h": 218,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 0,
+     "overlay": true,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.032,
+     "uniq": 0.001,
+     "top5": 1,
+     "hueR": 0,
+     "hueShare": 0,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": false,
+     "gray": true,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Spectra Demo",
@@ -246,7 +305,7 @@
    "dark": false,
    "imageShare": 0.043,
    "accentShare": 0,
-   "accent": null,
+   "accent": "#99bbee",
    "palette": [
     {
      "hex": "#ffffff",
@@ -284,7 +343,19 @@
   0.012,
   0.241,
   0,
-  0.12
+  0.12,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

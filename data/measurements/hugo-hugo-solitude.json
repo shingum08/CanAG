@@ -7,7 +7,7 @@
  "license": "Apache-2.0",
  "attribution": "Layout structure inspired by the \"hugo-solitude\" Hugo theme (https://github.com/everfu/hugo-solitude), Apache-2.0",
  "url": "https://hugo-solitude.efu.me/",
- "measuredAt": "2026-12-10T03:12:31.577Z",
+ "measuredAt": "2026-12-10T04:17:01.694Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 2.4,
@@ -64,10 +64,10 @@
     "imgShare": 0.35,
     "imgs": 6,
     "imgPos": "none",
-    "chars": 326,
+    "chars": 494,
     "buttons": 0,
     "inputs": 0,
-    "links": 36,
+    "links": 41,
     "fixed": false,
     "topHeadSize": 0,
     "topHeadTag": null,
@@ -110,51 +110,51 @@
    "mean": 1.5
   },
   "type": {
-   "body": 16,
+   "body": 12,
    "max": 28,
-   "ratio": 1.75,
-   "levels": 6,
+   "ratio": 2.33,
+   "levels": 7,
    "scale": [
     {
+     "px": 12,
+     "share": 0.301
+    },
+    {
      "px": 16,
-     "share": 0.372
+     "share": 0.276
     },
     {
      "px": 14,
-     "share": 0.252
+     "share": 0.21
     },
     {
      "px": 20,
-     "share": 0.168
+     "share": 0.109
     },
     {
-     "px": 12,
-     "share": 0.103
+     "px": 13,
+     "share": 0.036
     },
     {
      "px": 10,
-     "share": 0.054
+     "share": 0.035
     },
     {
      "px": 28,
-     "share": 0.031
+     "share": 0.02
     },
     {
      "px": 11,
-     "share": 0.014
-    },
-    {
-     "px": 18,
-     "share": 0.003
+     "share": 0.009
     }
    ],
    "weights": [
     400,
     700
    ],
-   "centerShare": 0.06,
+   "centerShare": 0.04,
    "upperShare": 0,
-   "chars": 702
+   "chars": 1086
   },
   "fonts": [
    "system-ui",
@@ -186,7 +186,7 @@
    "paletteSize": 2
   },
   "density": {
-   "charsPerScreen": 296,
+   "charsPerScreen": 459,
    "imageShare": 0.296,
    "whitespace": 0.616
   },
@@ -194,6 +194,219 @@
    "linksVisible": 23,
    "linksAll": 28,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 6,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0.33,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 2.7,
+   "tags": [
+    "textOn"
+   ],
+   "items": [
+    {
+     "w": 937,
+     "h": 338,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 191,
+     "meanSat": 0.612,
+     "uniq": 0.093,
+     "top5": 0.353,
+     "hueR": 0.999,
+     "hueShare": 0.968,
+     "edgeSame": 0.028,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 513,
+     "h": 225,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 78,
+     "meanSat": 0.6,
+     "uniq": 0.068,
+     "top5": 0.473,
+     "hueR": 0.999,
+     "hueShare": 0.978,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 513,
+     "h": 225,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 7,
+     "meanSat": 0.557,
+     "uniq": 0.091,
+     "top5": 0.476,
+     "hueR": 0.994,
+     "hueShare": 0.935,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 513,
+     "h": 225,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.622,
+     "uniq": 0.077,
+     "top5": 0.526,
+     "hueR": 0.999,
+     "hueShare": 0.977,
+     "edgeSame": 0.083,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 513,
+     "h": 225,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.488,
+     "uniq": 0.087,
+     "top5": 0.57,
+     "hueR": 0.998,
+     "hueShare": 0.983,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 518,
+     "h": 225,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.483,
+     "uniq": 0.083,
+     "top5": 0.537,
+     "hueR": 0.995,
+     "hueShare": 0.996,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Solitude",
@@ -313,27 +526,27 @@
    "scale": [
     {
      "px": 14,
-     "share": 0.353
+     "share": 0.361
     },
     {
      "px": 20,
-     "share": 0.211
+     "share": 0.208
     },
     {
      "px": 18,
-     "share": 0.185
+     "share": 0.183
     },
     {
      "px": 16,
-     "share": 0.098
+     "share": 0.097
     },
     {
      "px": 12,
-     "share": 0.076
+     "share": 0.075
     },
     {
      "px": 10,
-     "share": 0.058
+     "share": 0.057
     },
     {
      "px": 11,
@@ -346,7 +559,7 @@
    ],
    "centerShare": 0.03,
    "upperShare": 0,
-   "chars": 550
+   "chars": 557
   },
   "fonts": [
    "system-ui",
@@ -378,7 +591,7 @@
    "paletteSize": 2
   },
   "density": {
-   "charsPerScreen": 186,
+   "charsPerScreen": 188,
    "imageShare": 0.375,
    "whitespace": 0.59
   },
@@ -395,18 +608,30 @@
   0.333,
   0,
   0,
-  0.292,
-  0.75,
+  0.388,
+  0.875,
   0.5,
-  0.06,
+  0.04,
   0,
   1,
   0.272,
   0.25,
   0.296,
-  0.118,
+  0.184,
   0,
-  0.1
+  0.1,
+  0,
+  0,
+  0,
+  0,
+  0.33,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.288
  ],
  "warnings": []
 }

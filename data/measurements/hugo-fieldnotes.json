@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"fieldnotes\" Hugo theme (https://github.com/maxfettinger/fieldnotes), MIT",
  "url": "https://fieldnotes.maxfettinger.com/",
- "measuredAt": "2026-12-10T03:13:12.756Z",
+ "measuredAt": "2026-12-10T04:17:41.928Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 2,
@@ -122,20 +122,20 @@
   },
   "color": {
    "bg": "#ffffee",
-   "bgShare": 0.949,
+   "bgShare": 0.95,
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.01,
-   "accentShare": 0.009,
+   "accentShare": 0.008,
    "accent": "#112255",
    "palette": [
     {
      "hex": "#ffffee",
-     "share": 0.949
+     "share": 0.95
     },
     {
      "hex": "#ccddee",
-     "share": 0.017
+     "share": 0.018
     }
    ],
    "paletteSize": 2
@@ -143,12 +143,71 @@
   "density": {
    "charsPerScreen": 630,
    "imageShare": 0.01,
-   "whitespace": 0.949
+   "whitespace": 0.95
   },
   "nav": {
    "linksVisible": 8,
    "linksAll": 8,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 1,
+   "photo": 0,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 1,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 1,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 1,
+   "landscape": 0,
+   "sizeContrast": 1,
+   "tags": [
+    "none",
+    "overlay"
+   ],
+   "items": [
+    {
+     "w": 156,
+     "h": 156,
+     "kind": "img",
+     "ext": "svg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": true,
+     "frame": true,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": true,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.084,
+     "uniq": 0.024,
+     "top5": 0.978,
+     "hueR": 1,
+     "hueShare": 0.018,
+     "edgeSame": 0.5,
+     "edgeTot": 36,
+     "cornerSame": 1,
+     "midSame": 3,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Jane Doe",
@@ -351,12 +410,24 @@
   0.06,
   0,
   1,
-  0.036,
+  0.032,
   0.25,
   0.01,
   0.252,
   0.14,
-  0.087
+  0.087,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0
  ],
  "warnings": []
 }

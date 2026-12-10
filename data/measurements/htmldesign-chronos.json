@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
  "url": "https://download.html.design/demo/chronos/index.html",
- "measuredAt": "2026-12-10T02:21:16.715Z",
+ "measuredAt": "2026-12-10T03:43:37.804Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 6.8,
@@ -15,27 +15,6 @@
   "sections": [
    {
     "i": 0,
-    "tag": "header",
-    "h": 74,
-    "hScreens": 0.08,
-    "columns": 1,
-    "imgShare": 0,
-    "imgs": 0,
-    "imgPos": "none",
-    "chars": 61,
-    "buttons": 3,
-    "inputs": 0,
-    "links": 5,
-    "fixed": true,
-    "topHeadSize": 20,
-    "topHeadTag": "h1",
-    "align": "start",
-    "padTop": 0,
-    "padBottom": 0,
-    "role": "nav"
-   },
-   {
-    "i": 1,
     "tag": "section",
     "h": 900,
     "hScreens": 1,
@@ -54,6 +33,27 @@
     "padTop": 0,
     "padBottom": 0,
     "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "header",
+    "h": 74,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 61,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 20,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
    },
    {
     "i": 2,
@@ -246,8 +246,8 @@
    }
   ],
   "sequence": [
-   "nav",
    "hero",
+   "nav",
    "grid",
    "grid",
    "grid",
@@ -378,9 +378,36 @@
    "linksVisible": 5,
    "linksAll": 5,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 0,
+   "illus": 0,
+   "photo": 0,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 0,
+   "sizeContrast": 0,
+   "tags": [
+    "none"
+   ],
+   "items": []
   }
  },
  "title": "Chronos - Luxury Timepieces",
+ "placeholder": false,
  "mobile": {
   "viewport": "mobile",
   "lengthScreens": 14.6,
@@ -899,7 +926,19 @@
   0,
   0.198,
   0.67,
-  0.487
+  0.487,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

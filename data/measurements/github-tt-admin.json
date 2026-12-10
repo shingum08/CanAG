@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by tailwindtoolbox/Admin-Template (https://github.com/tailwindtoolbox/Admin-Template), MIT",
  "url": "https://tailwindtoolbox.github.io/Admin-Template/",
- "measuredAt": "2026-12-10T03:03:33.752Z",
+ "measuredAt": "2026-12-10T04:07:51.975Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 1.2,
@@ -22,7 +22,7 @@
     "imgShare": 0.18,
     "imgs": 5,
     "imgPos": "none",
-    "chars": 321,
+    "chars": 331,
     "buttons": 0,
     "inputs": 0,
     "links": 4,
@@ -57,11 +57,11 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.908
+     "share": 0.91
     },
     {
      "px": 30,
-     "share": 0.068
+     "share": 0.066
     },
     {
      "px": 24,
@@ -72,9 +72,9 @@
     400,
     700
    ],
-   "centerShare": 0.54,
+   "centerShare": 0.55,
    "upperShare": 0.25,
-   "chars": 369
+   "chars": 379
   },
   "fonts": [
    "ui-sans-serif"
@@ -90,7 +90,7 @@
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.147,
-   "accentShare": 0.279,
+   "accentShare": 0.278,
    "accent": "#112233",
    "palette": [
     {
@@ -121,7 +121,7 @@
    "paletteSize": 6
   },
   "density": {
-   "charsPerScreen": 305,
+   "charsPerScreen": 314,
    "imageShare": 0.147,
    "whitespace": 0.447
   },
@@ -129,6 +129,189 @@
    "linksVisible": 7,
    "linksAll": 10,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 5,
+   "illus": 1,
+   "photo": 0,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 1,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 1,
+   "tags": [
+    "cutout",
+    "illus"
+   ],
+   "items": [
+    {
+     "w": 328,
+     "h": 164,
+     "kind": "canvas",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.055,
+     "uniq": 0.032,
+     "top5": 0.941,
+     "hueR": 0.528,
+     "hueShare": 0.04,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 328,
+     "h": 164,
+     "kind": "canvas",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.016,
+     "uniq": 0.022,
+     "top5": 0.968,
+     "hueR": 1,
+     "hueShare": 0.031,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 328,
+     "h": 164,
+     "kind": "canvas",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.029,
+     "uniq": 0.023,
+     "top5": 0.909,
+     "hueR": 1,
+     "hueShare": 0.009,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 328,
+     "h": 164,
+     "kind": "canvas",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.151,
+     "uniq": 0.018,
+     "top5": 0.986,
+     "hueR": 0.657,
+     "hueShare": 0.236,
+     "edgeSame": 0.972,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 3,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 130,
+     "h": 100,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.097,
+     "uniq": 0.047,
+     "top5": 0.834,
+     "hueR": 1,
+     "hueShare": 0.139,
+     "edgeSame": 0.889,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Tailwind Admin Starter Template : Tailwind Toolbox",
@@ -147,7 +330,7 @@
     "imgShare": 0.17,
     "imgs": 5,
     "imgPos": "none",
-    "chars": 308,
+    "chars": 323,
     "buttons": 0,
     "inputs": 0,
     "links": 4,
@@ -182,28 +365,28 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.82
+     "share": 0.827
     },
     {
      "px": 12,
-     "share": 0.084
+     "share": 0.081
     },
     {
      "px": 30,
-     "share": 0.07
+     "share": 0.067
     },
     {
      "px": 24,
-     "share": 0.025
+     "share": 0.024
     }
    ],
    "weights": [
     400,
     700
    ],
-   "centerShare": 0.36,
-   "upperShare": 0.26,
-   "chars": 356
+   "centerShare": 0.39,
+   "upperShare": 0.25,
+   "chars": 371
   },
   "fonts": [
    "ui-sans-serif"
@@ -246,7 +429,7 @@
    "paletteSize": 5
   },
   "density": {
-   "charsPerScreen": 101,
+   "charsPerScreen": 105,
    "imageShare": 0.169,
    "whitespace": 0.536
   },
@@ -266,15 +449,27 @@
   0.313,
   0.375,
   0.25,
-  0.54,
+  0.55,
   0.25,
   1,
   1,
   0.75,
   0.147,
-  0.122,
+  0.126,
   0,
-  0.117
+  0.117,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

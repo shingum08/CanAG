@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
  "url": "https://demos.freehtml5.co/slides/",
- "measuredAt": "2026-12-10T03:06:02.289Z",
+ "measuredAt": "2026-12-10T04:10:22.225Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 1,
@@ -39,7 +39,7 @@
     "tag": "section",
     "h": 900,
     "hScreens": 1,
-    "columns": 1,
+    "columns": 2,
     "imgShare": 1,
     "imgs": 2,
     "imgPos": "background",
@@ -87,11 +87,11 @@
    "imgPos": "background",
    "align": "left",
    "headSize": 42,
-   "columns": 1
+   "columns": 2
   },
   "columns": {
    "max": 3,
-   "mean": 2.33
+   "mean": 2.67
   },
   "type": {
    "body": 16,
@@ -166,6 +166,64 @@
    "linksVisible": 23,
    "linksAll": 28,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 1,
+   "square": 0,
+   "landscape": 0,
+   "sizeContrast": 1,
+   "tags": [
+    "none"
+   ],
+   "items": [
+    {
+     "w": 543,
+     "h": 703,
+     "kind": "img",
+     "ext": "png",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.39,
+     "uniq": 0.249,
+     "top5": 0.263,
+     "hueR": 0.369,
+     "hueShare": 0.522,
+     "edgeSame": 0.694,
+     "edgeTot": 36,
+     "cornerSame": 2,
+     "midSame": 3,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Slides - Responsive Free HTML5 Horizontal Slides Template",
@@ -355,7 +413,7 @@
  "vector": [
   0.067,
   0.188,
-  0.583,
+  0.667,
   0.5,
   0.833,
   1,
@@ -370,7 +428,19 @@
   1,
   0.166,
   0.06,
-  0.033
+  0.033,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0
  ],
  "warnings": []
 }

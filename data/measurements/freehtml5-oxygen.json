@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
  "url": "https://demos.freehtml5.co/oxygen/",
- "measuredAt": "2026-12-10T03:08:43.183Z",
+ "measuredAt": "2026-12-10T04:13:05.432Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 6.4,
@@ -298,33 +298,158 @@
   },
   "color": {
    "bg": "#ffffff",
-   "bgShare": 0.653,
+   "bgShare": 0.642,
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.273,
-   "accentShare": 0.067,
+   "accentShare": 0.073,
    "accent": "#44aadd",
    "palette": [
     {
      "hex": "#ffffff",
-     "share": 0.653
+     "share": 0.642
     },
     {
      "hex": "#44aadd",
-     "share": 0.065
+     "share": 0.061
+    },
+    {
+     "hex": "#55ddaa",
+     "share": 0.011
     }
    ],
-   "paletteSize": 2
+   "paletteSize": 3
   },
   "density": {
    "charsPerScreen": 554,
    "imageShare": 0.273,
-   "whitespace": 0.653
+   "whitespace": 0.642
   },
   "nav": {
    "linksVisible": 9,
    "linksAll": 17,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 3,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0.67,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0.67,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 1.8,
+   "tags": [
+    "textOn",
+    "fullBleed"
+   ],
+   "items": [
+    {
+     "w": 1440,
+     "h": 900,
+     "kind": "bg",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": true,
+     "textChars": 101,
+     "meanSat": 0.508,
+     "uniq": 0.051,
+     "top5": 0.588,
+     "hueR": 0.971,
+     "hueShare": 0.986,
+     "edgeSame": 0,
+     "edgeTot": 9,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 540,
+     "h": 450,
+     "kind": "bg",
+     "ext": "jpg",
+     "radius": 0.016,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.16,
+     "uniq": 0.071,
+     "top5": 0.469,
+     "hueR": 0.864,
+     "hueShare": 0.286,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 1440,
+     "h": 500,
+     "kind": "bg",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": true,
+     "textChars": 65,
+     "meanSat": 0.542,
+     "uniq": 0.07,
+     "top5": 0.324,
+     "hueR": 0.98,
+     "hueShare": 0.957,
+     "edgeSame": 0,
+     "edgeTot": 18,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Oxygen — Free Website Template, Free HTML5 Template by gettemplates.co",
@@ -658,15 +783,15 @@
     },
     {
      "hex": "#44aadd",
-     "share": 0.047
+     "share": 0.038
+    },
+    {
+     "hex": "#55ddaa",
+     "share": 0.016
     },
     {
      "hex": "#888888",
      "share": 0.011
-    },
-    {
-     "hex": "#55ddaa",
-     "share": 0.01
     }
    ],
    "paletteSize": 4
@@ -695,12 +820,24 @@
   0.61,
   0.12,
   1,
-  0.268,
-  0.25,
+  0.292,
+  0.375,
   0.273,
   0.222,
   0.7,
-  0.303
+  0.303,
+  0,
+  0,
+  0,
+  0,
+  0.67,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.17
  ],
  "warnings": []
 }

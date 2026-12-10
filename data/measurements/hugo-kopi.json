@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"kopi\" Hugo theme (https://github.com/bect/kopi), MIT",
  "url": "https://bect.github.io/kopi/",
- "measuredAt": "2026-12-10T03:13:47.948Z",
+ "measuredAt": "2026-12-10T04:18:18.222Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 3,
@@ -40,10 +40,10 @@
     "h": 2428,
     "hScreens": 2.7,
     "columns": 2,
-    "imgShare": 0.22,
-    "imgs": 5,
+    "imgShare": 0.11,
+    "imgs": 3,
     "imgPos": "none",
-    "chars": 2694,
+    "chars": 2755,
     "buttons": 46,
     "inputs": 2,
     "links": 58,
@@ -97,23 +97,23 @@
    "body": 16,
    "max": 40,
    "ratio": 2.5,
-   "levels": 6,
+   "levels": 7,
    "scale": [
     {
      "px": 16,
-     "share": 0.587
+     "share": 0.575
     },
     {
      "px": 14,
-     "share": 0.186
+     "share": 0.182
     },
     {
      "px": 13,
-     "share": 0.103
+     "share": 0.101
     },
     {
      "px": 24,
-     "share": 0.038
+     "share": 0.037
     },
     {
      "px": 19,
@@ -121,15 +121,15 @@
     },
     {
      "px": 12,
-     "share": 0.024
+     "share": 0.029
+    },
+    {
+     "px": 10,
+     "share": 0.022
     },
     {
      "px": 11,
      "share": 0.01
-    },
-    {
-     "px": 40,
-     "share": 0.008
     }
    ],
    "weights": [
@@ -140,8 +140,8 @@
     800
    ],
    "centerShare": 0.09,
-   "upperShare": 0.06,
-   "chars": 2881
+   "upperShare": 0.05,
+   "chars": 2942
   },
   "fonts": [
    "system-ui"
@@ -173,7 +173,7 @@
    "paletteSize": 1
   },
   "density": {
-   "charsPerScreen": 969,
+   "charsPerScreen": 989,
    "imageShare": 0.102,
    "whitespace": 0.866
   },
@@ -181,6 +181,95 @@
    "linksVisible": 5,
    "linksAll": 6,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 2,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0.5,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0.5,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 1,
+   "tags": [
+    "rounded"
+   ],
+   "items": [
+    {
+     "w": 828,
+     "h": 340,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.035,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.487,
+     "uniq": 0.209,
+     "top5": 0.21,
+     "hueR": 0.985,
+     "hueShare": 0.665,
+     "edgeSame": 0.028,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": true,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 402,
+     "h": 220,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.055,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.462,
+     "uniq": 0.281,
+     "top5": 0.143,
+     "hueR": 0.775,
+     "hueShare": 0.773,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Kopi - A modern, fast, and responsive Hugo theme",
@@ -217,10 +306,10 @@
     "h": 4451,
     "hScreens": 5.27,
     "columns": 1,
-    "imgShare": 0.19,
-    "imgs": 5,
+    "imgShare": 0.1,
+    "imgs": 3,
     "imgPos": "none",
-    "chars": 2739,
+    "chars": 2790,
     "buttons": 46,
     "inputs": 2,
     "links": 58,
@@ -318,19 +407,19 @@
    "body": 16,
    "max": 40,
    "ratio": 2.5,
-   "levels": 6,
+   "levels": 7,
    "scale": [
     {
      "px": 16,
-     "share": 0.581
+     "share": 0.571
     },
     {
      "px": 14,
-     "share": 0.179
+     "share": 0.176
     },
     {
      "px": 13,
-     "share": 0.102
+     "share": 0.1
     },
     {
      "px": 24,
@@ -338,15 +427,15 @@
     },
     {
      "px": 19,
-     "share": 0.036
+     "share": 0.035
+    },
+    {
+     "px": 10,
+     "share": 0.035
     },
     {
      "px": 12,
      "share": 0.027
-    },
-    {
-     "px": 10,
-     "share": 0.019
     },
     {
      "px": 11,
@@ -362,7 +451,7 @@
    ],
    "centerShare": 0.09,
    "upperShare": 0.05,
-   "chars": 2911
+   "chars": 2962
   },
   "fonts": [
    "system-ui"
@@ -410,7 +499,7 @@
    "paletteSize": 5
   },
   "density": {
-   "charsPerScreen": 517,
+   "charsPerScreen": 526,
    "imageShare": 0.095,
    "whitespace": 0.841
   },
@@ -428,17 +517,29 @@
   1,
   0,
   0.417,
-  0.75,
+  0.875,
   0.25,
   0.09,
-  0.06,
+  0.05,
   1,
   0.004,
   0.125,
   0.102,
-  0.388,
+  0.396,
   0.2,
-  0.187
+  0.187,
+  0,
+  0.5,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.5,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

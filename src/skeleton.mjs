@@ -3,6 +3,7 @@
 // 카드에는 숫자로 된 구조와 출처만 담는다. 원본의 글·그림·색 값(hex)·로고는 담지 않는다.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { IMAGE_TAGS } from './labels.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 export const CARD_DIR = join(ROOT, 'library/skeletons');
@@ -31,6 +32,7 @@ export function measurementToCard(m, extra = {}) {
         spacing: { padToBody: pc.spacing.padToBody },
         color: { dark: pc.color.dark, bgLightness: pc.color.bgLightness, accentShare: pc.color.accentShare, paletteSize: pc.color.paletteSize, imageShare: pc.color.imageShare },
         density: { charsPerScreen: pc.density.charsPerScreen },
+        imageDesign: pc.imageDesign ? (({ items, ...d }) => d)(pc.imageDesign) : null, // 사진 처리 숫자와 꼬리표(원본 그림·주소는 없음)
       },
       mobile: mo ? { lengthScreens: mo.lengthScreens, sequence: mo.sequence, maxColumns: Math.max(1, ...mo.sections.filter((s) => !CHROME_ROLES.has(s.role)).map((s) => s.columns)), menu: mo.nav.menuToggle ? 'hamburger' : 'links', overflowX: mo.overflowX } : null,
     },
@@ -92,6 +94,27 @@ export function skeletonToPrompt(card, label = 'A') {
     `- 색 비율: ${p.color.dark ? '어두운' : '밝은'} 바탕, 강조색 ${pct(p.color.accentShare)}, 눈에 띄는 색 ${p.color.paletteSize}개, 그림이 차지하는 면적 ${pct(p.color.imageShare)}`,
     `- 밀도: 한 화면에 글자 약 ${p.density.charsPerScreen}자`,
   ];
+  const d = p.imageDesign;
+  if (d) {
+    const bits = [];
+    if (d.count <= 1) bits.push('사진을 거의 쓰지 않음');
+    else {
+      bits.push(`사진 ${d.count}장 중 일러스트 ${pct(d.illus)}`);
+      const shape = [d.circle >= 0.1 && `원형 ${pct(d.circle)}`, d.rounded >= 0.1 && `둥근 모서리 ${pct(d.rounded)}`, d.shaped > 0 && `도형으로 자름 ${pct(d.shaped)}`].filter(Boolean);
+      bits.push(shape.length ? `모양: ${shape.join(', ')}` : '모양: 모두 직각');
+      if (d.overlapPairs) bits.push(`사진끼리 겹친 곳 ${d.overlapPairs}군데`);
+      if (d.rotated) bits.push(`기울인 사진 ${pct(d.rotated)}`);
+      if (d.textOn) bits.push(`글자를 얹은 사진 ${pct(d.textOn)}`);
+      if (d.overlay) bits.push(`색을 덮은 사진 ${pct(d.overlay)}`);
+      if (d.gray) bits.push(`흑백 ${pct(d.gray)}`);
+      if (d.tinted) bits.push(`한 색조 ${pct(d.tinted)}`);
+      if (d.cutout) bits.push(`배경 없는 누끼 ${pct(d.cutout)}`);
+      if (d.shadow) bits.push(`그림자·액자 ${pct(d.shadow)}`);
+      bits.push(`비율 세로 ${pct(d.portrait)}·정사각 ${pct(d.square)}·가로 ${pct(d.landscape)}, 가장 큰 사진이 보통 사진의 ${d.sizeContrast}배`);
+    }
+    lines.push(`- 사진 처리: ${bits.join(' / ')}`);
+    if (d.tags?.length) lines.push(`- 사진 특징: ${d.tags.map((t) => IMAGE_TAGS[t] || t).join(', ')}`);
+  }
   if (m) lines.push(`- 모바일: 최대 ${m.maxColumns}단, 메뉴는 ${m.menu === 'hamburger' ? '접는 메뉴' : '링크 나열'}, 길이 ${m.lengthScreens}화면`);
   if (card.tags?.length) lines.push(`- 느낌: ${card.tags.join(', ')}`);
   lines.push('이 뼈대의 배치와 비율에서 출발하되, 원본의 글·그림·색·로고는 쓰지 않는다.');

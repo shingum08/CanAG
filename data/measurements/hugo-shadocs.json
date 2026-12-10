@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"shadocs\" Hugo theme (https://github.com/jgazeau/shadocs), MIT",
  "url": "https://jgazeau.github.io/shadocs/",
- "measuredAt": "2026-12-10T03:13:00.630Z",
+ "measuredAt": "2026-12-10T04:17:29.781Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 1,
@@ -22,7 +22,7 @@
     "imgShare": 0,
     "imgs": 0,
     "imgPos": "none",
-    "chars": 51,
+    "chars": 46,
     "buttons": 8,
     "inputs": 1,
     "links": 6,
@@ -79,11 +79,11 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.73
+     "share": 0.721
     },
     {
      "px": 26,
-     "share": 0.27
+     "share": 0.279
     }
    ],
    "weights": [
@@ -91,8 +91,8 @@
     800
    ],
    "centerShare": 1,
-   "upperShare": 0.17,
-   "chars": 159
+   "upperShare": 0.18,
+   "chars": 154
   },
   "fonts": [
    "lato",
@@ -109,7 +109,7 @@
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0,
-   "accentShare": 0.252,
+   "accentShare": 0.251,
    "accent": "#003355",
    "palette": [
     {
@@ -118,7 +118,7 @@
     },
     {
      "hex": "#003355",
-     "share": 0.215
+     "share": 0.216
     },
     {
      "hex": "#225566",
@@ -128,7 +128,7 @@
    "paletteSize": 3
   },
   "density": {
-   "charsPerScreen": 159,
+   "charsPerScreen": 154,
    "imageShare": 0,
    "whitespace": 0.741
   },
@@ -136,6 +136,32 @@
    "linksVisible": 6,
    "linksAll": 22,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 0,
+   "illus": 0,
+   "photo": 0,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 0,
+   "sizeContrast": 0,
+   "tags": [
+    "none"
+   ],
+   "items": []
   }
  },
  "title": "Shadocs theme documentation",
@@ -288,14 +314,26 @@
   0.25,
   0.5,
   1,
-  0.17,
+  0.18,
   1,
   1,
   0.375,
   0,
-  0.064,
+  0.062,
   0,
-  0.033
+  0.033,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

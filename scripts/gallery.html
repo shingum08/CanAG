@@ -53,6 +53,8 @@ h1{font-size:clamp(22px,3vw,32px);line-height:1.05;margin:0;font-stretch:112%;fo
     </div>
     <select id="fs" aria-label="출처"><option value="">출처 전체</option></select>
     <select id="fk" aria-label="종류"><option value="">종류 전체</option></select>
+    <select id="ft" aria-label="사진 처리"><option value="">사진 처리 전체</option></select>
+    <select id="so" aria-label="정렬"><option value="">기본 순서</option><option value="rare">사진 처리 드문 순</option><option value="nimg">사진 많은 순</option></select>
     <select id="fd" aria-label="바탕"><option value="">바탕 전체</option><option value="light">밝은 바탕</option><option value="dark">어두운 바탕</option></select>
     <input id="q" type="search" placeholder="이름 찾기" aria-label="이름 찾기">
     <button class="ghost" id="copy">고른 목록 복사</button>
@@ -77,6 +79,8 @@ h1{font-size:clamp(22px,3vw,32px);line-height:1.05;margin:0;font-stretch:112%;fo
 .card.on .num{display:block}
 .more{display:block;margin:0 auto 40px;height:44px;padding:0 24px;border:1px solid var(--ink);background:none;cursor:pointer;border-radius:4px}
 .empty{padding:60px 20px;text-align:center;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0}
+.chip{font-size:12px;line-height:1;padding:4px 6px;border:1px solid var(--line);border-radius:3px;color:var(--ink);white-space:nowrap}
 </style>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>조건에 맞는 템플릿이 없습니다.</div><button class="more" id="more" hidden>더 보기</button></main>
 
@@ -113,7 +117,7 @@ dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:1
 const KIND={home:'홈페이지',app:'앱·관리자 화면',blog:'블로그',docs:'문서'};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let rows=[],list=[],shown=0,view='rep',cur=-1;
+let rows=[],list=[],shown=0,view='rep',cur=-1,TAGS={};
 const STEP=96;
 let picked=new Map(); // id -> 고른 순서(시각)
 let db=null,LS='canag-picks';
@@ -125,8 +129,10 @@ function tally(){const n=picked.size;$('#n').textContent=n;$('#barfill').style.w
 function order(){return [...picked].sort((a,b)=>a[1]<b[1]?-1:1).map(x=>x[0])}
 
 function filter(){
-  const s=$('#fs').value,k=$('#fk').value,d=$('#fd').value,q=$('#q').value.trim().toLowerCase();
-  list=rows.filter(r=>(view==='all'||(view==='rep'&&r.rep)||(view==='picked'&&picked.has(r.id)))&&(!s||r.site===s)&&(!k||r.kind===k)&&(!d||(d==='dark')===r.dark)&&(!q||(r.name+' '+r.site).toLowerCase().includes(q)));
+  const s=$('#fs').value,k=$('#fk').value,d=$('#fd').value,t=$('#ft').value,so=$('#so').value,q=$('#q').value.trim().toLowerCase();
+  list=rows.filter(r=>(view==='all'||(view==='rep'&&r.rep)||(view==='picked'&&picked.has(r.id)))&&(!s||r.site===s)&&(!k||r.kind===k)&&(!d||(d==='dark')===r.dark)&&(!t||(r.tags||[]).includes(t))&&(!q||(r.name+' '+r.site).toLowerCase().includes(q)));
+  if(so==='rare')list.sort((a,b)=>(b.rare||0)-(a.rare||0));
+  if(so==='nimg')list.sort((a,b)=>(b.nimg||0)-(a.nimg||0));
   shown=0;$('#grid').innerHTML='';more();
   $('#shown').textContent=`${list.length}개 보임 · 전체 ${rows.length}개`;
   $('#empty').hidden=list.length>0;
@@ -137,6 +143,7 @@ function cardHtml(r,i){
 <span class="num">${no}</span>
 <button class="shot" data-act="view" aria-label="${esc(r.name)} 크게 보기"><img data-id="${esc(r.id)}" alt="" width="480" height="750"></button>
 <div class="meta"><div class="name">${esc(r.name)}</div><div class="sub">${esc(r.site)} · ${esc(KIND[r.kind]||r.kind)} · ${esc(r.lic)}</div>
+<div class="chips">${(r.tags||[]).filter(t=>t!=='none').slice(0,5).map(t=>`<span class="chip">${esc(TAGS[t]?.name||t)}</span>`).join('')}</div>
 <div class="seq">${esc(r.seq)}</div><div class="sub">${r.dark?'어두운':'밝은'} 바탕 · ${esc(r.len)}화면 · 최대 ${esc(r.cols)}단</div>
 <button class="pick" data-act="pick" aria-pressed="${on}">${on?'골랐음 ✓':'고르기'}</button></div></article>`;
 }
@@ -178,7 +185,7 @@ function paintView(){
   const r=list[cur];if(!r)return;
   $('#vpic').removeAttribute('src');$('#vpic').alt=r.name+' 캡처';thumb(r.id).then(u=>{if(list[cur]===r&&u)$('#vpic').src=u});
   $('#vname').textContent=r.name;$('#vsite').textContent=`${r.site} · ${KIND[r.kind]||r.kind} · ${r.lic}`;
-  $('#vdl').innerHTML=[['구역 순서',r.seq],['길이',r.len+'화면'],['제목/본문',r.ratio+'배'],['바탕',r.dark?'어두움':'밝음'],['그림 면적',r.img+'%'],['최대 단 수',r.cols+'단'],['비슷한 대표',r.dup||'—']].map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('');
+  $('#vdl').innerHTML=[['사진 처리',(r.tags||[]).map(t=>TAGS[t]?.name||t).join(', ')||'—'],['사진 수',r.nimg??'—'],['구역 순서',r.seq],['길이',r.len+'화면'],['제목/본문',r.ratio+'배'],['바탕',r.dark?'어두움':'밝음'],['그림 면적',r.img+'%'],['최대 단 수',r.cols+'단'],['비슷한 대표',r.dup||'—']].map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('');
   const on=picked.has(r.id);$('#vpick').textContent=on?'골랐음 ✓ (다시 누르면 취소)':'고르기';$('#vpick').style.cssText=on?'background:var(--red);border-color:var(--red);color:#fff':'';
   for(const [sel,url] of [['#vdemo',r.demo],['#vpage',r.page]]){const a=$(sel);a.hidden=!url;if(url)a.href=url}
   $('#vimg').scrollTop=0;
@@ -190,7 +197,7 @@ $('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-act]');i
 $('#more').onclick=more;
 new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)&&shown<list.length)more()},{rootMargin:'800px'}).observe($('#more'));
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));filter()});
-['#fs','#fk','#fd'].forEach(s=>$(s).addEventListener('change',filter));
+['#fs','#fk','#fd','#ft','#so'].forEach(s=>$(s).addEventListener('change',filter));
 let qt;$('#q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(filter,200)});
 $('#vpick').onclick=()=>{const r=list[cur];if(r)toggle(r.id)};
 $('#prev').onclick=()=>{if(cur>0){cur--;paintView()}};
@@ -201,7 +208,8 @@ document.addEventListener('keydown',e=>{if($('#view').hidden)return;if(e.key==='
 $('#copy').onclick=async()=>{const t=order().join('\n');try{await navigator.clipboard.writeText(t);$('#copy').textContent=`${picked.size}개 복사됨`}catch(e){$('#copy').textContent='복사 안 됨'}setTimeout(()=>$('#copy').textContent='고른 목록 복사',2000)};
 
 loadLocal();tally();
-fetch('data.json').then(r=>r.json()).then(d=>{
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('tags.json').then(r=>r.json()).catch(()=>({}))]).then(([d,tg])=>{
+  TAGS=tg;$('#ft').insertAdjacentHTML('beforeend',Object.entries(tg).filter(([,v])=>v.count>0).sort((a,b)=>b[1].count-a[1].count).map(([k,v])=>`<option value="${esc(k)}">${esc(v.name)} (${v.count})</option>`).join(''));
   rows=d;d.forEach(r=>byId.set(r.id,r));
   const sites=[...new Set(d.map(r=>r.site))];$('#fs').insertAdjacentHTML('beforeend',sites.map(s=>`<option>${esc(s)}</option>`).join(''));
   const kinds=[...new Set(d.map(r=>r.kind))];$('#fk').insertAdjacentHTML('beforeend',kinds.map(k=>`<option value="${esc(k)}">${esc(KIND[k]||k)}</option>`).join(''));

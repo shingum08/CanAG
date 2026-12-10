@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
  "url": "https://demos.freehtml5.co/bow/",
- "measuredAt": "2026-12-10T03:08:42.841Z",
+ "measuredAt": "2026-12-10T04:13:03.346Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 6.2,
@@ -85,7 +85,7 @@
     "imgShare": 0.18,
     "imgs": 1,
     "imgPos": "left",
-    "chars": 464,
+    "chars": 465,
     "buttons": 0,
     "inputs": 0,
     "links": 0,
@@ -211,7 +211,7 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.612
+     "share": 0.611
     },
     {
      "px": 18,
@@ -250,7 +250,7 @@
    ],
    "centerShare": 0.19,
    "upperShare": 0.07,
-   "chars": 2914
+   "chars": 2915
   },
   "fonts": [
    "Work Sans"
@@ -273,7 +273,7 @@
   },
   "color": {
    "bg": "#ffffff",
-   "bgShare": 0.485,
+   "bgShare": 0.484,
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.286,
@@ -282,11 +282,11 @@
    "palette": [
     {
      "hex": "#ffffff",
-     "share": 0.485
+     "share": 0.484
     },
     {
      "hex": "#8855aa",
-     "share": 0.112
+     "share": 0.113
     },
     {
      "hex": "#555599",
@@ -306,12 +306,196 @@
   "density": {
    "charsPerScreen": 468,
    "imageShare": 0.286,
-   "whitespace": 0.485
+   "whitespace": 0.484
   },
   "nav": {
    "linksVisible": 9,
    "linksAll": 17,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 5,
+   "illus": 0.6,
+   "photo": 0.4,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0.2,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0.4,
+   "shadow": 0,
+   "fullBleed": 0.2,
+   "faded": 0,
+   "portrait": 0.2,
+   "square": 0,
+   "landscape": 0.8,
+   "sizeContrast": 3,
+   "tags": [
+    "cutout",
+    "illus",
+    "fullBleed"
+   ],
+   "items": [
+    {
+     "w": 1440,
+     "h": 800,
+     "kind": "bg",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": true,
+     "textChars": 112,
+     "meanSat": 0.421,
+     "uniq": 0.08,
+     "top5": 0.292,
+     "hueR": 0.819,
+     "hueShare": 0.991,
+     "edgeSame": 0,
+     "edgeTot": 9,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 293,
+     "h": 473,
+     "kind": "bg",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.119,
+     "uniq": 0.071,
+     "top5": 0.443,
+     "hueR": 0.223,
+     "hueShare": 0.246,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 609,
+     "h": 415,
+     "kind": "img",
+     "ext": "png",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.161,
+     "uniq": 0.077,
+     "top5": 0.751,
+     "hueR": 0.704,
+     "hueShare": 0.411,
+     "edgeSame": 0.667,
+     "edgeTot": 27,
+     "cornerSame": 0,
+     "midSame": 2,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 750,
+     "h": 510,
+     "kind": "img",
+     "ext": "png",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.161,
+     "uniq": 0.065,
+     "top5": 0.759,
+     "hueR": 0.717,
+     "hueShare": 0.416,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 750,
+     "h": 510,
+     "kind": "img",
+     "ext": "png",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.168,
+     "uniq": 0.071,
+     "top5": 0.745,
+     "hueR": 0.729,
+     "hueShare": 0.411,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Bow — Free Website Template, Free HTML5 Template by FreeHTML5.co",
@@ -605,7 +789,7 @@
   },
   "color": {
    "bg": "#ffffff",
-   "bgShare": 0.521,
+   "bgShare": 0.526,
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.194,
@@ -614,7 +798,7 @@
    "palette": [
     {
      "hex": "#ffffff",
-     "share": 0.521
+     "share": 0.526
     },
     {
      "hex": "#334477",
@@ -634,7 +818,7 @@
   "density": {
    "charsPerScreen": 291,
    "imageShare": 0.194,
-   "whitespace": 0.521
+   "whitespace": 0.526
   },
   "nav": {
    "linksVisible": 3,
@@ -660,7 +844,19 @@
   0.286,
   0.187,
   0.7,
-  0.33
+  0.33,
+  0.6,
+  0,
+  0,
+  0,
+  0.2,
+  0,
+  0.4,
+  0,
+  0,
+  0,
+  0.2,
+  0.318
  ],
  "warnings": []
 }

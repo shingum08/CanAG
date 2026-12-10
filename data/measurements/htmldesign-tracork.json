@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
  "url": "https://download.html.design/demo/tracork/index.html",
- "measuredAt": "2026-12-10T02:48:02.878Z",
+ "measuredAt": "2026-12-10T03:52:37.117Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 5,
@@ -166,13 +166,13 @@
     "h": 434,
     "hScreens": 0.48,
     "columns": 3,
-    "imgShare": 0.6,
-    "imgs": 6,
-    "imgPos": "right",
-    "chars": 388,
-    "buttons": 1,
+    "imgShare": 0.47,
+    "imgs": 5,
+    "imgPos": "none",
+    "chars": 432,
+    "buttons": 4,
     "inputs": 0,
-    "links": 13,
+    "links": 16,
     "fixed": false,
     "topHeadSize": 0,
     "topHeadTag": null,
@@ -211,11 +211,11 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.474
+     "share": 0.468
     },
     {
      "px": 15,
-     "share": 0.434
+     "share": 0.428
     },
     {
      "px": 20,
@@ -223,10 +223,14 @@
     },
     {
      "px": 32,
-     "share": 0.022
+     "share": 0.021
     },
     {
      "px": 14,
+     "share": 0.012
+    },
+    {
+     "px": 10,
      "share": 0.012
     },
     {
@@ -235,10 +239,6 @@
     },
     {
      "px": 12,
-     "share": 0.007
-    },
-    {
-     "px": 24,
      "share": 0.006
     }
    ],
@@ -250,7 +250,7 @@
    ],
    "centerShare": 0.12,
    "upperShare": 0.03,
-   "chars": 3653
+   "chars": 3697
   },
   "fonts": [
    "Poppins",
@@ -294,7 +294,7 @@
    "paletteSize": 2
   },
   "density": {
-   "charsPerScreen": 735,
+   "charsPerScreen": 744,
    "imageShare": 0.268,
    "whitespace": 0.628
   },
@@ -302,6 +302,286 @@
    "linksVisible": 8,
    "linksAll": 9,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 8,
+   "illus": 0.75,
+   "photo": 0.25,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0.5,
+   "overlay": 0.13,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0.75,
+   "shadow": 0,
+   "fullBleed": 0.13,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0.75,
+   "landscape": 0.25,
+   "sizeContrast": 16.8,
+   "tags": [
+    "textOn",
+    "overlay",
+    "cutout",
+    "illus",
+    "fullBleed",
+    "contrast"
+   ],
+   "items": [
+    {
+     "w": 1440,
+     "h": 764,
+     "kind": "img",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": true,
+     "fullBleed": true,
+     "textChars": 169,
+     "meanSat": 0.166,
+     "uniq": 0.069,
+     "top5": 0.647,
+     "hueR": 0.846,
+     "hueShare": 0.163,
+     "edgeSame": 0,
+     "edgeTot": 18,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 555,
+     "h": 370,
+     "kind": "img",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.142,
+     "uniq": 0.237,
+     "top5": 0.346,
+     "hueR": 0.643,
+     "hueShare": 0.277,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 52,
+     "meanSat": 0.419,
+     "uniq": 0.047,
+     "top5": 0.857,
+     "hueR": 0.928,
+     "hueShare": 0.633,
+     "edgeSame": 0.944,
+     "edgeTot": 36,
+     "cornerSame": 3,
+     "midSame": 2,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 12,
+     "meanSat": 0.437,
+     "uniq": 0.009,
+     "top5": 0.997,
+     "hueR": 0.999,
+     "hueShare": 0.556,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 3,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 80,
+     "meanSat": 0.713,
+     "uniq": 0.032,
+     "top5": 0.959,
+     "hueR": 0.982,
+     "hueShare": 0.943,
+     "edgeSame": 0.917,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 3,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 18,
+     "meanSat": 0.722,
+     "uniq": 0.02,
+     "top5": 0.981,
+     "hueR": 0.988,
+     "hueShare": 0.938,
+     "edgeSame": 0.957,
+     "edgeTot": 23,
+     "cornerSame": 2,
+     "midSame": 3,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 43,
+     "meanSat": 0.253,
+     "uniq": 0.008,
+     "top5": 0.999,
+     "hueR": 1,
+     "hueShare": 0.321,
+     "edgeSame": 0.972,
+     "edgeTot": 36,
+     "cornerSame": 2,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "kind": "img",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.442,
+     "uniq": 0.006,
+     "top5": 1,
+     "hueR": 0.995,
+     "hueShare": 0.565,
+     "edgeSame": 1,
+     "edgeTot": 23,
+     "cornerSame": 2,
+     "midSame": 3,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Tracork",
@@ -464,13 +744,13 @@
     "h": 1196,
     "hScreens": 1.42,
     "columns": 2,
-    "imgShare": 0.6,
-    "imgs": 3,
+    "imgShare": 0.43,
+    "imgs": 2,
     "imgPos": "bottom",
-    "chars": 388,
-    "buttons": 1,
+    "chars": 432,
+    "buttons": 4,
     "inputs": 0,
-    "links": 13,
+    "links": 15,
     "fixed": false,
     "topHeadSize": 0,
     "topHeadTag": null,
@@ -509,23 +789,27 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.457
+     "share": 0.451
     },
     {
      "px": 15,
-     "share": 0.438
+     "share": 0.432
     },
     {
      "px": 32,
-     "share": 0.034
+     "share": 0.033
     },
     {
      "px": 20,
-     "share": 0.033
+     "share": 0.032
     },
     {
      "px": 14,
      "share": 0.025
+    },
+    {
+     "px": 10,
+     "share": 0.012
     },
     {
      "px": 12,
@@ -534,10 +818,6 @@
     {
      "px": 24,
      "share": 0.006
-    },
-    {
-     "px": 28,
-     "share": 0.002
     }
    ],
    "weights": [
@@ -546,9 +826,9 @@
     600,
     700
    ],
-   "centerShare": 0.11,
+   "centerShare": 0.12,
    "upperShare": 0.03,
-   "chars": 3620
+   "chars": 3664
   },
   "fonts": [
    "Poppins",
@@ -600,7 +880,7 @@
    "paletteSize": 4
   },
   "density": {
-   "charsPerScreen": 442,
+   "charsPerScreen": 448,
    "imageShare": 0.201,
    "whitespace": 0.629
   },
@@ -626,9 +906,21 @@
   0.348,
   0.25,
   0.268,
-  0.294,
+  0.298,
   0.56,
-  0.273
+  0.273,
+  0.75,
+  0,
+  0,
+  0,
+  0.5,
+  0.13,
+  0.75,
+  0,
+  0,
+  0,
+  0,
+  0.817
  ],
  "warnings": []
 }

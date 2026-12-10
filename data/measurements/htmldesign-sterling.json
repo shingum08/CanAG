@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
  "url": "https://download.html.design/demo/sterling/index.html",
- "measuredAt": "2026-12-10T02:21:16.859Z",
+ "measuredAt": "2026-12-10T03:43:39.642Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 7.6,
@@ -144,7 +144,7 @@
     "tag": "section",
     "h": 655,
     "hScreens": 0.73,
-    "columns": 1,
+    "columns": 4,
     "imgShare": 0,
     "imgs": 0,
     "imgPos": "none",
@@ -158,7 +158,7 @@
     "align": "center",
     "padTop": 100,
     "padBottom": 100,
-    "role": "text"
+    "role": "grid"
    },
    {
     "i": 7,
@@ -273,7 +273,7 @@
    "grid",
    "text",
    "grid",
-   "text",
+   "grid",
    "text",
    "text",
    "cta",
@@ -289,7 +289,7 @@
   },
   "columns": {
    "max": 4,
-   "mean": 1.75
+   "mean": 2
   },
   "type": {
    "body": 14,
@@ -371,20 +371,20 @@
   },
   "color": {
    "bg": "#ffffff",
-   "bgShare": 0.687,
+   "bgShare": 0.685,
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.105,
-   "accentShare": 0.199,
+   "accentShare": 0.198,
    "accent": "#112233",
    "palette": [
     {
      "hex": "#ffffff",
-     "share": 0.687
+     "share": 0.685
     },
     {
      "hex": "#112233",
-     "share": 0.191
+     "share": 0.189
     }
    ],
    "paletteSize": 2
@@ -392,15 +392,76 @@
   "density": {
    "charsPerScreen": 686,
    "imageShare": 0.105,
-   "whitespace": 0.687
+   "whitespace": 0.685
   },
   "nav": {
    "linksVisible": 6,
    "linksAll": 6,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 1,
+   "overlay": 1,
+   "gray": 0,
+   "tinted": 1,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 1,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 1,
+   "tags": [
+    "none",
+    "overlay",
+    "fullBleed"
+   ],
+   "items": [
+    {
+     "w": 1440,
+     "h": 720,
+     "kind": "bg",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": true,
+     "fullBleed": true,
+     "textChars": 307,
+     "meanSat": 0.482,
+     "uniq": 0.018,
+     "top5": 0.982,
+     "hueR": 0.969,
+     "hueShare": 0.989,
+     "edgeSame": 0,
+     "edgeTot": 18,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": true,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Sterling & Associates - Law Firm",
+ "placeholder": false,
  "mobile": {
   "viewport": "mobile",
   "lengthScreens": 16.5,
@@ -408,27 +469,6 @@
   "sections": [
    {
     "i": 0,
-    "tag": "header",
-    "h": 78,
-    "hScreens": 0.09,
-    "columns": 1,
-    "imgShare": 0.01,
-    "imgs": 0,
-    "imgPos": "none",
-    "chars": 22,
-    "buttons": 1,
-    "inputs": 0,
-    "links": 0,
-    "fixed": true,
-    "topHeadSize": 22,
-    "topHeadTag": "h1",
-    "align": "start",
-    "padTop": 0,
-    "padBottom": 0,
-    "role": "nav"
-   },
-   {
-    "i": 1,
     "tag": "section",
     "h": 822,
     "hScreens": 0.97,
@@ -447,6 +487,27 @@
     "padTop": 0,
     "padBottom": 0,
     "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "header",
+    "h": 78,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 22,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
    },
    {
     "i": 2,
@@ -765,8 +826,8 @@
    }
   ],
   "sequence": [
-   "nav",
    "hero",
+   "nav",
    "strip",
    "strip",
    "strip",
@@ -883,7 +944,7 @@
   },
   "color": {
    "bg": "#ffffff",
-   "bgShare": 0.708,
+   "bgShare": 0.707,
    "bgLightness": 1,
    "dark": false,
    "imageShare": 0.059,
@@ -892,7 +953,7 @@
    "palette": [
     {
      "hex": "#ffffff",
-     "share": 0.708
+     "share": 0.707
     },
     {
      "hex": "#112233",
@@ -908,7 +969,7 @@
   "density": {
    "charsPerScreen": 308,
    "imageShare": 0.059,
-   "whitespace": 0.708
+   "whitespace": 0.707
   },
   "nav": {
    "linksVisible": 0,
@@ -919,7 +980,7 @@
  "vector": [
   0.507,
   0.75,
-  0.438,
+  0.5,
   0.667,
   0.667,
   1,
@@ -929,12 +990,24 @@
   0.28,
   0.06,
   1,
-  0.796,
+  0.792,
   0.25,
   0.105,
   0.274,
   0.71,
-  0.55
+  0.55,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

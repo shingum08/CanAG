@@ -3,6 +3,7 @@
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { ROLE_KO } from '../src/skeleton.mjs';
+import { IMAGE_TAGS } from '../src/labels.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const MDIR = join(ROOT, 'data/measurements');
@@ -26,9 +27,16 @@ for (const f of readdirSync(MDIR).filter((x) => x.endsWith('.json'))) {
     seq: p.sequence.map((r) => ROLE_KO[r] || r).join(' › '), len: p.lengthScreens, ratio: p.type.ratio,
     dark: p.color.dark, img: Math.round(p.color.imageShare * 100), cols: p.columns.max,
     rep: dd ? kept.has(m.id) : true, dup: dupOf[m.id] || null,
+    tags: p.imageDesign?.tags || [], nimg: p.imageDesign?.count ?? null,
   });
 }
 rows.sort((a, b) => a.site.localeCompare(b.site) || a.name.localeCompare(b.name));
+// 사진 처리 드문 정도: 꼬리표마다 -log(전체 중 비율)을 더한다 ('사진 거의 없음'은 0점). 예쁜지가 아니라 흔하지 않은지를 뜻한다.
+const freq = {};
+for (const r of rows) for (const t of r.tags) freq[t] = (freq[t] || 0) + 1;
+for (const r of rows) r.rare = +r.tags.filter((t) => t !== 'none').reduce((s, t) => s + Math.log(rows.length / freq[t]), 0).toFixed(2);
+const tagNames = Object.fromEntries(Object.entries(IMAGE_TAGS).map(([k, v]) => [k, { name: v, count: freq[k] || 0 }]));
+writeFileSync(join(OUT, 'tags.json'), JSON.stringify(tagNames));
 // 작은 캡처를 40장씩 묶음 파일로 (파일 수를 줄이려고). 화면이 스크롤할 때 필요한 묶음만 받는다.
 const CH = 40;
 rmSync(join(OUT, 'chunks'), { recursive: true, force: true });

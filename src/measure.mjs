@@ -5,6 +5,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PNG } from 'pngjs';
 import { openBrowser } from './browser.mjs';
+export { IMAGE_TAGS } from './labels.mjs';
 
 export const VIEWPORTS = { pc: { width: 1440, height: 900 }, mobile: { width: 390, height: 844 } };
 const MAX_SHOT_HEIGHT = 14000; // 너무 긴 페이지는 여기까지만 캡처
@@ -46,16 +47,106 @@ function inPageMeasure() {
 
   // 그림 영역(사진·영상·배경 그림)
   const imgRects = [];
-  for (const e of document.querySelectorAll('img,video,picture,canvas,svg,iframe,*')) {
+  const imgEls = [];
+  for (const e of document.querySelectorAll('*')) {
+    const tag = e.tagName;
+    if (tag === 'PICTURE' && e.querySelector('img')) continue; // 안의 img로 센다
     if (!visible(e)) continue;
     const r = rect(e);
     if (r.w < 60 || r.h < 60) continue;
-    const tag = e.tagName;
     const isMedia = ['IMG', 'VIDEO', 'PICTURE', 'CANVAS', 'IFRAME'].includes(tag) || (tag === 'svg' && r.w >= 120);
-    const bg = !isMedia && cs(e).backgroundImage.includes('url(');
-    if (isMedia || bg) imgRects.push({ ...r, kind: isMedia ? tag.toLowerCase() : 'bg' });
+    const bgi = isMedia ? '' : cs(e).backgroundImage;
+    const bg = !isMedia && bgi.includes('url(');
+    if (isMedia || bg) { imgRects.push({ ...r, kind: isMedia ? tag.toLowerCase() : 'bg' }); imgEls.push({ el: e, bgi }); }
   }
   const overlap = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
+
+  // ---- 사진 처리: 사진 하나하나를 어떻게 다뤘는지 (모양·겹침·색·틀) ----
+  const transparent = (c) => !c || c === 'transparent' || /rgba\([^)]*,\s*0(\.0+)?\)$/.test(c);
+  const alphaOf = (c) => { const m = c.match(/rgba?\(([^)]+)\)/); if (!m) return 0; const p = m[1].split(',').map((x) => parseFloat(x)); return p.length > 3 ? p[3] : 1; };
+  const radiusRatio = (el, r) => {
+    const v = cs(el).borderTopLeftRadius || '0px';
+    const n = parseFloat(v) || 0;
+    const px = v.includes('%') ? (n / 100) * Math.min(r.w, r.h) : n;
+    return px / Math.max(1, Math.min(r.w, r.h));
+  };
+  const similar = (a, b) => Math.abs(a.w - b.w) <= Math.max(a.w, b.w) * 0.25 && Math.abs(a.h - b.h) <= Math.max(a.h, b.h) * 0.25;
+  const angleOf = (t) => { const m = t.match(/matrix\(([^)]+)\)/); if (!m) return 0; const [a, b, c, d] = m[1].split(',').map(parseFloat); const rot = Math.atan2(b, a) * 180 / Math.PI; const skew = Math.abs(a * c + b * d) > 0.03 ? 5 : 0; return Math.max(Math.abs(rot), skew); };
+  const imgInfo = [];
+  imgEls.forEach(({ el, bgi }, k) => {
+    const r = imgRects[k];
+    if (r.w < 120 || r.h < 90) return; // 로고·아이콘은 뺀다
+    const chain = [el];
+    for (let p = el.parentElement, i = 0; p && i < 3; p = p.parentElement, i++) chain.push(p);
+    const near = chain.filter((x, i) => i === 0 || similar(rect(x), r)); // 사진과 거의 같은 크기의 감싸개
+    let radius = 0, shaped = false, shadow = false, frame = false, rotated = 0, filter = '', blend = false, op = 1;
+    for (const x of near) {
+      const s = cs(x);
+      if (x === el || s.overflow !== 'visible' || s.overflowX !== 'visible') radius = Math.max(radius, radiusRatio(x, r));
+      if ((s.clipPath && s.clipPath !== 'none') || (s.maskImage && s.maskImage !== 'none') || (s.webkitMaskImage && s.webkitMaskImage !== 'none')) shaped = true;
+      if (s.boxShadow && s.boxShadow !== 'none') shadow = true;
+      if (/drop-shadow/.test(s.filter)) shadow = true;
+      if (parseFloat(s.borderTopWidth) >= 3 && !transparent(s.borderTopColor)) frame = true;
+    }
+    for (const x of chain.slice(0, 3)) {
+      const s = cs(x);
+      rotated = Math.max(rotated, angleOf(s.transform || ''));
+      if (s.filter && s.filter !== 'none' && !/drop-shadow/.test(s.filter)) filter += s.filter + ' ';
+      if (s.mixBlendMode && s.mixBlendMode !== 'normal') blend = true;
+      op *= +s.opacity;
+    }
+    // 액자: 바로 위 감싸개가 사진보다 조금 크고 배경색이 있음(폴라로이드식 여백)
+    const par = el.parentElement;
+    if (par) { const pr = rect(par), ps = cs(par); if (pr.w > r.w + 8 && pr.w < r.w * 1.35 && pr.h > r.h + 8 && pr.h < r.h * 1.5 && !transparent(ps.backgroundColor)) frame = true; }
+    // 색 덮기: 감싸개의 ::before/::after 또는 형제 상자가 사진을 70% 이상 덮고 배경이 있음
+    let overlay = false;
+    for (const x of chain) {
+      for (const pseudo of ['::before', '::after']) {
+        const s = getComputedStyle(x, pseudo);
+        if (s.content === 'none' || s.content === 'normal') continue;
+        if (s.position !== 'absolute' && s.position !== 'fixed') continue;
+        if ((!transparent(s.backgroundColor) && alphaOf(s.backgroundColor) >= 0.12) || /gradient/.test(s.backgroundImage)) {
+          const xr = rect(x); if (xr.w * xr.h >= r.w * r.h * 0.7 && overlap(xr, r) >= r.w * r.h * 0.6) overlay = true;
+        }
+      }
+      if (overlay) break;
+    }
+    if (!overlay && par) {
+      for (const sib of par.children) {
+        if (sib === el || sib.contains(el)) continue;
+        const s = cs(sib);
+        if (s.position !== 'absolute') continue;
+        if ((!transparent(s.backgroundColor) && alphaOf(s.backgroundColor) >= 0.12) || /gradient/.test(s.backgroundImage)) {
+          if (overlap(rect(sib), r) >= r.w * r.h * 0.7) { overlay = true; break; }
+        }
+      }
+    }
+    if (bgi && /gradient/.test(bgi) && /url\(/.test(bgi)) overlay = true; // 배경 그림 위에 그라데이션을 겹친 경우
+    const src = el.tagName === 'IMG' ? (el.currentSrc || el.src || '') : (bgi.match(/url\(["']?([^"')]+)/)?.[1] || '');
+    const ext = (src.split('?')[0].match(/\.(svg|png|webp|jpe?g|gif|avif)$/i)?.[1] || (el.tagName === 'svg' ? 'svg' : '')).toLowerCase();
+    imgInfo.push({
+      k, x: r.x, y: r.y, w: r.w, h: r.h, kind: r.kind, ext,
+      radius: +Math.min(0.5, radius).toFixed(3), shaped, shadow, frame, rotated: +rotated.toFixed(1),
+      filter: filter.trim().slice(0, 60), blend, opacity: +op.toFixed(2), overlay,
+      fullBleed: r.w >= vw * 0.98,
+      textChars: 0,
+    });
+  });
+  // 사진 위에 놓인 글자 수
+  {
+    const tnodes = [];
+    const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
+    for (let e = tw.currentNode; e; e = tw.nextNode()) { const t = ownText(e); if (t && visible(e)) { const r0 = rect(e); tnodes.push({ cx: r0.x + r0.w / 2, cy: r0.y + r0.h / 2, n: t.length }); } }
+    for (const im of imgInfo) for (const t of tnodes) if (t.cx > im.x && t.cx < im.x + im.w && t.cy > im.y && t.cy < im.y + im.h) im.textChars += t.n;
+  }
+  // 사진끼리 겹침 (한쪽이 다른 쪽을 통째로 품은 것은 제외: 배경 위 사진 등)
+  let overlapPairs = 0;
+  const fg = imgInfo.filter((i) => i.kind !== 'bg');
+  for (let a = 0; a < fg.length; a++) for (let b = a + 1; b < fg.length; b++) {
+    const A = fg[a], B = fg[b];
+    const o = overlap(A, B), small = Math.min(A.w * A.h, B.w * B.h);
+    if (o > small * 0.12 && o < small * 0.9) overlapPairs++;
+  }
 
   // 글자들
   const texts = [];
@@ -139,6 +230,8 @@ function inPageMeasure() {
     sections,
     texts: texts.map(({ el, ...t }) => t),
     imgRects,
+    imgInfo,
+    overlapPairs,
     nav: { linksVisible: navLinksVisible, linksAll: navLinksAll, menuToggle },
     fonts: [...fonts.entries()].sort((a, b) => b[1] - a[1]),
     title: document.title,
@@ -161,6 +254,116 @@ async function settle(page) {
 }
 
 // ---------- 캡처 픽셀로 색 비율 ----------
+// ---------- 사진 하나하나의 픽셀: 사진인가 일러스트인가, 흑백·한 색조, 배경과 이어지나(누끼) ----------
+function imagePixels(png, im) {
+  const { width: W, height: H, data } = png;
+  const px = (x, y) => { x = Math.max(0, Math.min(W - 1, Math.round(x))); y = Math.max(0, Math.min(H - 1, Math.round(y))); const i = (y * W + x) * 4; return [data[i], data[i + 1], data[i + 2]]; };
+  if (im.y + im.h > H || im.w < 20 || im.h < 20) return null;
+  const N = 28, ix = im.w * 0.04, iy = im.h * 0.04;
+  const keys = new Map(); let satSum = 0, n = 0, hx = 0, hy = 0, hn = 0;
+  for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
+    const [r, g, bl] = px(im.x + ix + (im.w - 2 * ix) * (a + 0.5) / N, im.y + iy + (im.h - 2 * iy) * (b + 0.5) / N);
+    const k = ((r >> 4) << 8) | ((g >> 4) << 4) | (bl >> 4);
+    keys.set(k, (keys.get(k) || 0) + 1);
+    const mx = Math.max(r, g, bl), mn = Math.min(r, g, bl), sat = mx ? (mx - mn) / mx : 0;
+    satSum += sat; n++;
+    if (sat > 0.15 && mx > 40) {
+      let h; const d = mx - mn;
+      if (mx === r) h = ((g - bl) / d) % 6; else if (mx === g) h = (bl - r) / d + 2; else h = (r - g) / d + 4;
+      const ang = h * Math.PI / 3; hx += Math.cos(ang); hy += Math.sin(ang); hn++;
+    }
+  }
+  const counts = [...keys.values()].sort((a, b) => b - a);
+  const top5 = counts.slice(0, 5).reduce((s, c) => s + c, 0) / n;
+  const uniq = keys.size / n;
+  // 가장자리 안쪽과 바깥쪽 색이 같으면 배경과 이어진 그림(누끼·투명 배경)
+  let same = 0, tot = 0;
+  const dist = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]);
+  for (let t = 0.1; t <= 0.9; t += 0.1) {
+    const pairs = [
+      [[im.x + im.w * t, im.y + 2], [im.x + im.w * t, im.y - 4]],
+      [[im.x + im.w * t, im.y + im.h - 3], [im.x + im.w * t, im.y + im.h + 4]],
+      [[im.x + 2, im.y + im.h * t], [im.x - 4, im.y + im.h * t]],
+      [[im.x + im.w - 3, im.y + im.h * t], [im.x + im.w + 4, im.y + im.h * t]],
+    ];
+    for (const [a, b] of pairs) { if (b[0] < 0 || b[1] < 0 || b[0] >= W || b[1] >= H) continue; tot++; if (dist(px(...a), px(...b)) < 18) same++; }
+  }
+  // 모서리만 배경과 이어지고 변의 가운데는 다르면: 그림 파일 자체가 둥글게(원형) 잘려 있음
+  const o = 5, ci = Math.min(im.w, im.h) * 0.04;
+  const corner = [[im.x + ci, im.y + ci, im.x - o, im.y - o], [im.x + im.w - ci, im.y + ci, im.x + im.w + o, im.y - o], [im.x + ci, im.y + im.h - ci, im.x - o, im.y + im.h + o], [im.x + im.w - ci, im.y + im.h - ci, im.x + im.w + o, im.y + im.h + o]];
+  const mid = [[im.x + im.w / 2, im.y + 2, im.x + im.w / 2, im.y - o], [im.x + im.w / 2, im.y + im.h - 3, im.x + im.w / 2, im.y + im.h + o], [im.x + 2, im.y + im.h / 2, im.x - o, im.y + im.h / 2], [im.x + im.w - 3, im.y + im.h / 2, im.x + im.w + o, im.y + im.h / 2]];
+  const sameAt = (a) => a.filter(([x1, y1, x2, y2]) => x2 >= 0 && y2 >= 0 && x2 < W && y2 < H && dist(px(x1, y1), px(x2, y2)) < 18).length;
+  const meanSat = satSum / n;
+  const hueR = hn ? Math.hypot(hx, hy) / hn : 0;
+  // 원시 숫자만 저장한다. 판정(사진/일러스트·누끼 등)은 classifyItem에서 — 나중에 기준만 바꿔 다시 판정할 수 있게.
+  return {
+    meanSat: +meanSat.toFixed(3), uniq: +uniq.toFixed(3), top5: +top5.toFixed(3), hueR: +hueR.toFixed(3), hueShare: +(hn / n).toFixed(3),
+    edgeSame: tot ? +(same / tot).toFixed(3) : 0, edgeTot: tot, cornerSame: sameAt(corner), midSame: sameAt(mid),
+  };
+}
+
+// 사진 하나 판정 (기준을 바꾸면 scripts/retag.mjs 로 전체를 다시 판정)
+export function classifyItem(i) {
+  if (i.uniq == null) return i;
+  const jpg = /^jpe?g$/.test(i.ext || '');
+  // jpg는 대개 사진. 색을 덮은 사진은 픽셀이 단조로워 보이므로 일러스트로 치지 않는다.
+  i.illus = i.ext === 'svg' || (!i.overlay && (jpg ? i.uniq < 0.04 && i.top5 > 0.85 : i.uniq < 0.1 && i.top5 > 0.62));
+  i.gray = !i.illus && i.meanSat < 0.07;
+  i.tinted = !i.illus && ((i.uniq > 0.12 && i.hueShare > 0.6 && i.hueR > 0.93 && i.meanSat >= 0.15 && i.meanSat <= 0.75) || (i.overlay && i.hueShare > 0.5 && i.hueR > 0.85));
+  i.cutout = i.edgeTot >= 12 && i.edgeSame >= 0.8 && !i.fullBleed && i.kind !== 'bg';
+  i.bakedRound = i.cornerSame >= 3 && i.midSame <= 1 && i.kind !== 'bg';
+  return i;
+}
+
+// 사진 목록 → 페이지 단위 사진 처리 숫자와 꼬리표
+export function deriveImageDesign(items, overlapPairs = 0) {
+  const ims = items.map(classifyItem);
+  const n = ims.length;
+  const share = (f) => (n ? +(ims.filter(f).length / n).toFixed(2) : 0);
+  const areas = ims.map((i) => i.w * i.h).sort((a, b) => a - b);
+  const med = areas.length ? areas[Math.floor(areas.length / 2)] : 0;
+  const d = {
+    count: n,
+    illus: share((i) => i.illus), photo: share((i) => !i.illus),
+    rounded: share((i) => i.radius >= 0.04 && i.radius < 0.4),
+    circle: share((i) => i.radius >= 0.4 || (i.bakedRound && Math.abs(i.w - i.h) < Math.max(i.w, i.h) * 0.15)),
+    shaped: share((i) => i.shaped),
+    overlapPairs, rotated: share((i) => i.rotated > 1.5),
+    textOn: share((i) => i.textChars >= 20), overlay: share((i) => i.overlay || i.blend || /sepia|hue-rotate|saturate|contrast|brightness/.test(i.filter || '')),
+    gray: share((i) => i.gray || /grayscale/.test(i.filter || '')), tinted: share((i) => i.tinted), cutout: share((i) => i.cutout),
+    shadow: share((i) => i.shadow || i.frame), fullBleed: share((i) => i.fullBleed), faded: share((i) => i.opacity < 0.95),
+    portrait: share((i) => i.h > i.w * 1.15), square: share((i) => i.h <= i.w * 1.15 && i.h >= i.w * 0.87), landscape: share((i) => i.h < i.w * 0.87),
+    sizeContrast: med ? +(areas[areas.length - 1] / med).toFixed(1) : 0,
+  };
+  const c = (k) => Math.round(d[k] * n); // 개수
+  const tags = [];
+  if (n <= 1) tags.push('none');
+  if (c('circle') >= 2 || (n >= 2 && d.circle >= 0.3)) tags.push('circle');
+  if (d.rounded >= 0.4 && n >= 2) tags.push('rounded');
+  if (c('shaped') >= 1) tags.push('shaped');
+  if (d.overlapPairs >= 1) tags.push('overlap');
+  if (c('rotated') >= 1) tags.push('rotated');
+  if (c('textOn') >= 2 || (n >= 2 && d.textOn >= 0.3)) tags.push('textOn');
+  if (c('overlay') >= 1) tags.push('overlay');
+  if (n >= 2 && d.gray >= 0.3) tags.push('gray');
+  if (c('tinted') >= 2 && d.tinted >= 0.25) tags.push('tinted');
+  if (c('cutout') >= 2 || (n >= 2 && d.cutout >= 0.3)) tags.push('cutout');
+  if (n >= 2 && d.illus >= 0.4) tags.push('illus');
+  if (n >= 2 && d.shadow >= 0.4) tags.push('shadow');
+  if (c('fullBleed') >= 1) tags.push('fullBleed');
+  if (n >= 3 && d.portrait >= 0.5) tags.push('portrait');
+  if (n >= 3 && d.sizeContrast >= 8) tags.push('contrast');
+  d.tags = tags;
+  d.items = ims.map(({ k, x, y, ...rest }) => ({ ...rest, w: Math.round(rest.w), h: Math.round(rest.h) }));
+  return d;
+}
+
+function imageDesign(raw, png) {
+  const ims = (raw.imgInfo || []).slice(0, 80);
+  for (const im of ims) Object.assign(im, imagePixels(png, im) || {});
+  return deriveImageDesign(ims, raw.overlapPairs || 0);
+}
+
 function colorStats(pngBuf, imgRects, scaleY = 1) {
   const png = PNG.sync.read(pngBuf);
   const { width: W, height: H, data } = png;
@@ -267,6 +470,12 @@ function summarize(raw, colors, vpName) {
 }
 
 // ---------- 거리 계산용 벡터 (0~1 근처) ----------
+export function imageVector(d) {
+  if (!d) return Array(12).fill(0);
+  const c = (v, max) => Math.max(0, Math.min(1, v / max));
+  return [d.illus, d.rounded, Math.min(1, d.circle + d.shaped), c(d.overlapPairs, 3), d.textOn, d.overlay,
+    d.cutout, Math.min(1, d.gray + d.tinted), Math.min(1, d.rotated * 3), d.shadow, d.portrait, c(Math.log10(Math.max(1, d.sizeContrast)), 1.5)];
+}
 export function featureVector(m) {
   const pc = m.pc, mo = m.mobile;
   const c = (v, max) => Math.max(0, Math.min(1, v / max));
@@ -277,6 +486,8 @@ export function featureVector(m) {
     pc.color.bgLightness, c(pc.color.accentShare, 0.25), c(pc.color.paletteSize, 8), pc.color.imageShare,
     c(pc.density.charsPerScreen, 2500), c(pc.spacing.padToBody, 10),
     c(mo?.lengthScreens || 0, 30),
+    // 사진 처리 (0.3.0부터). 없으면 0으로 채운다.
+    ...imageVector(pc.imageDesign),
   ].map((v) => +v.toFixed(3));
 }
 
@@ -297,6 +508,11 @@ export async function measureUrl(url, { browser, captureDir, id } = {}) {
         const png = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: vp.width, height: shotH }, fullPage: true });
         const colors = colorStats(png, raw.imgRects.filter((r) => r.y < shotH));
         out[name] = summarize(raw, colors, name);
+        if (name === 'pc') {
+          // 사진 처리(모양·겹침·색·틀·사진/일러스트)는 PC 화면에서만 잰다. 캡처 범위 안의 사진만.
+          raw.imgInfo = (raw.imgInfo || []).filter((i) => i.y + i.h <= shotH);
+          out.pc.imageDesign = imageDesign(raw, PNG.sync.read(png));
+        }
         if (name === 'pc') { out.title = raw.title; out.placeholder = raw.placeholder; }
         if (captureDir && id) {
           mkdirSync(captureDir, { recursive: true });

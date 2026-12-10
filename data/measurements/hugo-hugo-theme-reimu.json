@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"hugo-theme-reimu\" Hugo theme (https://github.com/D-Sketon/hugo-theme-reimu), MIT",
  "url": "https://d-sketon.github.io/hugo-theme-reimu",
- "measuredAt": "2026-12-10T03:11:46.190Z",
+ "measuredAt": "2026-12-10T04:16:13.287Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 2.6,
@@ -22,7 +22,7 @@
     "imgShare": 1,
     "imgs": 6,
     "imgPos": "background",
-    "chars": 4587,
+    "chars": 4580,
     "buttons": 6,
     "inputs": 0,
     "links": 34,
@@ -79,7 +79,7 @@
    "scale": [
     {
      "px": 12,
-     "share": 0.828
+     "share": 0.829
     },
     {
      "px": 15,
@@ -87,7 +87,7 @@
     },
     {
      "px": 14,
-     "share": 0.052
+     "share": 0.051
     },
     {
      "px": 16,
@@ -116,7 +116,7 @@
    ],
    "centerShare": 0.01,
    "upperShare": 0,
-   "chars": 4587
+   "chars": 4580
   },
   "fonts": [
    "lxgw wenkai",
@@ -132,7 +132,7 @@
    "bgShare": 0.49,
    "bgLightness": 0.93,
    "dark": false,
-   "imageShare": 0.492,
+   "imageShare": 0.493,
    "accentShare": 0.008,
    "accent": "#cc3344",
    "palette": [
@@ -144,14 +144,295 @@
    "paletteSize": 1
   },
   "density": {
-   "charsPerScreen": 1765,
-   "imageShare": 0.492,
+   "charsPerScreen": 1762,
+   "imageShare": 0.493,
    "whitespace": 0.49
   },
   "nav": {
    "linksVisible": 7,
    "linksAll": 16,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 8,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0.5,
+   "circle": 0,
+   "shaped": 0.75,
+   "overlapPairs": 1,
+   "rotated": 0,
+   "textOn": 0.25,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0.25,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 0.25,
+   "faded": 0.13,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 14.3,
+   "tags": [
+    "rounded",
+    "shaped",
+    "overlap",
+    "textOn",
+    "tinted",
+    "fullBleed",
+    "contrast"
+   ],
+   "items": [
+    {
+     "w": 1440,
+     "h": 720,
+     "kind": "img",
+     "ext": "avif",
+     "radius": 0,
+     "shaped": true,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": true,
+     "textChars": 684,
+     "meanSat": 0.552,
+     "uniq": 0.249,
+     "top5": 0.222,
+     "hueR": 0.825,
+     "hueShare": 0.782,
+     "edgeSame": 0.667,
+     "edgeTot": 9,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 976,
+     "h": 230,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.043,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 0.7,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 9,
+     "meanSat": 0.4,
+     "uniq": 0.107,
+     "top5": 0.356,
+     "hueR": 0.801,
+     "hueShare": 0.869,
+     "edgeSame": 0,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 390,
+     "h": 232,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.043,
+     "shaped": true,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 2,
+     "meanSat": 0.467,
+     "uniq": 0.311,
+     "top5": 0.158,
+     "hueR": 0.862,
+     "hueShare": 0.813,
+     "edgeSame": 0.25,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 1,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 390,
+     "h": 232,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": true,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 0.99,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.515,
+     "uniq": 0.189,
+     "top5": 0.212,
+     "hueR": 0.985,
+     "hueShare": 0.883,
+     "edgeSame": 0.25,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 1,
+     "illus": false,
+     "gray": false,
+     "tinted": true,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 390,
+     "h": 232,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.043,
+     "shaped": true,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 0.98,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.475,
+     "uniq": 0.295,
+     "top5": 0.154,
+     "hueR": 0.862,
+     "hueShare": 0.802,
+     "edgeSame": 0.25,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 1,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 390,
+     "h": 232,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0,
+     "shaped": true,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 0.95,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.517,
+     "uniq": 0.203,
+     "top5": 0.247,
+     "hueR": 0.955,
+     "hueShare": 0.931,
+     "edgeSame": 0.639,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 2,
+     "illus": false,
+     "gray": false,
+     "tinted": true,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 390,
+     "h": 232,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.043,
+     "shaped": true,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "blur(0px)",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.494,
+     "uniq": 0.253,
+     "top5": 0.177,
+     "hueR": 0.774,
+     "hueShare": 0.944,
+     "edgeSame": 0.25,
+     "edgeTot": 36,
+     "cornerSame": 0,
+     "midSame": 1,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    },
+    {
+     "w": 1440,
+     "h": 900,
+     "kind": "canvas",
+     "ext": "",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": true,
+     "textChars": 924,
+     "meanSat": 0.452,
+     "uniq": 0.258,
+     "top5": 0.32,
+     "hueR": 0.835,
+     "hueShare": 0.651,
+     "edgeSame": 0.222,
+     "edgeTot": 9,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Reimu's Hugo Blog",
@@ -311,48 +592,48 @@
    "body": 15,
    "max": 36,
    "ratio": 2.4,
-   "levels": 7,
+   "levels": 6,
    "scale": [
     {
      "px": 15,
-     "share": 0.418
+     "share": 0.436
     },
     {
      "px": 14,
-     "share": 0.33
+     "share": 0.344
     },
     {
      "px": 25,
-     "share": 0.095
-    },
-    {
-     "px": 12,
-     "share": 0.051
+     "share": 0.099
     },
     {
      "px": 16,
-     "share": 0.034
+     "share": 0.035
     },
     {
      "px": 30,
-     "share": 0.025
+     "share": 0.026
     },
     {
      "px": 20,
-     "share": 0.023
+     "share": 0.024
     },
     {
      "px": 13,
      "share": 0.012
+    },
+    {
+     "px": 12,
+     "share": 0.011
     }
    ],
    "weights": [
     400,
     700
    ],
-   "centerShare": 0.09,
+   "centerShare": 0.05,
    "upperShare": 0,
-   "chars": 682
+   "chars": 654
   },
   "fonts": [
    "lxgw wenkai",
@@ -384,7 +665,7 @@
    "paletteSize": 1
   },
   "density": {
-   "charsPerScreen": 188,
+   "charsPerScreen": 180,
    "imageShare": 0.437,
    "whitespace": 0.543
   },
@@ -409,10 +690,22 @@
   0.93,
   0.032,
   0.125,
-  0.492,
-  0.706,
+  0.493,
+  0.705,
   0,
-  0.12
+  0.12,
+  0,
+  0.5,
+  0.75,
+  0.333,
+  0.25,
+  0,
+  0,
+  0.25,
+  0,
+  0,
+  0,
+  0.77
  ],
  "warnings": []
 }

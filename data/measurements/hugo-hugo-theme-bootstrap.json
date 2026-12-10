@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"hugo-theme-bootstrap\" Hugo theme (https://github.com/razonyang/hugo-theme-bootstrap), MIT",
  "url": "https://hbs.razonyang.com",
- "measuredAt": "2026-12-10T03:11:37.116Z",
+ "measuredAt": "2026-12-10T04:16:06.579Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 2.2,
@@ -180,6 +180,64 @@
    "linksVisible": 14,
    "linksAll": 37,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 1,
+   "photo": 0,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 1,
+   "shadow": 0,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 1,
+   "landscape": 0,
+   "sizeContrast": 1,
+   "tags": [
+    "none"
+   ],
+   "items": [
+    {
+     "w": 204,
+     "h": 204,
+     "kind": "img",
+     "ext": "webp",
+     "radius": 0.039,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.524,
+     "uniq": 0.023,
+     "top5": 0.96,
+     "hueR": 1,
+     "hueShare": 0.8,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": true,
+     "gray": false,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Hugo Theme Bootstrap | HBS",
@@ -195,10 +253,10 @@
     "h": 3210,
     "hScreens": 3.8,
     "columns": 2,
-    "imgShare": 0.06,
-    "imgs": 2,
+    "imgShare": 0.03,
+    "imgs": 1,
     "imgPos": "none",
-    "chars": 1365,
+    "chars": 1367,
     "buttons": 4,
     "inputs": 0,
     "links": 8,
@@ -219,7 +277,7 @@
     "imgShare": 0,
     "imgs": 0,
     "imgPos": "none",
-    "chars": 83,
+    "chars": 70,
     "buttons": 0,
     "inputs": 0,
     "links": 0,
@@ -240,7 +298,7 @@
     "imgShare": 0,
     "imgs": 0,
     "imgPos": "none",
-    "chars": 220,
+    "chars": 219,
     "buttons": 0,
     "inputs": 0,
     "links": 9,
@@ -277,11 +335,11 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.609
+     "share": 0.614
     },
     {
      "px": 14,
-     "share": 0.115
+     "share": 0.116
     },
     {
      "px": 22,
@@ -289,15 +347,15 @@
     },
     {
      "px": 20,
-     "share": 0.091
+     "share": 0.092
     },
     {
      "px": 18,
-     "share": 0.05
+     "share": 0.042
     },
     {
      "px": 28,
-     "share": 0.032
+     "share": 0.033
     }
    ],
    "weights": [
@@ -306,9 +364,9 @@
     600,
     700
    ],
-   "centerShare": 0.33,
+   "centerShare": 0.32,
    "upperShare": 0,
-   "chars": 1671
+   "chars": 1659
   },
   "fonts": [
    "system-ui",
@@ -325,20 +383,20 @@
   },
   "color": {
    "bg": "#ffffff",
-   "bgShare": 0.853,
+   "bgShare": 0.873,
    "bgLightness": 1,
    "dark": false,
-   "imageShare": 0.051,
-   "accentShare": 0.039,
+   "imageShare": 0.026,
+   "accentShare": 0.045,
    "accent": "#6644cc",
    "palette": [
     {
      "hex": "#ffffff",
-     "share": 0.853
+     "share": 0.873
     },
     {
      "hex": "#6644cc",
-     "share": 0.02
+     "share": 0.021
     },
     {
      "hex": "#222222",
@@ -346,19 +404,19 @@
     },
     {
      "hex": "#dddddd",
-     "share": 0.012
+     "share": 0.011
     },
     {
      "hex": "#555555",
-     "share": 0.011
+     "share": 0.01
     }
    ],
    "paletteSize": 5
   },
   "density": {
-   "charsPerScreen": 346,
-   "imageShare": 0.051,
-   "whitespace": 0.853
+   "charsPerScreen": 343,
+   "imageShare": 0.026,
+   "whitespace": 0.873
   },
   "nav": {
    "linksVisible": 5,
@@ -384,7 +442,19 @@
   0.015,
   0.296,
   0.1,
-  0.16
+  0.16,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

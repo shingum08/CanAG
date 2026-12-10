@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"hugo-theme-void\" Hugo theme (https://github.com/Daucloud/hugo-theme-void), MIT",
  "url": "https://www.daucloud.com",
- "measuredAt": "2026-12-10T03:15:22.080Z",
+ "measuredAt": "2026-12-10T04:20:04.907Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 1.2,
@@ -163,6 +163,64 @@
    "linksVisible": 7,
    "linksAll": 7,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 1,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0,
+   "overlay": 0,
+   "gray": 1,
+   "tinted": 0,
+   "cutout": 1,
+   "shadow": 1,
+   "fullBleed": 0,
+   "faded": 0,
+   "portrait": 0,
+   "square": 1,
+   "landscape": 0,
+   "sizeContrast": 1,
+   "tags": [
+    "none"
+   ],
+   "items": [
+    {
+     "w": 156,
+     "h": 156,
+     "kind": "img",
+     "ext": "jpg",
+     "radius": 0.5,
+     "shaped": false,
+     "shadow": true,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 0,
+     "meanSat": 0.044,
+     "uniq": 0.064,
+     "top5": 0.852,
+     "hueR": 0.785,
+     "hueShare": 0.103,
+     "edgeSame": 1,
+     "edgeTot": 36,
+     "cornerSame": 4,
+     "midSame": 4,
+     "illus": false,
+     "gray": true,
+     "tinted": false,
+     "cutout": true,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Daucloud's Blog",
@@ -223,7 +281,7 @@
     "imgShare": 0,
     "imgs": 0,
     "imgPos": "none",
-    "chars": 70,
+    "chars": 52,
     "buttons": 0,
     "inputs": 0,
     "links": 4,
@@ -260,28 +318,28 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.489
+     "share": 0.531
     },
     {
      "px": 14,
-     "share": 0.378
+     "share": 0.324
     },
     {
      "px": 18,
-     "share": 0.067
+     "share": 0.072
     },
     {
      "px": 30,
-     "share": 0.067
+     "share": 0.072
     }
    ],
    "weights": [
     400,
     700
    ],
-   "centerShare": 0.87,
+   "centerShare": 0.86,
    "upperShare": 0,
-   "chars": 225
+   "chars": 207
   },
   "fonts": [
    "Source Serif 4"
@@ -310,7 +368,7 @@
    "paletteSize": 1
   },
   "density": {
-   "charsPerScreen": 182,
+   "charsPerScreen": 168,
    "imageShare": 0.037,
    "whitespace": 0.937
   },
@@ -338,7 +396,19 @@
   0.016,
   0.084,
   0.6,
-  0.04
+  0.04,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0
  ],
  "warnings": []
 }

@@ -7,7 +7,7 @@
  "license": "CC BY 3.0",
  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
  "url": "https://demos.freehtml5.co/launch/",
- "measuredAt": "2026-12-10T03:07:52.260Z",
+ "measuredAt": "2026-12-10T04:12:15.686Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 1.4,
@@ -113,11 +113,11 @@
     },
     {
      "px": 12,
-     "share": 0.108
+     "share": 0.103
     },
     {
      "px": 40,
-     "share": 0.033
+     "share": 0.038
     }
    ],
    "weights": [
@@ -126,7 +126,7 @@
     700
    ],
    "centerShare": 1,
-   "upperShare": 0.16,
+   "upperShare": 0.15,
    "chars": 213
   },
   "fonts": [
@@ -167,6 +167,65 @@
    "linksVisible": 6,
    "linksAll": 6,
    "menuToggle": false
+  },
+  "imageDesign": {
+   "count": 1,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 1,
+   "overlay": 0,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0,
+   "fullBleed": 1,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0,
+   "landscape": 1,
+   "sizeContrast": 1,
+   "tags": [
+    "none",
+    "fullBleed"
+   ],
+   "items": [
+    {
+     "w": 1440,
+     "h": 900,
+     "kind": "bg",
+     "ext": "jpg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": true,
+     "textChars": 130,
+     "meanSat": 0.654,
+     "uniq": 0.065,
+     "top5": 0.416,
+     "hueR": 0.954,
+     "hueShare": 0.857,
+     "edgeSame": 0,
+     "edgeTot": 9,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Launch — 100% Free Fully Responsive HTML5 Template by FREEHTML5.co",
@@ -206,7 +265,7 @@
     "imgShare": 1,
     "imgs": 1,
     "imgPos": "background",
-    "chars": 124,
+    "chars": 123,
     "buttons": 1,
     "inputs": 1,
     "links": 5,
@@ -264,23 +323,23 @@
    "scale": [
     {
      "px": 14,
-     "share": 0.407
+     "share": 0.408
     },
     {
      "px": 16,
-     "share": 0.304
+     "share": 0.305
     },
     {
      "px": 22,
-     "share": 0.112
+     "share": 0.113
     },
     {
      "px": 12,
-     "share": 0.107
+     "share": 0.103
     },
     {
      "px": 40,
-     "share": 0.037
+     "share": 0.038
     },
     {
      "px": 20,
@@ -293,8 +352,8 @@
     700
    ],
    "centerShare": 1,
-   "upperShare": 0.16,
-   "chars": 214
+   "upperShare": 0.15,
+   "chars": 213
   },
   "fonts": [
    "Work Sans"
@@ -326,7 +385,7 @@
    "paletteSize": 1
   },
   "density": {
-   "charsPerScreen": 156,
+   "charsPerScreen": 155,
    "imageShare": 0.819,
    "whitespace": 0.175
   },
@@ -347,14 +406,26 @@
   0.625,
   0.25,
   1,
-  0.16,
+  0.15,
   1,
   0.004,
   0.125,
   0.716,
   0.061,
   0.8,
-  0.047
+  0.047,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
  ],
  "warnings": []
 }

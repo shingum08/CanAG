@@ -7,7 +7,7 @@
  "license": "MIT",
  "attribution": "Layout structure inspired by the \"careercanvas\" Hugo theme (https://github.com/felipecordero/careercanvas), MIT",
  "url": "https://felipecordero.com",
- "measuredAt": "2026-12-10T03:12:57.601Z",
+ "measuredAt": "2026-12-10T04:17:28.999Z",
  "pc": {
   "viewport": "pc",
   "lengthScreens": 9.7,
@@ -64,7 +64,7 @@
     "imgShare": 1,
     "imgs": 2,
     "imgPos": "background",
-    "chars": 584,
+    "chars": 586,
     "buttons": 2,
     "inputs": 0,
     "links": 7,
@@ -295,7 +295,7 @@
    ],
    "centerShare": 0.19,
    "upperShare": 0,
-   "chars": 8189
+   "chars": 8191
   },
   "fonts": [
    "nunito sans",
@@ -322,38 +322,131 @@
    ]
   },
   "color": {
-   "bg": "#000011",
-   "bgShare": 0.84,
-   "bgLightness": 0,
+   "bg": "#001144",
+   "bgShare": 0.826,
+   "bgLightness": 0.07,
    "dark": true,
    "imageShare": 0.116,
-   "accentShare": 0.005,
-   "accent": "#005566",
+   "accentShare": 0.024,
+   "accent": "#113377",
    "palette": [
     {
-     "hex": "#000011",
-     "share": 0.84
+     "hex": "#001144",
+     "share": 0.826
+    },
+    {
+     "hex": "#113377",
+     "share": 0.016
     },
     {
      "hex": "#ffffff",
      "share": 0.011
-    },
-    {
-     "hex": "#444444",
-     "share": 0.01
     }
    ],
    "paletteSize": 3
   },
   "density": {
-   "charsPerScreen": 841,
+   "charsPerScreen": 842,
    "imageShare": 0.116,
-   "whitespace": 0.84
+   "whitespace": 0.826
   },
   "nav": {
    "linksVisible": 13,
    "linksAll": 30,
    "menuToggle": true
+  },
+  "imageDesign": {
+   "count": 2,
+   "illus": 0,
+   "photo": 1,
+   "rounded": 0,
+   "circle": 0.5,
+   "shaped": 0,
+   "overlapPairs": 0,
+   "rotated": 0,
+   "textOn": 0.5,
+   "overlay": 0.5,
+   "gray": 0,
+   "tinted": 0,
+   "cutout": 0,
+   "shadow": 0.5,
+   "fullBleed": 0.5,
+   "faded": 0,
+   "portrait": 0,
+   "square": 0.5,
+   "landscape": 0.5,
+   "sizeContrast": 1,
+   "tags": [
+    "circle",
+    "textOn",
+    "overlay",
+    "shadow",
+    "fullBleed"
+   ],
+   "items": [
+    {
+     "w": 472,
+     "h": 472,
+     "kind": "img",
+     "ext": "jpg",
+     "radius": 0.5,
+     "shaped": false,
+     "shadow": true,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": false,
+     "fullBleed": false,
+     "textChars": 16,
+     "meanSat": 0.198,
+     "uniq": 0.203,
+     "top5": 0.247,
+     "hueR": 0.299,
+     "hueShare": 0.383,
+     "edgeSame": 0.611,
+     "edgeTot": 36,
+     "cornerSame": 3,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": true
+    },
+    {
+     "w": 1440,
+     "h": 836,
+     "kind": "bg",
+     "ext": "jpeg",
+     "radius": 0,
+     "shaped": false,
+     "shadow": false,
+     "frame": false,
+     "rotated": 0,
+     "filter": "",
+     "blend": false,
+     "opacity": 1,
+     "overlay": true,
+     "fullBleed": true,
+     "textChars": 586,
+     "meanSat": 0.187,
+     "uniq": 0.131,
+     "top5": 0.249,
+     "hueR": 0.824,
+     "hueShare": 0.524,
+     "edgeSame": 0,
+     "edgeTot": 18,
+     "cornerSame": 0,
+     "midSame": 0,
+     "illus": false,
+     "gray": false,
+     "tinted": false,
+     "cutout": false,
+     "bakedRound": false
+    }
+   ]
   }
  },
  "title": "Felipe Cordero | Head of Technology at Fireraven. Securing every AI agent.",
@@ -414,7 +507,7 @@
     "imgShare": 1,
     "imgs": 2,
     "imgPos": "background",
-    "chars": 577,
+    "chars": 596,
     "buttons": 2,
     "inputs": 0,
     "links": 7,
@@ -605,23 +698,23 @@
    "scale": [
     {
      "px": 16,
-     "share": 0.529
+     "share": 0.528
     },
     {
      "px": 18,
-     "share": 0.235
+     "share": 0.234
     },
     {
      "px": 14,
-     "share": 0.139
+     "share": 0.138
     },
     {
      "px": 12,
-     "share": 0.046
+     "share": 0.047
     },
     {
      "px": 20,
-     "share": 0.039
+     "share": 0.04
     },
     {
      "px": 30,
@@ -645,7 +738,7 @@
    ],
    "centerShare": 0.25,
    "upperShare": 0,
-   "chars": 8112
+   "chars": 8131
   },
   "fonts": [
    "nunito sans",
@@ -672,37 +765,41 @@
    ]
   },
   "color": {
-   "bg": "#222222",
-   "bgShare": 0.766,
-   "bgLightness": 0.13,
+   "bg": "#112222",
+   "bgShare": 0.765,
+   "bgLightness": 0.12,
    "dark": true,
    "imageShare": 0.142,
-   "accentShare": 0.004,
-   "accent": "#ee2222",
+   "accentShare": 0.007,
+   "accent": "#226655",
    "palette": [
     {
-     "hex": "#222222",
-     "share": 0.766
+     "hex": "#112222",
+     "share": 0.765
     },
     {
-     "hex": "#444444",
-     "share": 0.03
+     "hex": "#333344",
+     "share": 0.026
     },
     {
      "hex": "#ffffff",
      "share": 0.023
     },
     {
+     "hex": "#888888",
+     "share": 0.011
+    },
+    {
      "hex": "#dddddd",
      "share": 0.011
     }
    ],
-   "paletteSize": 4
+   "paletteSize": 5
   },
   "density": {
-   "charsPerScreen": 392,
+   "charsPerScreen": 393,
    "imageShare": 0.142,
-   "whitespace": 0.766
+   "whitespace": 0.765
   },
   "nav": {
    "linksVisible": 1,
@@ -722,13 +819,25 @@
   0.5,
   0.19,
   0,
-  0,
-  0.02,
+  0.07,
+  0.096,
   0.375,
   0.116,
-  0.336,
+  0.337,
   0.3,
-  0.69
+  0.69,
+  0,
+  0,
+  0.5,
+  0,
+  0.5,
+  0.5,
+  0,
+  0,
+  0,
+  0.5,
+  0,
+  0
  ],
  "warnings": []
 }
