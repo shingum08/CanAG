@@ -1,0 +1,124 @@
+{
+ "id": "mood-brutal-31",
+ "category": "brutal",
+ "categoryName": "브루탈리즘",
+ "from": "rule",
+ "name": "브루탈리즘 31 · 격자를 그대로 드러낸 칸 + 아주 큰 숫자(번호·점수·연도)",
+ "palette": {
+  "tone": "dark",
+  "bg": "#0035ff",
+  "ink": "#fafaf8",
+  "accent": "#10f407",
+  "support": "#f5d414",
+  "third": null,
+  "inkContrast": 6.8,
+  "accentContrast": 4.7,
+  "colors": [
+   {
+    "hex": "#0035ff",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#10f407",
+    "share": 0.1
+   },
+   {
+    "hex": "#f5d414",
+    "share": 0.1
+   }
+  ],
+  "meanSat": 0.94,
+  "query": "브루탈리즘",
+  "source": {
+   "title": "규칙으로 만든 색 — 브루탈리즘",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"브루탈리즘\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Courier Prime",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/courierprime/OFL.txt"
+  },
+  "body": {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": []
+ },
+ "effects": [
+  {
+   "id": "gridExposed",
+   "desc": "격자를 그대로 드러낸 칸"
+  },
+  {
+   "id": "bigNumber",
+   "desc": "아주 큰 숫자(번호·점수·연도)"
+  },
+  {
+   "id": "condensed",
+   "desc": "좁고 높은 글자"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

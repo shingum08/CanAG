@@ -1,0 +1,127 @@
+{
+ "id": "mood-vapor-25",
+ "category": "vapor",
+ "categoryName": "베이퍼웨이브",
+ "from": "rule",
+ "name": "베이퍼웨이브 25 · 원근 격자 바닥 + 반투명 유리 상자(흐림 배경)",
+ "palette": {
+  "tone": "light",
+  "bg": "#b8eded",
+  "ink": "#0c0c0e",
+  "accent": "#f14fbb",
+  "support": "#b568e9",
+  "third": null,
+  "inkContrast": 15.2,
+  "accentContrast": 2.5,
+  "colors": [
+   {
+    "hex": "#b8eded",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#f14fbb",
+    "share": 0.1
+   },
+   {
+    "hex": "#b568e9",
+    "share": 0.1
+   }
+  ],
+  "meanSat": 0.61,
+  "query": "베이퍼웨이브",
+  "source": {
+   "title": "규칙으로 만든 색 — 베이퍼웨이브",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"베이퍼웨이브\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "VT323",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/vt323/OFL.txt"
+  },
+  "body": {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt"
+  },
+  "korean": {
+   "family": "Orbit",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/orbit/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "circle",
+   "duotone"
+  ]
+ },
+ "effects": [
+  {
+   "id": "perspectiveGrid",
+   "desc": "원근 격자 바닥"
+  },
+  {
+   "id": "glass",
+   "desc": "반투명 유리 상자(흐림 배경)"
+  },
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  }
+ ],
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

@@ -1,0 +1,126 @@
+{
+ "id": "mood-acid-32",
+ "category": "acid",
+ "categoryName": "애시드 그래픽",
+ "from": "rule",
+ "name": "애시드 그래픽 32 · 자간을 아주 넓게 + 무지개·메시 그라데이션 색면",
+ "palette": {
+  "tone": "dark",
+  "bg": "#0b0a0a",
+  "ink": "#fafaf8",
+  "accent": "#ff0823",
+  "support": "#10d8f4",
+  "third": "#be1cf5",
+  "inkContrast": 18.9,
+  "accentContrast": 5,
+  "colors": [
+   {
+    "hex": "#0b0a0a",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#ff0823",
+    "share": 0.067
+   },
+   {
+    "hex": "#10d8f4",
+    "share": 0.067
+   },
+   {
+    "hex": "#be1cf5",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.93,
+  "query": "애시드 그래픽",
+  "source": {
+   "title": "규칙으로 만든 색 — 애시드 그래픽",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"애시드 그래픽\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Rubik Glitch",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/rubikglitch/OFL.txt"
+  },
+  "body": {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt"
+  },
+  "korean": {
+   "family": "Moirai One",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/moiraione/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "duotone"
+  ]
+ },
+ "effects": [
+  {
+   "id": "wideType",
+   "desc": "자간을 아주 넓게"
+  },
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

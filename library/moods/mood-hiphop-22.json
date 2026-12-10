@@ -1,0 +1,126 @@
+{
+ "id": "mood-hiphop-22",
+ "category": "hiphop",
+ "categoryName": "힙합·스트릿",
+ "from": "rule",
+ "name": "힙합·스트릿 22 · 속이 빈 외곽선 글자 + 아주 큰 숫자(번호·점수·연도)",
+ "palette": {
+  "tone": "light",
+  "bg": "#efeeeb",
+  "ink": "#0c0c0e",
+  "accent": "#2768ea",
+  "support": "#ec5645",
+  "third": "#27da32",
+  "inkContrast": 16.8,
+  "accentContrast": 4.3,
+  "colors": [
+   {
+    "hex": "#efeeeb",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#2768ea",
+    "share": 0.067
+   },
+   {
+    "hex": "#ec5645",
+    "share": 0.067
+   },
+   {
+    "hex": "#27da32",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.79,
+  "query": "힙합·스트릿",
+  "source": {
+   "title": "규칙으로 만든 색 — 힙합·스트릿",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"힙합·스트릿\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Dela Gothic One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/delagothicone/OFL.txt"
+  },
+  "body": {
+   "family": "Archivo",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/archivo/OFL.txt"
+  },
+  "korean": {
+   "family": "Gasoek One",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gasoekone/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap"
+  ]
+ },
+ "effects": [
+  {
+   "id": "outline",
+   "desc": "속이 빈 외곽선 글자"
+  },
+  {
+   "id": "bigNumber",
+   "desc": "아주 큰 숫자(번호·점수·연도)"
+  }
+ ],
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

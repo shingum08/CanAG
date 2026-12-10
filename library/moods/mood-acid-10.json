@@ -1,0 +1,130 @@
+{
+ "id": "mood-acid-10",
+ "category": "acid",
+ "categoryName": "애시드 그래픽",
+ "from": "rule",
+ "name": "애시드 그래픽 10 · 속이 빈 외곽선 글자 + 무지개·메시 그라데이션 색면",
+ "palette": {
+  "tone": "dark",
+  "bg": "#10100f",
+  "ink": "#fafaf8",
+  "accent": "#fe1b0a",
+  "support": "#15daf7",
+  "third": "#b10dfd",
+  "inkContrast": 18.2,
+  "accentContrast": 4.9,
+  "colors": [
+   {
+    "hex": "#10100f",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#fe1b0a",
+    "share": 0.067
+   },
+   {
+    "hex": "#15daf7",
+    "share": 0.067
+   },
+   {
+    "hex": "#b10dfd",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.94,
+  "query": "애시드 그래픽",
+  "source": {
+   "title": "규칙으로 만든 색 — 애시드 그래픽",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"애시드 그래픽\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Rubik Glitch",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/rubikglitch/OFL.txt"
+  },
+  "body": {
+   "family": "Familjen Grotesk",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/familjengrotesk/OFL.txt"
+  },
+  "korean": {
+   "family": "Gasoek One",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gasoekone/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "duotone"
+  ]
+ },
+ "effects": [
+  {
+   "id": "outline",
+   "desc": "속이 빈 외곽선 글자"
+  },
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  },
+  {
+   "id": "chrome",
+   "desc": "크롬(금속) 그라데이션 글자"
+  }
+ ],
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

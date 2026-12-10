@@ -1,0 +1,130 @@
+{
+ "id": "mood-y2k-20",
+ "category": "y2k",
+ "categoryName": "Y2K",
+ "from": "rule",
+ "name": "Y2K 20 · 무지개·메시 그라데이션 색면 + 속이 빈 외곽선 글자",
+ "palette": {
+  "tone": "light",
+  "bg": "#f9e9ef",
+  "ink": "#0c0c0e",
+  "accent": "#228bff",
+  "support": "#ab51fa",
+  "third": "#50c8f5",
+  "inkContrast": 16.7,
+  "accentContrast": 2.9,
+  "colors": [
+   {
+    "hex": "#f9e9ef",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#228bff",
+    "share": 0.067
+   },
+   {
+    "hex": "#ab51fa",
+    "share": 0.067
+   },
+   {
+    "hex": "#50c8f5",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.74,
+  "query": "Y2K",
+  "source": {
+   "title": "규칙으로 만든 색 — Y2K",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"Y2K\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Syncopate",
+   "category": "Sans Serif",
+   "weight": 400,
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/google/fonts/blob/main/apache/syncopate/LICENSE.txt"
+  },
+  "body": {
+   "family": "Lexend",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/lexend/OFL.txt"
+  },
+  "korean": {
+   "family": "Moirai One",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/moiraione/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "cutoutSticker"
+  ]
+ },
+ "effects": [
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  },
+  {
+   "id": "outline",
+   "desc": "속이 빈 외곽선 글자"
+  },
+  {
+   "id": "starSparkle",
+   "desc": "별·반짝이 장식"
+  }
+ ],
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

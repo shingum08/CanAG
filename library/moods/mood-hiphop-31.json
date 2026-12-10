@@ -1,0 +1,127 @@
+{
+ "id": "mood-hiphop-31",
+ "category": "hiphop",
+ "categoryName": "힙합·스트릿",
+ "from": "rule",
+ "name": "힙합·스트릿 31 · 스티커·테이프처럼 붙인 요소(흰 테두리, 살짝 기울임) + 크롬(금속) 그라데이션 글자",
+ "palette": {
+  "tone": "light",
+  "bg": "#ecebe7",
+  "ink": "#0c0c0e",
+  "accent": "#e61b1d",
+  "support": "#2d6eea",
+  "third": "#e93534",
+  "inkContrast": 16.4,
+  "accentContrast": 3.9,
+  "colors": [
+   {
+    "hex": "#ecebe7",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#e61b1d",
+    "share": 0.067
+   },
+   {
+    "hex": "#2d6eea",
+    "share": 0.067
+   },
+   {
+    "hex": "#e93534",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.82,
+  "query": "힙합·스트릿",
+  "source": {
+   "title": "규칙으로 만든 색 — 힙합·스트릿",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"힙합·스트릿\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Staatliches",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/staatliches/OFL.txt"
+  },
+  "body": {
+   "family": "Karla",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/karla/OFL.txt"
+  },
+  "korean": {
+   "family": "Black Han Sans",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackhansans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rotated",
+   "overlap"
+  ]
+ },
+ "effects": [
+  {
+   "id": "sticker",
+   "desc": "스티커·테이프처럼 붙인 요소(흰 테두리, 살짝 기울임)"
+  },
+  {
+   "id": "chrome",
+   "desc": "크롬(금속) 그라데이션 글자"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

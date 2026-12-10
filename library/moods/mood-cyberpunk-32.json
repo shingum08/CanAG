@@ -1,0 +1,130 @@
+{
+ "id": "mood-cyberpunk-32",
+ "category": "cyberpunk",
+ "categoryName": "사이버펑크",
+ "from": "rule",
+ "name": "사이버펑크 32 · 글리치 + 글자 발광",
+ "palette": {
+  "tone": "dark",
+  "bg": "#080c12",
+  "ink": "#dff5f9",
+  "accent": "#fcf532",
+  "support": "#11dcf6",
+  "third": "#f62fbd",
+  "inkContrast": 17.3,
+  "accentContrast": 17,
+  "colors": [
+   {
+    "hex": "#080c12",
+    "share": 0.6
+   },
+   {
+    "hex": "#dff5f9",
+    "share": 0.2
+   },
+   {
+    "hex": "#fcf532",
+    "share": 0.067
+   },
+   {
+    "hex": "#11dcf6",
+    "share": 0.067
+   },
+   {
+    "hex": "#f62fbd",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.86,
+  "query": "사이버펑크",
+  "source": {
+   "title": "규칙으로 만든 색 — 사이버펑크",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"사이버펑크\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Rubik Glitch",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/rubikglitch/OFL.txt"
+  },
+  "body": {
+   "family": "IBM Plex Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexmono/OFL.txt"
+  },
+  "korean": {
+   "family": "Orbit",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/orbit/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "effects": [
+  {
+   "id": "glitch",
+   "desc": "글리치 — 빨강·파랑으로 어긋난 글자"
+  },
+  {
+   "id": "glow",
+   "desc": "글자 발광 — 강조색으로 바깥쪽 빛 번짐(text-shadow 여러 겹)"
+  },
+  {
+   "id": "condensed",
+   "desc": "좁고 높은 글자"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "눈금 있는 가는 선(HUD)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

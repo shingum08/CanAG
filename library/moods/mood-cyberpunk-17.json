@@ -1,0 +1,130 @@
+{
+ "id": "mood-cyberpunk-17",
+ "category": "cyberpunk",
+ "categoryName": "사이버펑크",
+ "from": "rule",
+ "name": "사이버펑크 17 · 스캔라인 + 좁고 높은 글자",
+ "palette": {
+  "tone": "dark",
+  "bg": "#0e1317",
+  "ink": "#d8eef2",
+  "accent": "#27f46e",
+  "support": "#fd141d",
+  "third": "#f5dc25",
+  "inkContrast": 15.5,
+  "accentContrast": 12.7,
+  "colors": [
+   {
+    "hex": "#0e1317",
+    "share": 0.6
+   },
+   {
+    "hex": "#d8eef2",
+    "share": 0.2
+   },
+   {
+    "hex": "#27f46e",
+    "share": 0.067
+   },
+   {
+    "hex": "#fd141d",
+    "share": 0.067
+   },
+   {
+    "hex": "#f5dc25",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.87,
+  "query": "사이버펑크",
+  "source": {
+   "title": "규칙으로 만든 색 — 사이버펑크",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"사이버펑크\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Teko",
+   "category": "Sans Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/teko/OFL.txt"
+  },
+  "body": {
+   "family": "IBM Plex Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexmono/OFL.txt"
+  },
+  "korean": {
+   "family": "Orbit",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/orbit/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlay"
+  ]
+ },
+ "effects": [
+  {
+   "id": "scanline",
+   "desc": "스캔라인 — 화면 가로줄 무늬"
+  },
+  {
+   "id": "condensed",
+   "desc": "좁고 높은 글자"
+  },
+  {
+   "id": "glitch",
+   "desc": "글리치 — 빨강·파랑으로 어긋난 글자"
+  }
+ ],
+ "shape": {
+  "corners": "모서리 사선 자름(8~16px)",
+  "rules": "눈금 있는 가는 선(HUD)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

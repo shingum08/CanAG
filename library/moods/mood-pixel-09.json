@@ -1,0 +1,131 @@
+{
+ "id": "mood-pixel-09",
+ "category": "pixel",
+ "categoryName": "레트로 게임·픽셀",
+ "from": "rule",
+ "name": "레트로 게임·픽셀 09 · 굵은 검정 테두리(3~4px) + 흐림 없는 단색 오프셋 그림자",
+ "palette": {
+  "tone": "dark",
+  "bg": "#070707",
+  "ink": "#fafaf8",
+  "accent": "#ec2618",
+  "support": "#fafc10",
+  "third": "#fd7915",
+  "inkContrast": 19.3,
+  "accentContrast": 4.7,
+  "colors": [
+   {
+    "hex": "#070707",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#ec2618",
+    "share": 0.067
+   },
+   {
+    "hex": "#fafc10",
+    "share": 0.067
+   },
+   {
+    "hex": "#fd7915",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.93,
+  "query": "레트로 게임·픽셀",
+  "source": {
+   "title": "규칙으로 만든 색 — 레트로 게임·픽셀",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"레트로 게임·픽셀\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Workbench",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/workbench/OFL.txt"
+  },
+  "body": {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt"
+  },
+  "korean": {
+   "family": "Jua",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/jua/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "illus",
+   "shaped"
+  ]
+ },
+ "effects": [
+  {
+   "id": "thickBorder",
+   "desc": "굵은 검정 테두리(3~4px)"
+  },
+  {
+   "id": "offsetShadow",
+   "desc": "흐림 없는 단색 오프셋 그림자"
+  },
+  {
+   "id": "scanline",
+   "desc": "스캔라인 — 화면 가로줄 무늬"
+  }
+ ],
+ "shape": {
+  "corners": "계단 모양(픽셀 모서리)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

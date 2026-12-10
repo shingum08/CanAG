@@ -1,0 +1,116 @@
+{
+ "id": "mood-brutal-11",
+ "category": "brutal",
+ "categoryName": "브루탈리즘",
+ "from": "rule",
+ "name": "브루탈리즘 11 · 흐림 없는 단색 오프셋 그림자 + 좁고 높은 글자",
+ "palette": {
+  "tone": "dark",
+  "bg": "#fa1b13",
+  "ink": "#0c0c0e",
+  "accent": "#39f913",
+  "support": "#39f913",
+  "third": null,
+  "inkContrast": 4.9,
+  "accentContrast": 2.8,
+  "colors": [
+   {
+    "hex": "#fa1b13",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#39f913",
+    "share": 0.2
+   }
+  ],
+  "meanSat": 0.92,
+  "query": "브루탈리즘",
+  "source": {
+   "title": "규칙으로 만든 색 — 브루탈리즘",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"브루탈리즘\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Archivo Black",
+   "category": "Sans Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/archivoblack/OFL.txt"
+  },
+  "body": {
+   "family": "Courier Prime",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/courierprime/OFL.txt"
+  },
+  "korean": {
+   "family": "Gothic A1",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gothica1/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": []
+ },
+ "effects": [
+  {
+   "id": "offsetShadow",
+   "desc": "흐림 없는 단색 오프셋 그림자"
+  },
+  {
+   "id": "condensed",
+   "desc": "좁고 높은 글자"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "굵은 검정 테두리로 칸 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

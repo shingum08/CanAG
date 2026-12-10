@@ -1,0 +1,130 @@
+{
+ "id": "mood-vapor-08",
+ "category": "vapor",
+ "categoryName": "베이퍼웨이브",
+ "from": "rule",
+ "name": "베이퍼웨이브 08 · 무지개·메시 그라데이션 색면 + 픽셀(도트) 모양 테두리·장식",
+ "palette": {
+  "tone": "light",
+  "bg": "#bae4f1",
+  "ink": "#0c0c0e",
+  "accent": "#e74db2",
+  "support": "#eb8e56",
+  "third": "#9b49ef",
+  "inkContrast": 14.4,
+  "accentContrast": 2.5,
+  "colors": [
+   {
+    "hex": "#bae4f1",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#e74db2",
+    "share": 0.067
+   },
+   {
+    "hex": "#eb8e56",
+    "share": 0.067
+   },
+   {
+    "hex": "#9b49ef",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.67,
+  "query": "베이퍼웨이브",
+  "source": {
+   "title": "규칙으로 만든 색 — 베이퍼웨이브",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"베이퍼웨이브\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "VT323",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/vt323/OFL.txt"
+  },
+  "body": {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt"
+  },
+  "korean": {
+   "family": "Moirai One",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/moiraione/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "circle"
+  ]
+ },
+ "effects": [
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  },
+  {
+   "id": "pixel",
+   "desc": "픽셀(도트) 모양 테두리·장식"
+  },
+  {
+   "id": "glass",
+   "desc": "반투명 유리 상자(흐림 배경)"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

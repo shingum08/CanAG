@@ -1,0 +1,131 @@
+{
+ "id": "mood-hiphop-35",
+ "category": "hiphop",
+ "categoryName": "힙합·스트릿",
+ "from": "rule",
+ "name": "힙합·스트릿 35 · 속이 빈 외곽선 글자 + 흐림 없는 단색 오프셋 그림자",
+ "palette": {
+  "tone": "dark",
+  "bg": "#111212",
+  "ink": "#fafaf8",
+  "accent": "#efb511",
+  "support": "#1a61d9",
+  "third": "#23de34",
+  "inkContrast": 18,
+  "accentContrast": 10.1,
+  "colors": [
+   {
+    "hex": "#111212",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#efb511",
+    "share": 0.067
+   },
+   {
+    "hex": "#1a61d9",
+    "share": 0.067
+   },
+   {
+    "hex": "#23de34",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.88,
+  "query": "힙합·스트릿",
+  "source": {
+   "title": "규칙으로 만든 색 — 힙합·스트릿",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"힙합·스트릿\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Titan One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/titanone/OFL.txt"
+  },
+  "body": {
+   "family": "Familjen Grotesk",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/familjengrotesk/OFL.txt"
+  },
+  "korean": {
+   "family": "Bagel Fat One",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bagelfatone/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rotated",
+   "overlap"
+  ]
+ },
+ "effects": [
+  {
+   "id": "outline",
+   "desc": "속이 빈 외곽선 글자"
+  },
+  {
+   "id": "offsetShadow",
+   "desc": "흐림 없는 단색 오프셋 그림자"
+  },
+  {
+   "id": "marquee",
+   "desc": "가로로 흐르는 띠 글자"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

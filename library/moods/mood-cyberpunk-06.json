@@ -1,0 +1,126 @@
+{
+ "id": "mood-cyberpunk-06",
+ "category": "cyberpunk",
+ "categoryName": "사이버펑크",
+ "from": "rule",
+ "name": "사이버펑크 06 · 모서리를 사선으로 자른 상자 + 스캔라인",
+ "palette": {
+  "tone": "dark",
+  "bg": "#0c1013",
+  "ink": "#def6f9",
+  "accent": "#f934b8",
+  "support": "#22fdea",
+  "third": "#fef231",
+  "inkContrast": 17,
+  "accentContrast": 5.7,
+  "colors": [
+   {
+    "hex": "#0c1013",
+    "share": 0.6
+   },
+   {
+    "hex": "#def6f9",
+    "share": 0.2
+   },
+   {
+    "hex": "#f934b8",
+    "share": 0.067
+   },
+   {
+    "hex": "#22fdea",
+    "share": 0.067
+   },
+   {
+    "hex": "#fef231",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.84,
+  "query": "사이버펑크",
+  "source": {
+   "title": "규칙으로 만든 색 — 사이버펑크",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"사이버펑크\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Orbitron",
+   "category": "Sans Serif",
+   "weight": 800,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/orbitron/OFL.txt"
+  },
+  "body": {
+   "family": "Rajdhani",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/rajdhani/OFL.txt"
+  },
+  "korean": {
+   "family": "Gugi",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gugi/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "effects": [
+  {
+   "id": "cutCorner",
+   "desc": "모서리를 사선으로 자른 상자"
+  },
+  {
+   "id": "scanline",
+   "desc": "스캔라인 — 화면 가로줄 무늬"
+  }
+ ],
+ "shape": {
+  "corners": "모서리 사선 자름(8~16px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

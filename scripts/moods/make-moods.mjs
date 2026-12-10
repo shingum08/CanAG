@@ -47,8 +47,8 @@ const UNREADABLE = /barcode|icons?\b|emoji|symbol|redacted|^flow |linefont|wavef
 const wpick = (r, items, w) => { const s = items.reduce((a, x) => a + w(x), 0); let t = r() * s; for (const x of items) { t -= w(x); if (t <= 0) return x; } return items[items.length - 1]; };
 const pickOne = (r, list) => list[Math.floor(r() * list.length)];
 
-rmSync(MOOD_DIR, { recursive: true, force: true });
 mkdirSync(MOOD_DIR, { recursive: true });
+for (const f of readdirSync(MOOD_DIR)) if (/^mood-(aic|wada)-/.test(f)) rmSync(join(MOOD_DIR, f)); // 클래식 카드만 다시 만든다
 const usedDisplay = new Map();
 let n = 0;
 for (const p of pals) {
@@ -83,6 +83,7 @@ for (const p of pals) {
   const card = {
     id: `mood-${p.id}`,
     name: p.from === 'wada' ? `와다 배색 ${a.id} · ${p.colors.map((c) => c.name).slice(0, 2).join(' + ')}` : `${shortTitle} · ${a.artist?.split(' ').slice(-1)[0] || ''}`.replace(/ · $/, ''),
+    category: 'classic', categoryName: '클래식·빈티지', effects: [],
     from: p.from, noImage: !!p.noImage,
     palette: { ...safeRoles(p.roles), colors: p.colors, meanSat: p.meanSat, query: p.query,
       source: { title: a.title, artist: a.artist, date: a.date, url: a.url, license: a.license, credit: a.credit } },

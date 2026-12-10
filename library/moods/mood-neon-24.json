@@ -1,0 +1,127 @@
+{
+ "id": "mood-neon-24",
+ "category": "neon",
+ "categoryName": "네온",
+ "from": "rule",
+ "name": "네온 24 · 글자 발광 + 발광 테두리·선",
+ "palette": {
+  "tone": "dark",
+  "bg": "#120615",
+  "ink": "#f9f6f6",
+  "accent": "#8bfe36",
+  "support": "#2afdfc",
+  "third": "#7e2efd",
+  "inkContrast": 18.4,
+  "accentContrast": 15.4,
+  "colors": [
+   {
+    "hex": "#120615",
+    "share": 0.6
+   },
+   {
+    "hex": "#f9f6f6",
+    "share": 0.2
+   },
+   {
+    "hex": "#8bfe36",
+    "share": 0.067
+   },
+   {
+    "hex": "#2afdfc",
+    "share": 0.067
+   },
+   {
+    "hex": "#7e2efd",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.8,
+  "query": "네온",
+  "source": {
+   "title": "규칙으로 만든 색 — 네온",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"네온\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Neonderthaw",
+   "category": "Handwriting",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/neonderthaw/OFL.txt"
+  },
+  "body": {
+   "family": "Oxanium",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/oxanium/OFL.txt"
+  },
+  "korean": {
+   "family": "Orbit",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/orbit/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "duotone",
+   "glowFrame"
+  ]
+ },
+ "effects": [
+  {
+   "id": "glow",
+   "desc": "글자 발광 — 강조색으로 바깥쪽 빛 번짐(text-shadow 여러 겹)"
+  },
+  {
+   "id": "glowLine",
+   "desc": "발광 테두리·선 — 상자 테두리가 빛남(box-shadow)"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

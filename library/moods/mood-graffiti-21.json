@@ -1,0 +1,127 @@
+{
+ "id": "mood-graffiti-21",
+ "category": "graffiti",
+ "categoryName": "그래피티",
+ "from": "rule",
+ "name": "그래피티 21 · 그레인(노이즈) 질감 + 스프레이 번짐 질감",
+ "palette": {
+  "tone": "dark",
+  "bg": "#864d40",
+  "ink": "#fafaf8",
+  "accent": "#eaf30f",
+  "support": "#f68211",
+  "third": "#2af6f0",
+  "inkContrast": 6.4,
+  "accentContrast": 5.5,
+  "colors": [
+   {
+    "hex": "#864d40",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#eaf30f",
+    "share": 0.067
+   },
+   {
+    "hex": "#f68211",
+    "share": 0.067
+   },
+   {
+    "hex": "#2af6f0",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.9,
+  "query": "그래피티",
+  "source": {
+   "title": "규칙으로 만든 색 — 그래피티",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"그래피티\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Knewave",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/knewave/OFL.txt"
+  },
+  "body": {
+   "family": "Archivo",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/archivo/OFL.txt"
+  },
+  "korean": {
+   "family": "Kirang Haerang",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/kiranghaerang/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "cutoutSticker",
+   "rotated"
+  ]
+ },
+ "effects": [
+  {
+   "id": "grain",
+   "desc": "그레인(노이즈) 질감"
+  },
+  {
+   "id": "spray",
+   "desc": "스프레이 번짐 질감"
+  }
+ ],
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

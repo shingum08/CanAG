@@ -1,0 +1,130 @@
+{
+ "id": "mood-cyberpunk-03",
+ "category": "cyberpunk",
+ "categoryName": "사이버펑크",
+ "from": "rule",
+ "name": "사이버펑크 03 · 글자 발광 + 글리치",
+ "palette": {
+  "tone": "dark",
+  "bg": "#141020",
+  "ink": "#e4f7f4",
+  "accent": "#f9e222",
+  "support": "#37fbf0",
+  "third": "#fe11c8",
+  "inkContrast": 16.8,
+  "accentContrast": 14.2,
+  "colors": [
+   {
+    "hex": "#141020",
+    "share": 0.6
+   },
+   {
+    "hex": "#e4f7f4",
+    "share": 0.2
+   },
+   {
+    "hex": "#f9e222",
+    "share": 0.067
+   },
+   {
+    "hex": "#37fbf0",
+    "share": 0.067
+   },
+   {
+    "hex": "#fe11c8",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.89,
+  "query": "사이버펑크",
+  "source": {
+   "title": "규칙으로 만든 색 — 사이버펑크",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"사이버펑크\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Big Shoulders",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bigshoulders/OFL.txt"
+  },
+  "body": {
+   "family": "Share Tech Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/sharetechmono/OFL.txt"
+  },
+  "korean": {
+   "family": "Do Hyeon",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dohyeon/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "effects": [
+  {
+   "id": "glow",
+   "desc": "글자 발광 — 강조색으로 바깥쪽 빛 번짐(text-shadow 여러 겹)"
+  },
+  {
+   "id": "glitch",
+   "desc": "글리치 — 빨강·파랑으로 어긋난 글자"
+  },
+  {
+   "id": "scanline",
+   "desc": "스캔라인 — 화면 가로줄 무늬"
+  }
+ ],
+ "shape": {
+  "corners": "모서리 사선 자름(8~16px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

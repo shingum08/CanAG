@@ -1,0 +1,126 @@
+{
+ "id": "mood-y2k-03",
+ "category": "y2k",
+ "categoryName": "Y2K",
+ "from": "rule",
+ "name": "Y2K 03 · 반투명 유리 상자(흐림 배경) + 무지개·메시 그라데이션 색면",
+ "palette": {
+  "tone": "light",
+  "bg": "#e8ddf9",
+  "ink": "#0c0c0e",
+  "accent": "#9438f0",
+  "support": "#217bfa",
+  "third": null,
+  "inkContrast": 15,
+  "accentContrast": 4,
+  "colors": [
+   {
+    "hex": "#e8ddf9",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#9438f0",
+    "share": 0.1
+   },
+   {
+    "hex": "#217bfa",
+    "share": 0.1
+   }
+  ],
+  "meanSat": 0.82,
+  "query": "Y2K",
+  "source": {
+   "title": "규칙으로 만든 색 — Y2K",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"Y2K\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Righteous",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/righteous/OFL.txt"
+  },
+  "body": {
+   "family": "Lexend",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/lexend/OFL.txt"
+  },
+  "korean": {
+   "family": "Jua",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/jua/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "circle"
+  ]
+ },
+ "effects": [
+  {
+   "id": "glass",
+   "desc": "반투명 유리 상자(흐림 배경)"
+  },
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  },
+  {
+   "id": "starSparkle",
+   "desc": "별·반짝이 장식"
+  }
+ ],
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

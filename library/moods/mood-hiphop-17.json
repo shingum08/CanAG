@@ -1,0 +1,126 @@
+{
+ "id": "mood-hiphop-17",
+ "category": "hiphop",
+ "categoryName": "힙합·스트릿",
+ "from": "rule",
+ "name": "힙합·스트릿 17 · 좁고 높은 글자 + 아주 큰 숫자(번호·점수·연도)",
+ "palette": {
+  "tone": "light",
+  "bg": "#eae9e5",
+  "ink": "#0c0c0e",
+  "accent": "#0b41f6",
+  "support": "#e70a01",
+  "third": "#ef3f34",
+  "inkContrast": 16.1,
+  "accentContrast": 5.6,
+  "colors": [
+   {
+    "hex": "#eae9e5",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#0b41f6",
+    "share": 0.067
+   },
+   {
+    "hex": "#e70a01",
+    "share": 0.067
+   },
+   {
+    "hex": "#ef3f34",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.91,
+  "query": "힙합·스트릿",
+  "source": {
+   "title": "규칙으로 만든 색 — 힙합·스트릿",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"힙합·스트릿\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Black Ops One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackopsone/OFL.txt"
+  },
+  "body": {
+   "family": "Barlow",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/barlow/OFL.txt"
+  },
+  "korean": {
+   "family": "Bagel Fat One",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bagelfatone/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "halftonePhoto"
+  ]
+ },
+ "effects": [
+  {
+   "id": "condensed",
+   "desc": "좁고 높은 글자"
+  },
+  {
+   "id": "bigNumber",
+   "desc": "아주 큰 숫자(번호·점수·연도)"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

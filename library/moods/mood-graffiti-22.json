@@ -1,0 +1,118 @@
+{
+ "id": "mood-graffiti-22",
+ "category": "graffiti",
+ "categoryName": "그래피티",
+ "from": "rule",
+ "name": "그래피티 22 · 속이 빈 외곽선 글자 + 스프레이 번짐 질감",
+ "palette": {
+  "tone": "light",
+  "bg": "#d3d2cc",
+  "ink": "#0c0c0e",
+  "accent": "#fa7226",
+  "support": "#fa7226",
+  "third": null,
+  "inkContrast": 12.9,
+  "accentContrast": 1.8,
+  "colors": [
+   {
+    "hex": "#d3d2cc",
+    "share": 0.6
+   },
+   {
+    "hex": "#0c0c0e",
+    "share": 0.2
+   },
+   {
+    "hex": "#fa7226",
+    "share": 0.2
+   }
+  ],
+  "meanSat": 0.85,
+  "query": "그래피티",
+  "source": {
+   "title": "규칙으로 만든 색 — 그래피티",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"그래피티\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Sedgwick Ave Display",
+   "category": "Handwriting",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/sedgwickavedisplay/OFL.txt"
+  },
+  "body": {
+   "family": "Karla",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/karla/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Brush Script",
+   "group": "modern",
+   "category": "Handwriting",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumbrushscript/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "grainPhoto"
+  ]
+ },
+ "effects": [
+  {
+   "id": "outline",
+   "desc": "속이 빈 외곽선 글자"
+  },
+  {
+   "id": "spray",
+   "desc": "스프레이 번짐 질감"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

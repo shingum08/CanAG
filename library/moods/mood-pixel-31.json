@@ -1,0 +1,126 @@
+{
+ "id": "mood-pixel-31",
+ "category": "pixel",
+ "categoryName": "레트로 게임·픽셀",
+ "from": "rule",
+ "name": "레트로 게임·픽셀 31 · 아주 큰 숫자(번호·점수·연도) + 픽셀(도트) 모양 테두리·장식",
+ "palette": {
+  "tone": "dark",
+  "bg": "#1d1534",
+  "ink": "#fafaf8",
+  "accent": "#fa7c1b",
+  "support": "#f31aec",
+  "third": "#30a7ef",
+  "inkContrast": 16.6,
+  "accentContrast": 6.6,
+  "colors": [
+   {
+    "hex": "#1d1534",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#fa7c1b",
+    "share": 0.067
+   },
+   {
+    "hex": "#f31aec",
+    "share": 0.067
+   },
+   {
+    "hex": "#30a7ef",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.88,
+  "query": "레트로 게임·픽셀",
+  "source": {
+   "title": "규칙으로 만든 색 — 레트로 게임·픽셀",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"레트로 게임·픽셀\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Sixtyfour",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/sixtyfour/OFL.txt"
+  },
+  "body": {
+   "family": "IBM Plex Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexmono/OFL.txt"
+  },
+  "korean": {
+   "family": "Jua",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/jua/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "illus"
+  ]
+ },
+ "effects": [
+  {
+   "id": "bigNumber",
+   "desc": "아주 큰 숫자(번호·점수·연도)"
+  },
+  {
+   "id": "pixel",
+   "desc": "픽셀(도트) 모양 테두리·장식"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

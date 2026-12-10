@@ -1,0 +1,131 @@
+{
+ "id": "mood-acid-18",
+ "category": "acid",
+ "categoryName": "애시드 그래픽",
+ "from": "rule",
+ "name": "애시드 그래픽 18 · 무지개·메시 그라데이션 색면 + 그레인(노이즈) 질감",
+ "palette": {
+  "tone": "dark",
+  "bg": "#0f0f0f",
+  "ink": "#fafaf8",
+  "accent": "#f4140e",
+  "support": "#93f50b",
+  "third": "#910efa",
+  "inkContrast": 18.3,
+  "accentContrast": 4.5,
+  "colors": [
+   {
+    "hex": "#0f0f0f",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#f4140e",
+    "share": 0.067
+   },
+   {
+    "hex": "#93f50b",
+    "share": 0.067
+   },
+   {
+    "hex": "#910efa",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.95,
+  "query": "애시드 그래픽",
+  "source": {
+   "title": "규칙으로 만든 색 — 애시드 그래픽",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"애시드 그래픽\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Climate Crisis",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/climatecrisis/OFL.txt"
+  },
+  "body": {
+   "family": "Space Mono",
+   "category": "Monospace",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt"
+  },
+  "korean": {
+   "family": "Moirai One",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/moiraione/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "grainPhoto",
+   "shaped"
+  ]
+ },
+ "effects": [
+  {
+   "id": "gradientMesh",
+   "desc": "무지개·메시 그라데이션 색면"
+  },
+  {
+   "id": "grain",
+   "desc": "그레인(노이즈) 질감"
+  },
+  {
+   "id": "chrome",
+   "desc": "크롬(금속) 그라데이션 글자"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

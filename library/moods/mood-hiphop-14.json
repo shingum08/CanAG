@@ -1,0 +1,123 @@
+{
+ "id": "mood-hiphop-14",
+ "category": "hiphop",
+ "categoryName": "힙합·스트릿",
+ "from": "rule",
+ "name": "힙합·스트릿 14 · 가로로 흐르는 띠 글자 + 좁고 높은 글자",
+ "palette": {
+  "tone": "dark",
+  "bg": "#c82614",
+  "ink": "#fafaf8",
+  "accent": "#31e21b",
+  "support": "#31e21b",
+  "third": null,
+  "inkContrast": 5.4,
+  "accentContrast": 3.2,
+  "colors": [
+   {
+    "hex": "#c82614",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#31e21b",
+    "share": 0.2
+   }
+  ],
+  "meanSat": 0.88,
+  "query": "힙합·스트릿",
+  "source": {
+   "title": "규칙으로 만든 색 — 힙합·스트릿",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"힙합·스트릿\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Bowlby One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bowlbyone/OFL.txt"
+  },
+  "body": {
+   "family": "Familjen Grotesk",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/familjengrotesk/OFL.txt"
+  },
+  "korean": {
+   "family": "Gasoek One",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gasoekone/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "gray",
+   "rotated"
+  ]
+ },
+ "effects": [
+  {
+   "id": "marquee",
+   "desc": "가로로 흐르는 띠 글자"
+  },
+  {
+   "id": "condensed",
+   "desc": "좁고 높은 글자"
+  },
+  {
+   "id": "outline",
+   "desc": "속이 빈 외곽선 글자"
+  }
+ ],
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}
