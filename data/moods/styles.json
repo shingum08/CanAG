@@ -2,90 +2,1514 @@
  "_설명": "현대 스타일 분위기 카드의 규칙. 색은 이 규칙(색상·채도·명도 범위)으로 코드가 만든다 — 특정 작품을 베낀 것이 아니다. 글꼴은 Google Fonts에서 라이선스 파일을 확인한 것만 쓴다. 효과(effects)는 디자인할 때 따라야 할 표현 방식.",
  "categories": [
   {
-   "id": "classic", "name": "클래식·빈티지", "keywords": ["클래식", "빈티지", "고전", "차분", "자연", "전통", "레트로 인쇄", "갤러리", "공예", "카페"],
+   "id": "classic",
+   "name": "클래식·빈티지",
+   "keywords": [
+    "갤러리",
+    "결혼",
+    "고전",
+    "공예",
+    "꽃",
+    "동네",
+    "디저트",
+    "따뜻",
+    "레스토랑",
+    "레트로 인쇄",
+    "미술",
+    "미술관",
+    "베이커리",
+    "빈티지",
+    "빵집",
+    "사진전",
+    "세련",
+    "자연",
+    "전시",
+    "전통",
+    "정감",
+    "차분",
+    "책",
+    "카페",
+    "클래식",
+    "호텔"
+   ],
    "desc": "미술관 퍼블릭 도메인 작품과 와다 산조(1933) 배색에서 뽑은 색. 흙색·빛바랜 색이 많다.",
    "generated": false
   },
   {
-   "id": "neon", "name": "네온", "keywords": ["네온", "밤", "클럽", "바", "파티", "야간", "글로우", "빛"],
+   "id": "neon",
+   "name": "네온",
+   "keywords": [
+    "네온",
+    "밤",
+    "클럽",
+    "바",
+    "파티",
+    "야간",
+    "글로우",
+    "빛"
+   ],
    "desc": "아주 어두운 바탕 위에 빛나는 형광 선과 글자.",
-   "palette": { "bg": { "h": [230, 290], "s": [20, 60], "l": [3, 8] }, "accentHues": [300, 185, 95, 330, 265, 50], "accent": { "s": [95, 100], "l": [55, 65] }, "accents": 3, "ink": { "s": [10, 30], "l": [94, 98] } },
-   "fonts": { "display": ["Monoton", "Tilt Neon", "Neonderthaw", "Sixtyfour", "Orbitron", "Audiowide", "Bungee Shade", "Major Mono Display"], "body": ["Rajdhani", "Exo 2", "Chakra Petch", "Oxanium"], "korean": ["Orbit", "Moirai One", "Black Han Sans", "Do Hyeon"] },
-   "effects": [["glow", 3], ["glowLine", 3], ["outline", 1.5], ["marquee", 0.8], ["gradientMesh", 0.6], ["wideType", 1]],
-   "image": [["glowFrame", 3], ["duotone", 2], ["circle", 1], ["none", 1]],
-   "corners": ["알약 모양(완전히 둥근 끝)", "둥글게(16px)", "직각(0px)"], "rules": ["발광하는 가는 선", "선 없이 여백으로만"]
+   "palette": {
+    "bg": {
+     "h": [
+      230,
+      290
+     ],
+     "s": [
+      20,
+      60
+     ],
+     "l": [
+      3,
+      8
+     ]
+    },
+    "accentHues": [
+     300,
+     185,
+     95,
+     330,
+     265,
+     50
+    ],
+    "accent": {
+     "s": [
+      95,
+      100
+     ],
+     "l": [
+      55,
+      65
+     ]
+    },
+    "accents": 3,
+    "ink": {
+     "s": [
+      10,
+      30
+     ],
+     "l": [
+      94,
+      98
+     ]
+    }
+   },
+   "fonts": {
+    "display": [
+     "Monoton",
+     "Tilt Neon",
+     "Neonderthaw",
+     "Sixtyfour",
+     "Orbitron",
+     "Audiowide",
+     "Bungee Shade",
+     "Major Mono Display"
+    ],
+    "body": [
+     "Rajdhani",
+     "Exo 2",
+     "Chakra Petch",
+     "Oxanium"
+    ],
+    "korean": [
+     "Orbit",
+     "Moirai One",
+     "Black Han Sans",
+     "Do Hyeon"
+    ]
+   },
+   "effects": [
+    [
+     "glow",
+     3
+    ],
+    [
+     "glowLine",
+     3
+    ],
+    [
+     "outline",
+     1.5
+    ],
+    [
+     "marquee",
+     0.8
+    ],
+    [
+     "gradientMesh",
+     0.6
+    ],
+    [
+     "wideType",
+     1
+    ]
+   ],
+   "image": [
+    [
+     "glowFrame",
+     3
+    ],
+    [
+     "duotone",
+     2
+    ],
+    [
+     "circle",
+     1
+    ],
+    [
+     "none",
+     1
+    ]
+   ],
+   "corners": [
+    "알약 모양(완전히 둥근 끝)",
+    "둥글게(16px)",
+    "직각(0px)"
+   ],
+   "rules": [
+    "발광하는 가는 선",
+    "선 없이 여백으로만"
+   ]
   },
   {
-   "id": "cyberpunk", "name": "사이버펑크", "keywords": ["사이버펑크", "미래", "SF", "게임", "테크", "해킹", "디스토피아", "e스포츠"],
+   "id": "cyberpunk",
+   "name": "사이버펑크",
+   "keywords": [
+    "사이버펑크",
+    "미래",
+    "SF",
+    "게임",
+    "테크",
+    "해킹",
+    "디스토피아",
+    "e스포츠"
+   ],
    "desc": "어두운 바탕, 노랑·청록·자홍의 경고색, 각진 모서리와 화면 잡음.",
-   "palette": { "bg": { "h": [170, 280], "s": [20, 50], "l": [5, 12] }, "accentHues": [56, 182, 320, 350, 140], "accent": { "s": [90, 100], "l": [50, 60] }, "accents": 3, "ink": { "h": [170, 190], "s": [30, 70], "l": [88, 95] } },
-   "fonts": { "display": ["Orbitron", "Oxanium", "Chakra Petch", "Michroma", "Teko", "Big Shoulders", "Tomorrow", "Rubik Glitch", "Share Tech Mono"], "body": ["Rajdhani", "Share Tech Mono", "Exo 2", "Space Mono", "IBM Plex Mono"], "korean": ["Orbit", "Black Han Sans", "Do Hyeon", "Gugi"] },
-   "effects": [["glitch", 3], ["scanline", 2.5], ["hud", 2.5], ["cutCorner", 3], ["glow", 1.5], ["condensed", 1], ["bigNumber", 1]],
-   "image": [["glitchPhoto", 3], ["duotone", 2], ["shaped", 2], ["overlay", 1.5]],
-   "corners": ["모서리 사선 자름(8~16px)", "직각(0px)"], "rules": ["눈금 있는 가는 선(HUD)", "가는 실선(1px)", "굵은 가로줄(3px 이상)"]
+   "palette": {
+    "bg": {
+     "h": [
+      170,
+      280
+     ],
+     "s": [
+      20,
+      50
+     ],
+     "l": [
+      5,
+      12
+     ]
+    },
+    "accentHues": [
+     56,
+     182,
+     320,
+     350,
+     140
+    ],
+    "accent": {
+     "s": [
+      90,
+      100
+     ],
+     "l": [
+      50,
+      60
+     ]
+    },
+    "accents": 3,
+    "ink": {
+     "h": [
+      170,
+      190
+     ],
+     "s": [
+      30,
+      70
+     ],
+     "l": [
+      88,
+      95
+     ]
+    }
+   },
+   "fonts": {
+    "display": [
+     "Orbitron",
+     "Oxanium",
+     "Chakra Petch",
+     "Michroma",
+     "Teko",
+     "Big Shoulders",
+     "Tomorrow",
+     "Rubik Glitch",
+     "Share Tech Mono"
+    ],
+    "body": [
+     "Rajdhani",
+     "Share Tech Mono",
+     "Exo 2",
+     "Space Mono",
+     "IBM Plex Mono"
+    ],
+    "korean": [
+     "Orbit",
+     "Black Han Sans",
+     "Do Hyeon",
+     "Gugi"
+    ]
+   },
+   "effects": [
+    [
+     "glitch",
+     3
+    ],
+    [
+     "scanline",
+     2.5
+    ],
+    [
+     "hud",
+     2.5
+    ],
+    [
+     "cutCorner",
+     3
+    ],
+    [
+     "glow",
+     1.5
+    ],
+    [
+     "condensed",
+     1
+    ],
+    [
+     "bigNumber",
+     1
+    ]
+   ],
+   "image": [
+    [
+     "glitchPhoto",
+     3
+    ],
+    [
+     "duotone",
+     2
+    ],
+    [
+     "shaped",
+     2
+    ],
+    [
+     "overlay",
+     1.5
+    ]
+   ],
+   "corners": [
+    "모서리 사선 자름(8~16px)",
+    "직각(0px)"
+   ],
+   "rules": [
+    "눈금 있는 가는 선(HUD)",
+    "가는 실선(1px)",
+    "굵은 가로줄(3px 이상)"
+   ]
   },
   {
-   "id": "hiphop", "name": "힙합·스트릿", "keywords": ["힙합", "스트릿", "래퍼", "공연", "스니커즈", "패션", "브랜드", "MZ", "앨범"],
+   "id": "hiphop",
+   "name": "힙합·스트릿",
+   "keywords": [
+    "힙합",
+    "스트릿",
+    "래퍼",
+    "공연",
+    "스니커즈",
+    "패션",
+    "브랜드",
+    "MZ",
+    "앨범"
+   ],
    "desc": "아주 굵은 대문자, 금·크롬, 강한 원색 바탕, 스티커처럼 붙인 사진.",
-   "palette": { "bgSets": [{ "h": [0, 360], "s": [0, 5], "l": [4, 8] }, { "h": [0, 12], "s": [80, 95], "l": [42, 50] }, { "h": [48, 54], "s": [95, 100], "l": [50, 55] }, { "h": [220, 230], "s": [85, 100], "l": [35, 45] }, { "h": [40, 50], "s": [10, 25], "l": [90, 95] }], "accentHues": [45, 0, 0, 220, 120], "accent": { "s": [70, 100], "l": [45, 60] }, "accents": 2, "ink": { "auto": true } },
-   "fonts": { "display": ["Anton", "Bebas Neue", "Archivo Black", "Dela Gothic One", "Bowlby One", "Rubik Mono One", "Titan One", "Black Ops One", "Staatliches", "Alfa Slab One"], "body": ["Space Grotesk", "Archivo", "Barlow", "Familjen Grotesk", "Karla"], "korean": ["Black Han Sans", "Gasoek One", "Bagel Fat One", "Do Hyeon"] },
-   "effects": [["chrome", 2.5], ["halftone", 2], ["sticker", 3], ["bigNumber", 2], ["condensed", 1.5], ["offsetShadow", 1.5], ["marquee", 1.5], ["outline", 1.5]],
-   "image": [["cutoutSticker", 3], ["rotated", 2.5], ["gray", 1.5], ["halftonePhoto", 2], ["overlap", 2]],
-   "corners": ["직각(0px)", "알약 모양(완전히 둥근 끝)"], "rules": ["굵은 가로줄(3px 이상)", "색면으로 구역 나누기"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       5
+      ],
+      "l": [
+       4,
+       8
+      ]
+     },
+     {
+      "h": [
+       0,
+       12
+      ],
+      "s": [
+       80,
+       95
+      ],
+      "l": [
+       42,
+       50
+      ]
+     },
+     {
+      "h": [
+       48,
+       54
+      ],
+      "s": [
+       95,
+       100
+      ],
+      "l": [
+       50,
+       55
+      ]
+     },
+     {
+      "h": [
+       220,
+       230
+      ],
+      "s": [
+       85,
+       100
+      ],
+      "l": [
+       35,
+       45
+      ]
+     },
+     {
+      "h": [
+       40,
+       50
+      ],
+      "s": [
+       10,
+       25
+      ],
+      "l": [
+       90,
+       95
+      ]
+     }
+    ],
+    "accentHues": [
+     45,
+     0,
+     0,
+     220,
+     120
+    ],
+    "accent": {
+     "s": [
+      70,
+      100
+     ],
+     "l": [
+      45,
+      60
+     ]
+    },
+    "accents": 2,
+    "ink": {
+     "auto": true
+    }
+   },
+   "fonts": {
+    "display": [
+     "Anton",
+     "Bebas Neue",
+     "Archivo Black",
+     "Dela Gothic One",
+     "Bowlby One",
+     "Rubik Mono One",
+     "Titan One",
+     "Black Ops One",
+     "Staatliches",
+     "Alfa Slab One"
+    ],
+    "body": [
+     "Space Grotesk",
+     "Archivo",
+     "Barlow",
+     "Familjen Grotesk",
+     "Karla"
+    ],
+    "korean": [
+     "Black Han Sans",
+     "Gasoek One",
+     "Bagel Fat One",
+     "Do Hyeon"
+    ]
+   },
+   "effects": [
+    [
+     "chrome",
+     2.5
+    ],
+    [
+     "halftone",
+     2
+    ],
+    [
+     "sticker",
+     3
+    ],
+    [
+     "bigNumber",
+     2
+    ],
+    [
+     "condensed",
+     1.5
+    ],
+    [
+     "offsetShadow",
+     1.5
+    ],
+    [
+     "marquee",
+     1.5
+    ],
+    [
+     "outline",
+     1.5
+    ]
+   ],
+   "image": [
+    [
+     "cutoutSticker",
+     3
+    ],
+    [
+     "rotated",
+     2.5
+    ],
+    [
+     "gray",
+     1.5
+    ],
+    [
+     "halftonePhoto",
+     2
+    ],
+    [
+     "overlap",
+     2
+    ]
+   ],
+   "corners": [
+    "직각(0px)",
+    "알약 모양(완전히 둥근 끝)"
+   ],
+   "rules": [
+    "굵은 가로줄(3px 이상)",
+    "색면으로 구역 나누기"
+   ]
   },
   {
-   "id": "graffiti", "name": "그래피티", "keywords": ["그래피티", "낙서", "벽화", "스프레이", "거리", "스케이트", "청소년", "축제"],
+   "id": "graffiti",
+   "name": "그래피티",
+   "keywords": [
+    "그래피티",
+    "낙서",
+    "벽화",
+    "스프레이",
+    "거리",
+    "스케이트",
+    "청소년",
+    "축제"
+   ],
    "desc": "콘크리트·벽돌 바탕에 스프레이 원색, 손으로 쓴 글자, 흘러내림과 덧칠.",
-   "palette": { "bgSets": [{ "h": [30, 60], "s": [3, 8], "l": [72, 84] }, { "h": [8, 18], "s": [35, 50], "l": [35, 45] }, { "h": [0, 360], "s": [0, 5], "l": [6, 10] }], "accentHues": [320, 95, 185, 25, 270, 55], "accent": { "s": [85, 100], "l": [50, 60] }, "accents": 3, "ink": { "auto": true } },
-   "fonts": { "display": ["Rubik Spray Paint", "Rubik Wet Paint", "Rubik Dirt", "Permanent Marker", "Sedgwick Ave Display", "Sedgwick Ave", "Rock Salt", "Knewave", "Bangers", "Caveat Brush"], "body": ["Archivo", "Space Grotesk", "Barlow", "Karla"], "korean": ["East Sea Dokdo", "Dokdo", "Kirang Haerang", "Nanum Brush Script", "Black Han Sans"] },
-   "effects": [["spray", 3], ["drip", 2.5], ["sticker", 2], ["outline", 2], ["grain", 2], ["offsetShadow", 1.5]],
-   "image": [["cutoutSticker", 2.5], ["rotated", 2], ["overlap", 2], ["grainPhoto", 1.5], ["tinted", 1]],
-   "corners": ["직각(0px)", "살짝 둥글게(4px)"], "rules": ["손으로 그은 듯한 굵은 줄", "선 없이 여백으로만"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       30,
+       60
+      ],
+      "s": [
+       3,
+       8
+      ],
+      "l": [
+       72,
+       84
+      ]
+     },
+     {
+      "h": [
+       8,
+       18
+      ],
+      "s": [
+       35,
+       50
+      ],
+      "l": [
+       35,
+       45
+      ]
+     },
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       5
+      ],
+      "l": [
+       6,
+       10
+      ]
+     }
+    ],
+    "accentHues": [
+     320,
+     95,
+     185,
+     25,
+     270,
+     55
+    ],
+    "accent": {
+     "s": [
+      85,
+      100
+     ],
+     "l": [
+      50,
+      60
+     ]
+    },
+    "accents": 3,
+    "ink": {
+     "auto": true
+    }
+   },
+   "fonts": {
+    "display": [
+     "Rubik Spray Paint",
+     "Rubik Wet Paint",
+     "Rubik Dirt",
+     "Permanent Marker",
+     "Sedgwick Ave Display",
+     "Sedgwick Ave",
+     "Rock Salt",
+     "Knewave",
+     "Bangers",
+     "Caveat Brush"
+    ],
+    "body": [
+     "Archivo",
+     "Space Grotesk",
+     "Barlow",
+     "Karla"
+    ],
+    "korean": [
+     "East Sea Dokdo",
+     "Dokdo",
+     "Kirang Haerang",
+     "Nanum Brush Script",
+     "Black Han Sans"
+    ]
+   },
+   "effects": [
+    [
+     "spray",
+     3
+    ],
+    [
+     "drip",
+     2.5
+    ],
+    [
+     "sticker",
+     2
+    ],
+    [
+     "outline",
+     2
+    ],
+    [
+     "grain",
+     2
+    ],
+    [
+     "offsetShadow",
+     1.5
+    ]
+   ],
+   "image": [
+    [
+     "cutoutSticker",
+     2.5
+    ],
+    [
+     "rotated",
+     2
+    ],
+    [
+     "overlap",
+     2
+    ],
+    [
+     "grainPhoto",
+     1.5
+    ],
+    [
+     "tinted",
+     1
+    ]
+   ],
+   "corners": [
+    "직각(0px)",
+    "살짝 둥글게(4px)"
+   ],
+   "rules": [
+    "손으로 그은 듯한 굵은 줄",
+    "선 없이 여백으로만"
+   ]
   },
   {
-   "id": "y2k", "name": "Y2K", "keywords": ["Y2K", "2000년대", "아이돌", "팬덤", "귀여운", "캔디", "크롬", "반짝"],
+   "id": "y2k",
+   "name": "Y2K",
+   "keywords": [
+    "Y2K",
+    "2000년대",
+    "아이돌",
+    "팬덤",
+    "귀여운",
+    "캔디",
+    "크롬",
+    "반짝"
+   ],
    "desc": "은색·파스텔 바탕, 크롬과 무지개 그라데이션, 알약 모양, 반짝이 별.",
-   "palette": { "bgSets": [{ "h": [250, 280], "s": [40, 70], "l": [90, 95] }, { "h": [190, 210], "s": [50, 80], "l": [90, 95] }, { "h": [320, 340], "s": [50, 80], "l": [91, 96] }, { "h": [0, 360], "s": [0, 5], "l": [86, 92] }], "accentHues": [320, 190, 275, 95, 210], "accent": { "s": [80, 100], "l": [55, 68] }, "accents": 3, "ink": { "auto": true } },
-   "fonts": { "display": ["Syne", "Unbounded", "Righteous", "Zen Dots", "Krona One", "Syncopate", "Monoton", "Nabla", "Bungee Hairline"], "body": ["Lexend", "Urbanist", "Sora", "Figtree"], "korean": ["Bagel Fat One", "Orbit", "Jua", "Moirai One"] },
-   "effects": [["chrome", 3], ["gradientMesh", 3], ["starSparkle", 2.5], ["glass", 2], ["outline", 1], ["wideType", 1]],
-   "image": [["circle", 2], ["rounded", 2], ["glowFrame", 1.5], ["cutoutSticker", 1.5], ["overlay", 1]],
-   "corners": ["알약 모양(완전히 둥근 끝)", "둥글게(16px)"], "rules": ["선 없이 여백으로만", "점선"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       250,
+       280
+      ],
+      "s": [
+       40,
+       70
+      ],
+      "l": [
+       90,
+       95
+      ]
+     },
+     {
+      "h": [
+       190,
+       210
+      ],
+      "s": [
+       50,
+       80
+      ],
+      "l": [
+       90,
+       95
+      ]
+     },
+     {
+      "h": [
+       320,
+       340
+      ],
+      "s": [
+       50,
+       80
+      ],
+      "l": [
+       91,
+       96
+      ]
+     },
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       5
+      ],
+      "l": [
+       86,
+       92
+      ]
+     }
+    ],
+    "accentHues": [
+     320,
+     190,
+     275,
+     95,
+     210
+    ],
+    "accent": {
+     "s": [
+      80,
+      100
+     ],
+     "l": [
+      55,
+      68
+     ]
+    },
+    "accents": 3,
+    "ink": {
+     "auto": true
+    }
+   },
+   "fonts": {
+    "display": [
+     "Syne",
+     "Unbounded",
+     "Righteous",
+     "Zen Dots",
+     "Krona One",
+     "Syncopate",
+     "Monoton",
+     "Nabla",
+     "Bungee Hairline"
+    ],
+    "body": [
+     "Lexend",
+     "Urbanist",
+     "Sora",
+     "Figtree"
+    ],
+    "korean": [
+     "Bagel Fat One",
+     "Orbit",
+     "Jua",
+     "Moirai One"
+    ]
+   },
+   "effects": [
+    [
+     "chrome",
+     3
+    ],
+    [
+     "gradientMesh",
+     3
+    ],
+    [
+     "starSparkle",
+     2.5
+    ],
+    [
+     "glass",
+     2
+    ],
+    [
+     "outline",
+     1
+    ],
+    [
+     "wideType",
+     1
+    ]
+   ],
+   "image": [
+    [
+     "circle",
+     2
+    ],
+    [
+     "rounded",
+     2
+    ],
+    [
+     "glowFrame",
+     1.5
+    ],
+    [
+     "cutoutSticker",
+     1.5
+    ],
+    [
+     "overlay",
+     1
+    ]
+   ],
+   "corners": [
+    "알약 모양(완전히 둥근 끝)",
+    "둥글게(16px)"
+   ],
+   "rules": [
+    "선 없이 여백으로만",
+    "점선"
+   ]
   },
   {
-   "id": "brutal", "name": "브루탈리즘", "keywords": ["브루탈", "날것", "실험적", "예술", "독립", "잡지", "포트폴리오", "갤러리 웹"],
+   "id": "brutal",
+   "name": "브루탈리즘",
+   "keywords": [
+    "브루탈",
+    "날것",
+    "실험적",
+    "예술",
+    "독립",
+    "잡지",
+    "포트폴리오",
+    "갤러리 웹"
+   ],
    "desc": "흰 바탕 또는 한 가지 쨍한 단색, 검정 굵은 테두리, 꾸밈 없는 시스템 글꼴, 격자가 그대로 보임.",
-   "palette": { "bgSets": [{ "h": [0, 360], "s": [0, 3], "l": [96, 100] }, { "h": [52, 56], "s": [100, 100], "l": [50, 55] }, { "h": [220, 228], "s": [100, 100], "l": [45, 52] }, { "h": [0, 6], "s": [90, 100], "l": [50, 55] }, { "h": [100, 120], "s": [80, 100], "l": [60, 70] }], "accentHues": [0, 52, 225, 110, 300], "accent": { "s": [90, 100], "l": [48, 56] }, "accents": 1, "ink": { "fixed": "#000000" } },
-   "fonts": { "display": ["Archivo Black", "Anton", "Space Mono", "Darker Grotesque", "Courier Prime", "Martian Mono", "IBM Plex Mono", "Rubik Mono One"], "body": ["IBM Plex Mono", "Space Mono", "Courier Prime", "Archivo"], "korean": ["IBM Plex Sans KR", "Gothic A1", "Black Han Sans", "Hahmlet"] },
-   "effects": [["thickBorder", 3], ["offsetShadow", 3], ["gridExposed", 2.5], ["bigNumber", 1.5], ["marquee", 1], ["condensed", 1]],
-   "image": [["gray", 2], ["halftonePhoto", 1.5], ["none", 1.5], ["shadow", 1]],
-   "corners": ["직각(0px)"], "rules": ["굵은 가로줄(3px 이상)", "굵은 검정 테두리로 칸 나누기"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       3
+      ],
+      "l": [
+       96,
+       100
+      ]
+     },
+     {
+      "h": [
+       52,
+       56
+      ],
+      "s": [
+       100,
+       100
+      ],
+      "l": [
+       50,
+       55
+      ]
+     },
+     {
+      "h": [
+       220,
+       228
+      ],
+      "s": [
+       100,
+       100
+      ],
+      "l": [
+       45,
+       52
+      ]
+     },
+     {
+      "h": [
+       0,
+       6
+      ],
+      "s": [
+       90,
+       100
+      ],
+      "l": [
+       50,
+       55
+      ]
+     },
+     {
+      "h": [
+       100,
+       120
+      ],
+      "s": [
+       80,
+       100
+      ],
+      "l": [
+       60,
+       70
+      ]
+     }
+    ],
+    "accentHues": [
+     0,
+     52,
+     225,
+     110,
+     300
+    ],
+    "accent": {
+     "s": [
+      90,
+      100
+     ],
+     "l": [
+      48,
+      56
+     ]
+    },
+    "accents": 1,
+    "ink": {
+     "fixed": "#000000"
+    }
+   },
+   "fonts": {
+    "display": [
+     "Archivo Black",
+     "Anton",
+     "Space Mono",
+     "Darker Grotesque",
+     "Courier Prime",
+     "Martian Mono",
+     "IBM Plex Mono",
+     "Rubik Mono One"
+    ],
+    "body": [
+     "IBM Plex Mono",
+     "Space Mono",
+     "Courier Prime",
+     "Archivo"
+    ],
+    "korean": [
+     "IBM Plex Sans KR",
+     "Gothic A1",
+     "Black Han Sans",
+     "Hahmlet"
+    ]
+   },
+   "effects": [
+    [
+     "thickBorder",
+     3
+    ],
+    [
+     "offsetShadow",
+     3
+    ],
+    [
+     "gridExposed",
+     2.5
+    ],
+    [
+     "bigNumber",
+     1.5
+    ],
+    [
+     "marquee",
+     1
+    ],
+    [
+     "condensed",
+     1
+    ]
+   ],
+   "image": [
+    [
+     "gray",
+     2
+    ],
+    [
+     "halftonePhoto",
+     1.5
+    ],
+    [
+     "none",
+     1.5
+    ],
+    [
+     "shadow",
+     1
+    ]
+   ],
+   "corners": [
+    "직각(0px)"
+   ],
+   "rules": [
+    "굵은 가로줄(3px 이상)",
+    "굵은 검정 테두리로 칸 나누기"
+   ]
   },
   {
-   "id": "acid", "name": "애시드 그래픽", "keywords": ["애시드", "트렌디", "레이브", "테크노", "페스티벌", "실험", "독특"],
+   "id": "acid",
+   "name": "애시드 그래픽",
+   "keywords": [
+    "애시드",
+    "트렌디",
+    "레이브",
+    "테크노",
+    "페스티벌",
+    "실험",
+    "독특"
+   ],
    "desc": "검정 또는 형광 연두 바탕, 은색 크롬, 왜곡된 글자와 거친 그레인.",
-   "palette": { "bgSets": [{ "h": [0, 360], "s": [0, 5], "l": [3, 7] }, { "h": [75, 95], "s": [95, 100], "l": [50, 58] }, { "h": [0, 360], "s": [0, 4], "l": [80, 88] }], "accentHues": [85, 280, 0, 190], "accent": { "s": [90, 100], "l": [50, 62] }, "accents": 2, "ink": { "auto": true } },
-   "fonts": { "display": ["Climate Crisis", "Rubik Glitch", "Syne", "Unbounded", "Anybody", "Monoton", "Rubik Moonrocks", "Honk"], "body": ["Space Mono", "Space Grotesk", "Syne", "Familjen Grotesk"], "korean": ["Gasoek One", "Moirai One", "Black And White Picture", "Orbit"] },
-   "effects": [["chrome", 2.5], ["grain", 3], ["glitch", 1.5], ["wideType", 1.5], ["outline", 1.5], ["gradientMesh", 1.5]],
-   "image": [["duotone", 2.5], ["grainPhoto", 2.5], ["shaped", 2], ["glitchPhoto", 1.5]],
-   "corners": ["직각(0px)", "알약 모양(완전히 둥근 끝)"], "rules": ["가는 실선(1px)", "선 없이 여백으로만"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       5
+      ],
+      "l": [
+       3,
+       7
+      ]
+     },
+     {
+      "h": [
+       75,
+       95
+      ],
+      "s": [
+       95,
+       100
+      ],
+      "l": [
+       50,
+       58
+      ]
+     },
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       4
+      ],
+      "l": [
+       80,
+       88
+      ]
+     }
+    ],
+    "accentHues": [
+     85,
+     280,
+     0,
+     190
+    ],
+    "accent": {
+     "s": [
+      90,
+      100
+     ],
+     "l": [
+      50,
+      62
+     ]
+    },
+    "accents": 2,
+    "ink": {
+     "auto": true
+    }
+   },
+   "fonts": {
+    "display": [
+     "Climate Crisis",
+     "Rubik Glitch",
+     "Syne",
+     "Unbounded",
+     "Anybody",
+     "Monoton",
+     "Rubik Moonrocks",
+     "Honk"
+    ],
+    "body": [
+     "Space Mono",
+     "Space Grotesk",
+     "Syne",
+     "Familjen Grotesk"
+    ],
+    "korean": [
+     "Gasoek One",
+     "Moirai One",
+     "Black And White Picture",
+     "Orbit"
+    ]
+   },
+   "effects": [
+    [
+     "chrome",
+     2.5
+    ],
+    [
+     "grain",
+     3
+    ],
+    [
+     "glitch",
+     1.5
+    ],
+    [
+     "wideType",
+     1.5
+    ],
+    [
+     "outline",
+     1.5
+    ],
+    [
+     "gradientMesh",
+     1.5
+    ]
+   ],
+   "image": [
+    [
+     "duotone",
+     2.5
+    ],
+    [
+     "grainPhoto",
+     2.5
+    ],
+    [
+     "shaped",
+     2
+    ],
+    [
+     "glitchPhoto",
+     1.5
+    ]
+   ],
+   "corners": [
+    "직각(0px)",
+    "알약 모양(완전히 둥근 끝)"
+   ],
+   "rules": [
+    "가는 실선(1px)",
+    "선 없이 여백으로만"
+   ]
   },
   {
-   "id": "vapor", "name": "베이퍼웨이브", "keywords": ["베이퍼웨이브", "레트로 컴퓨터", "90년대", "노을", "몽환", "시티팝"],
+   "id": "vapor",
+   "name": "베이퍼웨이브",
+   "keywords": [
+    "베이퍼웨이브",
+    "레트로 컴퓨터",
+    "90년대",
+    "노을",
+    "몽환",
+    "시티팝"
+   ],
    "desc": "분홍·청록·보라 노을빛, 원근 격자 바닥, 옛 컴퓨터 창, 반투명.",
-   "palette": { "bgSets": [{ "h": [260, 290], "s": [40, 70], "l": [12, 22] }, { "h": [320, 340], "s": [60, 90], "l": [85, 92] }, { "h": [180, 195], "s": [50, 80], "l": [82, 90] }], "accentHues": [320, 182, 275, 25], "accent": { "s": [75, 100], "l": [58, 70] }, "accents": 3, "ink": { "auto": true } },
-   "fonts": { "display": ["Monoton", "VT323", "Press Start 2P", "Righteous", "Syncopate", "Audiowide", "Lexend Zetta"], "body": ["VT323", "Space Mono", "Lexend", "Rajdhani"], "korean": ["Orbit", "Moirai One", "Jua", "Do Hyeon"] },
-   "effects": [["perspectiveGrid", 3], ["gradientMesh", 2.5], ["glass", 1.5], ["glow", 1.5], ["pixel", 1.5], ["wideType", 2]],
-   "image": [["duotone", 2.5], ["tinted", 2], ["circle", 1.5], ["glowFrame", 1]],
-   "corners": ["직각(0px)", "살짝 둥글게(4px)"], "rules": ["옛 컴퓨터 창의 회색 테두리", "가는 실선(1px)"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       260,
+       290
+      ],
+      "s": [
+       40,
+       70
+      ],
+      "l": [
+       12,
+       22
+      ]
+     },
+     {
+      "h": [
+       320,
+       340
+      ],
+      "s": [
+       60,
+       90
+      ],
+      "l": [
+       85,
+       92
+      ]
+     },
+     {
+      "h": [
+       180,
+       195
+      ],
+      "s": [
+       50,
+       80
+      ],
+      "l": [
+       82,
+       90
+      ]
+     }
+    ],
+    "accentHues": [
+     320,
+     182,
+     275,
+     25
+    ],
+    "accent": {
+     "s": [
+      75,
+      100
+     ],
+     "l": [
+      58,
+      70
+     ]
+    },
+    "accents": 3,
+    "ink": {
+     "auto": true
+    }
+   },
+   "fonts": {
+    "display": [
+     "Monoton",
+     "VT323",
+     "Press Start 2P",
+     "Righteous",
+     "Syncopate",
+     "Audiowide",
+     "Lexend Zetta"
+    ],
+    "body": [
+     "VT323",
+     "Space Mono",
+     "Lexend",
+     "Rajdhani"
+    ],
+    "korean": [
+     "Orbit",
+     "Moirai One",
+     "Jua",
+     "Do Hyeon"
+    ]
+   },
+   "effects": [
+    [
+     "perspectiveGrid",
+     3
+    ],
+    [
+     "gradientMesh",
+     2.5
+    ],
+    [
+     "glass",
+     1.5
+    ],
+    [
+     "glow",
+     1.5
+    ],
+    [
+     "pixel",
+     1.5
+    ],
+    [
+     "wideType",
+     2
+    ]
+   ],
+   "image": [
+    [
+     "duotone",
+     2.5
+    ],
+    [
+     "tinted",
+     2
+    ],
+    [
+     "circle",
+     1.5
+    ],
+    [
+     "glowFrame",
+     1
+    ]
+   ],
+   "corners": [
+    "직각(0px)",
+    "살짝 둥글게(4px)"
+   ],
+   "rules": [
+    "옛 컴퓨터 창의 회색 테두리",
+    "가는 실선(1px)"
+   ]
   },
   {
-   "id": "pixel", "name": "레트로 게임·픽셀", "keywords": ["게임", "픽셀", "8비트", "레트로 게임", "아케이드", "도트"],
+   "id": "pixel",
+   "name": "레트로 게임·픽셀",
+   "keywords": [
+    "게임",
+    "픽셀",
+    "8비트",
+    "레트로 게임",
+    "아케이드",
+    "도트"
+   ],
    "desc": "도트 글꼴, 8비트 원색, 계단 모양 테두리, 점수판 같은 숫자.",
-   "palette": { "bgSets": [{ "h": [220, 260], "s": [40, 70], "l": [8, 16] }, { "h": [0, 360], "s": [0, 0], "l": [2, 5] }, { "h": [90, 110], "s": [30, 50], "l": [70, 80] }], "accentHues": [0, 55, 120, 200, 300, 30], "accent": { "s": [85, 100], "l": [50, 58] }, "accents": 3, "ink": { "auto": true } },
-   "fonts": { "display": ["Press Start 2P", "Silkscreen", "Pixelify Sans", "Jersey 10", "DotGothic16", "VT323", "Workbench", "Sixtyfour"], "body": ["VT323", "Space Mono", "Pixelify Sans", "IBM Plex Mono"], "korean": ["Do Hyeon", "Jua", "Orbit", "Gugi"] },
-   "effects": [["pixel", 3], ["bigNumber", 2], ["offsetShadow", 2], ["scanline", 1.5], ["thickBorder", 1.5]],
-   "image": [["none", 1.5], ["shaped", 1], ["glitchPhoto", 1], ["illus", 2.5]],
-   "corners": ["직각(0px)", "계단 모양(픽셀 모서리)"], "rules": ["굵은 가로줄(3px 이상)", "점선"]
+   "palette": {
+    "bgSets": [
+     {
+      "h": [
+       220,
+       260
+      ],
+      "s": [
+       40,
+       70
+      ],
+      "l": [
+       8,
+       16
+      ]
+     },
+     {
+      "h": [
+       0,
+       360
+      ],
+      "s": [
+       0,
+       0
+      ],
+      "l": [
+       2,
+       5
+      ]
+     },
+     {
+      "h": [
+       90,
+       110
+      ],
+      "s": [
+       30,
+       50
+      ],
+      "l": [
+       70,
+       80
+      ]
+     }
+    ],
+    "accentHues": [
+     0,
+     55,
+     120,
+     200,
+     300,
+     30
+    ],
+    "accent": {
+     "s": [
+      85,
+      100
+     ],
+     "l": [
+      50,
+      58
+     ]
+    },
+    "accents": 3,
+    "ink": {
+     "auto": true
+    }
+   },
+   "fonts": {
+    "display": [
+     "Press Start 2P",
+     "Silkscreen",
+     "Pixelify Sans",
+     "Jersey 10",
+     "DotGothic16",
+     "VT323",
+     "Workbench",
+     "Sixtyfour"
+    ],
+    "body": [
+     "VT323",
+     "Space Mono",
+     "Pixelify Sans",
+     "IBM Plex Mono"
+    ],
+    "korean": [
+     "Do Hyeon",
+     "Jua",
+     "Orbit",
+     "Gugi"
+    ]
+   },
+   "effects": [
+    [
+     "pixel",
+     3
+    ],
+    [
+     "bigNumber",
+     2
+    ],
+    [
+     "offsetShadow",
+     2
+    ],
+    [
+     "scanline",
+     1.5
+    ],
+    [
+     "thickBorder",
+     1.5
+    ]
+   ],
+   "image": [
+    [
+     "none",
+     1.5
+    ],
+    [
+     "shaped",
+     1
+    ],
+    [
+     "glitchPhoto",
+     1
+    ],
+    [
+     "illus",
+     2.5
+    ]
+   ],
+   "corners": [
+    "직각(0px)",
+    "계단 모양(픽셀 모서리)"
+   ],
+   "rules": [
+    "굵은 가로줄(3px 이상)",
+    "점선"
+   ]
   }
  ],
  "effects": {
