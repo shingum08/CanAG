@@ -1,0 +1,224 @@
+{
+ "id": "htmldesign-kingrice",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "kingrice",
+  "page": "https://html.design/download/kingrice-cloud-kitchen-website-restaurant-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "text",
+    "image",
+    "text",
+    "text",
+    "form",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.77,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.46,
+     "columns": 3,
+     "imgPos": "right",
+     "imgShare": 0.36,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.19,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.4,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.59,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.94,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.43,
+     "align": "start"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.49,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.77,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.31,
+    "upperShare": 0.05,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 6.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.024,
+    "paletteSize": 3,
+    "imageShare": 0.42
+   },
+   "density": {
+    "charsPerScreen": 421
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.43,
+    "photo": 0.57,
+    "rounded": 0,
+    "circle": 0.14,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.29,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.57,
+    "shadow": 0,
+    "fullBleed": 0.29,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.14,
+    "landscape": 0.86,
+    "sizeContrast": 5.4,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.7,
+   "sequence": [
+    "strip",
+    "hero",
+    "cta",
+    "text",
+    "text",
+    "image",
+    "text",
+    "text",
+    "form",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.307,
+  0.625,
+  0.375,
+  0.5,
+  0.642,
+  1,
+  0.625,
+  0.625,
+  0.5,
+  0.31,
+  0.05,
+  1,
+  0.096,
+  0.375,
+  0.42,
+  0.168,
+  0.63,
+  0.223,
+  0.43,
+  0,
+  0.14,
+  0,
+  0.29,
+  0,
+  0.57,
+  0,
+  0,
+  0,
+  0,
+  0.488
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

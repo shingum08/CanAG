@@ -1,0 +1,203 @@
+{
+ "id": "htmldesign-sungla",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "sungla",
+  "page": "https://html.design/download/sungla-glasses-shop-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.9,
+   "sequence": [
+    "hero",
+    "split",
+    "text",
+    "grid",
+    "split",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.1,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.26,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.76,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.22,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.04,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.16,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.64,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.39,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.62,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.81,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.36,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.1,
+    "imgPos": "bottom",
+    "align": "center",
+    "headSize": 60,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.53,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.33,
+    "upperShare": 0.01,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.002,
+    "paletteSize": 3,
+    "imageShare": 0.296
+   },
+   "density": {
+    "charsPerScreen": 278
+   },
+   "imageDesign": {
+    "count": 33,
+    "illus": 0.94,
+    "photo": 0.06,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.03,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.7,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.73,
+    "landscape": 0.27,
+    "sizeContrast": 5.7,
+    "tags": [
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.9,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.393,
+  0.5,
+  0.47,
+  0.667,
+  0.917,
+  0.7,
+  0.588,
+  0.5,
+  0.5,
+  0.33,
+  0.01,
+  1,
+  0.008,
+  0.375,
+  0.296,
+  0.111,
+  0.53,
+  0.363,
+  0.94,
+  0,
+  0,
+  0,
+  0.03,
+  0,
+  0.7,
+  0,
+  0,
+  0,
+  0,
+  0.504
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

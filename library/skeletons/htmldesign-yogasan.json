@@ -1,0 +1,205 @@
+{
+ "id": "htmldesign-yogasan",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "yogasan",
+  "page": "https://html.design/download/yogasan-yoga-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "image",
+    "text",
+    "split",
+    "form",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.07,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.79,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.6,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.16,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.08,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.95,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.79,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.14,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.79,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     500
+    ],
+    "centerShare": 0.62,
+    "upperShare": 0.01,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.42,
+    "accentShare": 0.002,
+    "paletteSize": 3,
+    "imageShare": 0.598
+   },
+   "density": {
+    "charsPerScreen": 347
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 0.5,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.38,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.13,
+    "shadow": 0,
+    "fullBleed": 0.38,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 10.4,
+    "tags": [
+     "circle",
+     "textOn",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "image",
+    "text",
+    "image",
+    "form",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.34,
+  0.5,
+  0.47,
+  0.667,
+  0.658,
+  1,
+  0.625,
+  0.5,
+  0.25,
+  0.62,
+  0.01,
+  0.42,
+  0.008,
+  0.375,
+  0.598,
+  0.139,
+  0.56,
+  0.24,
+  1,
+  0,
+  0.5,
+  0,
+  0.38,
+  0,
+  0.13,
+  0,
+  0,
+  0,
+  0,
+  0.678
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

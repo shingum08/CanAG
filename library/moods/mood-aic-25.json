@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-25",
+ "name": "Jeronimo de Bran · Vorsterman",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#e5e0cc",
+  "ink": "#313028",
+  "accent": "#545348",
+  "support": "#7c796c",
+  "inkContrast": 10,
+  "accentContrast": 5.9,
+  "colors": [
+   {
+    "hex": "#7c796c",
+    "share": 0.245
+   },
+   {
+    "hex": "#e5e0cc",
+    "share": 0.243
+   },
+   {
+    "hex": "#c4bfac",
+    "share": 0.179
+   },
+   {
+    "hex": "#545348",
+    "share": 0.126
+   },
+   {
+    "hex": "#a19d8c",
+    "share": 0.115
+   },
+   {
+    "hex": "#313028",
+    "share": 0.092
+   }
+  ],
+  "meanSat": 0.13,
+  "query": "fauvism",
+  "source": {
+   "title": "Jeronimo de Bran",
+   "artist": "Lucas Emil Vorsterman",
+   "date": "c. 1615–75",
+   "url": "https://www.artic.edu/artworks/25",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Lucas Emil Vorsterman. Jeronimo de Bran, c. 1615–75. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Faustina",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/faustina/OFL.txt"
+  },
+  "body": {
+   "family": "Libre Caslon Text",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/librecaslontext/OFL.txt"
+  },
+  "korean": {
+   "family": "Yeon Sung",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/yeonsung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "portrait",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

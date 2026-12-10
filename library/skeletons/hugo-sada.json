@@ -1,0 +1,132 @@
+{
+ "id": "hugo-sada",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "sada",
+  "page": "https://themes.gohugo.io/themes/sada/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"sada\" Hugo theme (https://github.com/darshanbaral/sada), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1.8,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.77,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.07,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.77,
+    "imgPos": "none",
+    "align": "center",
+    "headSize": 41,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 2.25,
+    "levels": 4,
+    "weights": [
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.04,
+    "upperShare": 0,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.457,
+    "paletteSize": 4,
+    "imageShare": 0.053
+   },
+   "density": {
+    "charsPerScreen": 875
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 1,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 1,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 1,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 3.7,
+   "sequence": [
+    "hero",
+    "text"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.12,
+  0.063,
+  0.5,
+  0.333,
+  1,
+  0,
+  0.375,
+  0.5,
+  0.75,
+  0.04,
+  0,
+  0.07,
+  1,
+  0.5,
+  0.053,
+  0.35,
+  0,
+  0.123,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

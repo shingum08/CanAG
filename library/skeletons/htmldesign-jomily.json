@@ -1,0 +1,196 @@
+{
+ "id": "htmldesign-jomily",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "jomily",
+  "page": "https://html.design/download/interior-design-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "split",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.15,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.71,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.2,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.28,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.1,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.44,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.95,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.71,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.71,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 130,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 7.65,
+    "levels": 6,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.05,
+    "upperShare": 0.04,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.008,
+    "paletteSize": 3,
+    "imageShare": 0.47
+   },
+   "density": {
+    "charsPerScreen": 446
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.36,
+    "photo": 0.64,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0.29,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.21,
+    "shadow": 0,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.43,
+    "landscape": 0.57,
+    "sizeContrast": 8.4,
+    "tags": [
+     "overlap",
+     "textOn",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.9,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "split",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.367,
+  0.438,
+  0.465,
+  0.5,
+  0.592,
+  0.5,
+  1,
+  0.75,
+  0.75,
+  0.05,
+  0.04,
+  1,
+  0.032,
+  0.375,
+  0.47,
+  0.178,
+  0.5,
+  0.297,
+  0.36,
+  0,
+  0,
+  0.333,
+  0.29,
+  0,
+  0.21,
+  0,
+  0,
+  0,
+  0,
+  0.616
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

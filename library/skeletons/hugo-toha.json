@@ -1,0 +1,266 @@
+{
+ "id": "hugo-toha",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "toha",
+  "page": "https://themes.gohugo.io/themes/toha/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"toha\" Hugo theme (https://github.com/hugo-themes/toha), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 10.9,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "grid",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "gallery",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.6,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.54,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.19,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.73,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.55,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.88,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.8,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.13,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.04,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.67,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.71,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.84,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.53,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.55,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.59,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.1,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.06,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 0.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.019,
+    "paletteSize": 3,
+    "imageShare": 0.142
+   },
+   "density": {
+    "charsPerScreen": 1211
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.56,
+    "photo": 0.44,
+    "rounded": 0,
+    "circle": 0.22,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.22,
+    "overlay": 0,
+    "gray": 0.11,
+    "tinted": 0,
+    "cutout": 0.11,
+    "shadow": 0,
+    "fullBleed": 0.11,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.44,
+    "landscape": 0.56,
+    "sizeContrast": 34,
+    "tags": [
+     "circle",
+     "textOn",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 19.8,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "gallery",
+    "footer"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.727,
+  0.875,
+  0.448,
+  0.5,
+  0.917,
+  1,
+  0.417,
+  0.5,
+  0.25,
+  0.06,
+  0,
+  1,
+  0.076,
+  0.375,
+  0.142,
+  0.484,
+  0.05,
+  0.66,
+  0.56,
+  0,
+  0.22,
+  0,
+  0.22,
+  0,
+  0.11,
+  0.11,
+  0,
+  0,
+  0,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

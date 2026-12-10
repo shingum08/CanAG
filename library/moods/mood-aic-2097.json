@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-2097",
+ "name": "Tapestry Medallion · Nasca",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#dad7d7",
+  "ink": "#1e2420",
+  "accent": "#47271a",
+  "support": "#604931",
+  "inkContrast": 11.1,
+  "accentContrast": 9.3,
+  "colors": [
+   {
+    "hex": "#dad7d7",
+    "share": 0.283
+   },
+   {
+    "hex": "#47271a",
+    "share": 0.221
+   },
+   {
+    "hex": "#604931",
+    "share": 0.185
+   },
+   {
+    "hex": "#c1b7ae",
+    "share": 0.137
+   },
+   {
+    "hex": "#1e2420",
+    "share": 0.104
+   },
+   {
+    "hex": "#867256",
+    "share": 0.07
+   }
+  ],
+  "meanSat": 0.29,
+  "query": "tapestry",
+  "source": {
+   "title": "Tapestry Medallion",
+   "artist": "Nasca",
+   "date": "650 CE-700 CE",
+   "url": "https://www.artic.edu/artworks/2097",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Nasca. Tapestry Medallion, 650 CE-700 CE. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Shippori Mincho",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/shipporimincho/OFL.txt"
+  },
+  "body": {
+   "family": "Andada Pro",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/andadapro/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Myeongjo",
+   "group": "myeongjo",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanummyeongjo/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow",
+   "gray"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

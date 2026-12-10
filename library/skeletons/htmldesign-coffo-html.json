@@ -1,0 +1,222 @@
+{
+ "id": "htmldesign-coffo-html",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "coffo-html",
+  "page": "https://html.design/download/coffee-shop-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "text",
+    "gallery",
+    "text",
+    "split",
+    "form",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.1,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.62,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.51,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.29,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.52,
+     "columns": 4,
+     "imgPos": "right",
+     "imgShare": 0.49,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.4,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.06,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.95,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 1.38,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.4,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.37,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.62,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 80,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 5.71,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     700,
+     800
+    ],
+    "centerShare": 0.26,
+    "upperShare": 0.15,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 7.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.016,
+    "paletteSize": 3,
+    "imageShare": 0.391
+   },
+   "density": {
+    "charsPerScreen": 305
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.3,
+    "photo": 0.7,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.1,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.1,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.2,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.1,
+    "landscape": 0.9,
+    "sizeContrast": 4.8,
+    "tags": [
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.5,
+   "sequence": [
+    "strip",
+    "hero",
+    "cta",
+    "text",
+    "gallery",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.34,
+  0.625,
+  0.4,
+  0.667,
+  0.517,
+  1,
+  0.952,
+  0.75,
+  0.25,
+  0.26,
+  0.15,
+  1,
+  0.064,
+  0.375,
+  0.391,
+  0.122,
+  0.71,
+  0.283,
+  0.3,
+  0,
+  0,
+  0,
+  0.1,
+  0,
+  0,
+  0.1,
+  0,
+  0,
+  0,
+  0.454
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

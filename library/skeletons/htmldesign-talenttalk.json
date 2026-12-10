@@ -1,0 +1,243 @@
+{
+ "id": "htmldesign-talenttalk",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "talenttalk",
+  "page": "https://html.design/download/web-agency-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.6,
+   "sequence": [
+    "nav",
+    "strip",
+    "hero",
+    "split",
+    "grid",
+    "text",
+    "strip",
+    "text",
+    "form",
+    "image",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.12,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.55,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.61,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.65,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.22,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.22,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.64,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.42,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.98,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.42,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.55,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.51,
+    "upperShare": 0.04,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.25,
+    "paletteSize": 4,
+    "imageShare": 0.354
+   },
+   "density": {
+    "charsPerScreen": 372
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.11,
+    "photo": 0.89,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.11,
+    "overlay": 0.67,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.22,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 10.6,
+    "tags": [
+     "overlay",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.2,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "strip",
+    "text",
+    "form",
+    "image",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.307,
+  0.75,
+  0.355,
+  0.667,
+  0.458,
+  1,
+  0.625,
+  0.75,
+  0.5,
+  0.51,
+  0.04,
+  1,
+  1,
+  0.5,
+  0.354,
+  0.149,
+  0.56,
+  0.273,
+  0.11,
+  0,
+  0,
+  0,
+  0.11,
+  0.67,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.684
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

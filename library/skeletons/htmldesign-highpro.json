@@ -1,0 +1,225 @@
+{
+ "id": "htmldesign-highpro",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "highpro",
+  "page": "https://html.design/download/powerpoint-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "grid",
+    "grid",
+    "form",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.57,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.56,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.61,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.27,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.69,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.74,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.68,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.57,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.5,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.39,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.57,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 64,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.24,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.075,
+    "paletteSize": 3,
+    "imageShare": 0.353
+   },
+   "density": {
+    "charsPerScreen": 399
+   },
+   "imageDesign": {
+    "count": 16,
+    "illus": 0.69,
+    "photo": 0.31,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.06,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.44,
+    "shadow": 0.75,
+    "fullBleed": 0.06,
+    "faded": 0,
+    "portrait": 0.06,
+    "square": 0.63,
+    "landscape": 0.31,
+    "sizeContrast": 21.1,
+    "tags": [
+     "cutout",
+     "illus",
+     "shadow",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 7,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.353,
+  0.625,
+  0.675,
+  1,
+  0.475,
+  1,
+  0.667,
+  0.625,
+  0.5,
+  0.24,
+  0,
+  1,
+  0.3,
+  0.375,
+  0.353,
+  0.16,
+  0.56,
+  0.31,
+  0.69,
+  0,
+  0,
+  0,
+  0.06,
+  0,
+  0.44,
+  0,
+  0,
+  0.75,
+  0.06,
+  0.883
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

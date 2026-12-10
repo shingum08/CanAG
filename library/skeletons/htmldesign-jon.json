@@ -1,0 +1,234 @@
+{
+ "id": "htmldesign-jon",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "jon",
+  "page": "https://html.design/download/jon-farming-website-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "text",
+    "split",
+    "strip",
+    "text",
+    "gallery",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.14,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.93,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.27,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.66,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.16,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.42,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.32,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.83,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.89,
+     "align": "right"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.84,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.39,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.85,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.93,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 110,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 6.47,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.15,
+    "upperShare": 0.04,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.065,
+    "paletteSize": 3,
+    "imageShare": 0.395
+   },
+   "density": {
+    "charsPerScreen": 498
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.08,
+    "photo": 0.92,
+    "rounded": 0,
+    "circle": 0.08,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.17,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.08,
+    "cutout": 0,
+    "shadow": 0.75,
+    "fullBleed": 0.08,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.25,
+    "landscape": 0.75,
+    "sizeContrast": 7,
+    "tags": [
+     "textOn",
+     "shadow",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.9,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "text",
+    "text",
+    "split",
+    "strip",
+    "text",
+    "gallery",
+    "image",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.367,
+  0.688,
+  0.455,
+  0.667,
+  0.775,
+  1,
+  1,
+  0.5,
+  0.25,
+  0.15,
+  0.04,
+  1,
+  0.26,
+  0.375,
+  0.395,
+  0.199,
+  0.53,
+  0.363,
+  0.08,
+  0,
+  0.08,
+  0,
+  0.17,
+  0,
+  0,
+  0.08,
+  0,
+  0.75,
+  0,
+  0.563
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

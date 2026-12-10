@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-1895",
+ "name": "Panel · 미상",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#e7e1db",
+  "ink": "#1d0e11",
+  "accent": "#864850",
+  "support": "#a28780",
+  "inkContrast": 14.4,
+  "accentContrast": 5.3,
+  "colors": [
+   {
+    "hex": "#a28780",
+    "share": 0.22
+   },
+   {
+    "hex": "#b3a096",
+    "share": 0.194
+   },
+   {
+    "hex": "#e7e1db",
+    "share": 0.189
+   },
+   {
+    "hex": "#936f6b",
+    "share": 0.163
+   },
+   {
+    "hex": "#864850",
+    "share": 0.124
+   },
+   {
+    "hex": "#733842",
+    "share": 0.11
+   }
+  ],
+  "meanSat": 0.25,
+  "query": "textile",
+  "source": {
+   "title": "Panel",
+   "artist": "작자 미상",
+   "date": "16th century",
+   "url": "https://www.artic.edu/artworks/1895",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Unknown. Panel, 16th century. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Andada Pro",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/andadapro/OFL.txt"
+  },
+  "body": {
+   "family": "Vollkorn",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/vollkorn/OFL.txt"
+  },
+  "korean": {
+   "family": "Hahmlet",
+   "group": "myeongjo",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/hahmlet/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "portrait",
+   "rotated"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

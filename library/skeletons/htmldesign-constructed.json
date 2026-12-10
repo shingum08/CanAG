@@ -1,0 +1,225 @@
+{
+ "id": "htmldesign-constructed",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "constructed",
+  "page": "https://html.design/download/architects-construction-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "text",
+    "grid",
+    "gallery",
+    "grid",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.96,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.21,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.43,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.65,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.54,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.77,
+     "columns": 6,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.88,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.88,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.53,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.89,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 80,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     600,
+     700,
+     900
+    ],
+    "centerShare": 0.4,
+    "upperShare": 0.06,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0,
+    "paletteSize": 2,
+    "imageShare": 0.695
+   },
+   "density": {
+    "charsPerScreen": 584
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.14,
+    "photo": 0.86,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.29,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.29,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.36,
+    "landscape": 0.64,
+    "sizeContrast": 9.7,
+    "tags": [
+     "textOn",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 13.9,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "text",
+    "text",
+    "gallery",
+    "grid",
+    "image",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.487,
+  0.625,
+  0.65,
+  1,
+  0.742,
+  1,
+  0.833,
+  0.875,
+  0.5,
+  0.4,
+  0.06,
+  0.07,
+  0,
+  0.25,
+  0.695,
+  0.234,
+  0.5,
+  0.463,
+  0.14,
+  0,
+  0,
+  0,
+  0.29,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.658
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

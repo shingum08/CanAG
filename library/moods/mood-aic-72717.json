@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-72717",
+ "name": "La Gitane · Toulouse-Lautrec",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#483e25",
+  "ink": "#fbf7ec",
+  "accent": "#8d713e",
+  "support": "#a08d58",
+  "inkContrast": 9.9,
+  "accentContrast": 2.3,
+  "colors": [
+   {
+    "hex": "#a08d58",
+    "share": 0.356
+   },
+   {
+    "hex": "#dfcaa1",
+    "share": 0.322
+   },
+   {
+    "hex": "#8d713e",
+    "share": 0.132
+   },
+   {
+    "hex": "#483e25",
+    "share": 0.12
+   },
+   {
+    "hex": "#fbf7ec",
+    "share": 0.047
+   },
+   {
+    "hex": "#426389",
+    "share": 0.023
+   }
+  ],
+  "meanSat": 0.4,
+  "query": "lithograph poster",
+  "source": {
+   "title": "La Gitane",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "1899",
+   "url": "https://www.artic.edu/artworks/72717",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Henri de Toulouse-Lautrec. La Gitane, 1899. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "VT323",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/vt323/OFL.txt"
+  },
+  "body": {
+   "family": "Libre Baskerville",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/librebaskerville/OFL.txt"
+  },
+  "korean": {
+   "family": "Moirai One",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/moiraione/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

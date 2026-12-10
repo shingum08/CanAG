@@ -1,0 +1,232 @@
+{
+ "id": "htmldesign-cypo",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "cypo",
+  "page": "https://html.design/download/bitcoin-html-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "grid",
+    "text",
+    "text",
+    "grid",
+    "form",
+    "text",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.91,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.59,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.75,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.62,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.5,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.68,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.27,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.56,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.73,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.85,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.64,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.3,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.91,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.54,
+    "upperShare": 0.11,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.061,
+    "paletteSize": 4,
+    "imageShare": 0.397
+   },
+   "density": {
+    "charsPerScreen": 314
+   },
+   "imageDesign": {
+    "count": 6,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0.17,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.17,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.17,
+    "shadow": 0,
+    "fullBleed": 0.17,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.17,
+    "landscape": 0.83,
+    "sizeContrast": 3.2,
+    "tags": [
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "cta",
+    "strip"
+   ],
+   "maxColumns": 4,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.688,
+  0.432,
+  0.667,
+  0.758,
+  1,
+  0.417,
+  0.625,
+  0.25,
+  0.54,
+  0.11,
+  1,
+  0.244,
+  0.5,
+  0.397,
+  0.126,
+  0.56,
+  0.287,
+  0,
+  0,
+  0.17,
+  0,
+  0.17,
+  0,
+  0.17,
+  0,
+  0,
+  0,
+  0,
+  0.337
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

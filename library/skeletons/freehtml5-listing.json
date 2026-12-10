@@ -1,0 +1,164 @@
+{
+ "id": "freehtml5-listing",
+ "kind": "home",
+ "source": {
+  "site": "freehtml5",
+  "name": "listing",
+  "page": "https://freehtml5.co/listing-free-html5-bootstrap-template-for-travel-and-hotel-websites/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 2.6,
+   "sequence": [
+    "hero",
+    "cta",
+    "gallery",
+    "gallery"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.86,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.75,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.51,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.49,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.89,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.18,
+    "upperShare": 0.11,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0,
+    "paletteSize": 1,
+    "imageShare": 0.614
+   },
+   "density": {
+    "charsPerScreen": 284
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.11,
+    "overlay": 0.11,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.11,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.67,
+    "landscape": 0.33,
+    "sizeContrast": 9.6,
+    "tags": [
+     "overlay",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 4.7,
+   "sequence": [
+    "hero",
+    "hero",
+    "cta",
+    "gallery",
+    "gallery"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.173,
+  0.25,
+  0.438,
+  0.5,
+  0.742,
+  1,
+  0.625,
+  0.875,
+  0.5,
+  0.18,
+  0.11,
+  0.07,
+  0,
+  0.125,
+  0.614,
+  0.114,
+  0.5,
+  0.157,
+  0,
+  0,
+  0,
+  0,
+  0.11,
+  0.11,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.655
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

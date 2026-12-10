@@ -1,0 +1,232 @@
+{
+ "id": "htmldesign-brivon",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "brivon",
+  "page": "https://html.design/download/brivon-photography-studio-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 13.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.31,
+     "columns": 4,
+     "imgPos": "right",
+     "imgShare": 0.29,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 3.95,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.49,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.33,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.61,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.11,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.29,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.31,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.21,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.33,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.35,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.12,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.29,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.8,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.42,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.31,
+    "imgPos": "right",
+    "align": "start",
+    "headSize": 69,
+    "columns": 4
+   },
+   "type": {
+    "bodyPx": 20,
+    "ratio": 3.44,
+    "levels": 6,
+    "weights": [
+     400,
+     500
+    ],
+    "centerShare": 0,
+    "upperShare": 0.3,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 5.2
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0,
+    "accentShare": 0.056,
+    "paletteSize": 3,
+    "imageShare": 0.269
+   },
+   "density": {
+    "charsPerScreen": 493
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.07,
+    "photo": 0.93,
+    "rounded": 0.29,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0.07,
+    "gray": 0.07,
+    "tinted": 0.14,
+    "cutout": 0.07,
+    "shadow": 0.21,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.64,
+    "square": 0,
+    "landscape": 0.36,
+    "sizeContrast": 1.5,
+    "tags": [
+     "textOn",
+     "overlay",
+     "portrait"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 21.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "text",
+    "text",
+    "split",
+    "split",
+    "text",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.9,
+  0.688,
+  0.545,
+  0.667,
+  1,
+  0.5,
+  0.573,
+  0.75,
+  0.75,
+  0,
+  0.3,
+  0,
+  0.224,
+  0.375,
+  0.269,
+  0.197,
+  0.52,
+  0.727,
+  0.07,
+  0.29,
+  0,
+  0,
+  0.14,
+  0.07,
+  0.07,
+  0.21,
+  0,
+  0.21,
+  0.64,
+  0.117
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

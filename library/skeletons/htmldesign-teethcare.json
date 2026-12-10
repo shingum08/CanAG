@@ -1,0 +1,227 @@
+{
+ "id": "htmldesign-teethcare",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "teethcare",
+  "page": "https://html.design/download/teethcare-doctor-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6,
+   "sequence": [
+    "hero",
+    "strip",
+    "strip",
+    "hero",
+    "split",
+    "gallery",
+    "text",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "right"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.57,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.96,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.46,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.87,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.1,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.1,
+    "imgPos": "none",
+    "align": "right",
+    "headSize": 46,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.45,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.004,
+    "paletteSize": 1,
+    "imageShare": 0.558
+   },
+   "density": {
+    "charsPerScreen": 498
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.92,
+    "photo": 0.08,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.42,
+    "shadow": 0,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0.08,
+    "square": 0.58,
+    "landscape": 0.33,
+    "sizeContrast": 8.4,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 11.2,
+   "sequence": [
+    "hero",
+    "strip",
+    "strip",
+    "hero",
+    "text",
+    "gallery",
+    "text",
+    "form",
+    "image",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.4,
+  0.625,
+  0.35,
+  0.5,
+  0.083,
+  0,
+  0.625,
+  0.75,
+  0.5,
+  0.45,
+  0,
+  1,
+  0.016,
+  0.125,
+  0.558,
+  0.199,
+  0.56,
+  0.373,
+  0.92,
+  0,
+  0,
+  0,
+  0.25,
+  0,
+  0.42,
+  0,
+  0,
+  0,
+  0.08,
+  0.616
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

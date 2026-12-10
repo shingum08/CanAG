@@ -1,0 +1,107 @@
+{
+ "id": "mood-wada-160",
+ "name": "와다 배색 160 · Sulphine Yellow + Pale Raw Umber",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#c19f2c",
+  "ink": "#111111",
+  "accent": "#71502f",
+  "support": "#547076",
+  "inkContrast": 7.4,
+  "accentContrast": 2.9,
+  "colors": [
+   {
+    "hex": "#c19f2c",
+    "name": "Sulphine Yellow",
+    "share": 0.333
+   },
+   {
+    "hex": "#71502f",
+    "name": "Pale Raw Umber",
+    "share": 0.333
+   },
+   {
+    "hex": "#547076",
+    "name": "Dark Medici Blue",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.55,
+  "query": "와다 배색 160",
+  "source": {
+   "title": "배색 160: Sulphine Yellow · Pale Raw Umber · Dark Medici Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 160 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Dela Gothic One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/delagothicone/OFL.txt"
+  },
+  "body": {
+   "family": "Lexend",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/lexend/OFL.txt"
+  },
+  "korean": {
+   "family": "Dongle",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dongle/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

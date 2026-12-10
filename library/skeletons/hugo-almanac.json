@@ -1,0 +1,135 @@
+{
+ "id": "hugo-almanac",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "almanac",
+  "page": "https://themes.gohugo.io/themes/almanac/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"almanac\" Hugo theme (https://github.com/Amigoer/almanac), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1.7,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.7,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.7,
+    "imgPos": "none",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 1.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 1,
+    "imageShare": 0.053
+   },
+   "density": {
+    "charsPerScreen": 1453
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 1,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 1,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 1,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1,
+    "tags": [
+     "none",
+     "overlay"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1.7,
+   "sequence": [
+    "cta",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.113,
+  0.063,
+  0.25,
+  0.167,
+  1,
+  0,
+  0.25,
+  0.375,
+  0.5,
+  0,
+  0,
+  1,
+  0,
+  0.125,
+  0.053,
+  0.581,
+  0,
+  0.057,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

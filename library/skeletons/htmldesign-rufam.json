@@ -1,0 +1,251 @@
+{
+ "id": "htmldesign-rufam",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "rufam",
+  "page": "https://html.design/download/rufam-ecommerce-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.2,
+   "sequence": [
+    "cta",
+    "image",
+    "split",
+    "grid",
+    "grid",
+    "split",
+    "split",
+    "text",
+    "split",
+    "text",
+    "grid",
+    "split",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "cta",
+     "hScreens": 0.25,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.07,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.99,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.02,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.21,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.86,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.45,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.79,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.54,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.79,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.54,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.59,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.97,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.63,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.58,
+     "columns": 4,
+     "imgPos": "left",
+     "imgShare": 0.31,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.16,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.63,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": null,
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4.69,
+    "levels": 5,
+    "weights": [
+     200,
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "centerShare": 0.13,
+    "upperShare": 0.03,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 4.4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.029,
+    "paletteSize": 4,
+    "imageShare": 0.357
+   },
+   "density": {
+    "charsPerScreen": 466
+   },
+   "imageDesign": {
+    "count": 19,
+    "illus": 0.05,
+    "photo": 0.95,
+    "rounded": 0,
+    "circle": 0.05,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.37,
+    "overlay": 0.16,
+    "gray": 0.05,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0.21,
+    "fullBleed": 0.05,
+    "faded": 0,
+    "portrait": 0.68,
+    "square": 0.11,
+    "landscape": 0.21,
+    "sizeContrast": 5.9,
+    "tags": [
+     "textOn",
+     "overlay",
+     "fullBleed",
+     "portrait"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 15.9,
+   "sequence": [
+    "cta",
+    "image",
+    "text",
+    "text",
+    "text",
+    "gallery",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "text",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.547,
+  0.813,
+  0.578,
+  0.667,
+  0,
+  0,
+  0.782,
+  0.625,
+  0.5,
+  0.13,
+  0.03,
+  1,
+  0.116,
+  0.5,
+  0.357,
+  0.186,
+  0.44,
+  0.53,
+  0.05,
+  0,
+  0.05,
+  0,
+  0.37,
+  0.16,
+  0,
+  0.05,
+  0,
+  0.21,
+  0.68,
+  0.514
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

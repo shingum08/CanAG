@@ -1,0 +1,193 @@
+{
+ "id": "htmldesign-faraado",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "faraado",
+  "page": "https://html.design/download/faraado-car-game-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "form",
+    "gallery",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.07,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "right"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.04,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.68,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.41,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.61,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.04,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 60,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.58,
+    "upperShare": 0.04,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.015,
+    "paletteSize": 2,
+    "imageShare": 0.854
+   },
+   "density": {
+    "charsPerScreen": 222
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0.13,
+    "photo": 0.88,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.5,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.13,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0.5,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.25,
+    "landscape": 0.75,
+    "sizeContrast": 2.1,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "form",
+    "split",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.313,
+  0.438,
+  0.357,
+  0.333,
+  0.867,
+  1,
+  0.625,
+  0.625,
+  0.5,
+  0.58,
+  0.04,
+  0.07,
+  0.06,
+  0.25,
+  0.854,
+  0.089,
+  0.56,
+  0.167,
+  0.13,
+  0,
+  0,
+  0,
+  0.5,
+  0,
+  0.5,
+  0.13,
+  0,
+  0,
+  0,
+  0.215
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

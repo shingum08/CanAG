@@ -1,0 +1,203 @@
+{
+ "id": "htmldesign-jof",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "jof",
+  "page": "https://html.design/download/jof-fruit-shop-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "grid",
+    "text",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.13,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.67,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.29,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.74,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.63,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.95,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.37,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.8,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.33,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.9,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.35,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.47,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.67,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 65,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 4.41,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.34,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.352,
+    "paletteSize": 4,
+    "imageShare": 0.277
+   },
+   "density": {
+    "charsPerScreen": 314
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.3,
+    "cutout": 0.4,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.1,
+    "square": 0.4,
+    "landscape": 0.5,
+    "sizeContrast": 6,
+    "tags": [
+     "tinted",
+     "cutout"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.353,
+  0.5,
+  0.595,
+  0.667,
+  0.558,
+  0.5,
+  0.735,
+  0.625,
+  0.25,
+  0.34,
+  0,
+  1,
+  1,
+  0.5,
+  0.277,
+  0.126,
+  0.53,
+  0.293,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.4,
+  0.3,
+  0,
+  0,
+  0.1,
+  0.519
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

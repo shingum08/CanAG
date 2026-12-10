@@ -1,0 +1,210 @@
+{
+ "id": "htmldesign-romofyi",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "romofyi",
+  "page": "https://html.design/download/romofyi-fashion-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.7,
+   "sequence": [
+    "cta",
+    "split",
+    "gallery",
+    "gallery",
+    "image",
+    "text",
+    "cta",
+    "strip",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "cta",
+     "hScreens": 0.25,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.24,
+     "columns": 6,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.55,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.64,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.16,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.31,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.18,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.72,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": null,
+   "type": {
+    "bodyPx": 17,
+    "ratio": 6.82,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.07,
+    "upperShare": 0.06,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.112,
+    "paletteSize": 2,
+    "imageShare": 0.605
+   },
+   "density": {
+    "charsPerScreen": 462
+   },
+   "imageDesign": {
+    "count": 23,
+    "illus": 0.52,
+    "photo": 0.48,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.13,
+    "overlay": 0,
+    "gray": 0.09,
+    "tinted": 0,
+    "cutout": 0.65,
+    "shadow": 0,
+    "fullBleed": 0.17,
+    "faded": 0,
+    "portrait": 0.04,
+    "square": 0.48,
+    "landscape": 0.48,
+    "sizeContrast": 85.7,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 14,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "gallery",
+    "strip",
+    "text",
+    "cta",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.38,
+  0.563,
+  0.583,
+  1,
+  0,
+  0,
+  1,
+  0.5,
+  0.5,
+  0.07,
+  0.06,
+  1,
+  0.448,
+  0.25,
+  0.605,
+  0.185,
+  0.53,
+  0.467,
+  0.52,
+  0,
+  0,
+  0,
+  0.13,
+  0,
+  0.65,
+  0.09,
+  0,
+  0,
+  0.04,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

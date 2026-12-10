@@ -1,0 +1,215 @@
+{
+ "id": "htmldesign-ogistic",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "ogistic",
+  "page": "https://html.design/download/ogistic-transport-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.4,
+   "sequence": [
+    "hero",
+    "image",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.28,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.67,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.94,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.16,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.69,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.63,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.12,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.58,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.46,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.35,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.28,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.53,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.29,
+    "upperShare": 0.01,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.132,
+    "paletteSize": 2,
+    "imageShare": 0.336
+   },
+   "density": {
+    "charsPerScreen": 257
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.56,
+    "photo": 0.44,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.11,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.33,
+    "shadow": 0,
+    "fullBleed": 0.11,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.22,
+    "landscape": 0.78,
+    "sizeContrast": 25.9,
+    "tags": [
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.5,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.427,
+  0.563,
+  0.417,
+  0.5,
+  1,
+  1,
+  0.588,
+  0.625,
+  0.25,
+  0.29,
+  0.01,
+  1,
+  0.528,
+  0.25,
+  0.336,
+  0.103,
+  0.53,
+  0.35,
+  0.56,
+  0,
+  0,
+  0,
+  0.11,
+  0,
+  0.33,
+  0,
+  0,
+  0,
+  0,
+  0.942
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

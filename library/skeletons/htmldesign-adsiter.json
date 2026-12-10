@@ -1,0 +1,214 @@
+{
+ "id": "htmldesign-adsiter",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "adsiter",
+  "page": "https://html.design/download/adsiter-classified-ads-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.9,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "image",
+    "text",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.15,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.56,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.16,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.14,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.13,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.45,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.88,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.35,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.53,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.56,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 59,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.45,
+    "levels": 7,
+    "weights": [
+     100,
+     400,
+     500,
+     600
+    ],
+    "centerShare": 0.71,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.023,
+    "paletteSize": 3,
+    "imageShare": 0.297
+   },
+   "density": {
+    "charsPerScreen": 240
+   },
+   "imageDesign": {
+    "count": 13,
+    "illus": 0.15,
+    "photo": 0.85,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.31,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.08,
+    "shadow": 0,
+    "fullBleed": 0.15,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.08,
+    "landscape": 0.92,
+    "sizeContrast": 14.1,
+    "tags": [
+     "textOn",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.8,
+   "sequence": [
+    "strip",
+    "hero",
+    "gallery",
+    "cta",
+    "image",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.393,
+  0.563,
+  0.445,
+  0.667,
+  0.467,
+  1,
+  0.575,
+  0.875,
+  0.25,
+  0.71,
+  0,
+  1,
+  0.092,
+  0.375,
+  0.297,
+  0.096,
+  0.47,
+  0.327,
+  0.15,
+  0,
+  0,
+  0,
+  0.31,
+  0,
+  0.08,
+  0,
+  0,
+  0,
+  0,
+  0.766
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

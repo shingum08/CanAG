@@ -1,0 +1,258 @@
+{
+ "id": "untree-architect",
+ "kind": "home",
+ "source": {
+  "site": "untree",
+  "name": "architect",
+  "page": "https://untree.co/free-templates/architect-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on Untree.co (https://untree.co), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "grid",
+    "cta",
+    "split",
+    "text",
+    "text",
+    "cta",
+    "cta",
+    "grid",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.7,
+     "columns": 7,
+     "imgPos": "background",
+     "imgShare": 0.75,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.7,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.74,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.41,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.59,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.35,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.56,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.59,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.41,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.59,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.24,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.67,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.37,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.57,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.7,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 50,
+    "columns": 7
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 3.33,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.09,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.005,
+    "paletteSize": 1,
+    "imageShare": 0.326
+   },
+   "density": {
+    "charsPerScreen": 722
+   },
+   "imageDesign": {
+    "count": 16,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0.56,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0.19,
+    "overlay": 0.13,
+    "gray": 0.5,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.13,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.38,
+    "landscape": 0.63,
+    "sizeContrast": 8.1,
+    "tags": [
+     "rounded",
+     "overlap",
+     "textOn",
+     "overlay",
+     "gray",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.8,
+   "sequence": [
+    "hero",
+    "nav",
+    "grid",
+    "split",
+    "text",
+    "cta",
+    "split",
+    "split",
+    "split",
+    "cta",
+    "split",
+    "text",
+    "cta",
+    "text"
+   ],
+   "maxColumns": 7,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.42,
+  0.813,
+  0.48,
+  1,
+  0.583,
+  1,
+  0.555,
+  0.625,
+  0.5,
+  0.09,
+  0,
+  1,
+  0.02,
+  0.125,
+  0.326,
+  0.289,
+  0.53,
+  0.36,
+  0,
+  0.56,
+  0,
+  0.333,
+  0.19,
+  0.13,
+  0,
+  0.5,
+  0,
+  0,
+  0,
+  0.606
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

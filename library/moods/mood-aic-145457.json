@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-145457",
+ "name": "Panel · Beauclair",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#b9b5b8",
+  "ink": "#1f0407",
+  "accent": "#943f2b",
+  "support": "#a85b3f",
+  "inkContrast": 9.6,
+  "accentContrast": 3.4,
+  "colors": [
+   {
+    "hex": "#b9b5b8",
+    "share": 0.251
+   },
+   {
+    "hex": "#943f2b",
+    "share": 0.194
+   },
+   {
+    "hex": "#a85b3f",
+    "share": 0.191
+   },
+   {
+    "hex": "#7d111b",
+    "share": 0.146
+   },
+   {
+    "hex": "#b87c4c",
+    "share": 0.114
+   },
+   {
+    "hex": "#cea15b",
+    "share": 0.104
+   }
+  ],
+  "meanSat": 0.51,
+  "query": "art nouveau",
+  "source": {
+   "title": "Panel",
+   "artist": "René Beauclair",
+   "date": "c. 1900",
+   "url": "https://www.artic.edu/artworks/145457",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "René Beauclair. Panel, c. 1900. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Roboto Serif",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/robotoserif/OFL.txt"
+  },
+  "body": {
+   "family": "Saira",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/saira/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Gothic",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumgothic/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

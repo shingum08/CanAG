@@ -1,0 +1,205 @@
+{
+ "id": "htmldesign-labspa",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "labspa",
+  "page": "https://html.design/download/labspa-beauty-salon-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.9,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "grid",
+    "image",
+    "image",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.01,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.01,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.42,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "top",
+     "imgShare": 0.43,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.76,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.13,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.39,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.95,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.01,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 4,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.87,
+    "upperShare": 0.04,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.17,
+    "paletteSize": 4,
+    "imageShare": 0.653
+   },
+   "density": {
+    "charsPerScreen": 979
+   },
+   "imageDesign": {
+    "count": 5,
+    "illus": 0.4,
+    "photo": 0.6,
+    "rounded": 0,
+    "circle": 0.2,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.4,
+    "overlay": 0.2,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.2,
+    "shadow": 0,
+    "fullBleed": 0.4,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.4,
+    "landscape": 0.6,
+    "sizeContrast": 4.3,
+    "tags": [
+     "textOn",
+     "overlay",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "hero",
+    "text",
+    "split",
+    "grid",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.5,
+  0.532,
+  1,
+  0.842,
+  1,
+  0.667,
+  0.625,
+  0.25,
+  0.87,
+  0.04,
+  1,
+  0.68,
+  0.5,
+  0.653,
+  0.392,
+  0.53,
+  0.18,
+  0.4,
+  0,
+  0.2,
+  0,
+  0.4,
+  0.2,
+  0.2,
+  0,
+  0,
+  0,
+  0,
+  0.422
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

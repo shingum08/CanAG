@@ -1,0 +1,217 @@
+{
+ "id": "htmldesign-rd_resume",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "rd_resume",
+  "page": "https://html.design/download/rd-cv-resume-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "grid",
+    "split",
+    "grid",
+    "footer",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.8,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.28,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.56,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.18,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.84,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.54,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.45,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.48,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.8,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 50,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.13,
+    "levels": 7,
+    "weights": [
+     200,
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.18,
+    "upperShare": 0.02,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.2,
+    "paletteSize": 3,
+    "imageShare": 0.343
+   },
+   "density": {
+    "charsPerScreen": 575
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0.25,
+    "photo": 0.75,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.25,
+    "shadow": 0,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 8.1,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7,
+   "sequence": [
+    "nav",
+    "cta",
+    "text",
+    "hero",
+    "gallery",
+    "text",
+    "text",
+    "footer",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.273,
+  0.563,
+  0.5,
+  0.667,
+  0.667,
+  1,
+  0.522,
+  0.875,
+  0.25,
+  0.18,
+  0.02,
+  1,
+  0.8,
+  0.375,
+  0.343,
+  0.23,
+  0.47,
+  0.233,
+  0.25,
+  0,
+  0,
+  0,
+  0.25,
+  0,
+  0.25,
+  0,
+  0,
+  0,
+  0,
+  0.606
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

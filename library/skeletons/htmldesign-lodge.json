@@ -1,0 +1,224 @@
+{
+ "id": "htmldesign-lodge",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "lodge",
+  "page": "https://html.design/download/free-jewellery-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.92,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.4,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.33,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.04,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.63,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.46,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.64,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.92,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 80,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5,
+    "levels": 6,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.21,
+    "upperShare": 0.13,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.003,
+    "paletteSize": 2,
+    "imageShare": 0.288
+   },
+   "density": {
+    "charsPerScreen": 198
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.08,
+    "photo": 0.92,
+    "rounded": 0,
+    "circle": 0.17,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.08,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.17,
+    "cutout": 0.58,
+    "shadow": 0,
+    "fullBleed": 0.08,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 60.8,
+    "tags": [
+     "circle",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.387,
+  0.625,
+  0.45,
+  0.667,
+  0.767,
+  1,
+  0.833,
+  0.75,
+  0.25,
+  0.21,
+  0.13,
+  1,
+  0.012,
+  0.25,
+  0.288,
+  0.079,
+  0.47,
+  0.303,
+  0.08,
+  0,
+  0.17,
+  0,
+  0.08,
+  0,
+  0.58,
+  0.17,
+  0,
+  0,
+  0,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

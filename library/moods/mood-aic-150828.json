@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-150828",
+ "name": "Roses in a Vase · Seurat",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#322e2b",
+  "ink": "#ebe6d7",
+  "accent": "#948266",
+  "support": "#c9b18b",
+  "inkContrast": 10.8,
+  "accentContrast": 3.6,
+  "colors": [
+   {
+    "hex": "#322e2b",
+    "share": 0.314
+   },
+   {
+    "hex": "#c9b18b",
+    "share": 0.23
+   },
+   {
+    "hex": "#d7be98",
+    "share": 0.221
+   },
+   {
+    "hex": "#5c5343",
+    "share": 0.12
+   },
+   {
+    "hex": "#948266",
+    "share": 0.083
+   },
+   {
+    "hex": "#ebe6d7",
+    "share": 0.033
+   }
+  ],
+  "meanSat": 0.24,
+  "query": "botanical illustration",
+  "source": {
+   "title": "Roses in a Vase",
+   "artist": "Georges Seurat",
+   "date": "1881/83",
+   "url": "https://www.artic.edu/artworks/150828",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Georges Seurat. Roses in a Vase, 1881/83. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Sanchez",
+   "category": "Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/sanchez/OFL.txt"
+  },
+  "body": {
+   "family": "Heebo",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/heebo/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

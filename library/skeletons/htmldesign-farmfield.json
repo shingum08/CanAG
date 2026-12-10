@@ -1,0 +1,209 @@
+{
+ "id": "htmldesign-farmfield",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "farmfield",
+  "page": "https://html.design/download/farmfield-farming-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6,
+   "sequence": [
+    "hero",
+    "grid",
+    "grid",
+    "cta",
+    "form",
+    "gallery",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.93,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.77,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.14,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.84,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.36,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.84,
+     "columns": 6,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.64,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "none",
+    "align": "left",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.1,
+    "upperShare": 0.04,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 7.5
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.1,
+    "accentShare": 0.261,
+    "paletteSize": 8,
+    "imageShare": 0.251
+   },
+   "density": {
+    "charsPerScreen": 1008
+   },
+   "imageDesign": {
+    "count": 17,
+    "illus": 0.53,
+    "photo": 0.47,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0.53,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.24,
+    "overlay": 0.12,
+    "gray": 0,
+    "tinted": 0.18,
+    "cutout": 0.18,
+    "shadow": 0,
+    "fullBleed": 0.06,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.35,
+    "landscape": 0.65,
+    "sizeContrast": 13.8,
+    "tags": [
+     "shaped",
+     "textOn",
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "text",
+    "form",
+    "grid",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 7,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.4,
+  0.5,
+  0.813,
+  1,
+  0.833,
+  0,
+  0.5,
+  0.375,
+  0.75,
+  0.1,
+  0.04,
+  0.1,
+  1,
+  1,
+  0.251,
+  0.403,
+  0.75,
+  0.313,
+  0.53,
+  0,
+  0.53,
+  0,
+  0.24,
+  0.12,
+  0.18,
+  0.18,
+  0,
+  0,
+  0,
+  0.76
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

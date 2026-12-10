@@ -1,0 +1,222 @@
+{
+ "id": "htmldesign-vornu",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "vornu",
+  "page": "https://html.design/download/vornu-saas-project-management-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "grid",
+    "split",
+    "grid",
+    "text",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.56,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.3,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.05,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.26,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.05,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.22,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.7,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.63,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.06,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.56,
+    "imgPos": "none",
+    "align": "start",
+    "headSize": 96,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.65,
+    "levels": 8,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.03,
+    "upperShare": 0.04,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 4.2
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.222,
+    "paletteSize": 5,
+    "imageShare": 0.031
+   },
+   "density": {
+    "charsPerScreen": 689
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 15,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "grid",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.507,
+  0.625,
+  0.525,
+  0.667,
+  1,
+  0,
+  0.942,
+  1,
+  0.75,
+  0.03,
+  0.04,
+  1,
+  0.888,
+  0.625,
+  0.031,
+  0.276,
+  0.42,
+  0.5,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

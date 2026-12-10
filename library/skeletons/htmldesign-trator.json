@@ -1,0 +1,244 @@
+{
+ "id": "htmldesign-trator",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "trator",
+  "page": "https://html.design/download/car-rent-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "strip",
+    "hero",
+    "text",
+    "cta",
+    "grid",
+    "grid",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.75,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.66,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.28,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.17,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.22,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.37,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.65,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.46,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.75,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     700,
+     800
+    ],
+    "centerShare": 0.31,
+    "upperShare": 0.07,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 3.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.071,
+    "paletteSize": 4,
+    "imageShare": 0.222
+   },
+   "density": {
+    "charsPerScreen": 368
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.2,
+    "photo": 0.8,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.1,
+    "overlay": 0,
+    "gray": 0.6,
+    "tinted": 0,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0.1,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.2,
+    "landscape": 0.8,
+    "sizeContrast": 17.1,
+    "tags": [
+     "gray",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.6,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.367,
+  0.75,
+  0.375,
+  0.5,
+  0.625,
+  1,
+  0.625,
+  0.75,
+  0.5,
+  0.31,
+  0.07,
+  1,
+  0.284,
+  0.5,
+  0.222,
+  0.147,
+  0.31,
+  0.32,
+  0.2,
+  0,
+  0,
+  0,
+  0.1,
+  0,
+  0.5,
+  0.6,
+  0,
+  0,
+  0,
+  0.822
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

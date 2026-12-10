@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-12000",
+ "name": "Adoration of the Shepherds · Buglioni",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#c6bcaf",
+  "ink": "#11120d",
+  "accent": "#3f5b5d",
+  "support": "#666a69",
+  "inkContrast": 10,
+  "accentContrast": 3.9,
+  "colors": [
+   {
+    "hex": "#c6bcaf",
+    "share": 0.273
+   },
+   {
+    "hex": "#666a69",
+    "share": 0.215
+   },
+   {
+    "hex": "#ad9e79",
+    "share": 0.188
+   },
+   {
+    "hex": "#7e7866",
+    "share": 0.174
+   },
+   {
+    "hex": "#3f5b5d",
+    "share": 0.102
+   },
+   {
+    "hex": "#444634",
+    "share": 0.048
+   }
+  ],
+  "meanSat": 0.17,
+  "query": "ceramic glaze",
+  "source": {
+   "title": "Adoration of the Shepherds",
+   "artist": "Benedetto Buglioni",
+   "date": "c. 1520",
+   "url": "https://www.artic.edu/artworks/12000",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Benedetto Buglioni. Adoration of the Shepherds, c. 1520. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Google Sans Flex",
+   "category": "Sans Serif",
+   "weight": 500,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/googlesansflex/OFL.txt"
+  },
+  "body": {
+   "family": "Smooch Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/smoochsans/OFL.txt"
+  },
+  "korean": {
+   "family": "Gowun Dodum",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gowundodum/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rotated",
+   "overlay"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

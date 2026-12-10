@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-169",
+ "name": "와다 배색 169 · Corinthian Pink + Pale Lemon Yellow",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#a1a39a",
+  "ink": "#111111",
+  "accent": "#ffefae",
+  "support": "#f8b6ba",
+  "inkContrast": 7.4,
+  "accentContrast": 2.2,
+  "colors": [
+   {
+    "hex": "#f8b6ba",
+    "name": "Corinthian Pink",
+    "share": 0.333
+   },
+   {
+    "hex": "#ffefae",
+    "name": "Pale Lemon Yellow",
+    "share": 0.333
+   },
+   {
+    "hex": "#a1a39a",
+    "name": "Warm Gray",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.21,
+  "query": "와다 배색 169",
+  "source": {
+   "title": "배색 169: Corinthian Pink · Pale Lemon Yellow · Warm Gray",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 169 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Press Start 2P",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/pressstart2p/OFL.txt"
+  },
+  "body": {
+   "family": "Karla",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/karla/OFL.txt"
+  },
+  "korean": {
+   "family": "Black Han Sans",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackhansans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

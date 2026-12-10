@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-44892",
+ "name": "Fish · Manet",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#beb39b",
+  "ink": "#1c1816",
+  "accent": "#3d2f23",
+  "support": "#97886f",
+  "inkContrast": 8.5,
+  "accentContrast": 6.2,
+  "colors": [
+   {
+    "hex": "#3d2f23",
+    "share": 0.215
+   },
+   {
+    "hex": "#beb39b",
+    "share": 0.214
+   },
+   {
+    "hex": "#97886f",
+    "share": 0.206
+   },
+   {
+    "hex": "#2f251d",
+    "share": 0.174
+   },
+   {
+    "hex": "#6b5645",
+    "share": 0.119
+   },
+   {
+    "hex": "#1c1816",
+    "share": 0.072
+   }
+  ],
+  "meanSat": 0.31,
+  "query": "still life",
+  "source": {
+   "title": "Fish (Still Life)",
+   "artist": "Édouard Manet",
+   "date": "1864",
+   "url": "https://www.artic.edu/artworks/44892",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Édouard Manet. Fish (Still Life), 1864. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Prompt",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/prompt/OFL.txt"
+  },
+  "body": {
+   "family": "Cairo",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cairo/OFL.txt"
+  },
+  "korean": {
+   "family": "Black Han Sans",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackhansans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "illus"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

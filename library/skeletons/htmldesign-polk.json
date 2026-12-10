@@ -1,0 +1,233 @@
+{
+ "id": "htmldesign-polk",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "polk",
+  "page": "https://html.design/download/interior-architecture-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "gallery",
+    "split",
+    "text",
+    "text",
+    "split",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.74,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.65,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.33,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.12,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.49,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.66,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.3,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.36,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.06,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.47,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.19,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.46,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.74,
+    "imgPos": "left",
+    "align": "left",
+    "headSize": 40,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.28,
+    "upperShare": 0.07,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.58,
+    "accentShare": 0.008,
+    "paletteSize": 2,
+    "imageShare": 0.306
+   },
+   "density": {
+    "charsPerScreen": 420
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.14,
+    "photo": 0.86,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.29,
+    "overlay": 0.29,
+    "gray": 0.07,
+    "tinted": 0,
+    "cutout": 0.07,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0.36,
+    "landscape": 0.5,
+    "sizeContrast": 1.4,
+    "tags": [
+     "textOn",
+     "overlay"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 11.3,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.447,
+  0.688,
+  0.477,
+  0.667,
+  0.617,
+  0.25,
+  0.417,
+  0.625,
+  0.5,
+  0.28,
+  0.07,
+  0.58,
+  0.032,
+  0.25,
+  0.306,
+  0.168,
+  0.56,
+  0.377,
+  0.14,
+  0,
+  0,
+  0,
+  0.29,
+  0.29,
+  0.07,
+  0.07,
+  0,
+  0,
+  0.14,
+  0.097
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "freehtml5-slides",
+ "kind": "home",
+ "source": {
+  "site": "freehtml5",
+  "name": "slides",
+  "page": "https://freehtml5.co/slides-free-responsive-horizontal-slides-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1,
+   "sequence": [
+    "nav",
+    "hero",
+    "nav"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 42,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.63,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500
+    ],
+    "centerShare": 0.26,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 0.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 415
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 1,
+    "square": 0,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1,
+   "sequence": [
+    "nav",
+    "hero",
+    "hero",
+    "nav"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.667,
+  0.5,
+  0.833,
+  1,
+  0.438,
+  0.625,
+  0.25,
+  0.26,
+  0,
+  1,
+  0,
+  0,
+  1,
+  0.166,
+  0.06,
+  0.033,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

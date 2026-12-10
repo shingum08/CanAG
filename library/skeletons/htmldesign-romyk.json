@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-romyk",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "romyk",
+  "page": "https://html.design/download/ice-cream-parlour-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "grid",
+    "grid",
+    "text",
+    "form",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.66,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.88,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.33,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.34,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.09,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.56,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.74,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.66,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.33,
+    "upperShare": 0.01,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.008,
+    "paletteSize": 2,
+    "imageShare": 0.233
+   },
+   "density": {
+    "charsPerScreen": 359
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.11,
+    "photo": 0.89,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.11,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.78,
+    "shadow": 0,
+    "fullBleed": 0.11,
+    "faded": 0,
+    "portrait": 0.11,
+    "square": 0.44,
+    "landscape": 0.44,
+    "sizeContrast": 30.7,
+    "tags": [
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "strip"
+   ],
+   "maxColumns": 4,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.333,
+  0.5,
+  0.47,
+  0.5,
+  0.55,
+  1,
+  0.625,
+  0.625,
+  0.25,
+  0.33,
+  0.01,
+  1,
+  0.032,
+  0.25,
+  0.233,
+  0.144,
+  0.56,
+  0.3,
+  0.11,
+  0,
+  0,
+  0,
+  0.11,
+  0,
+  0.78,
+  0,
+  0,
+  0,
+  0.11,
+  0.991
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

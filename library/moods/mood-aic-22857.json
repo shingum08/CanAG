@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-22857",
+ "name": "The Garden of Paradise · Bosch",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#3b361f",
+  "ink": "#f5f6f2",
+  "accent": "#725f29",
+  "support": "#594f27",
+  "inkContrast": 11.2,
+  "accentContrast": 2,
+  "colors": [
+   {
+    "hex": "#594f27",
+    "share": 0.266
+   },
+   {
+    "hex": "#725f29",
+    "share": 0.25
+   },
+   {
+    "hex": "#96a892",
+    "share": 0.165
+   },
+   {
+    "hex": "#3b361f",
+    "share": 0.125
+   },
+   {
+    "hex": "#7f7c5a",
+    "share": 0.124
+   },
+   {
+    "hex": "#bfc4a9",
+    "share": 0.07
+   }
+  ],
+  "meanSat": 0.44,
+  "query": "garden",
+  "source": {
+   "title": "The Garden of Paradise",
+   "artist": "Workshop of Hieronymus Bosch",
+   "date": "c. 1500–c. 1520",
+   "url": "https://www.artic.edu/artworks/22857",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Workshop of Hieronymus Bosch. The Garden of Paradise, c. 1500–c. 1520. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Baloo 2",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/baloo2/OFL.txt"
+  },
+  "body": {
+   "family": "Merriweather Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/merriweathersans/OFL.txt"
+  },
+  "korean": {
+   "family": "Hi Melody",
+   "group": "hand",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/himelody/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

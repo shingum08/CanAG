@@ -1,0 +1,113 @@
+{
+ "id": "mood-wada-303",
+ "name": "와다 배색 303 · Naples Yellow + Peach Red",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#253122",
+  "ink": "#fbe6a0",
+  "accent": "#f15a30",
+  "support": "#fbe6a0",
+  "inkContrast": 11,
+  "accentContrast": 4.1,
+  "colors": [
+   {
+    "hex": "#fbe6a0",
+    "name": "Naples Yellow",
+    "share": 0.25
+   },
+   {
+    "hex": "#f15a30",
+    "name": "Peach Red",
+    "share": 0.25
+   },
+   {
+    "hex": "#253122",
+    "name": "Deep Slate Olive",
+    "share": 0.25
+   },
+   {
+    "hex": "#b6bfc1",
+    "name": "Neutral Gray",
+    "share": 0.25
+   }
+  ],
+  "meanSat": 0.38,
+  "query": "와다 배색 303",
+  "source": {
+   "title": "배색 303: Naples Yellow · Peach Red · Deep Slate Olive · Neutral Gray",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 303 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Luckiest Guy",
+   "category": "Display",
+   "weight": 400,
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/google/fonts/blob/main/apache/luckiestguy/LICENSE.txt"
+  },
+  "body": {
+   "family": "Urbanist",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/urbanist/OFL.txt"
+  },
+  "korean": {
+   "family": "Gothic A1",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gothica1/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped",
+   "rotated"
+  ]
+ },
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

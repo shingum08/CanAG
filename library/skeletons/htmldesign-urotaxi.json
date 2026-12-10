@@ -1,0 +1,234 @@
+{
+ "id": "htmldesign-urotaxi",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "urotaxi",
+  "page": "https://html.design/download/urotaxi-free-taxi-company-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "grid",
+    "grid",
+    "form",
+    "cta",
+    "text",
+    "cta",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.71,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.6,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.85,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.21,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.8,
+     "columns": 6,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.7,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.32,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.68,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.19,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.74,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.51,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.75,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.11,
+    "upperShare": 0.03,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.119,
+    "paletteSize": 3,
+    "imageShare": 0.26
+   },
+   "density": {
+    "charsPerScreen": 428
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.07,
+    "photo": 0.93,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.07,
+    "overlay": 0.5,
+    "gray": 0.29,
+    "tinted": 0.07,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0.07,
+    "faded": 0,
+    "portrait": 0.07,
+    "square": 0.43,
+    "landscape": 0.5,
+    "sizeContrast": 16.5,
+    "tags": [
+     "overlay",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "form",
+    "split",
+    "text",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 6,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.44,
+  0.688,
+  0.455,
+  1,
+  0.625,
+  1,
+  0.5,
+  0.625,
+  0.25,
+  0.11,
+  0.03,
+  1,
+  0.476,
+  0.375,
+  0.26,
+  0.171,
+  0.56,
+  0.357,
+  0.07,
+  0,
+  0,
+  0,
+  0.07,
+  0.5,
+  0.5,
+  0.36,
+  0,
+  0,
+  0.07,
+  0.812
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

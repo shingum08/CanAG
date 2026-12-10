@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-145",
+ "name": "와다 배색 145 · Brown + Citron Yellow",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#1e0e3f",
+  "ink": "#b2b73e",
+  "accent": "#7c4226",
+  "support": "#b2b73e",
+  "inkContrast": 8.2,
+  "accentContrast": 2.2,
+  "colors": [
+   {
+    "hex": "#7c4226",
+    "name": "Brown",
+    "share": 0.333
+   },
+   {
+    "hex": "#b2b73e",
+    "name": "Citron Yellow",
+    "share": 0.333
+   },
+   {
+    "hex": "#1e0e3f",
+    "name": "Dull Violet Black",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.71,
+  "query": "와다 배색 145",
+  "source": {
+   "title": "배색 145: Brown · Citron Yellow · Dull Violet Black",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 145 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Instrument Sans",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/instrumentsans/OFL.txt"
+  },
+  "body": {
+   "family": "Titillium Web",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/titilliumweb/OFL.txt"
+  },
+  "korean": {
+   "family": "Gothic A1",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gothica1/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap",
+   "gray"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

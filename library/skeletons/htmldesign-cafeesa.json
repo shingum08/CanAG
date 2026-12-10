@@ -1,0 +1,197 @@
+{
+ "id": "htmldesign-cafeesa",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "cafeesa",
+  "page": "https://html.design/download/cafeesa-cafe-html5-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.88,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.73,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.59,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.15,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.44,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.48,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.39,
+    "upperShare": 0.06,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.066,
+    "paletteSize": 2,
+    "imageShare": 0.559
+   },
+   "density": {
+    "charsPerScreen": 340
+   },
+   "imageDesign": {
+    "count": 11,
+    "illus": 0.55,
+    "photo": 0.45,
+    "rounded": 0,
+    "circle": 0.09,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.18,
+    "overlay": 0.18,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.55,
+    "shadow": 0,
+    "fullBleed": 0.18,
+    "faded": 0,
+    "portrait": 0.09,
+    "square": 0.64,
+    "landscape": 0.27,
+    "sizeContrast": 19.8,
+    "tags": [
+     "textOn",
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.28,
+  0.438,
+  0.357,
+  0.5,
+  0.833,
+  1,
+  0.5,
+  0.625,
+  0.75,
+  0.39,
+  0.06,
+  1,
+  0.264,
+  0.25,
+  0.559,
+  0.136,
+  0.56,
+  0.19,
+  0.55,
+  0,
+  0.09,
+  0,
+  0.18,
+  0.18,
+  0.55,
+  0,
+  0,
+  0,
+  0.09,
+  0.864
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

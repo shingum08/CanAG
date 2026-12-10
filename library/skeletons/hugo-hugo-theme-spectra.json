@@ -1,0 +1,133 @@
+{
+ "id": "hugo-hugo-theme-spectra",
+ "kind": "blog",
+ "source": {
+  "site": "hugo",
+  "name": "hugo-theme-spectra",
+  "page": "https://themes.gohugo.io/themes/hugo-theme-spectra/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"hugo-theme-spectra\" Hugo theme (https://github.com/JoeYang1412/hugo-theme-spectra), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 3.4,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "none",
+    "align": "center",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 3.2,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.13,
+    "upperShare": 0.04,
+    "fontCount": 4
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 1,
+    "imageShare": 0.012
+   },
+   "density": {
+    "charsPerScreen": 603
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 1,
+    "gray": 1,
+    "tinted": 0,
+    "cutout": 1,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 1,
+    "portrait": 0,
+    "square": 1,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "none",
+     "overlay"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 3.6,
+   "sequence": [
+    "hero"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.227,
+  0.063,
+  0.25,
+  0.167,
+  0.833,
+  0,
+  0.533,
+  0.625,
+  1,
+  0.13,
+  0.04,
+  1,
+  0,
+  0.125,
+  0.012,
+  0.241,
+  0,
+  0.12,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

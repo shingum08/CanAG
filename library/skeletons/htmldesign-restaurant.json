@@ -1,0 +1,248 @@
+{
+ "id": "htmldesign-restaurant",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "restaurant",
+  "page": "https://html.design/download/funday-restaurant-onepage-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 10.6,
+   "sequence": [
+    "hero",
+    "split",
+    "gallery",
+    "grid",
+    "gallery",
+    "gallery",
+    "image",
+    "gallery",
+    "form",
+    "cta",
+    "image",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.68,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.25,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.88,
+     "columns": 5,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.91,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.1,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.98,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.6,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.05,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.15,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.85,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.42,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.31,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 74,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 5.29,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "centerShare": 0.45,
+    "upperShare": 0.02,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 6.4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.005,
+    "paletteSize": 1,
+    "imageShare": 0.712
+   },
+   "density": {
+    "charsPerScreen": 435
+   },
+   "imageDesign": {
+    "count": 26,
+    "illus": 0.12,
+    "photo": 0.88,
+    "rounded": 0,
+    "circle": 0.08,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0.19,
+    "overlay": 0.15,
+    "gray": 0.08,
+    "tinted": 0.23,
+    "cutout": 0.04,
+    "shadow": 0.27,
+    "fullBleed": 0.23,
+    "faded": 0,
+    "portrait": 0.19,
+    "square": 0.5,
+    "landscape": 0.31,
+    "sizeContrast": 10.1,
+    "tags": [
+     "circle",
+     "overlap",
+     "textOn",
+     "overlay",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 20.8,
+   "sequence": [
+    "hero",
+    "split",
+    "grid",
+    "grid",
+    "gallery",
+    "gallery",
+    "gallery",
+    "gallery",
+    "form",
+    "split",
+    "image",
+    "strip"
+   ],
+   "maxColumns": 5,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.707,
+  0.75,
+  0.48,
+  0.833,
+  0.833,
+  1,
+  0.882,
+  0.375,
+  0.5,
+  0.45,
+  0.02,
+  1,
+  0.02,
+  0.125,
+  0.712,
+  0.174,
+  0.64,
+  0.693,
+  0.12,
+  0,
+  0.08,
+  0.333,
+  0.19,
+  0.15,
+  0.04,
+  0.31,
+  0,
+  0.27,
+  0.19,
+  0.67
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

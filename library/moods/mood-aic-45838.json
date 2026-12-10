@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-45838",
+ "name": "Snow at Louveciennes · Pissarro",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#bbc4c6",
+  "ink": "#11100f",
+  "accent": "#585251",
+  "support": "#a0a5a7",
+  "inkContrast": 10.7,
+  "accentContrast": 4.3,
+  "colors": [
+   {
+    "hex": "#bbc4c6",
+    "share": 0.278
+   },
+   {
+    "hex": "#a0a5a7",
+    "share": 0.214
+   },
+   {
+    "hex": "#6b6869",
+    "share": 0.16
+   },
+   {
+    "hex": "#838385",
+    "share": 0.156
+   },
+   {
+    "hex": "#585251",
+    "share": 0.133
+   },
+   {
+    "hex": "#423e3c",
+    "share": 0.059
+   }
+  ],
+  "meanSat": 0.05,
+  "query": "snow",
+  "source": {
+   "title": "Snow at Louveciennes",
+   "artist": "Camille Pissarro",
+   "date": "c. 1870",
+   "url": "https://www.artic.edu/artworks/45838",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Camille Pissarro. Snow at Louveciennes, c. 1870. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Heebo",
+   "category": "Sans Serif",
+   "weight": 600,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/heebo/OFL.txt"
+  },
+  "body": {
+   "family": "Saira",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/saira/OFL.txt"
+  },
+  "korean": {
+   "family": "Dongle",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dongle/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

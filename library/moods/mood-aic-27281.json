@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-27281",
+ "name": "Madam Pompadour · Modigliani",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#2a2a25",
+  "ink": "#c3beb2",
+  "accent": "#a46350",
+  "support": "#4e473d",
+  "inkContrast": 7.8,
+  "accentContrast": 3.1,
+  "colors": [
+   {
+    "hex": "#2a2a25",
+    "share": 0.298
+   },
+   {
+    "hex": "#4e473d",
+    "share": 0.258
+   },
+   {
+    "hex": "#6f6b60",
+    "share": 0.222
+   },
+   {
+    "hex": "#a46350",
+    "share": 0.103
+   },
+   {
+    "hex": "#928a7b",
+    "share": 0.091
+   },
+   {
+    "hex": "#c3beb2",
+    "share": 0.028
+   }
+  ],
+  "meanSat": 0.19,
+  "query": "interior",
+  "source": {
+   "title": "Madam Pompadour",
+   "artist": "Amedeo Modigliani",
+   "date": "1915",
+   "url": "https://www.artic.edu/artworks/27281",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Amedeo Modigliani. Madam Pompadour, 1915. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Oxygen Mono",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/oxygenmono/OFL.txt"
+  },
+  "body": {
+   "family": "Cardo",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cardo/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Gothic",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumgothic/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded",
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

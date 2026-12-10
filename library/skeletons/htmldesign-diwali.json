@@ -1,0 +1,207 @@
+{
+ "id": "htmldesign-diwali",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "diwali",
+  "page": "https://html.design/download/diwali-landing-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "image",
+    "grid",
+    "split",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.12,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.63,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.03,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.62,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.53,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.86,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.22,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.9,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.7,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.03,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 20,
+    "ratio": 3.75,
+    "levels": 8,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700,
+     900
+    ],
+    "centerShare": 0.22,
+    "upperShare": 0.04,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 3.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.849
+   },
+   "density": {
+    "charsPerScreen": 283
+   },
+   "imageDesign": {
+    "count": 13,
+    "illus": 0.77,
+    "photo": 0.23,
+    "rounded": 0,
+    "circle": 0.08,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.38,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.54,
+    "shadow": 0,
+    "fullBleed": 0.38,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.62,
+    "landscape": 0.38,
+    "sizeContrast": 7.3,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.9,
+   "sequence": [
+    "nav",
+    "image",
+    "image",
+    "image",
+    "text",
+    "image",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": true
+  }
+ },
+ "vector": [
+  0.373,
+  0.5,
+  0.438,
+  0.667,
+  0.858,
+  1,
+  0.625,
+  1,
+  0.75,
+  0.22,
+  0.04,
+  1,
+  0.004,
+  0.25,
+  0.849,
+  0.113,
+  0.35,
+  0.263,
+  0.77,
+  0,
+  0.08,
+  0,
+  0.38,
+  0,
+  0.54,
+  0,
+  0,
+  0,
+  0,
+  0.576
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

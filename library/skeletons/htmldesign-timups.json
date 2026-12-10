@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-timups",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "timups",
+  "page": "https://html.design/download/timups-smart-watches-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "form",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.92,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.22,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.08,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.19,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.73,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.67,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.39,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.94,
+     "columns": 6,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.43,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.57,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.92,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.73,
+    "upperShare": 0.04,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.332,
+    "paletteSize": 2,
+    "imageShare": 0.175
+   },
+   "density": {
+    "charsPerScreen": 631
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.57,
+    "photo": 0.43,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 2,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.57,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0.57,
+    "landscape": 0.29,
+    "sizeContrast": 5.1,
+    "tags": [
+     "overlap",
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "form",
+    "grid",
+    "footer"
+   ],
+   "maxColumns": 6,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.373,
+  0.5,
+  0.657,
+  1,
+  0.767,
+  0.5,
+  0.417,
+  0.375,
+  0.5,
+  0.73,
+  0.04,
+  1,
+  1,
+  0.25,
+  0.175,
+  0.252,
+  0.56,
+  0.353,
+  0.57,
+  0,
+  0,
+  0.667,
+  0.14,
+  0,
+  0.57,
+  0,
+  0,
+  0,
+  0.14,
+  0.472
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

@@ -1,0 +1,201 @@
+{
+ "id": "htmldesign-newsoft",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "newsoft",
+  "page": "https://html.design/download/newsoft-best-software-website-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.9,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.84,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.83,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.35,
+     "align": "right"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.94,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.73,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.58,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.84,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 2,
+    "weights": [
+     400,
+     500,
+     600
+    ],
+    "centerShare": 0.71,
+    "upperShare": 0.02,
+    "fontCount": 4
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.04,
+    "paletteSize": 4,
+    "imageShare": 0.297
+   },
+   "density": {
+    "charsPerScreen": 626
+   },
+   "imageDesign": {
+    "count": 4,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0.25,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.25,
+    "shadow": 0.25,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 3.5,
+    "tags": [
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.5,
+  0.47,
+  0.667,
+  0.7,
+  1,
+  0.417,
+  0.25,
+  1,
+  0.71,
+  0.02,
+  1,
+  0.16,
+  0.5,
+  0.297,
+  0.25,
+  0.47,
+  0.327,
+  0,
+  0,
+  0.25,
+  0,
+  0.25,
+  0,
+  0.25,
+  0,
+  0,
+  0.25,
+  0,
+  0.363
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

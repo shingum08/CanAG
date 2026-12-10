@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-11",
+ "name": "Self-Portrait · Shirlaw",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#1a120e",
+  "ink": "#eae5e0",
+  "accent": "#3a1a0f",
+  "support": "#30170e",
+  "inkContrast": 14.8,
+  "accentContrast": 1.2,
+  "colors": [
+   {
+    "hex": "#30170e",
+    "share": 0.297
+   },
+   {
+    "hex": "#26160f",
+    "share": 0.23
+   },
+   {
+    "hex": "#3a1a0f",
+    "share": 0.219
+   },
+   {
+    "hex": "#1a120e",
+    "share": 0.198
+   },
+   {
+    "hex": "#512f1b",
+    "share": 0.031
+   },
+   {
+    "hex": "#725033",
+    "share": 0.024
+   }
+  ],
+  "meanSat": 0.64,
+  "query": "bauhaus",
+  "source": {
+   "title": "Self-Portrait",
+   "artist": "Walter Shirlaw",
+   "date": "1878",
+   "url": "https://www.artic.edu/artworks/11",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Walter Shirlaw. Self-Portrait, 1878. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Cormorant Garamond",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt"
+  },
+  "body": {
+   "family": "Public Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/publicsans/OFL.txt"
+  },
+  "korean": {
+   "family": "Song Myung",
+   "group": "myeongjo",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/songmyung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

@@ -1,0 +1,140 @@
+{
+ "id": "startbootstrap-coming-soon",
+ "kind": "home",
+ "source": {
+  "site": "startbootstrap",
+  "name": "coming-soon",
+  "page": "https://github.com/StartBootstrap/startbootstrap-coming-soon",
+  "license": "MIT",
+  "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1,
+   "sequence": [
+    "hero",
+    "split"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.2,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "split",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.2,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 21,
+    "ratio": 2.67,
+    "levels": 3,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.06,
+    "upperShare": 0.06,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 162
+   },
+   "imageDesign": {
+    "count": 0,
+    "illus": 0,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 0,
+    "sizeContrast": 0,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1,
+   "sequence": [
+    "hero",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.375,
+  0.333,
+  1,
+  1,
+  0.445,
+  0.375,
+  0.5,
+  0.06,
+  0.06,
+  1,
+  0,
+  0,
+  1,
+  0.065,
+  0,
+  0.033,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

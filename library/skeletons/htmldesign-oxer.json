@@ -1,0 +1,198 @@
+{
+ "id": "htmldesign-oxer",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "oxer",
+  "page": "https://html.design/download/boxer-boxing-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "gallery",
+    "split",
+    "text",
+    "form"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.12,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.91,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 0.97,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.01,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.61,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.87,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.53,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.33,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.98,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 1.17,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.68,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.91,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 160,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 10,
+    "levels": 2,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.04,
+    "upperShare": 0.04,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.82,
+    "accentShare": 0.001,
+    "paletteSize": 3,
+    "imageShare": 0.522
+   },
+   "density": {
+    "charsPerScreen": 660
+   },
+   "imageDesign": {
+    "count": 26,
+    "illus": 0.73,
+    "photo": 0.27,
+    "rounded": 0,
+    "circle": 0.08,
+    "shaped": 0,
+    "overlapPairs": 2,
+    "rotated": 0,
+    "textOn": 0.19,
+    "overlay": 0.04,
+    "gray": 0,
+    "tinted": 0.08,
+    "cutout": 0.38,
+    "shadow": 0,
+    "fullBleed": 0.04,
+    "faded": 0,
+    "portrait": 0.31,
+    "square": 0.54,
+    "landscape": 0.15,
+    "sizeContrast": 19.8,
+    "tags": [
+     "circle",
+     "overlap",
+     "textOn",
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.9,
+   "sequence": [
+    "nav",
+    "cta",
+    "image",
+    "cta",
+    "text",
+    "text",
+    "form"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.427,
+  0.438,
+  0.427,
+  0.5,
+  0.758,
+  1,
+  1,
+  0.25,
+  0.5,
+  0.04,
+  0.04,
+  0.82,
+  0.004,
+  0.375,
+  0.522,
+  0.264,
+  0.75,
+  0.263,
+  0.73,
+  0,
+  0.08,
+  0.667,
+  0.19,
+  0.04,
+  0.38,
+  0.08,
+  0,
+  0,
+  0.31,
+  0.864
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

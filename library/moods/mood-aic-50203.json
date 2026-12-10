@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-50203",
+ "name": "Pyxis · Greek",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#010101",
+  "ink": "#daae8b",
+  "accent": "#472b1d",
+  "support": "#816b5b",
+  "inkContrast": 10.3,
+  "accentContrast": 1.6,
+  "colors": [
+   {
+    "hex": "#010101",
+    "share": 0.516
+   },
+   {
+    "hex": "#816b5b",
+    "share": 0.149
+   },
+   {
+    "hex": "#5c4c41",
+    "share": 0.117
+   },
+   {
+    "hex": "#daae8b",
+    "share": 0.111
+   },
+   {
+    "hex": "#472b1d",
+    "share": 0.063
+   },
+   {
+    "hex": "#191412",
+    "share": 0.044
+   }
+  ],
+  "meanSat": 0.17,
+  "query": "geometric",
+  "source": {
+   "title": "Pyxis (Container for Personal Objects)",
+   "artist": "Ancient Greek",
+   "date": "730-720 BCE",
+   "url": "https://www.artic.edu/artworks/50203",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Ancient Greek. Pyxis (Container for Personal Objects), 730-720 BCE. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Anonymous Pro",
+   "category": "Monospace",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/anonymouspro/OFL.txt"
+  },
+  "body": {
+   "family": "Barlow Condensed",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/barlowcondensed/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap",
+   "gray"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

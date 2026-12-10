@@ -1,0 +1,206 @@
+{
+ "id": "htmldesign-triship",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "triship",
+  "page": "https://html.design/download/travel-agency-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "form",
+    "gallery",
+    "image",
+    "split",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.11,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.67,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.48,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.44,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.19,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.54,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.99,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.63,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.34,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.92,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.11,
+    "imgPos": "bottom",
+    "align": "center",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.6,
+    "upperShare": 0.02,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 7.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.93,
+    "accentShare": 0.106,
+    "paletteSize": 3,
+    "imageShare": 0.456
+   },
+   "density": {
+    "charsPerScreen": 373
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.17,
+    "photo": 0.83,
+    "rounded": 0.5,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.67,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.08,
+    "shadow": 0.5,
+    "fullBleed": 0.17,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.67,
+    "landscape": 0.33,
+    "sizeContrast": 9.3,
+    "tags": [
+     "rounded",
+     "textOn",
+     "shadow",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "form",
+    "gallery",
+    "image",
+    "text",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.34,
+  0.5,
+  0.438,
+  0.5,
+  0.925,
+  0.7,
+  0.5,
+  0.625,
+  0.25,
+  0.6,
+  0.02,
+  0.93,
+  0.424,
+  0.375,
+  0.456,
+  0.149,
+  0.75,
+  0.317,
+  0.17,
+  0.5,
+  0,
+  0,
+  0.67,
+  0,
+  0.08,
+  0,
+  0,
+  0.5,
+  0,
+  0.646
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

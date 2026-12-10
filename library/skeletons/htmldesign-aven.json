@@ -1,0 +1,230 @@
+{
+ "id": "htmldesign-aven",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "aven",
+  "page": "https://html.design/download/real-estate-landing-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "grid",
+    "grid",
+    "grid",
+    "gallery",
+    "form",
+    "footer",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.23,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.18,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.91,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.1,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.36,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.84,
+     "columns": 6,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.67,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 1.13,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.11,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.55,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.18,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 55,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 3.67,
+    "levels": 8,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     900
+    ],
+    "centerShare": 0.37,
+    "upperShare": 0.02,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 8
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.004,
+    "paletteSize": 2,
+    "imageShare": 0.444
+   },
+   "density": {
+    "charsPerScreen": 544
+   },
+   "imageDesign": {
+    "count": 33,
+    "illus": 0.61,
+    "photo": 0.39,
+    "rounded": 0,
+    "circle": 0.06,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.15,
+    "overlay": 0,
+    "gray": 0.03,
+    "tinted": 0,
+    "cutout": 0.27,
+    "shadow": 0,
+    "fullBleed": 0.06,
+    "faded": 0,
+    "portrait": 0.03,
+    "square": 0.64,
+    "landscape": 0.33,
+    "sizeContrast": 19.8,
+    "tags": [
+     "circle",
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 13.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "image",
+    "gallery",
+    "grid",
+    "gallery",
+    "gallery",
+    "strip",
+    "form",
+    "footer",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.507,
+  0.625,
+  0.65,
+  1,
+  0.833,
+  1,
+  0.612,
+  1,
+  0.5,
+  0.37,
+  0.02,
+  1,
+  0.016,
+  0.25,
+  0.444,
+  0.218,
+  0.8,
+  0.443,
+  0.61,
+  0,
+  0.06,
+  0,
+  0.15,
+  0,
+  0.27,
+  0.03,
+  0,
+  0,
+  0.03,
+  0.864
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

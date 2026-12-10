@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-17229",
+ "name": "The Scream · Munch",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#e5dcd0",
+  "ink": "#3d3734",
+  "accent": "#645c55",
+  "support": "#a89e95",
+  "inkContrast": 8.6,
+  "accentContrast": 4.8,
+  "colors": [
+   {
+    "hex": "#e5dcd0",
+    "share": 0.31
+   },
+   {
+    "hex": "#3d3734",
+    "share": 0.186
+   },
+   {
+    "hex": "#a89e95",
+    "share": 0.138
+   },
+   {
+    "hex": "#867d75",
+    "share": 0.134
+   },
+   {
+    "hex": "#645c55",
+    "share": 0.118
+   },
+   {
+    "hex": "#c7beb4",
+    "share": 0.114
+   }
+  ],
+  "meanSat": 0.12,
+  "query": "impressionism",
+  "source": {
+   "title": "The Scream",
+   "artist": "Edvard Munch",
+   "date": "1895",
+   "url": "https://www.artic.edu/artworks/17229",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Edvard Munch. The Scream, 1895. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "DM Mono",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dmmono/OFL.txt"
+  },
+  "body": {
+   "family": "Roboto Flex",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/robotoflex/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "portrait",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

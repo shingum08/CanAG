@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-rotot",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "rotot",
+  "page": "https://html.design/download/real-estate-construction-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "split",
+    "grid",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.7,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.66,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.28,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.8,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.29,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.67,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.87,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.27,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.72,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 111,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 6.53,
+    "levels": 6,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.32,
+    "upperShare": 0.16,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.011,
+    "paletteSize": 3,
+    "imageShare": 0.16
+   },
+   "density": {
+    "charsPerScreen": 264
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0.88,
+    "photo": 0.13,
+    "rounded": 0,
+    "circle": 0.13,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.63,
+    "shadow": 0.13,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.5,
+    "square": 0.13,
+    "landscape": 0.38,
+    "sizeContrast": 4.1,
+    "tags": [
+     "cutout",
+     "illus",
+     "portrait"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 11.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "gallery",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.367,
+  0.5,
+  0.532,
+  0.667,
+  0.6,
+  0.5,
+  1,
+  0.75,
+  0.5,
+  0.32,
+  0.16,
+  1,
+  0.044,
+  0.375,
+  0.16,
+  0.106,
+  0.53,
+  0.373,
+  0.88,
+  0,
+  0.13,
+  0,
+  0,
+  0,
+  0.63,
+  0,
+  0,
+  0.13,
+  0.5,
+  0.409
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

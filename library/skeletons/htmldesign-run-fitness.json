@@ -1,0 +1,229 @@
+{
+ "id": "htmldesign-run-fitness",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "run-fitness",
+  "page": "https://html.design/download/run-gym-fitness-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "text",
+    "gallery",
+    "split",
+    "text",
+    "form",
+    "footer",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.13,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.8,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.03,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.38,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.89,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.1,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.02,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.22,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.53,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.92,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.46,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.14,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.8,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 100,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 5.56,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "centerShare": 0.07,
+    "upperShare": 0.06,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 4.2
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.087,
+    "paletteSize": 4,
+    "imageShare": 0.575
+   },
+   "density": {
+    "charsPerScreen": 358
+   },
+   "imageDesign": {
+    "count": 21,
+    "illus": 0.71,
+    "photo": 0.29,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.19,
+    "overlay": 0.14,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.43,
+    "shadow": 0.1,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0.24,
+    "square": 0.57,
+    "landscape": 0.19,
+    "sizeContrast": 20.1,
+    "tags": [
+     "textOn",
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.8,
+   "sequence": [
+    "hero",
+    "nav",
+    "cta",
+    "hero",
+    "text",
+    "gallery",
+    "text",
+    "image",
+    "form",
+    "footer",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": true
+  }
+ },
+ "vector": [
+  0.407,
+  0.625,
+  0.425,
+  0.5,
+  0.667,
+  1,
+  0.927,
+  0.875,
+  0.5,
+  0.07,
+  0.06,
+  1,
+  0.348,
+  0.5,
+  0.575,
+  0.143,
+  0.42,
+  0.327,
+  0.71,
+  0,
+  0,
+  0,
+  0.19,
+  0.14,
+  0.43,
+  0,
+  0,
+  0.1,
+  0.24,
+  0.869
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

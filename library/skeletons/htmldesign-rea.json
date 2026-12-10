@@ -1,0 +1,184 @@
+{
+ "id": "htmldesign-rea",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "rea",
+  "page": "https://html.design/download/giftshop-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "form",
+    "cta",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.1,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 2.62,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.84,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.54,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.78,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 3.33,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.21,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 1.7
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.13,
+    "accentShare": 0.016,
+    "paletteSize": 3,
+    "imageShare": 0.866
+   },
+   "density": {
+    "charsPerScreen": 324
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.3,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.1,
+    "cutout": 0.3,
+    "shadow": 0,
+    "fullBleed": 0.4,
+    "faded": 0,
+    "portrait": 0.1,
+    "square": 0.2,
+    "landscape": 0.7,
+    "sizeContrast": 6.3,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "form",
+    "gallery",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.333,
+  0.375,
+  0.375,
+  0.5,
+  0.65,
+  1,
+  0.555,
+  0.5,
+  0.25,
+  0.21,
+  0,
+  0.13,
+  0.064,
+  0.375,
+  0.866,
+  0.13,
+  0.17,
+  0.287,
+  0.5,
+  0,
+  0,
+  0,
+  0.3,
+  0,
+  0.3,
+  0.1,
+  0,
+  0,
+  0.1,
+  0.533
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

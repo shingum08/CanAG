@@ -1,0 +1,202 @@
+{
+ "id": "htmldesign-cleaning",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "cleaning",
+  "page": "https://html.design/download/jonedue-cleaning-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "cta",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.59,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.9,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.59,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.84,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.15,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.95,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.54,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.33,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.95,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.61,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.35,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.9,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 5.14,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.59,
+    "upperShare": 0.1,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 7.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.207,
+    "paletteSize": 4,
+    "imageShare": 0.267
+   },
+   "density": {
+    "charsPerScreen": 376
+   },
+   "imageDesign": {
+    "count": 4,
+    "illus": 0.25,
+    "photo": 0.75,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0.25,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0.25,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 1.1,
+    "tags": [
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "cta",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.5,
+  0.345,
+  0.5,
+  0.75,
+  0.5,
+  0.857,
+  0.625,
+  0.25,
+  0.59,
+  0.1,
+  1,
+  0.828,
+  0.5,
+  0.267,
+  0.15,
+  0.71,
+  0.28,
+  0.25,
+  0,
+  0,
+  0,
+  0.25,
+  0,
+  0,
+  0.25,
+  0,
+  0.25,
+  0,
+  0.028
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

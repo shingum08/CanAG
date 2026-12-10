@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-birdor",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "birdor",
+  "page": "https://html.design/download/birdor-bird-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "gallery",
+    "split",
+    "cta",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.14,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "right"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.86,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.37,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.02,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "right"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.46,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.6,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.86,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.23,
+     "align": "right"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.41,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.7,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.27,
+     "align": "right"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.54,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.86,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 101,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.94,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.08,
+    "upperShare": 0.03,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.93,
+    "accentShare": 0.006,
+    "paletteSize": 2,
+    "imageShare": 0.407
+   },
+   "density": {
+    "charsPerScreen": 206
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.11,
+    "photo": 0.89,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0.11,
+    "overlay": 0,
+    "gray": 0.11,
+    "tinted": 0,
+    "cutout": 0.33,
+    "shadow": 0,
+    "fullBleed": 0.11,
+    "faded": 0,
+    "portrait": 0.11,
+    "square": 0.33,
+    "landscape": 0.56,
+    "sizeContrast": 5.4,
+    "tags": [
+     "overlap",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "gallery",
+    "text",
+    "cta",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.42,
+  0.5,
+  0.438,
+  0.333,
+  0.717,
+  0.5,
+  0.99,
+  0.5,
+  0.25,
+  0.08,
+  0.03,
+  0.93,
+  0.024,
+  0.25,
+  0.407,
+  0.082,
+  0.53,
+  0.3,
+  0.11,
+  0,
+  0,
+  0.333,
+  0.11,
+  0,
+  0.33,
+  0.11,
+  0,
+  0,
+  0.11,
+  0.488
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

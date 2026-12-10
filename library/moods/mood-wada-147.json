@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-147",
+ "name": "와다 배색 147 · Spinel Red + Vandyke Red",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#82241f",
+  "ink": "#f6f4ee",
+  "accent": "#f27291",
+  "support": "#b5decc",
+  "inkContrast": 8.6,
+  "accentContrast": 3.4,
+  "colors": [
+   {
+    "hex": "#f27291",
+    "name": "Spinel Red",
+    "share": 0.333
+   },
+   {
+    "hex": "#82241f",
+    "name": "Vandyke Red",
+    "share": 0.333
+   },
+   {
+    "hex": "#b5decc",
+    "name": "Turquoise Green",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.49,
+  "query": "와다 배색 147",
+  "source": {
+   "title": "배색 147: Spinel Red · Vandyke Red · Turquoise Green",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 147 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Changa One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/changaone/OFL.txt"
+  },
+  "body": {
+   "family": "Titillium Web",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/titilliumweb/OFL.txt"
+  },
+  "korean": {
+   "family": "Black And White Picture",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackandwhitepicture/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped",
+   "tinted"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

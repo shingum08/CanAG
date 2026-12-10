@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-121955",
+ "name": "Book Cover · Huet",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#b59e82",
+  "ink": "#16140d",
+  "accent": "#846f47",
+  "support": "#9c9b9c",
+  "inkContrast": 7.2,
+  "accentContrast": 1.9,
+  "colors": [
+   {
+    "hex": "#b59e82",
+    "share": 0.298
+   },
+   {
+    "hex": "#9c9b9c",
+    "share": 0.243
+   },
+   {
+    "hex": "#846f47",
+    "share": 0.141
+   },
+   {
+    "hex": "#a38c67",
+    "share": 0.12
+   },
+   {
+    "hex": "#574e33",
+    "share": 0.107
+   },
+   {
+    "hex": "#7d7a74",
+    "share": 0.092
+   }
+  ],
+  "meanSat": 0.25,
+  "query": "book cover",
+  "source": {
+   "title": "Book Cover",
+   "artist": "Style of Jean Baptiste Huet",
+   "date": "late 18th century",
+   "url": "https://www.artic.edu/artworks/121955",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Style of Jean Baptiste Huet. Book Cover, late 18th century. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Londrina Solid",
+   "category": "Display",
+   "weight": 100,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/londrinasolid/OFL.txt"
+  },
+  "body": {
+   "family": "Prompt",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/prompt/OFL.txt"
+  },
+  "korean": {
+   "family": "Jua",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/jua/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "gray",
+   "cutout"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "가는 실선(1px)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

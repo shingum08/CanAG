@@ -1,0 +1,206 @@
+{
+ "id": "freehtml5-tasty",
+ "kind": "home",
+ "source": {
+  "site": "freehtml5",
+  "name": "tasty",
+  "page": "https://freehtml5.co/tasty-free-bootstrap-html5-template-for-restaurant-websites/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "gallery",
+    "image",
+    "split",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.15,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.84,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.4,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.51,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.95,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.43,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.75,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 80,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 4.44,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.17,
+    "upperShare": 0.03,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 540
+   },
+   "imageDesign": {
+    "count": 13,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.15,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.15,
+    "faded": 0.23,
+    "portrait": 0.08,
+    "square": 0.23,
+    "landscape": 0.69,
+    "sizeContrast": 101.2,
+    "tags": [
+     "textOn",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 12.4,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "image",
+    "gallery",
+    "image",
+    "image",
+    "image",
+    "image",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.56,
+  0.5,
+  0.438,
+  0.5,
+  0.833,
+  1,
+  0.74,
+  0.75,
+  0.5,
+  0.17,
+  0.03,
+  1,
+  0,
+  0,
+  1,
+  0.216,
+  0.7,
+  0.413,
+  0,
+  0,
+  0,
+  0,
+  0.15,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.08,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

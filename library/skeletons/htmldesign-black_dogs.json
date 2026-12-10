@@ -1,0 +1,177 @@
+{
+ "id": "htmldesign-black_dogs",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "black_dogs",
+  "page": "https://html.design/download/pets-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 3.6,
+   "sequence": [
+    "hero",
+    "text",
+    "image",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.8,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.44,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.57,
+     "align": "right"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.57,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.61,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.22,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.8,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 80,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 4.71,
+    "levels": 5,
+    "weights": [
+     100,
+     300,
+     400,
+     500,
+     700,
+     900
+    ],
+    "centerShare": 0.1,
+    "upperShare": 0.01,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 7.1
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.19,
+    "accentShare": 0.005,
+    "paletteSize": 4,
+    "imageShare": 0.577
+   },
+   "density": {
+    "charsPerScreen": 372
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.57,
+    "photo": 0.43,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0.29,
+    "tinted": 0,
+    "cutout": 0.29,
+    "shadow": 0,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0,
+    "landscape": 0.86,
+    "sizeContrast": 2.5,
+    "tags": [
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "image",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.24,
+  0.313,
+  0.3,
+  0.333,
+  0.667,
+  0.5,
+  0.785,
+  0.625,
+  0.75,
+  0.1,
+  0.01,
+  0.19,
+  0.02,
+  0.5,
+  0.577,
+  0.149,
+  0.71,
+  0.167,
+  0.57,
+  0,
+  0,
+  0,
+  0.14,
+  0,
+  0.29,
+  0.29,
+  0,
+  0,
+  0.14,
+  0.265
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

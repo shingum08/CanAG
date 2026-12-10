@@ -1,0 +1,214 @@
+{
+ "id": "htmldesign-beautiflie",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "beautiflie",
+  "page": "https://html.design/download/beauty-kit-shop-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "image",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.67,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.94,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.24,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.68,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.65,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.06,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.15,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.45,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.98,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.44,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.67,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 100,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 7.14,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.47,
+    "upperShare": 0.12,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 6.4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 3,
+    "imageShare": 0.336
+   },
+   "density": {
+    "charsPerScreen": 472
+   },
+   "imageDesign": {
+    "count": 17,
+    "illus": 0.35,
+    "photo": 0.65,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.06,
+    "overlay": 0,
+    "gray": 0.12,
+    "tinted": 0,
+    "cutout": 0.82,
+    "shadow": 0,
+    "fullBleed": 0.12,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.12,
+    "landscape": 0.88,
+    "sizeContrast": 17.2,
+    "tags": [
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 14.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "image",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.353,
+  0.563,
+  0.472,
+  0.667,
+  0.558,
+  1,
+  1,
+  0.5,
+  0.5,
+  0.47,
+  0.12,
+  1,
+  0,
+  0.375,
+  0.336,
+  0.189,
+  0.64,
+  0.473,
+  0.35,
+  0,
+  0,
+  0,
+  0.06,
+  0,
+  0.82,
+  0.12,
+  0,
+  0,
+  0,
+  0.824
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

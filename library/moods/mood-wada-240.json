@@ -1,0 +1,107 @@
+{
+ "id": "mood-wada-240",
+ "name": "와다 배색 240 · Fresh Color + Yellow",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#fff200",
+  "ink": "#111111",
+  "accent": "#0093a5",
+  "support": "#f6917e",
+  "inkContrast": 16.1,
+  "accentContrast": 3.1,
+  "colors": [
+   {
+    "hex": "#f6917e",
+    "name": "Fresh Color",
+    "share": 0.333
+   },
+   {
+    "hex": "#fff200",
+    "name": "Yellow",
+    "share": 0.333
+   },
+   {
+    "hex": "#0093a5",
+    "name": "Cerulian Blue",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.83,
+  "query": "와다 배색 240",
+  "source": {
+   "title": "배색 240: Fresh Color · Yellow · Cerulian Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 240 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Luckiest Guy",
+   "category": "Display",
+   "weight": 400,
+   "license": "Apache-2.0",
+   "license_url": "https://github.com/google/fonts/blob/main/apache/luckiestguy/LICENSE.txt"
+  },
+  "body": {
+   "family": "Fira Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/firasans/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Gothic",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumgothic/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlay"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

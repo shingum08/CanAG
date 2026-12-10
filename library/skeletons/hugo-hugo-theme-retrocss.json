@@ -1,0 +1,153 @@
+{
+ "id": "hugo-hugo-theme-retrocss",
+ "kind": "docs",
+ "source": {
+  "site": "hugo",
+  "name": "hugo-theme-retrocss",
+  "page": "https://themes.gohugo.io/themes/hugo-theme-retrocss/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"hugo-theme-retrocss\" Hugo theme (https://github.com/PhantomPixelDev/hugo-theme-retrocss), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 2.6,
+   "sequence": [
+    "nav",
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 2.54,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.19,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 2.54,
+    "imgPos": "none",
+    "align": "start",
+    "headSize": 30,
+    "columns": 3
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 1.9,
+    "levels": 4,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.05,
+    "upperShare": 0.01,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.8,
+    "accentShare": 0.065,
+    "paletteSize": 5,
+    "imageShare": 0.171
+   },
+   "density": {
+    "charsPerScreen": 1010
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 2.2,
+    "tags": [
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "strip",
+    "text",
+    "text",
+    "strip",
+    "cta",
+    "cta",
+    "cta",
+    "cta",
+    "cta",
+    "cta",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.173,
+  0.125,
+  0.5,
+  0.5,
+  1,
+  0,
+  0.317,
+  0.5,
+  0.5,
+  0.05,
+  0.01,
+  0.8,
+  0.26,
+  0.625,
+  0.171,
+  0.404,
+  0,
+  0.217,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.228
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

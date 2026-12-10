@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-9",
+ "name": "Interior of St. Mark's, Venice · Neal",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#19150d",
+  "ink": "#f3efe8",
+  "accent": "#72542c",
+  "support": "#8f7042",
+  "inkContrast": 15.9,
+  "accentContrast": 2.6,
+  "colors": [
+   {
+    "hex": "#8f7042",
+    "share": 0.214
+   },
+   {
+    "hex": "#332315",
+    "share": 0.179
+   },
+   {
+    "hex": "#19150d",
+    "share": 0.166
+   },
+   {
+    "hex": "#72542c",
+    "share": 0.156
+   },
+   {
+    "hex": "#4e3820",
+    "share": 0.153
+   },
+   {
+    "hex": "#b29566",
+    "share": 0.132
+   }
+  ],
+  "meanSat": 0.54,
+  "query": "bauhaus",
+  "source": {
+   "title": "Interior of St. Mark's, Venice",
+   "artist": "David Dalhoff Neal",
+   "date": "1869",
+   "url": "https://www.artic.edu/artworks/9",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "David Dalhoff Neal. Interior of St. Mark's, Venice, 1869. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Fugaz One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/fugazone/OFL.txt"
+  },
+  "body": {
+   "family": "Faustina",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/faustina/OFL.txt"
+  },
+  "korean": {
+   "family": "Black Han Sans",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackhansans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlay",
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

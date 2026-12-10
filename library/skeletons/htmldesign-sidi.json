@@ -1,0 +1,215 @@
+{
+ "id": "htmldesign-sidi",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "sidi",
+  "page": "https://html.design/download/tv-mobile-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5,
+   "sequence": [
+    "hero",
+    "text",
+    "strip",
+    "grid",
+    "split",
+    "split",
+    "split",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.88,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.48,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.12,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.46,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.73,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.37,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.67,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.48,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.88,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 67,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4.38,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.08,
+    "upperShare": 0.1,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.062,
+    "paletteSize": 4,
+    "imageShare": 0.349
+   },
+   "density": {
+    "charsPerScreen": 413
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.07,
+    "photo": 0.93,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.36,
+    "shadow": 0,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0.07,
+    "square": 0.07,
+    "landscape": 0.86,
+    "sizeContrast": 13.2,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.2,
+   "sequence": [
+    "hero",
+    "text",
+    "strip",
+    "text",
+    "text",
+    "split",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.333,
+  0.563,
+  0.555,
+  0.667,
+  0.733,
+  1,
+  0.73,
+  0.75,
+  0.25,
+  0.08,
+  0.1,
+  1,
+  0.248,
+  0.5,
+  0.349,
+  0.165,
+  0.56,
+  0.207,
+  0.07,
+  0,
+  0,
+  0,
+  0.14,
+  0,
+  0.36,
+  0,
+  0,
+  0,
+  0.07,
+  0.747
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

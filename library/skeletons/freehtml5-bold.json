@@ -1,0 +1,237 @@
+{
+ "id": "freehtml5-bold",
+ "kind": "home",
+ "source": {
+  "site": "freehtml5",
+  "name": "bold",
+  "page": "https://freehtml5.co/bold-free-website-template-using-bootstrap/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.6,
+   "sequence": [
+    "hero",
+    "nav",
+    "text",
+    "cta",
+    "text",
+    "image",
+    "text",
+    "grid",
+    "image",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.96,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.87,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.31,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.76,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.36,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.37,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.12,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 70,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4.38,
+    "levels": 6,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.68,
+    "upperShare": 0.02,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.466
+   },
+   "density": {
+    "charsPerScreen": 413
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.1,
+    "photo": 0.9,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.4,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.2,
+    "cutout": 0,
+    "shadow": 0.1,
+    "fullBleed": 0.4,
+    "faded": 0,
+    "portrait": 0.2,
+    "square": 0.1,
+    "landscape": 0.7,
+    "sizeContrast": 2.7,
+    "tags": [
+     "textOn",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 11.3,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "text",
+    "image",
+    "strip",
+    "strip",
+    "text",
+    "text",
+    "image",
+    "image",
+    "image",
+    "text",
+    "text",
+    "image",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.507,
+  0.688,
+  0.318,
+  0.5,
+  0.833,
+  1,
+  0.73,
+  0.75,
+  0.25,
+  0.68,
+  0.02,
+  1,
+  0.004,
+  0.25,
+  0.466,
+  0.165,
+  0.7,
+  0.377,
+  0.1,
+  0,
+  0,
+  0,
+  0.4,
+  0,
+  0,
+  0.2,
+  0,
+  0.1,
+  0.2,
+  0.288
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

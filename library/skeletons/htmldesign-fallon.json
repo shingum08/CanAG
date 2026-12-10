@@ -1,0 +1,215 @@
+{
+ "id": "htmldesign-fallon",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "fallon",
+  "page": "https://html.design/download/aquarium-shop-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "gallery",
+    "split",
+    "image",
+    "form",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.64,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.6,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.01,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.51,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.82,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.5,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.64,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.64,
+    "imgPos": "none",
+    "align": "left",
+    "headSize": 88,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.18,
+    "levels": 4,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.21,
+    "upperShare": 0.19,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 387
+   },
+   "imageDesign": {
+    "count": 20,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.05,
+    "overlay": 0.1,
+    "gray": 0.05,
+    "tinted": 0,
+    "cutout": 0.2,
+    "shadow": 0.1,
+    "fullBleed": 0.05,
+    "faded": 0.05,
+    "portrait": 0.7,
+    "square": 0.05,
+    "landscape": 0.25,
+    "sizeContrast": 62.5,
+    "tags": [
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "portrait",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10,
+   "sequence": [
+    "strip",
+    "hero",
+    "image",
+    "grid",
+    "image",
+    "image",
+    "form",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.427,
+  0.563,
+  0.555,
+  1,
+  0.533,
+  0,
+  0.863,
+  0.5,
+  0.25,
+  0.21,
+  0.19,
+  1,
+  0,
+  0,
+  1,
+  0.155,
+  0.5,
+  0.333,
+  0.5,
+  0,
+  0,
+  0,
+  0.05,
+  0.1,
+  0.2,
+  0.05,
+  0,
+  0.1,
+  0.7,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

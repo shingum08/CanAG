@@ -1,0 +1,132 @@
+{
+ "id": "hugo-hugo-foxx",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "hugo-foxx",
+  "page": "https://themes.gohugo.io/themes/hugo-foxx/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"hugo-foxx\" Hugo theme (https://github.com/foxihd/hugo-foxx), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.18,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "left",
+    "align": "start",
+    "headSize": 35,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 2.33,
+    "levels": 3,
+    "weights": [
+     400,
+     600
+    ],
+    "centerShare": 0.02,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 2,
+    "imageShare": 0.176
+   },
+   "density": {
+    "charsPerScreen": 1580
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 1,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 1,
+    "square": 0,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  0.5,
+  0.333,
+  0.833,
+  0.25,
+  0.388,
+  0.375,
+  0.5,
+  0.02,
+  0,
+  1,
+  0,
+  0.25,
+  0.176,
+  0.632,
+  0,
+  0.06,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

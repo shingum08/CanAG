@@ -1,0 +1,212 @@
+{
+ "id": "htmldesign-jteve",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "jteve",
+  "page": "https://html.design/download/wedding-house-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.2,
+   "sequence": [
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "split",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.37,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.93,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.66,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.14,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.05,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.24,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.13,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.37,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.02,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.3,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.91,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.24,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.54,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 94,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.53,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.07,
+    "upperShare": 0.03,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 7.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.315,
+    "paletteSize": 3,
+    "imageShare": 0.157
+   },
+   "density": {
+    "charsPerScreen": 334
+   },
+   "imageDesign": {
+    "count": 11,
+    "illus": 0.27,
+    "photo": 0.73,
+    "rounded": 0,
+    "circle": 0.09,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.27,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.36,
+    "landscape": 0.64,
+    "sizeContrast": 4.4,
+    "tags": [
+     "cutout"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 13.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.48,
+  0.563,
+  0.555,
+  0.667,
+  0.833,
+  0.5,
+  0.922,
+  0.625,
+  0.25,
+  0.07,
+  0.03,
+  1,
+  1,
+  0.375,
+  0.157,
+  0.134,
+  0.76,
+  0.46,
+  0.27,
+  0,
+  0.09,
+  0,
+  0,
+  0,
+  0.27,
+  0,
+  0,
+  0,
+  0,
+  0.429
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

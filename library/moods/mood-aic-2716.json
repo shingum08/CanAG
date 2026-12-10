@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-2716",
+ "name": "Cup · porcelain",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#32302a",
+  "ink": "#deded6",
+  "accent": "#786e5f",
+  "support": "#a8a8a7",
+  "inkContrast": 9.8,
+  "accentContrast": 2.6,
+  "colors": [
+   {
+    "hex": "#a8a8a7",
+    "share": 0.319
+   },
+   {
+    "hex": "#c7c7c6",
+    "share": 0.287
+   },
+   {
+    "hex": "#babbb9",
+    "share": 0.169
+   },
+   {
+    "hex": "#786e5f",
+    "share": 0.113
+   },
+   {
+    "hex": "#32302a",
+    "share": 0.103
+   },
+   {
+    "hex": "#deded6",
+    "share": 0.01
+   }
+  ],
+  "meanSat": 0.05,
+  "query": "chinese painting",
+  "source": {
+   "title": "Cup",
+   "artist": "Chinese export porcelain",
+   "date": "1750–70",
+   "url": "https://www.artic.edu/artworks/2716",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Chinese export porcelain. Cup, 1750–70. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Faustina",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/faustina/OFL.txt"
+  },
+  "body": {
+   "family": "Prompt",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/prompt/OFL.txt"
+  },
+  "korean": {
+   "family": "Hahmlet",
+   "group": "myeongjo",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/hahmlet/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "gray"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

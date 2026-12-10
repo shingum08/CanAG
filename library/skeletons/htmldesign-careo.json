@@ -1,0 +1,185 @@
+{
+ "id": "htmldesign-careo",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "careo",
+  "page": "https://html.design/download/careo-beauty-spa-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "hero",
+    "grid",
+    "image",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.94,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.81,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.11,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.94,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.61,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.94,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 140,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 8.24,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "centerShare": 0.4,
+    "upperShare": 0.05,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.015,
+    "paletteSize": 3,
+    "imageShare": 0.557
+   },
+   "density": {
+    "charsPerScreen": 417
+   },
+   "imageDesign": {
+    "count": 6,
+    "illus": 0.17,
+    "photo": 0.83,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.5,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.17,
+    "cutout": 0.33,
+    "shadow": 0,
+    "fullBleed": 0.5,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.33,
+    "landscape": 0.67,
+    "sizeContrast": 1.1,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.3,
+   "sequence": [
+    "hero",
+    "text",
+    "image",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.375,
+  0.458,
+  0.5,
+  0.783,
+  1,
+  1,
+  0.625,
+  0.25,
+  0.4,
+  0.05,
+  1,
+  0.06,
+  0.375,
+  0.557,
+  0.167,
+  0.53,
+  0.277,
+  0.17,
+  0,
+  0,
+  0,
+  0.5,
+  0,
+  0.33,
+  0.17,
+  0,
+  0,
+  0,
+  0.028
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

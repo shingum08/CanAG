@@ -1,0 +1,226 @@
+{
+ "id": "htmldesign-bersdark",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "bersdark",
+  "page": "https://html.design/download/hair-cutting-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "gallery",
+    "split",
+    "split",
+    "form",
+    "text",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.15,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.71,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.82,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.84,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.41,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.89,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.22,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.37,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.7,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.44,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.71,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 80,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.39,
+    "upperShare": 0.13,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.004,
+    "paletteSize": 2,
+    "imageShare": 0.379
+   },
+   "density": {
+    "charsPerScreen": 207
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.08,
+    "photo": 0.92,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.08,
+    "overlay": 0.67,
+    "gray": 0,
+    "tinted": 0.25,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.08,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.08,
+    "landscape": 0.92,
+    "sizeContrast": 12.1,
+    "tags": [
+     "overlay",
+     "tinted",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "gallery",
+    "text",
+    "text",
+    "form",
+    "text",
+    "text",
+    "cta",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.427,
+  0.625,
+  0.375,
+  0.5,
+  0.592,
+  1,
+  0.833,
+  0.5,
+  0.5,
+  0.39,
+  0.13,
+  1,
+  0.016,
+  0.25,
+  0.379,
+  0.083,
+  0.56,
+  0.267,
+  0.08,
+  0,
+  0,
+  0,
+  0.08,
+  0.67,
+  0,
+  0.25,
+  0,
+  0,
+  0,
+  0.722
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

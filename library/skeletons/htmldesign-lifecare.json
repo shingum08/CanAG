@@ -1,0 +1,250 @@
+{
+ "id": "htmldesign-lifecare",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "lifecare",
+  "page": "https://html.design/download/lifecare-medical-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "form",
+    "grid",
+    "grid",
+    "split",
+    "gallery",
+    "form",
+    "footer",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.16,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.18,
+     "columns": 4,
+     "imgPos": "right",
+     "imgShare": 0.25,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.7,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.06,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.28,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.8,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.02,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.18,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.94,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.5,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.73,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.41,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.24,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.72,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.42,
+    "upperShare": 0.01,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.031,
+    "paletteSize": 3,
+    "imageShare": 0.642
+   },
+   "density": {
+    "charsPerScreen": 466
+   },
+   "imageDesign": {
+    "count": 25,
+    "illus": 0.64,
+    "photo": 0.36,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.2,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.44,
+    "shadow": 0,
+    "fullBleed": 0.16,
+    "faded": 0,
+    "portrait": 0.12,
+    "square": 0.52,
+    "landscape": 0.36,
+    "sizeContrast": 20.2,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 15.4,
+   "sequence": [
+    "nav",
+    "image",
+    "text",
+    "split",
+    "form",
+    "split",
+    "image",
+    "split",
+    "image",
+    "form",
+    "gallery",
+    "gallery",
+    "strip",
+    "footer",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.467,
+  0.75,
+  0.542,
+  0.667,
+  0.6,
+  1,
+  0.625,
+  0.875,
+  0.75,
+  0.42,
+  0.01,
+  1,
+  0.124,
+  0.375,
+  0.642,
+  0.186,
+  0.56,
+  0.513,
+  0.64,
+  0,
+  0,
+  0,
+  0.2,
+  0,
+  0.44,
+  0,
+  0,
+  0,
+  0.12,
+  0.87
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

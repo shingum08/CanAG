@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-13602",
+ "name": "L'Artisan Moderne · Toulouse-Lautrec",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#464936",
+  "ink": "#faf7e4",
+  "accent": "#e9b821",
+  "support": "#e8c582",
+  "inkContrast": 8.6,
+  "accentContrast": 5,
+  "colors": [
+   {
+    "hex": "#e8c582",
+    "share": 0.376
+   },
+   {
+    "hex": "#8b8852",
+    "share": 0.229
+   },
+   {
+    "hex": "#bba769",
+    "share": 0.17
+   },
+   {
+    "hex": "#e9b821",
+    "share": 0.122
+   },
+   {
+    "hex": "#464936",
+    "share": 0.072
+   },
+   {
+    "hex": "#faf7e4",
+    "share": 0.031
+   }
+  ],
+  "meanSat": 0.46,
+  "query": "poster",
+  "source": {
+   "title": "L'Artisan Moderne",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "1896",
+   "url": "https://www.artic.edu/artworks/13602",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Henri de Toulouse-Lautrec. L'Artisan Moderne, 1896. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Inconsolata",
+   "category": "Monospace",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/inconsolata/OFL.txt"
+  },
+  "body": {
+   "family": "Cardo",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cardo/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rotated"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

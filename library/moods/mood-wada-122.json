@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-122",
+ "name": "와다 배색 122 · Carmine + Cream Yellow",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#fdbf68",
+  "ink": "#111111",
+  "accent": "#00978d",
+  "support": "#cc1236",
+  "inkContrast": 11.5,
+  "accentContrast": 2.2,
+  "colors": [
+   {
+    "hex": "#cc1236",
+    "name": "Carmine",
+    "share": 0.333
+   },
+   {
+    "hex": "#fdbf68",
+    "name": "Cream Yellow",
+    "share": 0.333
+   },
+   {
+    "hex": "#00978d",
+    "name": "Benzol Green",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.83,
+  "query": "와다 배색 122",
+  "source": {
+   "title": "배색 122: Carmine · Cream Yellow · Benzol Green",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 122 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Black Ops One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackopsone/OFL.txt"
+  },
+  "body": {
+   "family": "Playfair",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/playfair/OFL.txt"
+  },
+  "korean": {
+   "family": "Yeon Sung",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/yeonsung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded",
+   "rotated"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

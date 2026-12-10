@@ -1,0 +1,203 @@
+{
+ "id": "htmldesign-guide",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "guide",
+  "page": "https://html.design/download/logistic-transport-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "split",
+    "split",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.07,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.71,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.71,
+     "align": "right"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.71,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.74,
+     "align": "right"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.65,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.85,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.39,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.78,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 30,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.31,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.46,
+    "accentShare": 0,
+    "paletteSize": 3,
+    "imageShare": 0.632
+   },
+   "density": {
+    "charsPerScreen": 202
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.8,
+    "photo": 0.2,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.6,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.2,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1.2,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.3,
+  0.5,
+  0.5,
+  0.667,
+  0.65,
+  0.5,
+  0.417,
+  0.5,
+  0.25,
+  0.31,
+  0,
+  0.46,
+  0,
+  0.375,
+  0.632,
+  0.081,
+  0.56,
+  0.167,
+  0.8,
+  0,
+  0,
+  0,
+  0.6,
+  0,
+  0.2,
+  0,
+  0,
+  0,
+  0,
+  0.053
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

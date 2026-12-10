@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-14664",
+ "name": "Moulin de la Galette · Toulouse-Lautrec",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#363d3c",
+  "ink": "#edebe9",
+  "accent": "#7c613e",
+  "support": "#494942",
+  "inkContrast": 9.3,
+  "accentContrast": 1.9,
+  "colors": [
+   {
+    "hex": "#494942",
+    "share": 0.286
+   },
+   {
+    "hex": "#605041",
+    "share": 0.224
+   },
+   {
+    "hex": "#363d3c",
+    "share": 0.164
+   },
+   {
+    "hex": "#7c613e",
+    "share": 0.155
+   },
+   {
+    "hex": "#5a5d51",
+    "share": 0.14
+   },
+   {
+    "hex": "#84796b",
+    "share": 0.032
+   }
+  ],
+  "meanSat": 0.22,
+  "query": "night",
+  "source": {
+   "title": "Moulin de la Galette",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "1889",
+   "url": "https://www.artic.edu/artworks/14664",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Henri de Toulouse-Lautrec. Moulin de la Galette, 1889. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Crimson Pro",
+   "category": "Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/crimsonpro/OFL.txt"
+  },
+  "body": {
+   "family": "Bodoni Moda",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bodonimoda/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

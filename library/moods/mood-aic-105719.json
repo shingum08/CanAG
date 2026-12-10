@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-105719",
+ "name": "Man of Sorrows · artist",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#cba98f",
+  "ink": "#19130f",
+  "accent": "#9d775c",
+  "support": "#b48f6e",
+  "inkContrast": 8.4,
+  "accentContrast": 1.8,
+  "colors": [
+   {
+    "hex": "#b48f6e",
+    "share": 0.352
+   },
+   {
+    "hex": "#cba98f",
+    "share": 0.211
+   },
+   {
+    "hex": "#9d775c",
+    "share": 0.183
+   },
+   {
+    "hex": "#736c51",
+    "share": 0.089
+   },
+   {
+    "hex": "#624b3b",
+    "share": 0.083
+   },
+   {
+    "hex": "#8c8985",
+    "share": 0.081
+   }
+  ],
+  "meanSat": 0.34,
+  "query": "book cover",
+  "source": {
+   "title": "Man of Sorrows",
+   "artist": "Unknown artist",
+   "date": "1465/70",
+   "url": "https://www.artic.edu/artworks/105719",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Unknown artist. Man of Sorrows, 1465/70. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Lobster",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/lobster/OFL.txt"
+  },
+  "body": {
+   "family": "Fredoka",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/fredoka/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Gothic",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumgothic/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

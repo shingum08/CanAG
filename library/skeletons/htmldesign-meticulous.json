@@ -1,0 +1,205 @@
+{
+ "id": "htmldesign-meticulous",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "meticulous",
+  "page": "https://html.design/download/meticulous-cleaning-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.12,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.09,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.78,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.11,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.15,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.64,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.96,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.56,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.09,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 75,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 4.41,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.43,
+    "upperShare": 0.06,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.094,
+    "paletteSize": 3,
+    "imageShare": 0.225
+   },
+   "density": {
+    "charsPerScreen": 378
+   },
+   "imageDesign": {
+    "count": 4,
+    "illus": 0.25,
+    "photo": 0.75,
+    "rounded": 0,
+    "circle": 0.5,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.5,
+    "shadow": 0.5,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0.25,
+    "square": 0.5,
+    "landscape": 0.25,
+    "sizeContrast": 5.3,
+    "tags": [
+     "circle",
+     "cutout",
+     "shadow",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.5,
+  0.345,
+  0.5,
+  0.908,
+  1,
+  0.735,
+  0.625,
+  0.25,
+  0.43,
+  0.06,
+  1,
+  0.376,
+  0.375,
+  0.225,
+  0.151,
+  0.53,
+  0.253,
+  0.25,
+  0,
+  0.5,
+  0,
+  0.25,
+  0,
+  0.5,
+  0,
+  0,
+  0.5,
+  0.25,
+  0.483
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

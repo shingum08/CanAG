@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-863",
+ "name": "Pastoral Landscape with Ruins · Velde",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#a3a8b6",
+  "ink": "#111111",
+  "accent": "#2c2113",
+  "support": "#392e1c",
+  "inkContrast": 7.9,
+  "accentContrast": 6.6,
+  "colors": [
+   {
+    "hex": "#392e1c",
+    "share": 0.22
+   },
+   {
+    "hex": "#2c2113",
+    "share": 0.206
+   },
+   {
+    "hex": "#80869a",
+    "share": 0.181
+   },
+   {
+    "hex": "#514229",
+    "share": 0.15
+   },
+   {
+    "hex": "#21170c",
+    "share": 0.15
+   },
+   {
+    "hex": "#6c6559",
+    "share": 0.094
+   }
+  ],
+  "meanSat": 0.45,
+  "query": "landscape",
+  "source": {
+   "title": "Pastoral Landscape with Ruins",
+   "artist": "Adriaen van de Velde",
+   "date": "1664",
+   "url": "https://www.artic.edu/artworks/863",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Adriaen van de Velde. Pastoral Landscape with Ruins, 1664. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Assistant",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/assistant/OFL.txt"
+  },
+  "body": {
+   "family": "Google Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/googlesans/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Pen Script",
+   "group": "hand",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumpenscript/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlay",
+   "tinted"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

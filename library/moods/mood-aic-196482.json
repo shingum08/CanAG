@@ -1,0 +1,113 @@
+{
+ "id": "mood-aic-196482",
+ "name": "Altar · Greek",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#d5d3d4",
+  "ink": "#181d19",
+  "accent": "#7a8672",
+  "support": "#c9c6c7",
+  "inkContrast": 11.5,
+  "accentContrast": 2.6,
+  "colors": [
+   {
+    "hex": "#c9c6c7",
+    "share": 0.494
+   },
+   {
+    "hex": "#d5d3d4",
+    "share": 0.339
+   },
+   {
+    "hex": "#617562",
+    "share": 0.069
+   },
+   {
+    "hex": "#7a8672",
+    "share": 0.067
+   },
+   {
+    "hex": "#93a18e",
+    "share": 0.022
+   }
+  ],
+  "meanSat": 0.03,
+  "query": "geometric",
+  "source": {
+   "title": "Altar",
+   "artist": "Ancient Greek",
+   "date": "Geometric Period (800–600 BCE)",
+   "url": "https://www.artic.edu/artworks/196482",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Ancient Greek. Altar, Geometric Period (800–600 BCE). The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Bitter",
+   "category": "Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bitter/OFL.txt"
+  },
+  "body": {
+   "family": "Smooch Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/smoochsans/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "overlap",
+   "tinted"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

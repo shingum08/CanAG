@@ -1,0 +1,237 @@
+{
+ "id": "htmldesign-tastew",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "tastew",
+  "page": "https://html.design/download/tastew-restaurant-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.7,
+   "sequence": [
+    "hero",
+    "nav",
+    "cta",
+    "gallery",
+    "text",
+    "image",
+    "grid",
+    "form",
+    "grid",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.97,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.93,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.21,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.88,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.6,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.48,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.61,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.84,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.58,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.67,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.48,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.8,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.28,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.36,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.97,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.1,
+    "upperShare": 0.02,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.035,
+    "paletteSize": 3,
+    "imageShare": 0.524
+   },
+   "density": {
+    "charsPerScreen": 490
+   },
+   "imageDesign": {
+    "count": 35,
+    "illus": 0.66,
+    "photo": 0.34,
+    "rounded": 0,
+    "circle": 0.03,
+    "shaped": 0,
+    "overlapPairs": 3,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.29,
+    "shadow": 0,
+    "fullBleed": 0.06,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.51,
+    "landscape": 0.49,
+    "sizeContrast": 13.4,
+    "tags": [
+     "overlap",
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8,
+   "sequence": [
+    "hero",
+    "nav",
+    "split",
+    "grid",
+    "text",
+    "image",
+    "text",
+    "form",
+    "grid",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.38,
+  0.688,
+  0.682,
+  1,
+  0.808,
+  1,
+  0.5,
+  0.5,
+  0.5,
+  0.1,
+  0.02,
+  1,
+  0.14,
+  0.375,
+  0.524,
+  0.196,
+  0.56,
+  0.267,
+  0.66,
+  0,
+  0.03,
+  1,
+  0.14,
+  0,
+  0.29,
+  0,
+  0,
+  0,
+  0,
+  0.751
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

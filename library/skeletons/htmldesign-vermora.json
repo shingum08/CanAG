@@ -1,0 +1,274 @@
+{
+ "id": "htmldesign-vermora",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "vermora",
+  "page": "https://html.design/download/vermora-boutique-winery-estate-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 11,
+   "sequence": [
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "nav",
+    "hero",
+    "text",
+    "gallery",
+    "gallery",
+    "text",
+    "split",
+    "grid",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.99,
+     "columns": 4,
+     "imgPos": "right",
+     "imgShare": 0.26,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.28,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 2.42,
+     "columns": 3,
+     "imgPos": "bottom",
+     "imgShare": 0.45,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.2,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.61,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.41,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "split",
+     "hScreens": 2.26,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.34,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.13,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.29,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.8,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.44,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.99,
+    "imgPos": "right",
+    "align": "start",
+    "headSize": 75,
+    "columns": 4
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.18,
+    "levels": 8,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.03,
+    "upperShare": 0.15,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 6.1
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.006,
+    "paletteSize": 1,
+    "imageShare": 0.288
+   },
+   "density": {
+    "charsPerScreen": 680
+   },
+   "imageDesign": {
+    "count": 15,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.47,
+    "overlay": 0.27,
+    "gray": 0.07,
+    "tinted": 0.27,
+    "cutout": 0.07,
+    "shadow": 0.07,
+    "fullBleed": 0,
+    "faded": 0.27,
+    "portrait": 0.47,
+    "square": 0.2,
+    "landscape": 0.33,
+    "sizeContrast": 2.1,
+    "tags": [
+     "textOn",
+     "overlay",
+     "tinted"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 19.4,
+   "sequence": [
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "gallery",
+    "text",
+    "split",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.733,
+  0.938,
+  0.482,
+  0.667,
+  0.825,
+  0.5,
+  0.863,
+  1,
+  0.75,
+  0.03,
+  0.15,
+  0.07,
+  0.024,
+  0.125,
+  0.288,
+  0.272,
+  0.61,
+  0.647,
+  0,
+  0,
+  0,
+  0,
+  0.47,
+  0.27,
+  0.07,
+  0.34,
+  0,
+  0.07,
+  0.47,
+  0.215
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

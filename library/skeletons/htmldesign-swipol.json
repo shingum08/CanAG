@@ -1,0 +1,214 @@
+{
+ "id": "htmldesign-swipol",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "swipol",
+  "page": "https://html.design/download/swipol-swimming-training-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "image",
+    "split",
+    "split",
+    "image",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.15,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.85,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.74,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.74,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.64,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.31,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.57,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 86,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 4.78,
+    "levels": 3,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.38,
+    "upperShare": 0.1,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.038,
+    "paletteSize": 3,
+    "imageShare": 0.853
+   },
+   "density": {
+    "charsPerScreen": 447
+   },
+   "imageDesign": {
+    "count": 5,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.4,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.4,
+    "faded": 0,
+    "portrait": 0.8,
+    "square": 0,
+    "landscape": 0.2,
+    "sizeContrast": 23.6,
+    "tags": [
+     "textOn",
+     "fullBleed",
+     "portrait",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "image",
+    "image",
+    "image",
+    "image",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.287,
+  0.563,
+  0.39,
+  0.5,
+  0.475,
+  1,
+  0.797,
+  0.375,
+  0.5,
+  0.38,
+  0.1,
+  0.07,
+  0.152,
+  0.375,
+  0.853,
+  0.179,
+  0.5,
+  0.207,
+  0,
+  0,
+  0,
+  0,
+  0.4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.8,
+  0.915
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

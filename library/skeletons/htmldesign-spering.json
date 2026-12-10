@@ -1,0 +1,211 @@
+{
+ "id": "htmldesign-spering",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "spering",
+  "page": "https://html.design/download/hire-freelancer-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.16,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.66,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.22,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.66,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.06,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.35,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.61,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.4,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.63,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.77,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.89,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.53,
+    "upperShare": 0.09,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.411,
+    "paletteSize": 3,
+    "imageShare": 0.171
+   },
+   "density": {
+    "charsPerScreen": 330
+   },
+   "imageDesign": {
+    "count": 4,
+    "illus": 0.25,
+    "photo": 0.75,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 1,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 1.5,
+    "tags": [
+     "cutout"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "text",
+    "text",
+    "split",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.563,
+  0.36,
+  0.5,
+  0.742,
+  0.5,
+  0.417,
+  0.625,
+  0.25,
+  0.53,
+  0.09,
+  1,
+  1,
+  0.375,
+  0.171,
+  0.132,
+  0.56,
+  0.273,
+  0.25,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0.117
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

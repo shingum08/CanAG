@@ -1,0 +1,223 @@
+{
+ "id": "htmldesign-hovara",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "hovara",
+  "page": "https://html.design/download/hovara-yoga-studio-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.6,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "grid",
+    "text",
+    "grid",
+    "grid",
+    "grid",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.02,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.27,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.7,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.73,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.7,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.25,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.06,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.33,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.03,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.32,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.58,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.33,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.06,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 1.02,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.02,
+    "imgPos": "right",
+    "align": "start",
+    "headSize": 104,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 7.43,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "centerShare": 0,
+    "upperShare": 0.05,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7.4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.95,
+    "accentShare": 0.069,
+    "paletteSize": 4,
+    "imageShare": 0.22
+   },
+   "density": {
+    "charsPerScreen": 574
+   },
+   "imageDesign": {
+    "count": 13,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 1,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.08,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.15,
+    "cutout": 0,
+    "shadow": 0.08,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.46,
+    "square": 0,
+    "landscape": 0.54,
+    "sizeContrast": 6.2,
+    "tags": [
+     "rounded"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 17.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "split",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.573,
+  0.625,
+  0.55,
+  0.667,
+  0.85,
+  0.5,
+  1,
+  0.625,
+  0.5,
+  0,
+  0.05,
+  0.95,
+  0.276,
+  0.5,
+  0.22,
+  0.23,
+  0.74,
+  0.59,
+  0,
+  1,
+  0,
+  0,
+  0.08,
+  0,
+  0,
+  0.15,
+  0,
+  0.08,
+  0.46,
+  0.528
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

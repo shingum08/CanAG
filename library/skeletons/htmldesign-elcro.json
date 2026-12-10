@@ -1,0 +1,222 @@
+{
+ "id": "htmldesign-elcro",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "elcro",
+  "page": "https://html.design/download/electricity-services-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "split",
+    "text",
+    "text",
+    "grid",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.58,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.65,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.93,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.41,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.43,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.16,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.87,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.33,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.91,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.45,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.58,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 70,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4.38,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.12,
+    "upperShare": 0.07,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 6.3
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.004,
+    "paletteSize": 2,
+    "imageShare": 0.292
+   },
+   "density": {
+    "charsPerScreen": 391
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0,
+    "circle": 0.13,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.13,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.13,
+    "cutout": 0.13,
+    "shadow": 0,
+    "fullBleed": 0.13,
+    "faded": 0,
+    "portrait": 0.25,
+    "square": 0.5,
+    "landscape": 0.25,
+    "sizeContrast": 3.9,
+    "tags": [
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.353,
+  0.625,
+  0.45,
+  0.667,
+  0.483,
+  1,
+  0.73,
+  0.625,
+  0.5,
+  0.12,
+  0.07,
+  0.07,
+  0.016,
+  0.25,
+  0.292,
+  0.156,
+  0.63,
+  0.3,
+  0.5,
+  0,
+  0.13,
+  0,
+  0.13,
+  0,
+  0.13,
+  0.13,
+  0,
+  0,
+  0.25,
+  0.394
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

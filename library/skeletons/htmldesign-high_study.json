@@ -1,0 +1,245 @@
+{
+ "id": "htmldesign-high_study",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "high_study",
+  "page": "https://html.design/download/education-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "strip",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.8,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.76,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.7,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.84,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.2,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.64,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.37,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.11,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.49,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.8,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.17,
+    "upperShare": 0.05,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.082,
+    "paletteSize": 3,
+    "imageShare": 0.296
+   },
+   "density": {
+    "charsPerScreen": 503
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.57,
+    "photo": 0.43,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.43,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.57,
+    "shadow": 0,
+    "fullBleed": 0.29,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0.43,
+    "landscape": 0.43,
+    "sizeContrast": 4,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.9,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.447,
+  0.75,
+  0.417,
+  0.5,
+  0.667,
+  1,
+  0.625,
+  0.625,
+  0.25,
+  0.17,
+  0.05,
+  1,
+  0.328,
+  0.375,
+  0.296,
+  0.201,
+  0.56,
+  0.363,
+  0.57,
+  0,
+  0,
+  0,
+  0.43,
+  0,
+  0.57,
+  0,
+  0,
+  0,
+  0.14,
+  0.401
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

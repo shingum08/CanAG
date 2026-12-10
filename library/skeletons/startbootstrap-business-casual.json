@@ -1,0 +1,174 @@
+{
+ "id": "startbootstrap-business-casual",
+ "kind": "home",
+ "source": {
+  "site": "startbootstrap",
+  "name": "business-casual",
+  "page": "https://github.com/StartBootstrap/startbootstrap-business-casual",
+  "license": "MIT",
+  "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 2,
+   "sequence": [
+    "nav",
+    "nav",
+    "hero",
+    "image",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.13,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.51,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.13,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.72,
+    "imgPos": "bottom",
+    "align": "center",
+    "headSize": 32,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5,
+    "levels": 6,
+    "weights": [
+     100,
+     400,
+     700,
+     800
+    ],
+    "centerShare": 0.97,
+    "upperShare": 0.17,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 3
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.08,
+    "accentShare": 0.003,
+    "paletteSize": 1,
+    "imageShare": 0.956
+   },
+   "density": {
+    "charsPerScreen": 327
+   },
+   "imageDesign": {
+    "count": 2,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.5,
+    "overlay": 0.5,
+    "gray": 0,
+    "tinted": 1,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.5,
+    "faded": 0,
+    "portrait": 0.5,
+    "square": 0,
+    "landscape": 0.5,
+    "sizeContrast": 1,
+    "tags": [
+     "textOn",
+     "overlay",
+     "tinted",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.133,
+  0.313,
+  0.25,
+  0.167,
+  0.6,
+  0.7,
+  0.833,
+  0.75,
+  0.5,
+  0.97,
+  0.17,
+  0.08,
+  0.012,
+  0.125,
+  0.956,
+  0.131,
+  0.3,
+  0.073,
+  0,
+  0,
+  0,
+  0,
+  0.5,
+  0.5,
+  0,
+  1,
+  0,
+  0,
+  0.5,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

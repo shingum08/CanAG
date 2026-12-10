@@ -1,0 +1,217 @@
+{
+ "id": "htmldesign-delfood",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "delfood",
+  "page": "https://html.design/download/delfood-restaurant-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "image",
+    "image",
+    "split",
+    "image",
+    "image",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.79,
+     "columns": 8,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.95,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.9,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.25,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.79,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 64,
+    "columns": 8
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.86,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 253
+   },
+   "imageDesign": {
+    "count": 29,
+    "illus": 0.59,
+    "photo": 0.41,
+    "rounded": 0.07,
+    "circle": 0.69,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.07,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.1,
+    "shadow": 0.76,
+    "fullBleed": 0.07,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0.72,
+    "landscape": 0.14,
+    "sizeContrast": 16.2,
+    "tags": [
+     "circle",
+     "textOn",
+     "cutout",
+     "illus",
+     "shadow",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "split",
+    "image",
+    "image",
+    "image",
+    "image",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.367,
+  0.563,
+  0.527,
+  1,
+  0.658,
+  1,
+  0.667,
+  0.5,
+  0.5,
+  0.86,
+  0,
+  1,
+  0,
+  0,
+  1,
+  0.101,
+  0.56,
+  0.29,
+  0.59,
+  0.07,
+  0.69,
+  0,
+  0.07,
+  0,
+  0.1,
+  0,
+  0,
+  0.76,
+  0.14,
+  0.806
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

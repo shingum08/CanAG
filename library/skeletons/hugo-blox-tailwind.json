@@ -1,0 +1,263 @@
+{
+ "id": "hugo-blox-tailwind",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "blox-tailwind",
+  "page": "https://themes.gohugo.io/themes/blox-tailwind/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"blox-tailwind\" Hugo theme (https://github.com/HugoBlox/kit), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 11.2,
+   "sequence": [
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "grid",
+    "grid",
+    "text",
+    "text",
+    "grid",
+    "split",
+    "text",
+    "text",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.85,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.34,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.33,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.7,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.48,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.64,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.27,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.41,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.28,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.6,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.87,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.61,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "none",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 8,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.3,
+    "upperShare": 0.03,
+    "fontCount": 4
+   },
+   "spacing": {
+    "padToBody": 6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.086,
+    "paletteSize": 4,
+    "imageShare": 0.035
+   },
+   "density": {
+    "charsPerScreen": 473
+   },
+   "imageDesign": {
+    "count": 2,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 1,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1,
+    "tags": [
+     "shadow"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 16.9,
+   "sequence": [
+    "hero",
+    "strip",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.747,
+  0.875,
+  0.41,
+  0.5,
+  0.833,
+  0,
+  1,
+  0.875,
+  1,
+  0.3,
+  0.03,
+  1,
+  0.344,
+  0.5,
+  0.035,
+  0.189,
+  0.6,
+  0.563,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

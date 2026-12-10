@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-desin",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "desin",
+  "page": "https://html.design/download/desin-dance-classes-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "grid",
+    "grid",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.92,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.24,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.62,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.24,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.72,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.62,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.08,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.61,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.42,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.64,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.92,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 40,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.25,
+    "upperShare": 0.12,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.236,
+    "paletteSize": 2,
+    "imageShare": 0.334
+   },
+   "density": {
+    "charsPerScreen": 346
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.33,
+    "photo": 0.67,
+    "rounded": 0.33,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.08,
+    "overlay": 0.33,
+    "gray": 0.25,
+    "tinted": 0,
+    "cutout": 0.33,
+    "shadow": 0.08,
+    "fullBleed": 0.08,
+    "faded": 0,
+    "portrait": 0.33,
+    "square": 0.33,
+    "landscape": 0.33,
+    "sizeContrast": 13,
+    "tags": [
+     "overlay",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "gallery",
+    "text",
+    "form",
+    "image",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.3,
+  0.5,
+  0.563,
+  0.667,
+  0.767,
+  0.5,
+  0.417,
+  0.375,
+  0.5,
+  0.25,
+  0.12,
+  1,
+  0.944,
+  0.25,
+  0.334,
+  0.138,
+  0.3,
+  0.277,
+  0.33,
+  0.33,
+  0,
+  0,
+  0.08,
+  0.33,
+  0.33,
+  0.25,
+  0,
+  0.08,
+  0.33,
+  0.743
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

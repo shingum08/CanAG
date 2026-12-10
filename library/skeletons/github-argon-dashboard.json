@@ -1,0 +1,185 @@
+{
+ "id": "github-argon-dashboard",
+ "kind": "app",
+ "source": {
+  "site": "github",
+  "name": "argon-dashboard",
+  "page": "https://github.com/creativetimofficial/argon-dashboard",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by creativetimofficial/argon-dashboard (https://github.com/creativetimofficial/argon-dashboard), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1.2,
+   "sequence": [
+    "text",
+    "nav",
+    "strip",
+    "split",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "text",
+     "hScreens": 0.33,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.16,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.45,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.79,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.36,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": null,
+   "type": {
+    "bodyPx": 14,
+    "ratio": 1.43,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.24,
+    "upperShare": 0.05,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 0.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.125,
+    "paletteSize": 2,
+    "imageShare": 0.245
+   },
+   "density": {
+    "charsPerScreen": 985
+   },
+   "imageDesign": {
+    "count": 2,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0.5,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.5,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.5,
+    "shadow": 0.5,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 1,
+    "tags": [
+     "rounded",
+     "textOn",
+     "cutout",
+     "illus",
+     "shadow"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.3,
+   "sequence": [
+    "text",
+    "nav",
+    "text",
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "cta",
+    "grid",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.08,
+  0.375,
+  0.5,
+  0.667,
+  0,
+  0,
+  0.238,
+  0.5,
+  0.25,
+  0.24,
+  0.05,
+  1,
+  0.5,
+  0.25,
+  0.245,
+  0.394,
+  0.06,
+  0.077,
+  0.5,
+  0.5,
+  0,
+  0,
+  0.5,
+  0,
+  0.5,
+  0,
+  0,
+  0.5,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

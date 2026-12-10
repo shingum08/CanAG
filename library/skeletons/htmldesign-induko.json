@@ -1,0 +1,209 @@
+{
+ "id": "htmldesign-induko",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "induko",
+  "page": "https://html.design/download/induko-coaching-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "grid",
+    "image",
+    "text",
+    "split",
+    "footer",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.17,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.93,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.13,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.2,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.25,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.21,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.72,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.97,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.33,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.46,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.93,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 70,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 4.12,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.79,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.002,
+    "paletteSize": 2,
+    "imageShare": 0.576
+   },
+   "density": {
+    "charsPerScreen": 395
+   },
+   "imageDesign": {
+    "count": 11,
+    "illus": 0.36,
+    "photo": 0.64,
+    "rounded": 0,
+    "circle": 0.36,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.36,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.36,
+    "shadow": 0,
+    "fullBleed": 0.36,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.36,
+    "landscape": 0.64,
+    "sizeContrast": 11.3,
+    "tags": [
+     "circle",
+     "textOn",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.9,
+   "sequence": [
+    "hero"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.42,
+  0.563,
+  0.417,
+  0.5,
+  0.775,
+  1,
+  0.687,
+  0.875,
+  0.5,
+  0.79,
+  0,
+  1,
+  0.008,
+  0.25,
+  0.576,
+  0.158,
+  0.53,
+  0.097,
+  0.36,
+  0,
+  0.36,
+  0,
+  0.36,
+  0,
+  0.36,
+  0,
+  0,
+  0,
+  0,
+  0.702
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

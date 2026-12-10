@@ -1,0 +1,224 @@
+{
+ "id": "htmldesign-slark",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "slark",
+  "page": "https://html.design/download/slark-free-fashion-shop-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.1,
+   "sequence": [
+    "hero",
+    "cta",
+    "cta",
+    "cta",
+    "image",
+    "image",
+    "cta",
+    "form",
+    "split",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.88,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.88,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.92,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.65,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.84,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.52,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.72,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 56,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.2,
+    "upperShare": 0.15,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 172
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.14,
+    "photo": 0.86,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.29,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.14,
+    "cutout": 0.43,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0.14,
+    "landscape": 0.71,
+    "sizeContrast": 6.1,
+    "tags": [
+     "textOn",
+     "cutout"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.6,
+   "sequence": [
+    "strip",
+    "hero",
+    "image",
+    "image",
+    "image",
+    "image",
+    "image",
+    "image",
+    "form",
+    "image",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.473,
+  0.625,
+  0.275,
+  0.333,
+  0.6,
+  1,
+  0.583,
+  0.375,
+  0.25,
+  0.2,
+  0.15,
+  1,
+  0,
+  0,
+  1,
+  0.069,
+  0.56,
+  0.32,
+  0.14,
+  0,
+  0,
+  0,
+  0.29,
+  0,
+  0.43,
+  0.14,
+  0,
+  0,
+  0.14,
+  0.524
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

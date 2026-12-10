@@ -1,0 +1,222 @@
+{
+ "id": "htmldesign-jko",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "jko",
+  "page": "https://html.design/download/jko-interior-design-website-templates/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "split",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.15,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.68,
+     "columns": 4,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.58,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.75,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.86,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.35,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.47,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.28,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.48,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.68,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 4
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.25,
+    "upperShare": 0.07,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.007,
+    "paletteSize": 2,
+    "imageShare": 0.277
+   },
+   "density": {
+    "charsPerScreen": 614
+   },
+   "imageDesign": {
+    "count": 5,
+    "illus": 0.2,
+    "photo": 0.8,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.2,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.2,
+    "faded": 0,
+    "portrait": 0.2,
+    "square": 0.6,
+    "landscape": 0.2,
+    "sizeContrast": 8.2,
+    "tags": [
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.3,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.313,
+  0.625,
+  0.575,
+  0.667,
+  0.567,
+  1,
+  0.625,
+  0.75,
+  0.25,
+  0.25,
+  0.07,
+  1,
+  0.028,
+  0.25,
+  0.277,
+  0.246,
+  0.56,
+  0.31,
+  0.2,
+  0,
+  0,
+  0,
+  0.2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.2,
+  0.609
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

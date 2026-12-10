@@ -1,0 +1,233 @@
+{
+ "id": "htmldesign-hopta",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "hopta",
+  "page": "https://html.design/download/hopta-pet-food-subscription-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "grid",
+    "grid",
+    "grid",
+    "grid",
+    "grid",
+    "text",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.88,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.45,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.12,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.45,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.17,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.2,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.19,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.9,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.06,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.16,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.02,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.45,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.88,
+    "imgPos": "right",
+    "align": "start",
+    "headSize": 89,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 10.77,
+    "levels": 12,
+    "weights": [
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.06,
+    "upperShare": 0.07,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 7.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.341,
+    "paletteSize": 6,
+    "imageShare": 0.097
+   },
+   "density": {
+    "charsPerScreen": 517
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0.6,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.1,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.3,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.1,
+    "square": 0.3,
+    "landscape": 0.6,
+    "sizeContrast": 11.9,
+    "tags": [
+     "rounded",
+     "tinted",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 15,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.587,
+  0.688,
+  0.613,
+  0.667,
+  0.733,
+  0.5,
+  1,
+  1,
+  0.75,
+  0.06,
+  0.07,
+  1,
+  1,
+  0.75,
+  0.097,
+  0.207,
+  0.71,
+  0.5,
+  0,
+  0.6,
+  0,
+  0,
+  0.1,
+  0,
+  0,
+  0.3,
+  0,
+  0,
+  0.1,
+  0.717
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

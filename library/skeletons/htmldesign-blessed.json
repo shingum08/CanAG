@@ -1,0 +1,194 @@
+{
+ "id": "htmldesign-blessed",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "blessed",
+  "page": "https://html.design/download/blessed-best-wedding-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.4,
+   "sequence": [
+    "hero",
+    "split",
+    "grid",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.7,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.24,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.81,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.22,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.27,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.7,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.41,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.7,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 75,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 4.41,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.98,
+    "upperShare": 0.02,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 3.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.298,
+    "paletteSize": 3,
+    "imageShare": 0.218
+   },
+   "density": {
+    "charsPerScreen": 400
+   },
+   "imageDesign": {
+    "count": 3,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0.67,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.33,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.67,
+    "shadow": 0,
+    "fullBleed": 0.33,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.67,
+    "landscape": 0.33,
+    "sizeContrast": 5.9,
+    "tags": [
+     "circle",
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.6,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.293,
+  0.438,
+  0.427,
+  0.5,
+  0.583,
+  1,
+  0.735,
+  0.625,
+  0.5,
+  0.98,
+  0.02,
+  1,
+  1,
+  0.375,
+  0.218,
+  0.16,
+  0.35,
+  0.22,
+  0,
+  0,
+  0.67,
+  0,
+  0.33,
+  0,
+  0.67,
+  0,
+  0,
+  0,
+  0,
+  0.514
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

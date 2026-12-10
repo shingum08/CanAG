@@ -1,0 +1,207 @@
+{
+ "id": "startbootstrap-new-age",
+ "kind": "home",
+ "source": {
+  "site": "startbootstrap",
+  "name": "new-age",
+  "page": "https://github.com/StartBootstrap/startbootstrap-new-age",
+  "license": "MIT",
+  "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 3.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "split",
+    "text",
+    "cta",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.26,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.36,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.21,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.5,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.8,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.3,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.16,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.86,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 80,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 20,
+    "ratio": 4,
+    "levels": 7,
+    "weights": [
+     300,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.53,
+    "upperShare": 0,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.172,
+    "paletteSize": 4,
+    "imageShare": 0.284
+   },
+   "density": {
+    "charsPerScreen": 246
+   },
+   "imageDesign": {
+    "count": 5,
+    "illus": 0.4,
+    "photo": 0.6,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 2,
+    "rotated": 0,
+    "textOn": 0.2,
+    "overlay": 0.2,
+    "gray": 0.2,
+    "tinted": 0,
+    "cutout": 0.4,
+    "shadow": 0,
+    "fullBleed": 0.2,
+    "faded": 0,
+    "portrait": 0.4,
+    "square": 0.4,
+    "landscape": 0.2,
+    "sizeContrast": 8.8,
+    "tags": [
+     "overlap",
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "cta",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.253,
+  0.5,
+  0.282,
+  0.333,
+  0.717,
+  0.5,
+  0.667,
+  0.875,
+  0.75,
+  0.53,
+  0,
+  1,
+  0.688,
+  0.5,
+  0.284,
+  0.098,
+  0.4,
+  0.183,
+  0.4,
+  0,
+  0,
+  0.667,
+  0.2,
+  0.2,
+  0.4,
+  0.2,
+  0,
+  0,
+  0.4,
+  0.63
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

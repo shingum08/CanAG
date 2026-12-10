@@ -1,0 +1,214 @@
+{
+ "id": "htmldesign-birdim",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "birdim",
+  "page": "https://html.design/download/birdim-bird-care-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "image",
+    "gallery",
+    "text",
+    "cta",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.04,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.63,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.69,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.7,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.46,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.58,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.26,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.85,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.75,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.04,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 64,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.38,
+    "upperShare": 0.04,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.003,
+    "paletteSize": 2,
+    "imageShare": 0.55
+   },
+   "density": {
+    "charsPerScreen": 268
+   },
+   "imageDesign": {
+    "count": 11,
+    "illus": 0.18,
+    "photo": 0.82,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.27,
+    "overlay": 0.64,
+    "gray": 0,
+    "tinted": 0.27,
+    "cutout": 0.09,
+    "shadow": 0,
+    "fullBleed": 0.27,
+    "faded": 0,
+    "portrait": 0.27,
+    "square": 0.09,
+    "landscape": 0.64,
+    "sizeContrast": 7.2,
+    "tags": [
+     "textOn",
+     "overlay",
+     "tinted",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "image",
+    "gallery",
+    "text",
+    "cta",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.407,
+  0.563,
+  0.5,
+  1,
+  0.867,
+  1,
+  0.667,
+  0.375,
+  0.5,
+  0.38,
+  0.04,
+  1,
+  0.012,
+  0.25,
+  0.55,
+  0.107,
+  0.47,
+  0.3,
+  0.18,
+  0,
+  0,
+  0,
+  0.27,
+  0.64,
+  0.09,
+  0.27,
+  0,
+  0,
+  0.27,
+  0.572
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

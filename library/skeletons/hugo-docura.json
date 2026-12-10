@@ -1,0 +1,150 @@
+{
+ "id": "hugo-docura",
+ "kind": "docs",
+ "source": {
+  "site": "hugo",
+  "name": "docura",
+  "page": "https://themes.gohugo.io/themes/docura/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"docura\" Hugo theme (https://github.com/docura/docura), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1,
+   "sequence": [
+    "nav",
+    "hero",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.82,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.09,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.82,
+    "imgPos": "none",
+    "align": "center",
+    "headSize": 64,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4,
+    "levels": 5,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.43,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.002,
+    "paletteSize": 1,
+    "imageShare": 0
+   },
+   "density": {
+    "charsPerScreen": 148
+   },
+   "imageDesign": {
+    "count": 0,
+    "illus": 0,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 0,
+    "sizeContrast": 0,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1,
+   "sequence": [
+    "nav",
+    "hero",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.75,
+  0.667,
+  0.683,
+  0,
+  0.667,
+  0.625,
+  0.5,
+  0.43,
+  0,
+  1,
+  0.008,
+  0.125,
+  0,
+  0.059,
+  0,
+  0.033,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

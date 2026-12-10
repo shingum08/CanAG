@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-185",
+ "name": "Kylix · Painter",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#0b0b0a",
+  "ink": "#e1dfe2",
+  "accent": "#7f5837",
+  "support": "#bcbbb7",
+  "inkContrast": 14.9,
+  "accentContrast": 3.1,
+  "colors": [
+   {
+    "hex": "#bcbbb7",
+    "share": 0.353
+   },
+   {
+    "hex": "#0b0b0a",
+    "share": 0.229
+   },
+   {
+    "hex": "#e1dfe2",
+    "share": 0.128
+   },
+   {
+    "hex": "#1b1815",
+    "share": 0.099
+   },
+   {
+    "hex": "#7f5837",
+    "share": 0.097
+   },
+   {
+    "hex": "#42372c",
+    "share": 0.095
+   }
+  ],
+  "meanSat": 0.14,
+  "query": "fauvism",
+  "source": {
+   "title": "Kylix (Drinking Cup)",
+   "artist": "Penthesilea Painter",
+   "date": "about 460 BCE",
+   "url": "https://www.artic.edu/artworks/185",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Penthesilea Painter. Kylix (Drinking Cup), about 460 BCE. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Rowdies",
+   "category": "Display",
+   "weight": 300,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/rowdies/OFL.txt"
+  },
+  "body": {
+   "family": "Cormorant",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cormorant/OFL.txt"
+  },
+  "korean": {
+   "family": "Yeon Sung",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/yeonsung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

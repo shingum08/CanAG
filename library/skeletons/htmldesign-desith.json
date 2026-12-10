@@ -1,0 +1,192 @@
+{
+ "id": "htmldesign-desith",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "desith",
+  "page": "https://html.design/download/one-page-interior-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.8,
+   "sequence": [
+    "hero",
+    "text",
+    "split",
+    "text",
+    "text",
+    "form",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.7,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.79,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.27,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.63,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.5,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.28,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.6,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.7,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.6,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.103,
+    "paletteSize": 4,
+    "imageShare": 0.258
+   },
+   "density": {
+    "charsPerScreen": 423
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.14,
+    "photo": 0.86,
+    "rounded": 0,
+    "circle": 0.14,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.14,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.14,
+    "landscape": 0.86,
+    "sizeContrast": 9.8,
+    "tags": [
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.9,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.32,
+  0.438,
+  0.357,
+  0.333,
+  0.583,
+  1,
+  0.625,
+  0.5,
+  0.25,
+  0.6,
+  0,
+  1,
+  0.412,
+  0.5,
+  0.258,
+  0.169,
+  0.56,
+  0.263,
+  0.14,
+  0,
+  0.14,
+  0,
+  0.14,
+  0,
+  0,
+  0.14,
+  0,
+  0,
+  0,
+  0.661
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

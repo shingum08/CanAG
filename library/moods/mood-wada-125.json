@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-125",
+ "name": "와다 배색 125 · Fawn + Cerulian Blue",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#40456a",
+  "ink": "#f6f4ee",
+  "accent": "#0093a5",
+  "support": "#d1b0a7",
+  "inkContrast": 8.4,
+  "accentContrast": 2.5,
+  "colors": [
+   {
+    "hex": "#d1b0a7",
+    "name": "Fawn",
+    "share": 0.333
+   },
+   {
+    "hex": "#0093a5",
+    "name": "Cerulian Blue",
+    "share": 0.333
+   },
+   {
+    "hex": "#40456a",
+    "name": "Violet Blue",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.53,
+  "query": "와다 배색 125",
+  "source": {
+   "title": "배색 125: Fawn · Cerulian Blue · Violet Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 125 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Inconsolata",
+   "category": "Monospace",
+   "weight": 500,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/inconsolata/OFL.txt"
+  },
+  "body": {
+   "family": "Fira Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/firasans/OFL.txt"
+  },
+  "korean": {
+   "family": "Sunflower",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/sunflower/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded",
+   "gray"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

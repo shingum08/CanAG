@@ -1,0 +1,215 @@
+{
+ "id": "htmldesign-cristmax",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "cristmax",
+  "page": "https://html.design/download/christmas-landing-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "split",
+    "image",
+    "text",
+    "gallery",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.08,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.91,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.24,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.69,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.13,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.42,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.81,
+     "columns": 6,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.99,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.24,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.08,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 35,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 3.06,
+    "levels": 8,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.5,
+    "upperShare": 0.02,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 3.9
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.002,
+    "paletteSize": 2,
+    "imageShare": 0.604
+   },
+   "density": {
+    "charsPerScreen": 293
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.36,
+    "photo": 0.64,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.21,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.57,
+    "shadow": 0,
+    "fullBleed": 0.29,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.21,
+    "landscape": 0.79,
+    "sizeContrast": 4.8,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "image",
+    "image",
+    "cta",
+    "grid",
+    "form",
+    "strip"
+   ],
+   "maxColumns": 6,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.453,
+  0.563,
+  0.527,
+  1,
+  0.9,
+  1,
+  0.51,
+  1,
+  0.5,
+  0.5,
+  0.02,
+  1,
+  0.008,
+  0.25,
+  0.604,
+  0.117,
+  0.39,
+  0.237,
+  0.36,
+  0,
+  0,
+  0,
+  0.21,
+  0,
+  0.57,
+  0,
+  0,
+  0,
+  0,
+  0.454
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

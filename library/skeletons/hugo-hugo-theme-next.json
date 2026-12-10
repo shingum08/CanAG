@@ -1,0 +1,152 @@
+{
+ "id": "hugo-hugo-theme-next",
+ "kind": "docs",
+ "source": {
+  "site": "hugo",
+  "name": "hugo-theme-next",
+  "page": "https://themes.gohugo.io/themes/hugo-theme-next/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"hugo-theme-next\" Hugo theme (https://github.com/hugo-next/hugo-theme-next), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.6,
+   "sequence": [
+    "hero",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 8.38,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.2,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 8.38,
+    "imgPos": "none",
+    "align": "center",
+    "headSize": 27,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 18,
+    "ratio": 1.5,
+    "levels": 5,
+    "weights": [
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.22,
+    "upperShare": 0,
+    "fontCount": 4
+   },
+   "spacing": {
+    "padToBody": 1.1
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.2,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.001
+   },
+   "density": {
+    "charsPerScreen": 423
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 1,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 1,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "cta",
+    "cta",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "nav",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.573,
+  0.125,
+  0.375,
+  0.333,
+  1,
+  0,
+  0.25,
+  0.625,
+  1,
+  0.22,
+  0,
+  0.2,
+  0.004,
+  0.25,
+  0.001,
+  0.169,
+  0.11,
+  0.317,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

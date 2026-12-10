@@ -1,0 +1,184 @@
+{
+ "id": "htmldesign-interial",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "interial",
+  "page": "https://html.design/download/interial-real-estate-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.5,
+   "sequence": [
+    "hero",
+    "grid",
+    "text",
+    "image",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.22,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.77,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.23,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.39,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.89,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 58,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.41,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.96,
+    "upperShare": 0.1,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 2.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.03,
+    "paletteSize": 6,
+    "imageShare": 0.477
+   },
+   "density": {
+    "charsPerScreen": 358
+   },
+   "imageDesign": {
+    "count": 6,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.33,
+    "overlay": 0,
+    "gray": 0.33,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.33,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 2.8,
+    "tags": [
+     "textOn",
+     "gray",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.7,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "image",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.3,
+  0.375,
+  0.375,
+  0.667,
+  0.742,
+  1,
+  0.568,
+  0.625,
+  0.25,
+  0.96,
+  0.1,
+  1,
+  0.12,
+  0.75,
+  0.477,
+  0.143,
+  0.21,
+  0.223,
+  0,
+  0,
+  0,
+  0,
+  0.33,
+  0,
+  0,
+  0.33,
+  0,
+  0,
+  0,
+  0.298
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

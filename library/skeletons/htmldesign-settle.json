@@ -1,0 +1,216 @@
+{
+ "id": "htmldesign-settle",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "settle",
+  "page": "https://html.design/download/settle-wedding-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.2,
+   "sequence": [
+    "strip",
+    "hero",
+    "strip",
+    "image",
+    "split",
+    "gallery",
+    "form",
+    "footer",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "strip",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.66,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.12,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.24,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.62,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.28,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.67,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.82,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.66,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 63,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.71,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.53,
+    "upperShare": 0.01,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.06,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.698
+   },
+   "density": {
+    "charsPerScreen": 280
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.21,
+    "photo": 0.79,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.21,
+    "overlay": 0.43,
+    "gray": 0,
+    "tinted": 0.07,
+    "cutout": 0.14,
+    "shadow": 0.07,
+    "fullBleed": 0.21,
+    "faded": 0,
+    "portrait": 0.21,
+    "square": 0.21,
+    "landscape": 0.57,
+    "sizeContrast": 9.5,
+    "tags": [
+     "textOn",
+     "overlay",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.4,
+   "sequence": [
+    "strip",
+    "cta",
+    "strip",
+    "image",
+    "text",
+    "gallery",
+    "form",
+    "footer",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.413,
+  0.563,
+  0.36,
+  0.5,
+  0.55,
+  1,
+  0.618,
+  0.625,
+  0.25,
+  0.53,
+  0.01,
+  0.06,
+  0.004,
+  0.25,
+  0.698,
+  0.112,
+  0.47,
+  0.347,
+  0.21,
+  0,
+  0,
+  0,
+  0.21,
+  0.43,
+  0.14,
+  0.07,
+  0,
+  0.07,
+  0.21,
+  0.652
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

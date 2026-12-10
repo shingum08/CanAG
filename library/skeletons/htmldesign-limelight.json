@@ -1,0 +1,225 @@
+{
+ "id": "htmldesign-limelight",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "limelight",
+  "page": "https://html.design/download/limelight-furniture-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "text",
+    "grid",
+    "text",
+    "split",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.2,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.73,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.3,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.71,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.61,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.38,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.54,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.48,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.97,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.65,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.77,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.58,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.89,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 85,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.26,
+    "upperShare": 0.05,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.393
+   },
+   "density": {
+    "charsPerScreen": 315
+   },
+   "imageDesign": {
+    "count": 15,
+    "illus": 0.2,
+    "photo": 0.8,
+    "rounded": 0,
+    "circle": 0.13,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.13,
+    "overlay": 0,
+    "gray": 0.13,
+    "tinted": 0,
+    "cutout": 0.07,
+    "shadow": 0,
+    "fullBleed": 0.13,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.53,
+    "landscape": 0.47,
+    "sizeContrast": 8.7,
+    "tags": [
+     "circle",
+     "textOn",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 13.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.52,
+  0.625,
+  0.475,
+  0.667,
+  0.742,
+  1,
+  0.833,
+  0.75,
+  0.5,
+  0.26,
+  0.05,
+  1,
+  0.004,
+  0.25,
+  0.393,
+  0.126,
+  0.47,
+  0.457,
+  0.2,
+  0,
+  0.13,
+  0,
+  0.13,
+  0,
+  0.07,
+  0.13,
+  0,
+  0,
+  0,
+  0.626
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

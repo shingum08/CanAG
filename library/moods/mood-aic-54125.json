@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-54125",
+ "name": "Panel · Courtois",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#dad5d0",
+  "ink": "#0e1318",
+  "accent": "#856b4e",
+  "support": "#564b3e",
+  "inkContrast": 12.8,
+  "accentContrast": 3.4,
+  "colors": [
+   {
+    "hex": "#dad5d0",
+    "share": 0.258
+   },
+   {
+    "hex": "#856b4e",
+    "share": 0.226
+   },
+   {
+    "hex": "#564b3e",
+    "share": 0.202
+   },
+   {
+    "hex": "#a18c75",
+    "share": 0.142
+   },
+   {
+    "hex": "#baaa9a",
+    "share": 0.11
+   },
+   {
+    "hex": "#0e1318",
+    "share": 0.061
+   }
+  ],
+  "meanSat": 0.24,
+  "query": "botanical illustration",
+  "source": {
+   "title": "Panel",
+   "artist": "Courtois",
+   "date": "1732/33",
+   "url": "https://www.artic.edu/artworks/54125",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Courtois. Panel, 1732/33. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Courier Prime",
+   "category": "Monospace",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/courierprime/OFL.txt"
+  },
+  "body": {
+   "family": "Roboto Serif",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/robotoserif/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "gray",
+   "shadow"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

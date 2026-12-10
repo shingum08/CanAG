@@ -1,0 +1,235 @@
+{
+ "id": "htmldesign-grow-business-html",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "grow-business-html",
+  "page": "https://html.design/download/grow-your-business-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "split",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.54,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.65,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.64,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.65,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.09,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.73,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.42,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.44,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.54,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 60,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.08,
+    "upperShare": 0.05,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 6.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.027,
+    "paletteSize": 3,
+    "imageShare": 0.269
+   },
+   "density": {
+    "charsPerScreen": 664
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.78,
+    "photo": 0.22,
+    "rounded": 0,
+    "circle": 0.11,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.22,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.22,
+    "shadow": 0,
+    "fullBleed": 0.22,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.67,
+    "landscape": 0.33,
+    "sizeContrast": 45.9,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.2,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "image",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "form",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.353,
+  0.688,
+  0.455,
+  0.667,
+  0.45,
+  1,
+  0.625,
+  0.625,
+  0.25,
+  0.08,
+  0.05,
+  1,
+  0.108,
+  0.375,
+  0.269,
+  0.266,
+  0.63,
+  0.307,
+  0.78,
+  0,
+  0.11,
+  0,
+  0.22,
+  0,
+  0.22,
+  0,
+  0,
+  0,
+  0,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

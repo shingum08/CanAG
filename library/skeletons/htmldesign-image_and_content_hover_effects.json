@@ -1,0 +1,147 @@
+{
+ "id": "htmldesign-image_and_content_hover_effects",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "image_and_content_hover_effects",
+  "page": "https://html.design/download/responsive-content-image-hover-effects/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.2,
+   "sequence": [
+    "hero",
+    "gallery"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 2.76,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 5.43,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 2.76,
+    "imgPos": "none",
+    "align": "center",
+    "headSize": 38,
+    "columns": 3
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 2.71,
+    "levels": 4,
+    "weights": [
+     400,
+     600,
+     700
+    ],
+    "centerShare": 1,
+    "upperShare": 0.2,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 2.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 583
+   },
+   "imageDesign": {
+    "count": 55,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 28,
+    "rotated": 0,
+    "textOn": 0.56,
+    "overlay": 0.11,
+    "gray": 0.22,
+    "tinted": 0.07,
+    "cutout": 0.75,
+    "shadow": 0.93,
+    "fullBleed": 0.02,
+    "faded": 0,
+    "portrait": 0.02,
+    "square": 0,
+    "landscape": 0.98,
+    "sizeContrast": 74.5,
+    "tags": [
+     "overlap",
+     "textOn",
+     "overlay",
+     "cutout",
+     "shadow",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 21.5,
+   "sequence": [
+    "hero",
+    "gallery"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.547,
+  0.125,
+  0.75,
+  0.5,
+  1,
+  0,
+  0.452,
+  0.5,
+  0.25,
+  1,
+  0.2,
+  1,
+  0,
+  0,
+  1,
+  0.233,
+  0.21,
+  0.717,
+  0,
+  0,
+  0,
+  1,
+  0.56,
+  0.11,
+  0.75,
+  0.29,
+  0,
+  0.93,
+  0.02,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

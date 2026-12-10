@@ -118,6 +118,46 @@
     {
       "site": "Canva",
       "이유": "약관상 템플릿을 밖으로 빼 모으기 금지. 계정 연결로 캔바 안에서만 사용"
+    },
+    {
+      "site": "CodePen",
+      "이유": "공개 작품은 MIT라 쓸 수 있으나 서버에서 접속이 막힘(403). 필요하면 학교 PC 크롬으로."
+    },
+    {
+      "site": "Codrops(tympanus.net)",
+      "이유": "사이트 접속이 막힘(403). GitHub 저장소 일부는 MIT라 나중에 저장소를 받아 쓸 수 있음."
+    }
+  ],
+  "moods": [
+    {
+      "id": "aic",
+      "name": "시카고 미술관(Art Institute of Chicago) 퍼블릭 도메인 작품",
+      "use": "분위기 카드의 색 팔레트(작품 그림에서 대표색 6개를 계산)",
+      "license": "CC0",
+      "license_url": "https://www.artic.edu/image-licensing",
+      "license_checked": "2026-12-10",
+      "license_note": "퍼블릭 도메인 작품 이미지는 CC0, API 데이터도 CC0. 표기 요청: 작가. 제목, 연도. The Art Institute of Chicago. 작품 그림은 workspace/에만 두고 저장소에는 색 값과 출처만.",
+      "how": "api.artic.edu 검색(is_public_domain=true) → IIIF 200px 그림"
+    },
+    {
+      "id": "wada",
+      "name": "와다 산조 『배색총감(A Dictionary of Colour Combinations)』 1933–34",
+      "use": "분위기 카드의 색 팔레트(3~4색 배색 228가지)",
+      "license": "데이터 MIT / 원작 일본 기준 저작권 만료",
+      "license_url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+      "license_checked": "2026-12-10",
+      "license_note": "데이터 저장소 LICENSE.md가 MIT. 원작 저자 1967년 사망 → 일본 보호기간(사후 50년) 2017년 말 만료. 다른 나라 기준은 확인 필요. 색 조합 자체는 사실 정보에 가깝다.",
+      "how": "colors.json을 받아 배색 번호별로 묶음"
+    },
+    {
+      "id": "googlefonts",
+      "name": "Google Fonts",
+      "use": "분위기 카드의 제목·본문·한글 글꼴",
+      "license": "OFL-1.1 / Apache-2.0 / UFL-1.0 (글꼴마다 카드에 적음)",
+      "license_url": "https://github.com/google/fonts",
+      "license_checked": "2026-12-10",
+      "license_note": "글꼴마다 google/fonts 저장소의 ofl/·apache/·ufl/ 폴더에 라이선스 파일이 실제로 있는지 확인한 것만 씀. 못 찾은 2개(Tinos, M PLUS Rounded 1c)는 뺌.",
+      "how": "fonts.google.com/metadata/fonts 목록"
     }
   ]
 }

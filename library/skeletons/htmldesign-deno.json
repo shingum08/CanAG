@@ -1,0 +1,194 @@
+{
+ "id": "htmldesign-deno",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "deno",
+  "page": "https://html.design/download/deno-casino-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.7,
+   "sequence": [
+    "hero",
+    "image",
+    "split",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.87,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.96,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.86,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.44,
+     "align": "right"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.18,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.33,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.89,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.59,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.64,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.87,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 75,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.29,
+    "levels": 3,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.28,
+    "upperShare": 0.06,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.005,
+    "paletteSize": 2,
+    "imageShare": 0.566
+   },
+   "density": {
+    "charsPerScreen": 434
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.29,
+    "photo": 0.71,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.43,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.29,
+    "shadow": 0,
+    "fullBleed": 0.43,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.43,
+    "landscape": 0.57,
+    "sizeContrast": 2.4,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.4,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "text"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.38,
+  0.438,
+  0.427,
+  0.5,
+  0.725,
+  1,
+  0.882,
+  0.375,
+  0.25,
+  0.28,
+  0.06,
+  1,
+  0.02,
+  0.25,
+  0.566,
+  0.174,
+  0.53,
+  0.28,
+  0.29,
+  0,
+  0,
+  0,
+  0.43,
+  0,
+  0.29,
+  0,
+  0,
+  0,
+  0,
+  0.253
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

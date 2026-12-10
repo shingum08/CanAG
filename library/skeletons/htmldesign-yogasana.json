@@ -1,0 +1,214 @@
+{
+ "id": "htmldesign-yogasana",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "yogasana",
+  "page": "https://html.design/download/yoga-fitness-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.7,
+   "sequence": [
+    "hero",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.78,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.23,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.07,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.66,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.41,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.12,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.51,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.6,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.41,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.81,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.93,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.78,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 150,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 8.82,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.5,
+    "upperShare": 0.07,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.012,
+    "paletteSize": 2,
+    "imageShare": 0.273
+   },
+   "density": {
+    "charsPerScreen": 268
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.8,
+    "photo": 0.2,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.1,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0.1,
+    "faded": 0,
+    "portrait": 0.1,
+    "square": 0.5,
+    "landscape": 0.4,
+    "sizeContrast": 3.8,
+    "tags": [
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.7,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "cta",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.513,
+  0.563,
+  0.417,
+  0.5,
+  0.65,
+  1,
+  1,
+  0.5,
+  0.5,
+  0.5,
+  0.07,
+  1,
+  0.048,
+  0.25,
+  0.273,
+  0.107,
+  0.53,
+  0.357,
+  0.8,
+  0,
+  0,
+  0,
+  0.1,
+  0,
+  0.5,
+  0,
+  0,
+  0,
+  0.1,
+  0.387
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

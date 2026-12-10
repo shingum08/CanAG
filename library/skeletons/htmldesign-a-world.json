@@ -1,0 +1,214 @@
+{
+ "id": "htmldesign-a-world",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "a-world",
+  "page": "https://html.design/download/adventure-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "split",
+    "split",
+    "text",
+    "text",
+    "cta",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.95,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.82,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.37,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.09,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.94,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.74,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.73,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.72,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 80,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5,
+    "levels": 3,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.71,
+    "upperShare": 0.06,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.003,
+    "paletteSize": 2,
+    "imageShare": 0.542
+   },
+   "density": {
+    "charsPerScreen": 269
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.3,
+    "photo": 0.7,
+    "rounded": 0,
+    "circle": 0.2,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.4,
+    "overlay": 0.1,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.4,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 5.9,
+    "tags": [
+     "circle",
+     "textOn",
+     "overlay",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.1,
+   "sequence": [
+    "hero",
+    "image",
+    "text",
+    "image",
+    "text",
+    "text",
+    "cta",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.42,
+  0.563,
+  0.36,
+  0.333,
+  0.6,
+  1,
+  0.833,
+  0.375,
+  0.5,
+  0.71,
+  0.06,
+  1,
+  0.012,
+  0.25,
+  0.542,
+  0.108,
+  0.56,
+  0.237,
+  0.3,
+  0,
+  0.2,
+  0,
+  0.4,
+  0.1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.514
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

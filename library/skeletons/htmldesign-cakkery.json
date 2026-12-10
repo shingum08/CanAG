@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-cakkery",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "cakkery",
+  "page": "https://html.design/download/cakkery-cakes-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.9,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.18,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.55,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.54,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.12,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.13,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.73,
+     "columns": 6,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.59,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.12,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.44,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.48,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.9,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 56,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 3.73,
+    "levels": 6,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.23,
+    "upperShare": 0.01,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.32,
+    "paletteSize": 2,
+    "imageShare": 0.218
+   },
+   "density": {
+    "charsPerScreen": 420
+   },
+   "imageDesign": {
+    "count": 19,
+    "illus": 0.53,
+    "photo": 0.47,
+    "rounded": 0,
+    "circle": 0.47,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.05,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.11,
+    "cutout": 0.74,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.89,
+    "landscape": 0.11,
+    "sizeContrast": 4.7,
+    "tags": [
+     "circle",
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "text",
+    "text",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 6,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.347,
+  0.5,
+  0.657,
+  1,
+  0.75,
+  0.5,
+  0.622,
+  0.75,
+  0.75,
+  0.23,
+  0.01,
+  1,
+  1,
+  0.25,
+  0.218,
+  0.168,
+  0.6,
+  0.337,
+  0.53,
+  0,
+  0.47,
+  0,
+  0.05,
+  0,
+  0.74,
+  0.11,
+  0,
+  0,
+  0,
+  0.448
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

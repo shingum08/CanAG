@@ -1,0 +1,112 @@
+{
+ "id": "mood-wada-250",
+ "name": "와다 배색 250 · Pyrite Yellow + Peach Red",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#bce4e5",
+  "ink": "#111111",
+  "accent": "#00b49b",
+  "support": "#cab356",
+  "inkContrast": 13.8,
+  "accentContrast": 1.9,
+  "colors": [
+   {
+    "hex": "#cab356",
+    "name": "Pyrite Yellow",
+    "share": 0.25
+   },
+   {
+    "hex": "#f15a30",
+    "name": "Peach Red",
+    "share": 0.25
+   },
+   {
+    "hex": "#00b49b",
+    "name": "Sea Green",
+    "share": 0.25
+   },
+   {
+    "hex": "#bce4e5",
+    "name": "Nile Blue",
+    "share": 0.25
+   }
+  ],
+  "meanSat": 0.64,
+  "query": "와다 배색 250",
+  "source": {
+   "title": "배색 250: Pyrite Yellow · Peach Red · Sea Green · Nile Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 250 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Cormorant",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cormorant/OFL.txt"
+  },
+  "body": {
+   "family": "IBM Plex Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsans/OFL.txt"
+  },
+  "korean": {
+   "family": "Gugi",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gugi/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "circle"
+  ]
+ },
+ "shape": {
+  "corners": "알약 모양(완전히 둥근 끝)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

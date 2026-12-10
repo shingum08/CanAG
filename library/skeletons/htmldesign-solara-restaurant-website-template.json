@@ -1,0 +1,227 @@
+{
+ "id": "htmldesign-solara-restaurant-website-template",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "solara-restaurant-website-template",
+  "page": "https://html.design/download/solara-restaurant-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "text",
+    "image",
+    "text",
+    "grid",
+    "grid",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.91,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.17,
+     "align": "start"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.73,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.91,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.65,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.73,
+     "columns": 3,
+     "imgPos": "right",
+     "imgShare": 0.6,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.36,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.65,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.43,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 12.14,
+    "levels": 9,
+    "weights": [
+     300,
+     400,
+     500,
+     600
+    ],
+    "centerShare": 0.23,
+    "upperShare": 0.11,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.002,
+    "paletteSize": 2,
+    "imageShare": 0.376
+   },
+   "density": {
+    "charsPerScreen": 388
+   },
+   "imageDesign": {
+    "count": 6,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0.5,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.33,
+    "overlay": 0.17,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.17,
+    "shadow": 0,
+    "fullBleed": 0.33,
+    "faded": 0.33,
+    "portrait": 0.5,
+    "square": 0.17,
+    "landscape": 0.33,
+    "sizeContrast": 2.4,
+    "tags": [
+     "rounded",
+     "textOn",
+     "overlay",
+     "illus",
+     "fullBleed",
+     "portrait"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.8,
+   "sequence": [
+    "hero",
+    "nav",
+    "split",
+    "text",
+    "image",
+    "text",
+    "image",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.625,
+  0.475,
+  0.667,
+  0.833,
+  1,
+  1,
+  1,
+  0.5,
+  0.23,
+  0.11,
+  1,
+  0.008,
+  0.25,
+  0.376,
+  0.155,
+  0.76,
+  0.26,
+  1,
+  0.5,
+  0,
+  0,
+  0.33,
+  0.17,
+  0.17,
+  0,
+  0,
+  0,
+  0.5,
+  0.253
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "htmldesign-microo",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "microo",
+  "page": "https://html.design/download/radio-podcast-mic-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "text",
+    "gallery",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.17,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "right"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.87,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.68,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.22,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.46,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.75,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.98,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.57,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.1,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 64,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.76,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.51,
+    "upperShare": 0.01,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.195,
+    "paletteSize": 6,
+    "imageShare": 0.313
+   },
+   "density": {
+    "charsPerScreen": 434
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.11,
+    "photo": 0.89,
+    "rounded": 0.11,
+    "circle": 0.67,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.11,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.11,
+    "shadow": 0,
+    "fullBleed": 0.11,
+    "faded": 0,
+    "portrait": 0.11,
+    "square": 0.67,
+    "landscape": 0.22,
+    "sizeContrast": 11.7,
+    "tags": [
+     "circle",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "gallery",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.413,
+  0.5,
+  0.375,
+  0.5,
+  0.917,
+  1,
+  0.627,
+  0.375,
+  0.25,
+  0.51,
+  0.01,
+  1,
+  0.78,
+  0.75,
+  0.313,
+  0.174,
+  0.47,
+  0.36,
+  0.11,
+  0.11,
+  0.67,
+  0,
+  0.11,
+  0,
+  0.11,
+  0,
+  0,
+  0,
+  0.11,
+  0.712
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

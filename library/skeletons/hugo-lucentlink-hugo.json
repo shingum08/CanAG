@@ -1,0 +1,149 @@
+{
+ "id": "hugo-lucentlink-hugo",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "lucentlink-hugo",
+  "page": "https://themes.gohugo.io/themes/lucentlink-hugo/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"lucentlink-hugo\" Hugo theme (https://github.com/cx48/LucentLink-Hugo), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 2.6,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "none",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 2.14,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.08,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0,
+    "paletteSize": 2,
+    "imageShare": 0.021
+   },
+   "density": {
+    "charsPerScreen": 425
+   },
+   "imageDesign": {
+    "count": 2,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0.5,
+    "circle": 0.5,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0.5,
+    "gray": 0,
+    "tinted": 0.5,
+    "cutout": 0.5,
+    "shadow": 0.5,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 1,
+    "tags": [
+     "circle",
+     "rounded",
+     "overlay",
+     "cutout",
+     "shadow"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.8,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text",
+    "text"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.173,
+  0.063,
+  0.25,
+  0.167,
+  0.833,
+  0,
+  0.357,
+  0.5,
+  0.25,
+  0.08,
+  0,
+  0.07,
+  0,
+  0.25,
+  0.021,
+  0.17,
+  0,
+  0.093,
+  0,
+  0.5,
+  0.5,
+  0,
+  0,
+  0.5,
+  0.5,
+  0.5,
+  0,
+  0.5,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

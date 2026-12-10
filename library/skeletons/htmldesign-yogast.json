@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-yogast",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "yogast",
+  "page": "https://html.design/download/yogast-sports-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "image",
+    "split",
+    "image",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.46,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.55,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.41,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.96,
+     "columns": 2,
+     "imgPos": "bottom",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.11,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.4,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.48,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.46,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 50,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 2.94,
+    "levels": 3,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.98,
+    "upperShare": 0.04,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 261
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0.2,
+    "photo": 0.8,
+    "rounded": 0,
+    "circle": 0.5,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0.3,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.1,
+    "shadow": 0.3,
+    "fullBleed": 0.2,
+    "faded": 0,
+    "portrait": 0.1,
+    "square": 0.6,
+    "landscape": 0.3,
+    "sizeContrast": 19.3,
+    "tags": [
+     "circle",
+     "overlap",
+     "textOn",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "image",
+    "split",
+    "image",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.353,
+  0.5,
+  0.345,
+  0.5,
+  0.383,
+  1,
+  0.49,
+  0.375,
+  0.25,
+  0.98,
+  0.04,
+  1,
+  0,
+  0,
+  1,
+  0.104,
+  0.53,
+  0.227,
+  0.2,
+  0,
+  0.5,
+  0.333,
+  0.3,
+  0,
+  0.1,
+  0,
+  0,
+  0.3,
+  0.1,
+  0.857
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

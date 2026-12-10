@@ -1,0 +1,235 @@
+{
+ "id": "htmldesign-drokula",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "drokula",
+  "page": "https://html.design/download/drokula-spa-salon-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.6,
+   "sequence": [
+    "hero",
+    "grid",
+    "text",
+    "grid",
+    "split",
+    "cta",
+    "text",
+    "form",
+    "image",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.94,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.83,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.8,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.58,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.94,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.31,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.81,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.33,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.52,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.65,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.2,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.44,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.94,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.49,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 72,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.37,
+    "upperShare": 0.09,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7.8
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 3,
+    "imageShare": 0.392
+   },
+   "density": {
+    "charsPerScreen": 423
+   },
+   "imageDesign": {
+    "count": 18,
+    "illus": 0.44,
+    "photo": 0.56,
+    "rounded": 0,
+    "circle": 0.11,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.06,
+    "overlay": 0,
+    "gray": 0.06,
+    "tinted": 0.11,
+    "cutout": 0.17,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.78,
+    "landscape": 0.22,
+    "sizeContrast": 12.3,
+    "tags": [
+     "circle",
+     "cutout",
+     "illus",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.5,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "text",
+    "form",
+    "image",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.507,
+  0.688,
+  0.522,
+  1,
+  0.833,
+  1,
+  0.75,
+  0.375,
+  0.5,
+  0.37,
+  0.09,
+  1,
+  0,
+  0.375,
+  0.392,
+  0.169,
+  0.78,
+  0.35,
+  0.44,
+  0,
+  0.11,
+  0,
+  0.06,
+  0,
+  0.17,
+  0.17,
+  0,
+  0,
+  0,
+  0.727
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

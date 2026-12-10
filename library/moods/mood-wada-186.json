@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-186",
+ "name": "와다 배색 186 · Hay's Russet + Ochraceous Salmon",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#d8a37b",
+  "ink": "#111111",
+  "accent": "#006eb8",
+  "support": "#793327",
+  "inkContrast": 8.5,
+  "accentContrast": 2.4,
+  "colors": [
+   {
+    "hex": "#793327",
+    "name": "Hay's Russet",
+    "share": 0.333
+   },
+   {
+    "hex": "#d8a37b",
+    "name": "Ochraceous Salmon",
+    "share": 0.333
+   },
+   {
+    "hex": "#006eb8",
+    "name": "Blue",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.7,
+  "query": "와다 배색 186",
+  "source": {
+   "title": "배색 186: Hay's Russet · Ochraceous Salmon · Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 186 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Roboto Flex",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/robotoflex/OFL.txt"
+  },
+  "body": {
+   "family": "Andada Pro",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/andadapro/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

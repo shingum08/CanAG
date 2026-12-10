@@ -1,0 +1,183 @@
+{
+ "id": "htmldesign-cs",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "cs",
+  "page": "https://html.design/download/casino-gambling-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.7,
+   "sequence": [
+    "hero",
+    "gallery",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.94,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.17,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.45,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.48,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.11,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.77,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.45,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.94,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.53,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.58,
+    "upperShare": 0.07,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.01,
+    "accentShare": 0.073,
+    "paletteSize": 4,
+    "imageShare": 0.291
+   },
+   "density": {
+    "charsPerScreen": 327
+   },
+   "imageDesign": {
+    "count": 10,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0.1,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.2,
+    "cutout": 0.1,
+    "shadow": 0,
+    "fullBleed": 0.1,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.8,
+    "landscape": 0.2,
+    "sizeContrast": 10.8,
+    "tags": [
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.5,
+   "sequence": [
+    "image",
+    "gallery",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.38,
+  0.375,
+  0.375,
+  0.5,
+  0.783,
+  1,
+  0.588,
+  0.625,
+  0.25,
+  0.58,
+  0.07,
+  0.01,
+  0.292,
+  0.5,
+  0.291,
+  0.131,
+  0.53,
+  0.283,
+  0,
+  0,
+  0.1,
+  0,
+  0,
+  0,
+  0.1,
+  0.2,
+  0,
+  0,
+  0,
+  0.689
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

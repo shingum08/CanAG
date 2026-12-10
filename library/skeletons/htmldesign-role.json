@@ -1,0 +1,204 @@
+{
+ "id": "htmldesign-role",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "role",
+  "page": "https://html.design/download/role-photography-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.1,
+   "sequence": [
+    "nav",
+    "strip",
+    "hero",
+    "image",
+    "image",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.12,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.87,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.95,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.16,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.67,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.54,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.87,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 40,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 4,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.21,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 1.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.044,
+    "paletteSize": 4,
+    "imageShare": 0.703
+   },
+   "density": {
+    "charsPerScreen": 238
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.67,
+    "photo": 0.33,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0.33,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.44,
+    "shadow": 0,
+    "fullBleed": 0.44,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.56,
+    "landscape": 0.44,
+    "sizeContrast": 3.9,
+    "tags": [
+     "overlap",
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5.8,
+   "sequence": [
+    "strip",
+    "hero",
+    "image",
+    "image",
+    "form",
+    "cta",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.34,
+  0.5,
+  0.407,
+  0.5,
+  0.725,
+  1,
+  0.417,
+  0.5,
+  0.25,
+  0.21,
+  0,
+  1,
+  0.176,
+  0.5,
+  0.703,
+  0.095,
+  0.17,
+  0.193,
+  0.67,
+  0,
+  0,
+  0.333,
+  0.33,
+  0,
+  0.44,
+  0,
+  0,
+  0,
+  0,
+  0.394
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

@@ -1,0 +1,212 @@
+{
+ "id": "github-tt-landing-page",
+ "kind": "home",
+ "source": {
+  "site": "github",
+  "name": "tt-landing-page",
+  "page": "https://github.com/tailwindtoolbox/Landing-Page",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by tailwindtoolbox/Landing-Page (https://github.com/tailwindtoolbox/Landing-Page), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "text",
+    "strip",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.74,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.47,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.19,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.94,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.18,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.63,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.9,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.16,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.34,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.26,
+     "columns": 5,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.74,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 6,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.17,
+    "upperShare": 0.03,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 2
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.2,
+    "paletteSize": 3,
+    "imageShare": 0.179
+   },
+   "density": {
+    "charsPerScreen": 329
+   },
+   "imageDesign": {
+    "count": 5,
+    "illus": 0.8,
+    "photo": 0.2,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 1,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.6,
+    "shadow": 0,
+    "fullBleed": 0.4,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1.5,
+    "tags": [
+     "overlap",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "text",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.273,
+  0.563,
+  0.417,
+  0.833,
+  0.617,
+  0.5,
+  0.5,
+  0.75,
+  0.25,
+  0.17,
+  0.03,
+  1,
+  0.8,
+  0.375,
+  0.179,
+  0.132,
+  0.2,
+  0.243,
+  0.8,
+  0,
+  0,
+  0.333,
+  0,
+  0,
+  0.6,
+  0,
+  0,
+  0,
+  0,
+  0.117
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

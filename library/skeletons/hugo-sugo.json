@@ -1,0 +1,172 @@
+{
+ "id": "hugo-sugo",
+ "kind": "blog",
+ "source": {
+  "site": "hugo",
+  "name": "sugo",
+  "page": "https://themes.gohugo.io/themes/sugo/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"sugo\" Hugo theme (https://github.com/psugam/sugo), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 3.6,
+   "sequence": [
+    "nav",
+    "text",
+    "hero",
+    "gallery",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.24,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.12,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "top",
+     "imgShare": 0.56,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 2.01,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.44,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.86,
+    "imgPos": "top",
+    "align": "start",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 15,
+    "ratio": 3.2,
+    "levels": 6,
+    "weights": [
+     400,
+     600,
+     700
+    ],
+    "centerShare": 0.01,
+    "upperShare": 0.12,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 1.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.95,
+    "accentShare": 0.002,
+    "paletteSize": 1,
+    "imageShare": 0.295
+   },
+   "density": {
+    "charsPerScreen": 572
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.57,
+    "photo": 0.43,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.57,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 3.3,
+    "tags": [
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 5,
+   "sequence": [
+    "nav",
+    "text",
+    "hero",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.24,
+  0.313,
+  0.3,
+  0.333,
+  0.717,
+  0.6,
+  0.533,
+  0.75,
+  0.75,
+  0.01,
+  0.12,
+  0.95,
+  0.008,
+  0.125,
+  0.295,
+  0.229,
+  0.15,
+  0.167,
+  0.57,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.57,
+  0,
+  0,
+  0,
+  0,
+  0.346
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

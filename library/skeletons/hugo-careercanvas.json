@@ -1,0 +1,227 @@
+{
+ "id": "hugo-careercanvas",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "careercanvas",
+  "page": "https://themes.gohugo.io/themes/careercanvas/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"careercanvas\" Hugo theme (https://github.com/felipecordero/careercanvas), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 9.7,
+   "sequence": [
+    "nav",
+    "strip",
+    "hero",
+    "text",
+    "grid",
+    "text",
+    "grid",
+    "strip",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.07,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.93,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.05,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.95,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 2.97,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 2.29,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.07,
+     "align": "center"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.87,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.48,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.93,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 72,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 4.5,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.19,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 3
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.024,
+    "paletteSize": 3,
+    "imageShare": 0.116
+   },
+   "density": {
+    "charsPerScreen": 842
+   },
+   "imageDesign": {
+    "count": 2,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0.5,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.5,
+    "overlay": 0.5,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0.5,
+    "fullBleed": 0.5,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.5,
+    "landscape": 0.5,
+    "sizeContrast": 1,
+    "tags": [
+     "circle",
+     "textOn",
+     "overlay",
+     "shadow",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 20.7,
+   "sequence": [
+    "nav",
+    "strip",
+    "hero",
+    "text",
+    "text",
+    "text",
+    "grid",
+    "strip",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.647,
+  0.625,
+  0.475,
+  0.667,
+  0.775,
+  1,
+  0.75,
+  0.625,
+  0.5,
+  0.19,
+  0,
+  0.07,
+  0.096,
+  0.375,
+  0.116,
+  0.337,
+  0.3,
+  0.69,
+  0,
+  0,
+  0.5,
+  0,
+  0.5,
+  0.5,
+  0,
+  0,
+  0,
+  0.5,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

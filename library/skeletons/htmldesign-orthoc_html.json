@@ -1,0 +1,216 @@
+{
+ "id": "htmldesign-orthoc_html",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "orthoc_html",
+  "page": "https://html.design/download/orthoc-healthcare-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.9,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "grid",
+    "text",
+    "grid",
+    "form",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.92,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.68,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.41,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.39,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.97,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.3,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.68,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.45,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.62,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.43,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 5,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.53,
+    "upperShare": 0.07,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.213,
+    "paletteSize": 2,
+    "imageShare": 0.361
+   },
+   "density": {
+    "charsPerScreen": 455
+   },
+   "imageDesign": {
+    "count": 12,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0.08,
+    "circle": 0.08,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.33,
+    "overlay": 0,
+    "gray": 0.08,
+    "tinted": 0,
+    "cutout": 0.42,
+    "shadow": 0.08,
+    "fullBleed": 0.08,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.83,
+    "landscape": 0.17,
+    "sizeContrast": 19.8,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.6,
+   "sequence": [
+    "hero",
+    "nav",
+    "cta",
+    "text",
+    "text",
+    "text",
+    "form",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.563,
+  0.472,
+  0.667,
+  0.833,
+  1,
+  0.5,
+  0.625,
+  0.5,
+  0.53,
+  0.07,
+  1,
+  0.852,
+  0.25,
+  0.361,
+  0.182,
+  0.56,
+  0.287,
+  0.5,
+  0.08,
+  0.08,
+  0,
+  0.33,
+  0,
+  0.42,
+  0.08,
+  0,
+  0.08,
+  0,
+  0.864
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

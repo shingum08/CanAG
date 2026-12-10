@@ -1,0 +1,174 @@
+{
+ "id": "htmldesign-entro",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "entro",
+  "page": "https://html.design/download/entro-music-band-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.1,
+   "sequence": [
+    "hero",
+    "image",
+    "text",
+    "split",
+    "form"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1.09,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.99,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.51,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.81,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.33,
+     "align": "right"
+    },
+    {
+     "role": "form",
+     "hScreens": 1.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.09,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 100,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.88,
+    "levels": 5,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.31,
+    "upperShare": 0.04,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 6.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.003,
+    "paletteSize": 2,
+    "imageShare": 0.532
+   },
+   "density": {
+    "charsPerScreen": 329
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.25,
+    "cutout": 0.13,
+    "shadow": 0,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.25,
+    "landscape": 0.75,
+    "sizeContrast": 4.7,
+    "tags": [
+     "textOn",
+     "tinted",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.7,
+   "sequence": [
+    "hero",
+    "image",
+    "text",
+    "gallery",
+    "form"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.34,
+  0.313,
+  0.3,
+  0.333,
+  0.908,
+  1,
+  0.98,
+  0.625,
+  0.25,
+  0.31,
+  0.04,
+  1,
+  0.012,
+  0.25,
+  0.532,
+  0.132,
+  0.65,
+  0.223,
+  0,
+  0,
+  0,
+  0,
+  0.25,
+  0,
+  0.13,
+  0.25,
+  0,
+  0,
+  0,
+  0.448
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

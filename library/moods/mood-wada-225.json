@@ -1,0 +1,107 @@
+{
+ "id": "mood-wada-225",
+ "name": "와다 배색 225 · Carmine + Dusky Green",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "dark",
+  "bg": "#004f46",
+  "ink": "#f6f4ee",
+  "accent": "#cc1236",
+  "support": "#704357",
+  "inkContrast": 8.7,
+  "accentContrast": 1.7,
+  "colors": [
+   {
+    "hex": "#cc1236",
+    "name": "Carmine",
+    "share": 0.333
+   },
+   {
+    "hex": "#004f46",
+    "name": "Dusky Green",
+    "share": 0.333
+   },
+   {
+    "hex": "#704357",
+    "name": "Dark Slate Purple",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.77,
+  "query": "와다 배색 225",
+  "source": {
+   "title": "배색 225: Carmine · Dusky Green · Dark Slate Purple",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 225 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Gabarito",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gabarito/OFL.txt"
+  },
+  "body": {
+   "family": "Literata",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/literata/OFL.txt"
+  },
+  "korean": {
+   "family": "IBM Plex Sans KR",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

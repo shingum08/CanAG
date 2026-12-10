@@ -1,0 +1,205 @@
+{
+ "id": "htmldesign-convid",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "convid",
+  "page": "https://html.design/download/convid-free-coronavirus-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.8,
+   "sequence": [
+    "hero",
+    "split",
+    "split",
+    "image",
+    "split",
+    "text",
+    "text",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.7,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.93,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.24,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.58,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.46,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.2,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.39,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.45,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.06,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.7,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 60,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.75,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.47,
+    "upperShare": 0.04,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.576
+   },
+   "density": {
+    "charsPerScreen": 362
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0,
+    "circle": 0.13,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.38,
+    "overlay": 0.13,
+    "gray": 0,
+    "tinted": 0.13,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0.38,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.25,
+    "landscape": 0.75,
+    "sizeContrast": 5.3,
+    "tags": [
+     "textOn",
+     "overlay",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.1,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "image",
+    "image",
+    "text",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.32,
+  0.5,
+  0.375,
+  0.333,
+  0.583,
+  1,
+  0.625,
+  0.75,
+  0.25,
+  0.47,
+  0.04,
+  1,
+  0.004,
+  0.25,
+  0.576,
+  0.145,
+  0.56,
+  0.203,
+  0.5,
+  0,
+  0.13,
+  0,
+  0.38,
+  0.13,
+  0.5,
+  0.13,
+  0,
+  0,
+  0,
+  0.483
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

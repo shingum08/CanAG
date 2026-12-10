@@ -1,0 +1,131 @@
+{
+ "id": "hugo-hugo-theme-re-terminal",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "hugo-theme-re-terminal",
+  "page": "https://themes.gohugo.io/themes/hugo-theme-re-terminal/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"hugo-theme-re-terminal\" Hugo theme (https://github.com/mirus-ua/hugo-theme-re-terminal), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 3.5,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 3.45,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.45,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 3.45,
+    "imgPos": "bottom",
+    "align": "left",
+    "headSize": 22,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 1.4,
+    "levels": 2,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.06,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 2.5
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.12,
+    "accentShare": 0.017,
+    "paletteSize": 2,
+    "imageShare": 0.266
+   },
+   "density": {
+    "charsPerScreen": 161
+   },
+   "imageDesign": {
+    "count": 3,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 1,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1.1,
+    "tags": [
+     "shadow"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.8,
+   "sequence": [
+    "hero",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.233,
+  0.063,
+  0.25,
+  0.167,
+  1,
+  0.7,
+  0.233,
+  0.25,
+  0.25,
+  0.06,
+  0,
+  0.12,
+  0.068,
+  0.25,
+  0.266,
+  0.064,
+  0.25,
+  0.093,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0.028
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

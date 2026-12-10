@@ -1,0 +1,234 @@
+{
+ "id": "htmldesign-volta-fitness-gym-website-template",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "volta-fitness-gym-website-template",
+  "page": "https://html.design/download/volta-fitness-gym-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 8.2,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "grid",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.83,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.2,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.12,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.73,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.14,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.5,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.93,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.59,
+     "columns": 5,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.69,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.54,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.83,
+    "imgPos": "right",
+    "align": "start",
+    "headSize": 103,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 6.07,
+    "levels": 9,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.06,
+    "upperShare": 0.16,
+    "fontCount": 4
+   },
+   "spacing": {
+    "padToBody": 7.4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.025,
+    "paletteSize": 3,
+    "imageShare": 0.089
+   },
+   "density": {
+    "charsPerScreen": 558
+   },
+   "imageDesign": {
+    "count": 4,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0.25,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 1,
+    "portrait": 0.75,
+    "square": 0.25,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "illus",
+     "portrait"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 15.1,
+   "sequence": [
+    "strip",
+    "nav",
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "image",
+    "text",
+    "text",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.547,
+  0.688,
+  0.545,
+  0.833,
+  0.692,
+  0.5,
+  1,
+  1,
+  1,
+  0.06,
+  0.16,
+  1,
+  0.1,
+  0.375,
+  0.089,
+  0.223,
+  0.74,
+  0.503,
+  1,
+  0.25,
+  0,
+  0,
+  0.25,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.75,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

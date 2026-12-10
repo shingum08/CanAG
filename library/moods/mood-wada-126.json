@@ -1,0 +1,107 @@
+{
+ "id": "mood-wada-126",
+ "name": "와다 배색 126 · Ivory Buff + Yellow Ocher",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#ebd3a2",
+  "ink": "#111111",
+  "accent": "#1c4286",
+  "support": "#e2b540",
+  "inkContrast": 12.9,
+  "accentContrast": 6.6,
+  "colors": [
+   {
+    "hex": "#ebd3a2",
+    "name": "Ivory Buff",
+    "share": 0.333
+   },
+   {
+    "hex": "#e2b540",
+    "name": "Yellow Ocher",
+    "share": 0.333
+   },
+   {
+    "hex": "#1c4286",
+    "name": "Deep Lyons Blue",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.61,
+  "query": "와다 배색 126",
+  "source": {
+   "title": "배색 126: Ivory Buff · Yellow Ocher · Deep Lyons Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 126 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Londrina Solid",
+   "category": "Display",
+   "weight": 100,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/londrinasolid/OFL.txt"
+  },
+  "body": {
+   "family": "Playfair",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/playfair/OFL.txt"
+  },
+  "korean": {
+   "family": "Asta Sans",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/astasans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

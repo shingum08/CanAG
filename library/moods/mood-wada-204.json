@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-204",
+ "name": "와다 배색 204 · Rosolanc Purple + Cinnamon Rufous",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#a5c8d1",
+  "ink": "#111111",
+  "accent": "#b73f74",
+  "support": "#c27544",
+  "inkContrast": 10.6,
+  "accentContrast": 3,
+  "colors": [
+   {
+    "hex": "#b73f74",
+    "name": "Rosolanc Purple",
+    "share": 0.333
+   },
+   {
+    "hex": "#c27544",
+    "name": "Cinnamon Rufous",
+    "share": 0.333
+   },
+   {
+    "hex": "#a5c8d1",
+    "name": "Light Glaucous Blue",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.51,
+  "query": "와다 배색 204",
+  "source": {
+   "title": "배색 204: Rosolanc Purple · Cinnamon Rufous · Light Glaucous Blue",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 204 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Public Sans",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/publicsans/OFL.txt"
+  },
+  "body": {
+   "family": "Lexend",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/lexend/OFL.txt"
+  },
+  "korean": {
+   "family": "Asta Sans",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/astasans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "tinted",
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

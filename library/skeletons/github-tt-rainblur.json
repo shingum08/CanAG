@@ -1,0 +1,149 @@
+{
+ "id": "github-tt-rainblur",
+ "kind": "home",
+ "source": {
+  "site": "github",
+  "name": "tt-rainblur",
+  "page": "https://github.com/tailwindtoolbox/Rainblur-Landing-Page",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by tailwindtoolbox/Rainblur-Landing-Page (https://github.com/tailwindtoolbox/Rainblur-Landing-Page), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1.1,
+   "sequence": [
+    "nav",
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.97,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.97,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 24,
+    "ratio": 2,
+    "levels": 5,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.12,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 6
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0,
+    "paletteSize": 2,
+    "imageShare": 0.919
+   },
+   "density": {
+    "charsPerScreen": 186
+   },
+   "imageDesign": {
+    "count": 2,
+    "illus": 0.5,
+    "photo": 0.5,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0.5,
+    "textOn": 0.5,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1,
+    "tags": [
+     "rotated",
+     "textOn",
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1.4,
+   "sequence": [
+    "nav",
+    "strip",
+    "strip",
+    "cta",
+    "image",
+    "strip",
+    "strip",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.073,
+  0.125,
+  0.25,
+  0.167,
+  0.808,
+  1,
+  0.333,
+  0.625,
+  0.25,
+  0.12,
+  0,
+  0.07,
+  0,
+  0.25,
+  0.919,
+  0.074,
+  0.6,
+  0.047,
+  0.5,
+  0,
+  0,
+  0,
+  0.5,
+  0,
+  0.5,
+  0,
+  1,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

@@ -1,0 +1,236 @@
+{
+ "id": "htmldesign-drool",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "drool",
+  "page": "https://html.design/download/drool-free-pet-animal-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 7.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "gallery",
+    "cta",
+    "grid",
+    "text",
+    "split",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.91,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.48,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.71,
+     "columns": 4,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.77,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.93,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.23,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.21,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.29,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.94,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.4,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.31,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.91,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 48,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.44,
+    "upperShare": 0.11,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.016,
+    "paletteSize": 3,
+    "imageShare": 0.495
+   },
+   "density": {
+    "charsPerScreen": 244
+   },
+   "imageDesign": {
+    "count": 20,
+    "illus": 0.15,
+    "photo": 0.85,
+    "rounded": 0.2,
+    "circle": 0.2,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.15,
+    "overlay": 0.3,
+    "gray": 0.25,
+    "tinted": 0.1,
+    "cutout": 0.25,
+    "shadow": 0.2,
+    "fullBleed": 0.15,
+    "faded": 0,
+    "portrait": 0.1,
+    "square": 0.7,
+    "landscape": 0.2,
+    "sizeContrast": 19.7,
+    "tags": [
+     "circle",
+     "textOn",
+     "overlay",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 13.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "cta",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "image",
+    "form",
+    "cta",
+    "strip"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.473,
+  0.688,
+  0.5,
+  0.667,
+  0.758,
+  1,
+  0.5,
+  0.375,
+  0.5,
+  0.44,
+  0.11,
+  1,
+  0.064,
+  0.375,
+  0.495,
+  0.098,
+  0.75,
+  0.437,
+  0.15,
+  0.2,
+  0.2,
+  0,
+  0.15,
+  0.3,
+  0.25,
+  0.35,
+  0,
+  0.2,
+  0.1,
+  0.863
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

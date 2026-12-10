@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-131877",
+ "name": "Illuminated Manuscript Leaf · 미상",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#dbd1ba",
+  "ink": "#1f1c15",
+  "accent": "#b2a07a",
+  "support": "#bfb290",
+  "inkContrast": 11.2,
+  "accentContrast": 1.7,
+  "colors": [
+   {
+    "hex": "#bfb290",
+    "share": 0.32
+   },
+   {
+    "hex": "#dbd1ba",
+    "share": 0.177
+   },
+   {
+    "hex": "#cabfa2",
+    "share": 0.156
+   },
+   {
+    "hex": "#d5cab0",
+    "share": 0.154
+   },
+   {
+    "hex": "#b2a07a",
+    "share": 0.128
+   },
+   {
+    "hex": "#7c7052",
+    "share": 0.066
+   }
+  ],
+  "meanSat": 0.23,
+  "query": "illuminated manuscript",
+  "source": {
+   "title": "Illuminated Manuscript Leaf",
+   "artist": "작자 미상",
+   "date": "c. 1450",
+   "url": "https://www.artic.edu/artworks/131877",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Unknown. Illuminated Manuscript Leaf, c. 1450. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Martian Mono",
+   "category": "Monospace",
+   "weight": 800,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/martianmono/OFL.txt"
+  },
+  "body": {
+   "family": "Titillium Web",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/titilliumweb/OFL.txt"
+  },
+  "korean": {
+   "family": "Hahmlet",
+   "group": "myeongjo",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/hahmlet/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

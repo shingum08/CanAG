@@ -1,0 +1,205 @@
+{
+ "id": "hugo-cryptoflow",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "cryptoflow",
+  "page": "https://themes.gohugo.io/themes/cryptoflow/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"cryptoflow\" Hugo theme (https://github.com/anastasiiaxfr/cryptoflow), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.9,
+   "sequence": [
+    "hero",
+    "grid",
+    "cta",
+    "image",
+    "grid",
+    "cta",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.91,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.41,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.44,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.51,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.31,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 0.81,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.54,
+     "columns": 8,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.24,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.91,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 50,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5.63,
+    "levels": 2,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     900
+    ],
+    "centerShare": 0.07,
+    "upperShare": 0.14,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 6.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.012,
+    "paletteSize": 2,
+    "imageShare": 0.402
+   },
+   "density": {
+    "charsPerScreen": 1415
+   },
+   "imageDesign": {
+    "count": 3,
+    "illus": 1,
+    "photo": 0,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 1,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.67,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1.1,
+    "tags": [
+     "textOn",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 6.8,
+   "sequence": [
+    "hero",
+    "text",
+    "cta",
+    "split",
+    "grid",
+    "cta",
+    "grid",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.5,
+  0.813,
+  1,
+  0.758,
+  1,
+  0.938,
+  0.25,
+  0.25,
+  0.07,
+  0.14,
+  1,
+  0.048,
+  0.25,
+  0.402,
+  0.566,
+  0.63,
+  0.227,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0.028
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

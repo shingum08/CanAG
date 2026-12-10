@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-23",
+ "name": "The Arch of Septimus Severus · Rossini",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#534c40",
+  "ink": "#fcfbf9",
+  "accent": "#7a7162",
+  "support": "#e1d8c9",
+  "inkContrast": 8.2,
+  "accentContrast": 1.8,
+  "colors": [
+   {
+    "hex": "#534c40",
+    "share": 0.225
+   },
+   {
+    "hex": "#ede6d9",
+    "share": 0.209
+   },
+   {
+    "hex": "#7a7162",
+    "share": 0.191
+   },
+   {
+    "hex": "#e1d8c9",
+    "share": 0.165
+   },
+   {
+    "hex": "#a29887",
+    "share": 0.133
+   },
+   {
+    "hex": "#c2b8a7",
+    "share": 0.077
+   }
+  ],
+  "meanSat": 0.16,
+  "query": "expressionism",
+  "source": {
+   "title": "The Arch of Septimus Severus",
+   "artist": "Luigi Rossini",
+   "date": "1820",
+   "url": "https://www.artic.edu/artworks/23",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Luigi Rossini. The Arch of Septimus Severus, 1820. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Cairo",
+   "category": "Sans Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cairo/OFL.txt"
+  },
+  "body": {
+   "family": "Cabin",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cabin/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Gothic",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumgothic/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "gray",
+   "circle"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "점선"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

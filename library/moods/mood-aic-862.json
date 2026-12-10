@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-862",
+ "name": "Portrait of an Artist · Hals",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#0c0c06",
+  "ink": "#eae6df",
+  "accent": "#362c18",
+  "support": "#17160c",
+  "inkContrast": 15.8,
+  "accentContrast": 1.4,
+  "colors": [
+   {
+    "hex": "#17160c",
+    "share": 0.253
+   },
+   {
+    "hex": "#111109",
+    "share": 0.235
+   },
+   {
+    "hex": "#242013",
+    "share": 0.211
+   },
+   {
+    "hex": "#0c0c06",
+    "share": 0.158
+   },
+   {
+    "hex": "#362c18",
+    "share": 0.088
+   },
+   {
+    "hex": "#76572a",
+    "share": 0.053
+   }
+  ],
+  "meanSat": 0.49,
+  "query": "portrait",
+  "source": {
+   "title": "Portrait of an Artist",
+   "artist": "Follower of Frans Hals",
+   "date": "1644",
+   "url": "https://www.artic.edu/artworks/862",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Follower of Frans Hals. Portrait of an Artist, 1644. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Alfa Slab One",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/alfaslabone/OFL.txt"
+  },
+  "body": {
+   "family": "Old Standard TT",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/oldstandardtt/OFL.txt"
+  },
+  "korean": {
+   "family": "Dongle",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dongle/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded",
+   "cutout"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

@@ -1,0 +1,240 @@
+{
+ "id": "htmldesign-initiative",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "initiative",
+  "page": "https://html.design/download/initiative-interior-design-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.6,
+   "sequence": [
+    "hero",
+    "grid",
+    "gallery",
+    "image",
+    "grid",
+    "gallery",
+    "grid",
+    "grid",
+    "grid",
+    "footer",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.65,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.93,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.67,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.34,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.53,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.84,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.97,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.55,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.54,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.49,
+     "columns": 4,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.83,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.23,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.43,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.78,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 3.43,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     500
+    ],
+    "centerShare": 0.17,
+    "upperShare": 0.26,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.583
+   },
+   "density": {
+    "charsPerScreen": 708
+   },
+   "imageDesign": {
+    "count": 27,
+    "illus": 0.15,
+    "photo": 0.85,
+    "rounded": 0,
+    "circle": 0.11,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.41,
+    "overlay": 0.26,
+    "gray": 0.56,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0.22,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.26,
+    "landscape": 0.74,
+    "sizeContrast": 13.5,
+    "tags": [
+     "circle",
+     "textOn",
+     "overlay",
+     "gray",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 15.2,
+   "sequence": [
+    "nav",
+    "text",
+    "split",
+    "text",
+    "text",
+    "text",
+    "gallery",
+    "image",
+    "text",
+    "gallery",
+    "text",
+    "image",
+    "text",
+    "footer",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.44,
+  0.688,
+  0.682,
+  0.667,
+  0.65,
+  1,
+  0.572,
+  0.875,
+  0.5,
+  0.17,
+  0.26,
+  1,
+  0.004,
+  0.25,
+  0.583,
+  0.283,
+  0.57,
+  0.507,
+  0.15,
+  0,
+  0.11,
+  0,
+  0.41,
+  0.26,
+  0,
+  0.56,
+  0,
+  0,
+  0,
+  0.754
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

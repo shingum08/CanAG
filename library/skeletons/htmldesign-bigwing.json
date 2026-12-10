@@ -1,0 +1,224 @@
+{
+ "id": "htmldesign-bigwing",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "bigwing",
+  "page": "https://html.design/download/bigwing-business-startup-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "gallery",
+    "text",
+    "grid",
+    "text",
+    "form",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.85,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.13,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.95,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.38,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.27,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.05,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.24,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.46,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.65,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.79,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.18,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.54,
+     "columns": 3,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.85,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 40,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.57,
+    "upperShare": 0.03,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 4.7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.159,
+    "paletteSize": 4,
+    "imageShare": 0.411
+   },
+   "density": {
+    "charsPerScreen": 363
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0.43,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0.14,
+    "tinted": 0,
+    "cutout": 0.43,
+    "shadow": 0,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 11.3,
+    "tags": [
+     "rounded",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "form",
+    "split",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.447,
+  0.625,
+  0.45,
+  0.667,
+  0.708,
+  0.5,
+  0.417,
+  0.375,
+  0.25,
+  0.57,
+  0.03,
+  1,
+  0.636,
+  0.5,
+  0.411,
+  0.145,
+  0.47,
+  0.327,
+  0,
+  0.43,
+  0,
+  0,
+  0.14,
+  0,
+  0.43,
+  0.14,
+  0,
+  0,
+  0,
+  0.702
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

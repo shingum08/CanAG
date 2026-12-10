@@ -1,0 +1,264 @@
+{
+ "id": "htmldesign-veya",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "veya",
+  "page": "https://html.design/download/veya-dental-clinic-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 9.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "grid",
+    "grid",
+    "gallery",
+    "grid",
+    "grid",
+    "grid",
+    "grid",
+    "grid",
+    "text",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.07,
+     "columns": 4,
+     "imgPos": "right",
+     "imgShare": 0.23,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.1,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.34,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.62,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.91,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.48,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.54,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.35,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.84,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.36,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.66,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.87,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.85,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.69,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.17,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.44,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.07,
+    "imgPos": "right",
+    "align": "start",
+    "headSize": 75,
+    "columns": 4
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 5.37,
+    "levels": 7,
+    "weights": [
+     400,
+     500,
+     600,
+     700,
+     800
+    ],
+    "centerShare": 0.14,
+    "upperShare": 0.07,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 7.1
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.99,
+    "accentShare": 0.047,
+    "paletteSize": 3,
+    "imageShare": 0.168
+   },
+   "density": {
+    "charsPerScreen": 581
+   },
+   "imageDesign": {
+    "count": 11,
+    "illus": 0.09,
+    "photo": 0.91,
+    "rounded": 0.18,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.18,
+    "overlay": 0.09,
+    "gray": 0,
+    "tinted": 0.09,
+    "cutout": 0,
+    "shadow": 0.27,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.55,
+    "landscape": 0.45,
+    "sizeContrast": 6.3,
+    "tags": [
+     "textOn",
+     "overlay"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 17.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "strip",
+    "text",
+    "text",
+    "gallery",
+    "text",
+    "text",
+    "gallery",
+    "text",
+    "text",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.627,
+  0.875,
+  0.677,
+  0.667,
+  0.892,
+  0.5,
+  0.895,
+  0.875,
+  0.75,
+  0.14,
+  0.07,
+  0.99,
+  0.188,
+  0.375,
+  0.168,
+  0.232,
+  0.71,
+  0.59,
+  0.09,
+  0.18,
+  0,
+  0,
+  0.18,
+  0.09,
+  0,
+  0.09,
+  0,
+  0.27,
+  0,
+  0.533
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

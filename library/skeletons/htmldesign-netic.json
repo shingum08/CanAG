@@ -1,0 +1,244 @@
+{
+ "id": "htmldesign-netic",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "netic",
+  "page": "https://html.design/download/netic-web-hosting-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.6,
+   "sequence": [
+    "nav",
+    "strip",
+    "hero",
+    "cta",
+    "grid",
+    "split",
+    "grid",
+    "grid",
+    "text",
+    "cta",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.08,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.55,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.21,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.59,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.54,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.84,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.74,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.17,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.03,
+     "align": "center"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.27,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.45,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.55,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 40,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.13,
+    "levels": 3,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.76,
+    "upperShare": 0.04,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.205,
+    "paletteSize": 2,
+    "imageShare": 0.243
+   },
+   "density": {
+    "charsPerScreen": 489
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.71,
+    "photo": 0.29,
+    "rounded": 0,
+    "circle": 0.57,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.29,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.14,
+    "cutout": 0.29,
+    "shadow": 0,
+    "fullBleed": 0.29,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.57,
+    "landscape": 0.43,
+    "sizeContrast": 21.3,
+    "tags": [
+     "circle",
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 10.1,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "image",
+    "text",
+    "text",
+    "text",
+    "cta",
+    "grid",
+    "strip"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.373,
+  0.75,
+  0.5,
+  0.5,
+  0.458,
+  1,
+  0.522,
+  0.375,
+  0.5,
+  0.76,
+  0.04,
+  1,
+  0.82,
+  0.25,
+  0.243,
+  0.196,
+  0.56,
+  0.337,
+  0.71,
+  0,
+  0.57,
+  0,
+  0.29,
+  0,
+  0.29,
+  0.14,
+  0,
+  0,
+  0,
+  0.886
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

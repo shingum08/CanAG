@@ -1,0 +1,173 @@
+{
+ "id": "htmldesign-aj",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "aj",
+  "page": "https://html.design/download/aj-jewellery-shop-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.9,
+   "sequence": [
+    "hero",
+    "text",
+    "form",
+    "text",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.75,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 2.27,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.2,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.8,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.28,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.74,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.11,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.37,
+     "columns": 2,
+     "imgPos": "bottom",
+     "imgShare": 0.22,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.75,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 75,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 4.41,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     500,
+     700
+    ],
+    "centerShare": 0.41,
+    "upperShare": 0.02,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.059,
+    "paletteSize": 4,
+    "imageShare": 0.324
+   },
+   "density": {
+    "charsPerScreen": 394
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.57,
+    "photo": 0.43,
+    "rounded": 0,
+    "circle": 0.57,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.14,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.29,
+    "cutout": 0.57,
+    "shadow": 0.43,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.57,
+    "landscape": 0.43,
+    "sizeContrast": 4.9,
+    "tags": [
+     "circle",
+     "tinted",
+     "cutout",
+     "illus",
+     "shadow",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.3,
+   "sequence": [
+    "hero"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.313,
+  0.4,
+  0.333,
+  0.625,
+  1,
+  0.735,
+  0.875,
+  0.25,
+  0.41,
+  0.02,
+  1,
+  0.236,
+  0.5,
+  0.324,
+  0.158,
+  0.53,
+  0.077,
+  0.57,
+  0,
+  0.57,
+  0,
+  0.14,
+  0,
+  0.57,
+  0.29,
+  0,
+  0.43,
+  0,
+  0.46
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

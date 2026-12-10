@@ -1,0 +1,185 @@
+{
+ "id": "htmldesign-brandon",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "brandon",
+  "page": "https://html.design/download/brandon-skating-classes-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 4.9,
+   "sequence": [
+    "hero",
+    "text",
+    "grid",
+    "image",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.83,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.1,
+     "columns": 1,
+     "imgPos": "top",
+     "imgShare": 0.46,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.01,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.28,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.51,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.73,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.4,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.83,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 89,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 5.56,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.92,
+    "upperShare": 0.05,
+    "fontCount": 3
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.001,
+    "paletteSize": 2,
+    "imageShare": 0.436
+   },
+   "density": {
+    "charsPerScreen": 426
+   },
+   "imageDesign": {
+    "count": 7,
+    "illus": 0.14,
+    "photo": 0.86,
+    "rounded": 0,
+    "circle": 0.43,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.43,
+    "overlay": 0,
+    "gray": 0.29,
+    "tinted": 0,
+    "cutout": 0.71,
+    "shadow": 0,
+    "fullBleed": 0.29,
+    "faded": 0,
+    "portrait": 0.14,
+    "square": 0.43,
+    "landscape": 0.43,
+    "sizeContrast": 4.5,
+    "tags": [
+     "circle",
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.5,
+   "sequence": [
+    "hero",
+    "text",
+    "text",
+    "image",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.375,
+  0.333,
+  0.5,
+  0.692,
+  1,
+  0.927,
+  0.375,
+  0.75,
+  0.92,
+  0.05,
+  1,
+  0.004,
+  0.25,
+  0.436,
+  0.17,
+  0.56,
+  0.25,
+  0.14,
+  0,
+  0.43,
+  0,
+  0.43,
+  0,
+  0.71,
+  0.29,
+  0,
+  0,
+  0.14,
+  0.435
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

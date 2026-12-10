@@ -1,0 +1,205 @@
+{
+ "id": "htmldesign-tripbiz_html",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "tripbiz_html",
+  "page": "https://html.design/download/tripbiz-travel-tour-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 9.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "form",
+    "split",
+    "image",
+    "gallery",
+    "image",
+    "grid"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.09,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.43,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 1.69,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.39,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.73,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 1.43,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.55,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.92,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.43,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 40,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.71,
+    "upperShare": 0.03,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 7.5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 215
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.11,
+    "photo": 0.89,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.22,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.33,
+    "shadow": 0,
+    "fullBleed": 0.22,
+    "faded": 0,
+    "portrait": 0.22,
+    "square": 0.11,
+    "landscape": 0.67,
+    "sizeContrast": 183.9,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 12.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "form",
+    "image",
+    "image",
+    "gallery",
+    "image",
+    "image"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.633,
+  0.5,
+  0.375,
+  0.5,
+  0.358,
+  1,
+  0.417,
+  0.375,
+  0.5,
+  0.71,
+  0.03,
+  1,
+  0,
+  0,
+  1,
+  0.086,
+  0.75,
+  0.417,
+  0.11,
+  0,
+  0,
+  0,
+  0.22,
+  0,
+  0.33,
+  0,
+  0,
+  0,
+  0.22,
+  1
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

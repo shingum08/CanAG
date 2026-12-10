@@ -1,0 +1,270 @@
+{
+ "id": "freehtml5-law",
+ "kind": "home",
+ "source": {
+  "site": "freehtml5",
+  "name": "law",
+  "page": "https://freehtml5.co/law-free-html5-bootstrap-template-for-law-firm-websites/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 9.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "grid",
+    "split",
+    "grid",
+    "text",
+    "gallery",
+    "text",
+    "form",
+    "grid",
+    "text",
+    "image",
+    "cta",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.41,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.52,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.5,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.35,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.25,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.64,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.83,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.78,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.86,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.5,
+     "align": "start"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.18,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.18,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.06,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.09,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.58,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "cta",
+     "hScreens": 0.33,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.7,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 50,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3.13,
+    "levels": 7,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.78,
+    "upperShare": 0.04,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 7
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.006,
+    "paletteSize": 1,
+    "imageShare": 0.311
+   },
+   "density": {
+    "charsPerScreen": 517
+   },
+   "imageDesign": {
+    "count": 17,
+    "illus": 0.35,
+    "photo": 0.65,
+    "rounded": 0,
+    "circle": 0.18,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.47,
+    "overlay": 0.06,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.35,
+    "shadow": 0,
+    "fullBleed": 0.18,
+    "faded": 0.53,
+    "portrait": 0,
+    "square": 0.24,
+    "landscape": 0.76,
+    "sizeContrast": 14.1,
+    "tags": [
+     "circle",
+     "textOn",
+     "overlay",
+     "cutout",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 18.3,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "text",
+    "image",
+    "text",
+    "text",
+    "text",
+    "gallery",
+    "grid",
+    "image",
+    "text",
+    "form",
+    "text",
+    "text",
+    "image",
+    "cta",
+    "footer"
+   ],
+   "maxColumns": 7,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.647,
+  0.875,
+  0.482,
+  0.667,
+  0.833,
+  1,
+  0.522,
+  0.875,
+  0.25,
+  0.78,
+  0.04,
+  1,
+  0.024,
+  0.125,
+  0.311,
+  0.207,
+  0.7,
+  0.61,
+  0.35,
+  0,
+  0.18,
+  0,
+  0.47,
+  0.06,
+  0.35,
+  0,
+  0,
+  0,
+  0,
+  0.766
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

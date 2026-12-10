@@ -1,0 +1,223 @@
+{
+ "id": "htmldesign-newlife",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "newlife",
+  "page": "https://html.design/download/newlife-health-care-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "split",
+    "split",
+    "grid",
+    "split",
+    "form",
+    "text",
+    "grid",
+    "strip"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.17,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.73,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.59,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.29,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.01,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "right"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.47,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.68,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.27,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.87,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.23,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.55,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "strip",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.73,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 40,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 6,
+    "weights": [
+     300,
+     400,
+     700
+    ],
+    "centerShare": 0.15,
+    "upperShare": 0.01,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.164,
+    "paletteSize": 4,
+    "imageShare": 0.395
+   },
+   "density": {
+    "charsPerScreen": 535
+   },
+   "imageDesign": {
+    "count": 8,
+    "illus": 0.38,
+    "photo": 0.63,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.38,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.25,
+    "shadow": 0,
+    "fullBleed": 0.25,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.38,
+    "landscape": 0.63,
+    "sizeContrast": 2.6,
+    "tags": [
+     "textOn",
+     "cutout",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.1,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "image",
+    "text",
+    "text",
+    "form",
+    "text",
+    "text",
+    "strip"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.36,
+  0.625,
+  0.5,
+  0.5,
+  0.608,
+  1,
+  0.417,
+  0.75,
+  0.25,
+  0.15,
+  0.01,
+  1,
+  0.656,
+  0.5,
+  0.395,
+  0.214,
+  0.56,
+  0.303,
+  0.38,
+  0,
+  0,
+  0,
+  0.38,
+  0,
+  0.25,
+  0,
+  0,
+  0,
+  0,
+  0.277
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

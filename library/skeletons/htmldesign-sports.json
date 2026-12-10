@@ -1,0 +1,196 @@
+{
+ "id": "htmldesign-sports",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "sports",
+  "page": "https://html.design/download/game-entertainment-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.9,
+   "sequence": [
+    "hero",
+    "split",
+    "gallery",
+    "text",
+    "image",
+    "gallery",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 2,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.36,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.54,
+     "align": "center"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 2.3,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 0.44,
+     "align": "start"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.15,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.93,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.73,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 0.42,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.45,
+     "columns": 3,
+     "imgPos": "right",
+     "imgShare": 0.16,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 58,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 4.29,
+    "levels": 8,
+    "weights": [
+     300,
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.27,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5.4
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.028,
+    "paletteSize": 3,
+    "imageShare": 0.594
+   },
+   "density": {
+    "charsPerScreen": 337
+   },
+   "imageDesign": {
+    "count": 14,
+    "illus": 0.14,
+    "photo": 0.86,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.5,
+    "overlay": 0.07,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0.36,
+    "fullBleed": 0.14,
+    "faded": 0,
+    "portrait": 0.43,
+    "square": 0,
+    "landscape": 0.57,
+    "sizeContrast": 5.6,
+    "tags": [
+     "textOn",
+     "overlay",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.6,
+   "sequence": [
+    "hero",
+    "text",
+    "grid",
+    "text",
+    "text",
+    "image",
+    "gallery",
+    "footer"
+   ],
+   "maxColumns": 3,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.393,
+  0.438,
+  0.535,
+  0.667,
+  0.833,
+  1,
+  0.715,
+  1,
+  0.25,
+  0.27,
+  0,
+  1,
+  0.112,
+  0.375,
+  0.594,
+  0.135,
+  0.54,
+  0.32,
+  0.14,
+  0,
+  0,
+  0,
+  0.5,
+  0.07,
+  0,
+  0,
+  0,
+  0.36,
+  0.43,
+  0.499
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

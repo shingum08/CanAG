@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-82287",
+ "name": "Moulin Rouge, La Goulue · Toulouse-Lautrec",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#d7ae7b",
+  "ink": "#0f0e0c",
+  "accent": "#dda535",
+  "support": "#c19963",
+  "inkContrast": 9.4,
+  "accentContrast": 1.1,
+  "colors": [
+   {
+    "hex": "#c19963",
+    "share": 0.278
+   },
+   {
+    "hex": "#d7ae7b",
+    "share": 0.252
+   },
+   {
+    "hex": "#87765e",
+    "share": 0.151
+   },
+   {
+    "hex": "#9d6048",
+    "share": 0.136
+   },
+   {
+    "hex": "#3a362f",
+    "share": 0.128
+   },
+   {
+    "hex": "#dda535",
+    "share": 0.055
+   }
+  ],
+  "meanSat": 0.43,
+  "query": "poster",
+  "source": {
+   "title": "Moulin Rouge, La Goulue",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "1891",
+   "url": "https://www.artic.edu/artworks/82287",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Henri de Toulouse-Lautrec. Moulin Rouge, La Goulue, 1891. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Forum",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/forum/OFL.txt"
+  },
+  "body": {
+   "family": "Merriweather Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/merriweathersans/OFL.txt"
+  },
+  "korean": {
+   "family": "Do Hyeon",
+   "group": "display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dohyeon/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded",
+   "cutout"
+  ]
+ },
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-4",
+ "name": "Priest and Boy · Earle",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#4d483d",
+  "ink": "#edeae0",
+  "accent": "#807863",
+  "support": "#cbc4a6",
+  "inkContrast": 7.6,
+  "accentContrast": 2.1,
+  "colors": [
+   {
+    "hex": "#cbc4a6",
+    "share": 0.348
+   },
+   {
+    "hex": "#dad2b8",
+    "share": 0.24
+   },
+   {
+    "hex": "#bab395",
+    "share": 0.146
+   },
+   {
+    "hex": "#4d483d",
+    "share": 0.126
+   },
+   {
+    "hex": "#807863",
+    "share": 0.109
+   },
+   {
+    "hex": "#edeae0",
+    "share": 0.031
+   }
+  ],
+  "meanSat": 0.18,
+  "query": "bauhaus",
+  "source": {
+   "title": "Priest and Boy",
+   "artist": "Lawrence Carmichael Earle",
+   "date": "n.d.",
+   "url": "https://www.artic.edu/artworks/4",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Lawrence Carmichael Earle. Priest and Boy, n.d.. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Geist",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/geist/OFL.txt"
+  },
+  "body": {
+   "family": "Domine",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/domine/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Pen Script",
+   "group": "hand",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanumpenscript/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "shadow",
+   "shaped"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

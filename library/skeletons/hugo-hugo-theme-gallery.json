@@ -1,0 +1,172 @@
+{
+ "id": "hugo-hugo-theme-gallery",
+ "kind": "blog",
+ "source": {
+  "site": "hugo",
+  "name": "hugo-theme-gallery",
+  "page": "https://themes.gohugo.io/themes/hugo-theme-gallery/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"hugo-theme-gallery\" Hugo theme (https://github.com/nicokaiser/hugo-theme-gallery), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1.9,
+   "sequence": [
+    "nav",
+    "hero",
+    "nav",
+    "hero",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.07,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.12,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.77,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 0.96,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.39,
+     "columns": 3,
+     "imgPos": "left",
+     "imgShare": 0.69,
+     "align": "start"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.12,
+    "imgPos": "none",
+    "align": "center",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 14,
+    "ratio": 3.43,
+    "levels": 7,
+    "weights": [
+     400,
+     600
+    ],
+    "centerShare": 0.33,
+    "upperShare": 0,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 0.6
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0,
+    "accentShare": 0,
+    "paletteSize": 1,
+    "imageShare": 0.469
+   },
+   "density": {
+    "charsPerScreen": 114
+   },
+   "imageDesign": {
+    "count": 4,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0.75,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.25,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 1,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 8.2,
+    "tags": [
+     "rounded",
+     "shadow",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 2.3,
+   "sequence": [
+    "nav",
+    "hero",
+    "image",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.127,
+  0.313,
+  0.35,
+  0.5,
+  0.1,
+  0,
+  0.572,
+  0.875,
+  0.25,
+  0.33,
+  0,
+  0,
+  0,
+  0.125,
+  0.469,
+  0.046,
+  0.06,
+  0.077,
+  0,
+  0.75,
+  0,
+  0,
+  0.25,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0.609
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

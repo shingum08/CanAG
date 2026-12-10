@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-11136",
+ "name": "The Photographer Sescau · Toulouse-Lautrec",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#5b4a3b",
+  "ink": "#f5ebd0",
+  "accent": "#ca5e20",
+  "support": "#dad081",
+  "inkContrast": 7.1,
+  "accentContrast": 2.1,
+  "colors": [
+   {
+    "hex": "#dad081",
+    "share": 0.509
+   },
+   {
+    "hex": "#dd8248",
+    "share": 0.155
+   },
+   {
+    "hex": "#d19d6c",
+    "share": 0.151
+   },
+   {
+    "hex": "#ca5e20",
+    "share": 0.085
+   },
+   {
+    "hex": "#5b4a3b",
+    "share": 0.05
+   },
+   {
+    "hex": "#f5ebd0",
+    "share": 0.05
+   }
+  ],
+  "meanSat": 0.48,
+  "query": "photograph",
+  "source": {
+   "title": "The Photographer Sescau",
+   "artist": "Henri de Toulouse-Lautrec",
+   "date": "1896",
+   "url": "https://www.artic.edu/artworks/11136",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Henri de Toulouse-Lautrec. The Photographer Sescau, 1896. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Red Hat Display",
+   "category": "Sans Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/redhatdisplay/OFL.txt"
+  },
+  "body": {
+   "family": "Alegreya",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/alegreya/OFL.txt"
+  },
+  "korean": {
+   "family": "Nanum Myeongjo",
+   "group": "myeongjo",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/nanummyeongjo/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rounded"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

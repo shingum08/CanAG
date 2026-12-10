@@ -1,0 +1,210 @@
+{
+ "id": "htmldesign-bitcypo",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "bitcypo",
+  "page": "https://html.design/download/bitcypo-free-bitcoin-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.8,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "split",
+    "grid",
+    "image",
+    "image",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.11,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.89,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "gallery",
+     "hScreens": 0.45,
+     "columns": 4,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "split",
+     "hScreens": 0.74,
+     "columns": 2,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.66,
+     "columns": 3,
+     "imgPos": "right",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.72,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.91,
+     "columns": 1,
+     "imgPos": "bottom",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.45,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.89,
+    "imgPos": "left",
+    "align": "left",
+    "headSize": 55,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 3.24,
+    "levels": 7,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.31,
+    "upperShare": 0.05,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0,
+    "paletteSize": 0,
+    "imageShare": 1
+   },
+   "density": {
+    "charsPerScreen": 337
+   },
+   "imageDesign": {
+    "count": 6,
+    "illus": 0.17,
+    "photo": 0.83,
+    "rounded": 0.17,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.17,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0.33,
+    "landscape": 0.67,
+    "sizeContrast": 4.9,
+    "tags": []
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9.4,
+   "sequence": [
+    "nav",
+    "hero",
+    "gallery",
+    "image",
+    "image",
+    "image",
+    "image",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.387,
+  0.563,
+  0.472,
+  0.667,
+  0.742,
+  0.25,
+  0.54,
+  0.875,
+  0.5,
+  0.31,
+  0.05,
+  1,
+  0,
+  0,
+  1,
+  0.135,
+  0.53,
+  0.313,
+  0.17,
+  0.17,
+  0,
+  0,
+  0,
+  0,
+  0.17,
+  0,
+  0,
+  0,
+  0,
+  0.46
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

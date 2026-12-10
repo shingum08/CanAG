@@ -1,0 +1,117 @@
+{
+ "id": "mood-aic-15291",
+ "name": "Panel Emblematical of the Arts · French",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "dark",
+  "bg": "#494949",
+  "ink": "#f9f9f9",
+  "accent": "#b1b1b1",
+  "support": "#9a9a9a",
+  "inkContrast": 8.6,
+  "accentContrast": 4.2,
+  "colors": [
+   {
+    "hex": "#b1b1b1",
+    "share": 0.237
+   },
+   {
+    "hex": "#9a9a9a",
+    "share": 0.233
+   },
+   {
+    "hex": "#7c7c7c",
+    "share": 0.187
+   },
+   {
+    "hex": "#c3c3c3",
+    "share": 0.185
+   },
+   {
+    "hex": "#494949",
+    "share": 0.088
+   },
+   {
+    "hex": "#d7d7d7",
+    "share": 0.071
+   }
+  ],
+  "meanSat": 0,
+  "query": "art deco",
+  "source": {
+   "title": "Panel Emblematical of the Arts",
+   "artist": "French",
+   "date": "1600–1700",
+   "url": "https://www.artic.edu/artworks/15291",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "French. Panel Emblematical of the Arts, 1600–1700. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Syne Mono",
+   "category": "Monospace",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/synemono/OFL.txt"
+  },
+  "body": {
+   "family": "Old Standard TT",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/oldstandardtt/OFL.txt"
+  },
+  "korean": {
+   "family": "Gothic A1",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gothica1/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "tinted",
+   "overlap"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

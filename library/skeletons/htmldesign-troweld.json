@@ -1,0 +1,215 @@
+{
+ "id": "htmldesign-troweld",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "troweld",
+  "page": "https://html.design/download/troweld-architects-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "grid",
+    "form",
+    "text",
+    "grid",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.17,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.79,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.64,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.19,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.66,
+     "columns": 8,
+     "imgPos": "left",
+     "imgShare": 0.62,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.94,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.01,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.67,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.48,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.52,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.28,
+     "align": "center"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.61,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.79,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 48,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 3,
+    "levels": 7,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.43,
+    "upperShare": 0.07,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.074,
+    "paletteSize": 3,
+    "imageShare": 0.389
+   },
+   "density": {
+    "charsPerScreen": 385
+   },
+   "imageDesign": {
+    "count": 22,
+    "illus": 0.41,
+    "photo": 0.59,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.18,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0.05,
+    "cutout": 0.36,
+    "shadow": 0.05,
+    "fullBleed": 0.05,
+    "faded": 0,
+    "portrait": 0.05,
+    "square": 0.45,
+    "landscape": 0.5,
+    "sizeContrast": 7,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.1,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "text",
+    "form",
+    "text",
+    "text",
+    "footer"
+   ],
+   "maxColumns": 8,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.34,
+  0.563,
+  0.583,
+  1,
+  0.658,
+  1,
+  0.5,
+  0.875,
+  0.5,
+  0.43,
+  0.07,
+  1,
+  0.296,
+  0.375,
+  0.389,
+  0.154,
+  0.56,
+  0.27,
+  0.41,
+  0,
+  0,
+  0,
+  0.18,
+  0,
+  0.36,
+  0.05,
+  0,
+  0.05,
+  0.05,
+  0.563
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

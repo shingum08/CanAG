@@ -1,0 +1,131 @@
+{
+ "id": "htmldesign-registration-form",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "registration-form",
+  "page": "https://html.design/download/education-registration-form/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1,
+   "sequence": [
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 0.9,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.9,
+    "imgPos": "background",
+    "align": "center",
+    "headSize": 26,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 1.63,
+    "levels": 3,
+    "weights": [
+     400,
+     600
+    ],
+    "centerShare": 0.59,
+    "upperShare": 0.39,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 0.93,
+    "accentShare": 0.035,
+    "paletteSize": 4,
+    "imageShare": 0.903
+   },
+   "density": {
+    "charsPerScreen": 76
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 1,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 1,
+    "faded": 0,
+    "portrait": 0,
+    "square": 0,
+    "landscape": 1,
+    "sizeContrast": 1,
+    "tags": [
+     "none",
+     "fullBleed"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1,
+   "sequence": [
+    "hero"
+   ],
+   "maxColumns": 1,
+   "menu": "links",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  0.25,
+  0.167,
+  0.75,
+  1,
+  0.272,
+  0.375,
+  0.5,
+  0.59,
+  0.39,
+  0.93,
+  0.14,
+  0.5,
+  0.903,
+  0.03,
+  0,
+  0.033,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

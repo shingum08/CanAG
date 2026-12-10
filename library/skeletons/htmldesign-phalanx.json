@@ -1,0 +1,226 @@
+{
+ "id": "htmldesign-phalanx",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "phalanx",
+  "page": "https://html.design/download/phalanx-fitness-html-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.7,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "image",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.14,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.63,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.47,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.56,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 0.71,
+     "columns": 3,
+     "imgPos": "none",
+     "imgShare": 0.05,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.97,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.76,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.43,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.11,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.41,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.7,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.22,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.63,
+    "imgPos": "background",
+    "align": "left",
+    "headSize": 90,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 5.29,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.39,
+    "upperShare": 0.06,
+    "fontCount": 1
+   },
+   "spacing": {
+    "padToBody": 5
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.019,
+    "paletteSize": 3,
+    "imageShare": 0.46
+   },
+   "density": {
+    "charsPerScreen": 253
+   },
+   "imageDesign": {
+    "count": 9,
+    "illus": 0.44,
+    "photo": 0.56,
+    "rounded": 0,
+    "circle": 0.11,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.22,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.33,
+    "shadow": 0,
+    "fullBleed": 0.22,
+    "faded": 0,
+    "portrait": 0.33,
+    "square": 0.33,
+    "landscape": 0.33,
+    "sizeContrast": 9.2,
+    "tags": [
+     "textOn",
+     "cutout",
+     "illus",
+     "fullBleed",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 9,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "text",
+    "image",
+    "text",
+    "text",
+    "text",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.38,
+  0.625,
+  0.325,
+  0.5,
+  0.525,
+  1,
+  0.882,
+  0.5,
+  0.25,
+  0.39,
+  0.06,
+  1,
+  0.076,
+  0.375,
+  0.46,
+  0.101,
+  0.5,
+  0.3,
+  0.44,
+  0,
+  0.11,
+  0,
+  0.22,
+  0,
+  0.33,
+  0,
+  0,
+  0,
+  0.33,
+  0.643
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

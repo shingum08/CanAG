@@ -1,0 +1,229 @@
+{
+ "id": "htmldesign-coldbergs",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "coldbergs",
+  "page": "https://html.design/download/ice-cream-shop-website-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 6.2,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "split",
+    "text",
+    "text",
+    "form",
+    "text",
+    "image",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "hero",
+     "hScreens": 1,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "image",
+     "hScreens": 0.92,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "left"
+    },
+    {
+     "role": "split",
+     "hScreens": 1.07,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.2,
+     "align": "center"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.88,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.29,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.6,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.25,
+     "align": "left"
+    },
+    {
+     "role": "form",
+     "hScreens": 0.72,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.42,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 0.81,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0.02,
+     "align": "center"
+    },
+    {
+     "role": "image",
+     "hScreens": 1.13,
+     "columns": 1,
+     "imgPos": "background",
+     "imgShare": 1,
+     "align": "start"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.5,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 1,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 1,
+    "imgPos": "background",
+    "align": "start",
+    "headSize": 0,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.5,
+    "levels": 4,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.42,
+    "upperShare": 0.02,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.6
+   },
+   "color": {
+    "dark": false,
+    "bgLightness": 1,
+    "accentShare": 0.01,
+    "paletteSize": 2,
+    "imageShare": 0.494
+   },
+   "density": {
+    "charsPerScreen": 304
+   },
+   "imageDesign": {
+    "count": 24,
+    "illus": 0.25,
+    "photo": 0.75,
+    "rounded": 0,
+    "circle": 0.04,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0.21,
+    "overlay": 0.54,
+    "gray": 0.38,
+    "tinted": 0.08,
+    "cutout": 0.5,
+    "shadow": 0,
+    "fullBleed": 0.08,
+    "faded": 0,
+    "portrait": 0.54,
+    "square": 0.33,
+    "landscape": 0.13,
+    "sizeContrast": 21.5,
+    "tags": [
+     "textOn",
+     "overlay",
+     "gray",
+     "cutout",
+     "fullBleed",
+     "portrait",
+     "contrast"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 8.2,
+   "sequence": [
+    "hero",
+    "nav",
+    "image",
+    "text",
+    "text",
+    "text",
+    "form",
+    "text",
+    "image",
+    "image",
+    "footer"
+   ],
+   "maxColumns": 2,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.413,
+  0.625,
+  0.325,
+  0.333,
+  0.833,
+  1,
+  0.417,
+  0.5,
+  0.5,
+  0.42,
+  0.02,
+  1,
+  0.04,
+  0.25,
+  0.494,
+  0.122,
+  0.56,
+  0.273,
+  0.25,
+  0,
+  0.04,
+  0,
+  0.21,
+  0.54,
+  0.5,
+  0.46,
+  0,
+  0,
+  0.54,
+  0.888
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

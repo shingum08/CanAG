@@ -1,0 +1,108 @@
+{
+ "id": "mood-wada-140",
+ "name": "와다 배색 140 · Golden Yellow + Antwarp Blue",
+ "from": "wada",
+ "noImage": true,
+ "palette": {
+  "tone": "light",
+  "bg": "#f3a257",
+  "ink": "#111111",
+  "accent": "#007190",
+  "support": "#34454c",
+  "inkContrast": 9.1,
+  "accentContrast": 2.7,
+  "colors": [
+   {
+    "hex": "#f3a257",
+    "name": "Golden Yellow",
+    "share": 0.333
+   },
+   {
+    "hex": "#007190",
+    "name": "Antwarp Blue",
+    "share": 0.333
+   },
+   {
+    "hex": "#34454c",
+    "name": "Slate Color",
+    "share": 0.333
+   }
+  ],
+  "meanSat": 0.65,
+  "query": "와다 배색 140",
+  "source": {
+   "title": "배색 140: Golden Yellow · Antwarp Blue · Slate Color",
+   "artist": "Sanzo Wada",
+   "date": "1933–34",
+   "url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license": "데이터 MIT, 원작 일본 기준 저작권 만료(저자 1967년 사망)",
+   "credit": "Sanzo Wada, A Dictionary of Colour Combinations, combination 140 (data: mattdesl/dictionary-of-colour-combinations, MIT)"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Anton",
+   "category": "Sans Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/anton/OFL.txt"
+  },
+  "body": {
+   "family": "Instrument Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/instrumentsans/OFL.txt"
+  },
+  "korean": {
+   "family": "Cute Font",
+   "group": "hand",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/cutefont/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "portrait",
+   "shadow"
+  ]
+ },
+ "shape": {
+  "corners": "살짝 둥글게(4px)",
+  "rules": "선 없이 여백으로만"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

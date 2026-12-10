@@ -1,0 +1,142 @@
+{
+ "id": "hugo-aafu",
+ "kind": "home",
+ "source": {
+  "site": "hugo",
+  "name": "aafu",
+  "page": "https://themes.gohugo.io/themes/aafu/",
+  "license": "MIT",
+  "attribution": "Layout structure inspired by the \"aafu\" Hugo theme (https://github.com/darshanbaral/aafu), MIT"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 1,
+   "sequence": [
+    "nav",
+    "hero"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.05,
+     "columns": 1,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "start"
+    },
+    {
+     "role": "hero",
+     "hScreens": 0.91,
+     "columns": 2,
+     "imgPos": "left",
+     "imgShare": 0.14,
+     "align": "center"
+    }
+   ],
+   "hero": {
+    "hScreens": 0.91,
+    "imgPos": "left",
+    "align": "center",
+    "headSize": 36,
+    "columns": 2
+   },
+   "type": {
+    "bodyPx": 16,
+    "ratio": 2.25,
+    "levels": 3,
+    "weights": [
+     400,
+     500,
+     600,
+     700
+    ],
+    "centerShare": 0.03,
+    "upperShare": 0,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 0.5
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.07,
+    "accentShare": 0.01,
+    "paletteSize": 2,
+    "imageShare": 0.077
+   },
+   "density": {
+    "charsPerScreen": 2000
+   },
+   "imageDesign": {
+    "count": 1,
+    "illus": 0,
+    "photo": 1,
+    "rounded": 0,
+    "circle": 0,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0,
+    "shadow": 0,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0,
+    "square": 1,
+    "landscape": 0,
+    "sizeContrast": 1,
+    "tags": [
+     "none"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 1.7,
+   "sequence": [
+    "nav",
+    "hero"
+   ],
+   "maxColumns": 1,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.375,
+  0.333,
+  0.758,
+  0.25,
+  0.375,
+  0.375,
+  0.5,
+  0.03,
+  0,
+  0.07,
+  0.04,
+  0.25,
+  0.077,
+  0.8,
+  0.05,
+  0.057,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "mood-aic-81557",
+ "name": "Seascape · Renoir",
+ "from": "museum",
+ "noImage": false,
+ "palette": {
+  "tone": "light",
+  "bg": "#c6ced0",
+  "ink": "#0d1621",
+  "accent": "#597695",
+  "support": "#7b8f9c",
+  "inkContrast": 11.4,
+  "accentContrast": 3,
+  "colors": [
+   {
+    "hex": "#597695",
+    "share": 0.246
+   },
+   {
+    "hex": "#7b8f9c",
+    "share": 0.2
+   },
+   {
+    "hex": "#95a4af",
+    "share": 0.178
+   },
+   {
+    "hex": "#afb9c0",
+    "share": 0.172
+   },
+   {
+    "hex": "#c6ced0",
+    "share": 0.105
+   },
+   {
+    "hex": "#345782",
+    "share": 0.099
+   }
+  ],
+  "meanSat": 0.25,
+  "query": "seascape",
+  "source": {
+   "title": "Seascape",
+   "artist": "Pierre-Auguste Renoir",
+   "date": "1879",
+   "url": "https://www.artic.edu/artworks/81557",
+   "license": "CC0 (Art Institute of Chicago, public domain)",
+   "credit": "Pierre-Auguste Renoir. Seascape, 1879. The Art Institute of Chicago."
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "PT Serif",
+   "category": "Serif",
+   "weight": 700,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/ptserif/OFL.txt"
+  },
+  "body": {
+   "family": "Fraunces",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/fraunces/OFL.txt"
+  },
+  "korean": {
+   "family": "Gowun Dodum",
+   "group": "gothic",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/gowundodum/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "rotated"
+  ]
+ },
+ "shape": {
+  "corners": "둥글게(16px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "chosen": false
+}

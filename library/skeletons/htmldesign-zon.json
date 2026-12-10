@@ -1,0 +1,182 @@
+{
+ "id": "htmldesign-zon",
+ "kind": "home",
+ "source": {
+  "site": "htmldesign",
+  "name": "zon",
+  "page": "https://html.design/download/zon-coffee-cafe-template/",
+  "license": "CC BY 3.0",
+  "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0"
+ },
+ "tags": [],
+ "skeleton": {
+  "pc": {
+   "lengthScreens": 5.5,
+   "sequence": [
+    "nav",
+    "hero",
+    "text",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "sections": [
+    {
+     "role": "nav",
+     "hScreens": 0.08,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    },
+    {
+     "role": "hero",
+     "hScreens": 1.17,
+     "columns": 1,
+     "imgPos": "right",
+     "imgShare": 0.32,
+     "align": "left"
+    },
+    {
+     "role": "text",
+     "hScreens": 1.07,
+     "columns": 1,
+     "imgPos": "left",
+     "imgShare": 0.34,
+     "align": "left"
+    },
+    {
+     "role": "grid",
+     "hScreens": 1.17,
+     "columns": 7,
+     "imgPos": "none",
+     "imgShare": 0.19,
+     "align": "center"
+    },
+    {
+     "role": "form",
+     "hScreens": 1.13,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0.04,
+     "align": "center"
+    },
+    {
+     "role": "footer",
+     "hScreens": 0.96,
+     "columns": 2,
+     "imgPos": "none",
+     "imgShare": 0,
+     "align": "left"
+    }
+   ],
+   "hero": {
+    "hScreens": 1.17,
+    "imgPos": "right",
+    "align": "left",
+    "headSize": 121,
+    "columns": 1
+   },
+   "type": {
+    "bodyPx": 17,
+    "ratio": 7.12,
+    "levels": 6,
+    "weights": [
+     400,
+     700
+    ],
+    "centerShare": 0.48,
+    "upperShare": 0.09,
+    "fontCount": 2
+   },
+   "spacing": {
+    "padToBody": 5.3
+   },
+   "color": {
+    "dark": true,
+    "bgLightness": 0.08,
+    "accentShare": 0.058,
+    "paletteSize": 3,
+    "imageShare": 0.184
+   },
+   "density": {
+    "charsPerScreen": 324
+   },
+   "imageDesign": {
+    "count": 13,
+    "illus": 0.46,
+    "photo": 0.54,
+    "rounded": 0,
+    "circle": 0.15,
+    "shaped": 0,
+    "overlapPairs": 0,
+    "rotated": 0,
+    "textOn": 0,
+    "overlay": 0,
+    "gray": 0,
+    "tinted": 0,
+    "cutout": 0.31,
+    "shadow": 0.15,
+    "fullBleed": 0,
+    "faded": 0,
+    "portrait": 0.08,
+    "square": 0.85,
+    "landscape": 0.08,
+    "sizeContrast": 3.8,
+    "tags": [
+     "circle",
+     "cutout",
+     "illus"
+    ]
+   }
+  },
+  "mobile": {
+   "lengthScreens": 7.5,
+   "sequence": [
+    "strip",
+    "hero",
+    "text",
+    "grid",
+    "form",
+    "footer"
+   ],
+   "maxColumns": 7,
+   "menu": "hamburger",
+   "overflowX": false
+  }
+ },
+ "vector": [
+  0.367,
+  0.375,
+  0.625,
+  1,
+  0.975,
+  0.5,
+  1,
+  0.75,
+  0.5,
+  0.48,
+  0.09,
+  0.08,
+  0.232,
+  0.375,
+  0.184,
+  0.13,
+  0.53,
+  0.25,
+  0.46,
+  0,
+  0.15,
+  0,
+  0,
+  0,
+  0.31,
+  0,
+  0,
+  0.15,
+  0.08,
+  0.387
+ ],
+ "chosenBy": "대표님",
+ "createdAt": "2026-12-10"
+}
