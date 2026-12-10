@@ -1,0 +1,688 @@
+{
+ "items": [
+  {
+   "set": "saltbread",
+   "item": "saltbread-cut",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll cut in half showing black sesame cream filling, flakes of sea salt on a glossy golden crust, on a light ceramic plate, soft window light, food photography, top-down 45 degree, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 30.6,
+   "file": "workspace/images/saltbread/saltbread-cut-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "speaker-photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a towering stack of black loudspeakers on a dark concert stage, dramatic red and yellow stage lights, smoke haze, low angle, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 48.9,
+   "file": "workspace/images/hiphop/speaker-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "speaker-photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a towering stack of black loudspeakers on a dark concert stage, dramatic red and yellow stage lights, smoke haze, low angle, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 40.6,
+   "file": "workspace/images/hiphop/speaker-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "speaker-photo",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a towering stack of black loudspeakers on a dark concert stage, dramatic red and yellow stage lights, smoke haze, low angle, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 40.3,
+   "file": "workspace/images/hiphop/speaker-photo-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "mic-photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "close-up of a vintage microphone on a stand in a dark club, single hard spotlight, deep black background, gritty film grain photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 40.3,
+   "file": "workspace/images/hiphop/mic-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "mic-photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "close-up of a vintage microphone on a stand in a dark club, single hard spotlight, deep black background, gritty film grain photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 297.7,
+   "file": "workspace/images/hiphop/mic-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "mic-photo",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "close-up of a vintage microphone on a stand in a dark club, single hard spotlight, deep black background, gritty film grain photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 177.1,
+   "file": "workspace/images/hiphop/mic-photo-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "speaker-illust",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "bold flat vector illustration of a boombox and speaker stack, thick black outlines, limited palette of red, yellow and white, screen print texture, centered, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 88.9,
+   "file": "workspace/images/hiphop/speaker-illust-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "speaker-illust",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "bold flat vector illustration of a boombox and speaker stack, thick black outlines, limited palette of red, yellow and white, screen print texture, centered, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 478.7,
+   "file": "workspace/images/hiphop/speaker-illust-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "speaker-illust",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "bold flat vector illustration of a boombox and speaker stack, thick black outlines, limited palette of red, yellow and white, screen print texture, centered, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 38.1,
+   "file": "workspace/images/hiphop/speaker-illust-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "crowd-silhouette",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "silhouettes of raised hands at a hip-hop concert seen from behind, bright backlight, anonymous crowd, no faces, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 138.6,
+   "file": "workspace/images/hiphop/crowd-silhouette-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "crowd-silhouette",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "silhouettes of raised hands at a hip-hop concert seen from behind, bright backlight, anonymous crowd, no faces, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 35.7,
+   "file": "workspace/images/hiphop/crowd-silhouette-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop",
+   "item": "crowd-silhouette",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "silhouettes of raised hands at a hip-hop concert seen from behind, bright backlight, anonymous crowd, no faces, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 23.7,
+   "file": "workspace/images/hiphop/crowd-silhouette-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-cut",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll cut in half showing black sesame cream filling, flakes of sea salt on a glossy golden crust, on a light ceramic plate, soft window light, food photography, top-down 45 degree, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 12.7,
+   "file": "workspace/images/saltbread/saltbread-cut-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-cut",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll cut in half showing black sesame cream filling, flakes of sea salt on a glossy golden crust, on a light ceramic plate, soft window light, food photography, top-down 45 degree, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 13.6,
+   "file": "workspace/images/saltbread/saltbread-cut-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-row",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "three Japanese salt butter rolls (shio pan) in a row on parchment paper, black sesame seeds scattered, warm bakery morning light, shallow depth of field, food photography, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 18.8,
+   "file": "workspace/images/saltbread/saltbread-row-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-row",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "three Japanese salt butter rolls (shio pan) in a row on parchment paper, black sesame seeds scattered, warm bakery morning light, shallow depth of field, food photography, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 19.9,
+   "file": "workspace/images/saltbread/saltbread-row-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-row",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "three Japanese salt butter rolls (shio pan) in a row on parchment paper, black sesame seeds scattered, warm bakery morning light, shallow depth of field, food photography, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 43.3,
+   "file": "workspace/images/saltbread/saltbread-row-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-illust",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "cute flat illustration of a salt butter roll cut open with dark gray black sesame cream inside, simple shapes, soft apricot background, warm and friendly, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 14.0,
+   "file": "workspace/images/saltbread/saltbread-illust-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-illust",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "cute flat illustration of a salt butter roll cut open with dark gray black sesame cream inside, simple shapes, soft apricot background, warm and friendly, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 30.8,
+   "file": "workspace/images/saltbread/saltbread-illust-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-illust",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "cute flat illustration of a salt butter roll cut open with dark gray black sesame cream inside, simple shapes, soft apricot background, warm and friendly, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 44.4,
+   "file": "workspace/images/saltbread/saltbread-illust-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-cutout",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a single Japanese salt butter roll with black sesame cream, isolated on a plain off-white background, studio light, product photo, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 13.0,
+   "file": "workspace/images/saltbread/saltbread-cutout-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-cutout",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a single Japanese salt butter roll with black sesame cream, isolated on a plain off-white background, studio light, product photo, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 13.6,
+   "file": "workspace/images/saltbread/saltbread-cutout-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread",
+   "item": "saltbread-cutout",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a single Japanese salt butter roll with black sesame cream, isolated on a plain off-white background, studio light, product photo, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 14.5,
+   "file": "workspace/images/saltbread/saltbread-cutout-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-room",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "an empty white gallery room with a single beam of sunlight falling through a high window onto a concrete floor, dust in the light, quiet, minimal, black and white photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.9,
+   "file": "workspace/images/gallery/light-room-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-room",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "an empty white gallery room with a single beam of sunlight falling through a high window onto a concrete floor, dust in the light, quiet, minimal, black and white photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 16.1,
+   "file": "workspace/images/gallery/light-room-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-room",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "an empty white gallery room with a single beam of sunlight falling through a high window onto a concrete floor, dust in the light, quiet, minimal, black and white photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 15.6,
+   "file": "workspace/images/gallery/light-room-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-stairs",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "light and shadow on an old stone staircase, strong diagonal sunlight, minimal composition, monochrome fine art photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 16.2,
+   "file": "workspace/images/gallery/light-stairs-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-stairs",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "light and shadow on an old stone staircase, strong diagonal sunlight, minimal composition, monochrome fine art photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.0,
+   "file": "workspace/images/gallery/light-stairs-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-stairs",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "light and shadow on an old stone staircase, strong diagonal sunlight, minimal composition, monochrome fine art photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 17.7,
+   "file": "workspace/images/gallery/light-stairs-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-curtain",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "sheer white curtain glowing in morning light by a window, soft shadows, calm, minimal, muted gray tones, fine art photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.6,
+   "file": "workspace/images/gallery/light-curtain-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-curtain",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "sheer white curtain glowing in morning light by a window, soft shadows, calm, minimal, muted gray tones, fine art photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.4,
+   "file": "workspace/images/gallery/light-curtain-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-curtain",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "sheer white curtain glowing in morning light by a window, soft shadows, calm, minimal, muted gray tones, fine art photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.2,
+   "file": "workspace/images/gallery/light-curtain-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-frame",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a single empty picture frame hanging on a white wall lit by a narrow beam of light, long shadow, minimal gallery interior photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.1,
+   "file": "workspace/images/gallery/light-frame-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-frame",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a single empty picture frame hanging on a white wall lit by a narrow beam of light, long shadow, minimal gallery interior photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 17.5,
+   "file": "workspace/images/gallery/light-frame-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "gallery",
+   "item": "light-frame",
+   "seed": 3,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a single empty picture frame hanging on a white wall lit by a narrow beam of light, long shadow, minimal gallery interior photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1536,
+    1024
+   ],
+   "seconds": 18.6,
+   "file": "workspace/images/gallery/light-frame-flux-s3.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  }
+ ]
+}

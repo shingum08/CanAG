@@ -4,7 +4,7 @@
   python scripts/images/generate.py --check            # GPU·메모리 확인만
   python scripts/images/generate.py --set saltbread    # 한 묶음
   python scripts/images/generate.py                    # 전부
-옵션: --model flux|sdxl  --seeds 3  --offload auto|model|sequential|none  --only <item id>
+옵션: --model flux|sdxl  --seeds 3  --offload auto|model|sequential|none  --quant auto|nf4|none  --only <item id>
 
 결과: workspace/images/<set>/<item>-s<seed>.png (git 제외)
 기록: data/images/manifest.json (커밋함: 모델·라이선스·주문·시드·크기·걸린 시간)
@@ -38,18 +38,26 @@ def gpu_info():
     return info
 
 
-def load(model, offload):
+def load(model, offload, quant="none"):
     import torch
     if model == "flux":
         from diffusers import FluxPipeline
-        pipe = FluxPipeline.from_pretrained(MODELS[model]["repo"], torch_dtype=torch.bfloat16)
+        kw = {}
+        if quant == "nf4":  # 12GB 카드·32GB RAM용: 큰 두 덩어리를 4비트로 줄여 싣는다(bitsandbytes 필요)
+            from diffusers.quantizers import PipelineQuantizationConfig
+            kw["quantization_config"] = PipelineQuantizationConfig(
+                quant_backend="bitsandbytes_4bit",
+                quant_kwargs={"load_in_4bit": True, "bnb_4bit_quant_type": "nf4",
+                              "bnb_4bit_compute_dtype": torch.bfloat16},
+                components_to_quantize=["transformer", "text_encoder_2"])
+        pipe = FluxPipeline.from_pretrained(MODELS[model]["repo"], torch_dtype=torch.bfloat16, **kw)
     else:
         from diffusers import StableDiffusionXLPipeline
         pipe = StableDiffusionXLPipeline.from_pretrained(MODELS[model]["repo"], torch_dtype=torch.float16,
                                                          variant="fp16", use_safetensors=True)
     if offload == "auto":
         vram = gpu_info().get("vram_gb", 0)
-        need = 24 if model == "flux" else 10
+        need = (16 if quant == "nf4" else 24) if model == "flux" else 10
         offload = "none" if vram >= need else ("model" if vram >= need * 0.6 else "sequential")
     if offload == "model":
         pipe.enable_model_cpu_offload()
@@ -80,6 +88,8 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--offload", default="auto", choices=["auto", "model", "sequential", "none"])
+    ap.add_argument("--quant", default="auto", choices=["auto", "nf4", "none"],
+                    help="auto: FLUX이고 그래픽 메모리 24GB 미만이면 nf4(4비트)")
     a = ap.parse_args()
 
     info = gpu_info()
@@ -94,8 +104,11 @@ def main():
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"items": []}
     done = {(m["set"], m["item"], m["seed"], m["model"]) for m in manifest["items"]}
 
-    pipe, offload = load(a.model, a.offload)
-    print("offload:", offload)
+    quant = a.quant
+    if quant == "auto":
+        quant = "nf4" if a.model == "flux" and info.get("vram_gb", 0) < 24 else "none"
+    pipe, offload = load(a.model, a.offload, quant)
+    print("offload:", offload, "quant:", quant)
     for s in spec["sets"]:
         if a.set and s["id"] != a.set:
             continue
@@ -122,7 +135,7 @@ def main():
                     "repo": MODELS[a.model]["repo"], "license": MODELS[a.model]["license"],
                     "license_url": MODELS[a.model]["license_url"], "prompt": prompt,
                     "size": [w, h], "seconds": sec, "file": str(f.relative_to(ROOT)).replace("\\", "/"),
-                    "gpu": info.get("name"), "offload": offload,
+                    "gpu": info.get("name"), "offload": offload, "quant": quant,
                 })
                 MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
                 print(f"{f.name}  {sec}s")
