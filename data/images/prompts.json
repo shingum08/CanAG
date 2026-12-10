@@ -1,0 +1,39 @@
+{
+ "_설명": "학교 PC 그림 생성용 주문 목록. 의뢰 주제를 그대로 보여 주는 '주인공 그림'을 만든다. 글자·로고·실존 인물·상표는 넣지 않는다(글자는 디자인에서 따로 얹음). 각 항목은 같은 주제를 사진풍·일러스트풍 등 여러 처리로 뽑아 고를 수 있게 한다.",
+ "common_suffix": "no text, no letters, no watermark, no logo",
+ "sets": [
+  {
+   "id": "hiphop",
+   "brief": "힙합 공연 포스터 (bench poster)",
+   "size": [1024, 1536],
+   "items": [
+    {"id": "speaker-photo", "prompt": "a towering stack of black loudspeakers on a dark concert stage, dramatic red and yellow stage lights, smoke haze, low angle, high contrast photograph"},
+    {"id": "mic-photo", "prompt": "close-up of a vintage microphone on a stand in a dark club, single hard spotlight, deep black background, gritty film grain photograph"},
+    {"id": "speaker-illust", "prompt": "bold flat vector illustration of a boombox and speaker stack, thick black outlines, limited palette of red, yellow and white, screen print texture, centered"},
+    {"id": "crowd-silhouette", "prompt": "silhouettes of raised hands at a hip-hop concert seen from behind, bright backlight, anonymous crowd, no faces, high contrast photograph"}
+   ]
+  },
+  {
+   "id": "saltbread",
+   "brief": "빵집 신메뉴 '흑임자 크림 소금빵' SNS (bench sns)",
+   "size": [1024, 1024],
+   "items": [
+    {"id": "saltbread-cut", "prompt": "a Japanese shio pan salt butter roll cut in half showing black sesame cream filling, flakes of sea salt on a glossy golden crust, on a light ceramic plate, soft window light, food photography, top-down 45 degree"},
+    {"id": "saltbread-row", "prompt": "three Japanese salt butter rolls (shio pan) in a row on parchment paper, black sesame seeds scattered, warm bakery morning light, shallow depth of field, food photography"},
+    {"id": "saltbread-illust", "prompt": "cute flat illustration of a salt butter roll cut open with dark gray black sesame cream inside, simple shapes, soft apricot background, warm and friendly"},
+    {"id": "saltbread-cutout", "prompt": "a single Japanese salt butter roll with black sesame cream, isolated on a plain off-white background, studio light, product photo"}
+   ]
+  },
+  {
+   "id": "gallery",
+   "brief": "갤러리 사진전 '빛의 무게' 홈페이지 (bench web)",
+   "size": [1536, 1024],
+   "items": [
+    {"id": "light-room", "prompt": "an empty white gallery room with a single beam of sunlight falling through a high window onto a concrete floor, dust in the light, quiet, minimal, black and white photograph"},
+    {"id": "light-stairs", "prompt": "light and shadow on an old stone staircase, strong diagonal sunlight, minimal composition, monochrome fine art photograph"},
+    {"id": "light-curtain", "prompt": "sheer white curtain glowing in morning light by a window, soft shadows, calm, minimal, muted gray tones, fine art photograph"},
+    {"id": "light-frame", "prompt": "a single empty picture frame hanging on a white wall lit by a narrow beam of light, long shadow, minimal gallery interior photograph"}
+   ]
+  }
+ ]
+}

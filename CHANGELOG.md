@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.8.0 (진행 중) — 2026-12-10 그림 공급
+
+- 그림 생성(학교 PC): `scripts/images/generate.py`(FLUX.1 schnell, 대안 SDXL; 아직 GPU에서 안 돌려 봄), 주문 목록 `data/images/prompts.json`(벤치 의뢰 3묶음 × 4주문), 안내서 `docs/그림-생성.md`. 모델 라이선스 원문 확인해 `sources.json`의 `images`에 기록.
+
 ## 0.7.2 — 2026-12-10 2차 실험 결과 기록
 
 - `docs/실험-캔바비교-2차.md`, `data/bench/2026-12-10/round2/`(정답표·투표·지표·새 시안 HTML). 운영자가 캔바는 빼고 투표.

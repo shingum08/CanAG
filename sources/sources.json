@@ -1,163 +1,188 @@
 {
-  "_설명": "후보를 가져오는 곳. license_checked는 원문을 직접 읽은 날과 주소. 원문을 못 읽은 곳은 넣지 않는다.",
-  "sources": [
-    {
-      "id": "html5up",
-      "name": "HTML5 UP",
-      "home": "https://html5up.net/",
-      "license": "CC BY 3.0",
-      "license_url": "https://html5up.net/license",
-      "license_checked": "2026-12-10",
-      "license_note": "개인·상업 사용, 수정 가능. HTML5 UP에 디자인 출처 표기 필요.",
-      "attribution": "Design based on a template by HTML5 UP (https://html5up.net), CC BY 3.0",
-      "how": "공식 데모 주소(https://html5up.net/uploads/demos/<이름>/)를 그대로 연다. 원본을 저장소에 넣지 않는다."
-    },
-    {
-      "id": "startbootstrap",
-      "name": "Start Bootstrap",
-      "home": "https://startbootstrap.com/",
-      "license": "MIT",
-      "license_url": "각 저장소의 LICENSE 파일 (예: https://github.com/StartBootstrap/startbootstrap-agency/blob/master/LICENSE)",
-      "license_checked": "2026-12-10",
-      "license_note": "무료 테마 29개 저장소의 LICENSE 첫 줄이 모두 'The MIT License (MIT)'인 것을 확인. 저작권 표시 유지 필요.",
-      "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC",
-      "how": "GitHub 저장소를 얕게 받아(workspace/raw) dist/index.html을 연다."
-    },
-    {
-      "id": "htmldesign",
-      "name": "html.design",
-      "home": "https://html.design/",
-      "license": "CC BY 3.0",
-      "license_url": "https://html.design/license/",
-      "license_checked": "2026-12-10",
-      "license_note": "800개 이상 무료, 상업 사용·수정 가능. 출처 표기 필요(많이 고쳤으면 README·소개 페이지 표기로 충분). 원본 그대로 재판매 금지, 로고 사용 금지.",
-      "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
-      "how": "템플릿 페이지의 미리보기에서 데모 주소(https://download.html.design/demo/<이름>/index.html)를 찾아 연다."
-    },
-    {
-      "id": "bootstrap",
-      "name": "Bootstrap 공식 예제",
-      "home": "https://getbootstrap.com/docs/5.3/examples/",
-      "license": "MIT",
-      "license_url": "https://getbootstrap.com/docs/5.3/about/license/",
-      "license_checked": "2026-12-10",
-      "license_note": "Bootstrap은 MIT(코드). 문서 글은 CC BY 3.0. 예제는 저장소 안의 코드라 MIT. 저작권 표시 유지.",
-      "attribution": "Structure inspired by Bootstrap examples (https://getbootstrap.com), MIT License, Copyright the Bootstrap Authors",
-      "how": "공식 예제 페이지를 그대로 연다. 버튼 모음 같은 부품 페이지는 빼고, 히어로·특징·헤더·바닥글 모음만 '부품'으로 남긴다."
-    },
-    {
-      "id": "untree",
-      "name": "Untree.co",
-      "home": "https://untree.co/",
-      "license": "CC BY 3.0",
-      "license_url": "https://untree.co/license/",
-      "license_checked": "2026-12-10",
-      "license_note": "모든 HTML 템플릿 CC BY 3.0 Unported. Untree.co 링크로 출처 표기. 표기를 빼려면 유료.",
-      "attribution": "Template structure based on Untree.co (https://untree.co), CC BY 3.0",
-      "how": "미리보기 페이지의 데모 주소(https://untree.co/demos/<이름>/)를 연다."
-    },
-    {
-      "id": "freehtml5",
-      "name": "FreeHTML5.co (무료판)",
-      "home": "https://freehtml5.co/",
-      "license": "CC BY 3.0",
-      "license_url": "https://freehtml5.co/faq/",
-      "license_checked": "2026-12-10",
-      "license_note": "무료 템플릿은 CC BY 3.0. 출처 표기와 FreeHTML5.co 링크, 수정 사실 표시 필요. 유료(Premium) 템플릿은 받지 않는다(페이지에 'Free Version'이 있는 것만).",
-      "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
-      "how": "미리보기의 데모 주소(https://demos.freehtml5.co/<이름>/)를 연다."
-    },
-    {
-      "id": "hugo",
-      "name": "Hugo 테마 모음",
-      "home": "https://themes.gohugo.io/",
-      "license": "테마마다 다름 (카드에 적음)",
-      "license_url": "각 테마 페이지의 License 칸과 저장소",
-      "license_checked": "2026-12-10",
-      "license_note": "테마마다 라이선스가 달라 하나씩 읽는다. MIT·Apache-2.0·BSD·ISC·CC BY·CC0·Unlicense·MPL-2.0만 받고 GPL·비상업(NC)·모름은 뺀다.",
-      "attribution": "카드마다 따로",
-      "how": "테마 페이지의 Demo 주소를 연다."
-    },
-    {
-      "id": "github",
-      "name": "GitHub의 무료 템플릿(관리자 화면 등)",
-      "home": "https://github.com/",
-      "license": "저장소마다 다름 (카드에 적음)",
-      "license_url": "각 저장소의 LICENSE 파일",
-      "license_checked": "2026-12-10",
-      "license_note": "저장소의 LICENSE 파일을 직접 열어 허용 목록(MIT 등)만 받는다. 목록은 scripts/collect-more.mjs 의 GH.",
-      "attribution": "카드마다 따로",
-      "how": "README·공식 사이트에 적힌 데모 주소를 연다."
-    }
-  ],
-  "확인_필요": [
-    "피그마 커뮤니티 파일: 파일마다 라이선스가 다를 수 있음. .fig를 받아 여는 방법 미확인.",
-    "Penpot 무료 클라우드 요금제의 MCP 포함 여부."
-  ],
-  "제외": [
-    {
-      "site": "TEMPLATED (templated.co)",
-      "이유": "2026-12-10 확인 시 도메인이 다른 사이트(도박 뉴스)로 바뀌어 원래 템플릿 모음이 없음"
-    },
-    {
-      "site": "Colorlib",
-      "이유": "라이선스 페이지(https://colorlib.com/wp/licence/)가 '상업 제품'으로 바뀜. 무료 공개 조건 불분명"
-    },
-    {
-      "site": "ThemeWagon",
-      "이유": "라이선스가 '비슷한 서비스·생성기(generators)에 쓰는 것'을 금지 (https://themewagon.com/license/)"
-    },
-    {
-      "site": "W3layouts · UIdeck 무료판 · BootstrapMade",
-      "이유": "자체 라이선스(재배포 금지·표기 필수 등). 공개 라이선스가 아니라 보류. BootstrapMade는 라이선스 페이지 접속 거부(403)"
-    },
-    {
-      "site": "Hugo 테마 중 GPL·비상업·라이선스 없음",
-      "이유": "코드 공유 조건이 붙거나 조건이 불분명"
-    },
-    {
-      "site": "Canva",
-      "이유": "약관상 템플릿을 밖으로 빼 모으기 금지. 계정 연결로 캔바 안에서만 사용"
-    },
-    {
-      "site": "CodePen",
-      "이유": "공개 작품은 MIT라 쓸 수 있으나 서버에서 접속이 막힘(403). 필요하면 학교 PC 크롬으로."
-    },
-    {
-      "site": "Codrops(tympanus.net)",
-      "이유": "사이트 접속이 막힘(403). GitHub 저장소 일부는 MIT라 나중에 저장소를 받아 쓸 수 있음."
-    }
-  ],
-  "moods": [
-    {
-      "id": "aic",
-      "name": "시카고 미술관(Art Institute of Chicago) 퍼블릭 도메인 작품",
-      "use": "분위기 카드의 색 팔레트(작품 그림에서 대표색 6개를 계산)",
-      "license": "CC0",
-      "license_url": "https://www.artic.edu/image-licensing",
-      "license_checked": "2026-12-10",
-      "license_note": "퍼블릭 도메인 작품 이미지는 CC0, API 데이터도 CC0. 표기 요청: 작가. 제목, 연도. The Art Institute of Chicago. 작품 그림은 workspace/에만 두고 저장소에는 색 값과 출처만.",
-      "how": "api.artic.edu 검색(is_public_domain=true) → IIIF 200px 그림"
-    },
-    {
-      "id": "wada",
-      "name": "와다 산조 『배색총감(A Dictionary of Colour Combinations)』 1933–34",
-      "use": "분위기 카드의 색 팔레트(3~4색 배색 228가지)",
-      "license": "데이터 MIT / 원작 일본 기준 저작권 만료",
-      "license_url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
-      "license_checked": "2026-12-10",
-      "license_note": "데이터 저장소 LICENSE.md가 MIT. 원작 저자 1967년 사망 → 일본 보호기간(사후 50년) 2017년 말 만료. 다른 나라 기준은 확인 필요. 색 조합 자체는 사실 정보에 가깝다.",
-      "how": "colors.json을 받아 배색 번호별로 묶음"
-    },
-    {
-      "id": "googlefonts",
-      "name": "Google Fonts",
-      "use": "분위기 카드의 제목·본문·한글 글꼴",
-      "license": "OFL-1.1 / Apache-2.0 / UFL-1.0 (글꼴마다 카드에 적음)",
-      "license_url": "https://github.com/google/fonts",
-      "license_checked": "2026-12-10",
-      "license_note": "글꼴마다 google/fonts 저장소의 ofl/·apache/·ufl/ 폴더에 라이선스 파일이 실제로 있는지 확인한 것만 씀. 못 찾은 2개(Tinos, M PLUS Rounded 1c)는 뺌.",
-      "how": "fonts.google.com/metadata/fonts 목록"
-    }
-  ]
+ "_설명": "후보를 가져오는 곳. license_checked는 원문을 직접 읽은 날과 주소. 원문을 못 읽은 곳은 넣지 않는다.",
+ "sources": [
+  {
+   "id": "html5up",
+   "name": "HTML5 UP",
+   "home": "https://html5up.net/",
+   "license": "CC BY 3.0",
+   "license_url": "https://html5up.net/license",
+   "license_checked": "2026-12-10",
+   "license_note": "개인·상업 사용, 수정 가능. HTML5 UP에 디자인 출처 표기 필요.",
+   "attribution": "Design based on a template by HTML5 UP (https://html5up.net), CC BY 3.0",
+   "how": "공식 데모 주소(https://html5up.net/uploads/demos/<이름>/)를 그대로 연다. 원본을 저장소에 넣지 않는다."
+  },
+  {
+   "id": "startbootstrap",
+   "name": "Start Bootstrap",
+   "home": "https://startbootstrap.com/",
+   "license": "MIT",
+   "license_url": "각 저장소의 LICENSE 파일 (예: https://github.com/StartBootstrap/startbootstrap-agency/blob/master/LICENSE)",
+   "license_checked": "2026-12-10",
+   "license_note": "무료 테마 29개 저장소의 LICENSE 첫 줄이 모두 'The MIT License (MIT)'인 것을 확인. 저작권 표시 유지 필요.",
+   "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC",
+   "how": "GitHub 저장소를 얕게 받아(workspace/raw) dist/index.html을 연다."
+  },
+  {
+   "id": "htmldesign",
+   "name": "html.design",
+   "home": "https://html.design/",
+   "license": "CC BY 3.0",
+   "license_url": "https://html.design/license/",
+   "license_checked": "2026-12-10",
+   "license_note": "800개 이상 무료, 상업 사용·수정 가능. 출처 표기 필요(많이 고쳤으면 README·소개 페이지 표기로 충분). 원본 그대로 재판매 금지, 로고 사용 금지.",
+   "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+   "how": "템플릿 페이지의 미리보기에서 데모 주소(https://download.html.design/demo/<이름>/index.html)를 찾아 연다."
+  },
+  {
+   "id": "bootstrap",
+   "name": "Bootstrap 공식 예제",
+   "home": "https://getbootstrap.com/docs/5.3/examples/",
+   "license": "MIT",
+   "license_url": "https://getbootstrap.com/docs/5.3/about/license/",
+   "license_checked": "2026-12-10",
+   "license_note": "Bootstrap은 MIT(코드). 문서 글은 CC BY 3.0. 예제는 저장소 안의 코드라 MIT. 저작권 표시 유지.",
+   "attribution": "Structure inspired by Bootstrap examples (https://getbootstrap.com), MIT License, Copyright the Bootstrap Authors",
+   "how": "공식 예제 페이지를 그대로 연다. 버튼 모음 같은 부품 페이지는 빼고, 히어로·특징·헤더·바닥글 모음만 '부품'으로 남긴다."
+  },
+  {
+   "id": "untree",
+   "name": "Untree.co",
+   "home": "https://untree.co/",
+   "license": "CC BY 3.0",
+   "license_url": "https://untree.co/license/",
+   "license_checked": "2026-12-10",
+   "license_note": "모든 HTML 템플릿 CC BY 3.0 Unported. Untree.co 링크로 출처 표기. 표기를 빼려면 유료.",
+   "attribution": "Template structure based on Untree.co (https://untree.co), CC BY 3.0",
+   "how": "미리보기 페이지의 데모 주소(https://untree.co/demos/<이름>/)를 연다."
+  },
+  {
+   "id": "freehtml5",
+   "name": "FreeHTML5.co (무료판)",
+   "home": "https://freehtml5.co/",
+   "license": "CC BY 3.0",
+   "license_url": "https://freehtml5.co/faq/",
+   "license_checked": "2026-12-10",
+   "license_note": "무료 템플릿은 CC BY 3.0. 출처 표기와 FreeHTML5.co 링크, 수정 사실 표시 필요. 유료(Premium) 템플릿은 받지 않는다(페이지에 'Free Version'이 있는 것만).",
+   "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
+   "how": "미리보기의 데모 주소(https://demos.freehtml5.co/<이름>/)를 연다."
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo 테마 모음",
+   "home": "https://themes.gohugo.io/",
+   "license": "테마마다 다름 (카드에 적음)",
+   "license_url": "각 테마 페이지의 License 칸과 저장소",
+   "license_checked": "2026-12-10",
+   "license_note": "테마마다 라이선스가 달라 하나씩 읽는다. MIT·Apache-2.0·BSD·ISC·CC BY·CC0·Unlicense·MPL-2.0만 받고 GPL·비상업(NC)·모름은 뺀다.",
+   "attribution": "카드마다 따로",
+   "how": "테마 페이지의 Demo 주소를 연다."
+  },
+  {
+   "id": "github",
+   "name": "GitHub의 무료 템플릿(관리자 화면 등)",
+   "home": "https://github.com/",
+   "license": "저장소마다 다름 (카드에 적음)",
+   "license_url": "각 저장소의 LICENSE 파일",
+   "license_checked": "2026-12-10",
+   "license_note": "저장소의 LICENSE 파일을 직접 열어 허용 목록(MIT 등)만 받는다. 목록은 scripts/collect-more.mjs 의 GH.",
+   "attribution": "카드마다 따로",
+   "how": "README·공식 사이트에 적힌 데모 주소를 연다."
+  }
+ ],
+ "확인_필요": [
+  "피그마 커뮤니티 파일: 파일마다 라이선스가 다를 수 있음. .fig를 받아 여는 방법 미확인.",
+  "Penpot 무료 클라우드 요금제의 MCP 포함 여부."
+ ],
+ "제외": [
+  {
+   "site": "TEMPLATED (templated.co)",
+   "이유": "2026-12-10 확인 시 도메인이 다른 사이트(도박 뉴스)로 바뀌어 원래 템플릿 모음이 없음"
+  },
+  {
+   "site": "Colorlib",
+   "이유": "라이선스 페이지(https://colorlib.com/wp/licence/)가 '상업 제품'으로 바뀜. 무료 공개 조건 불분명"
+  },
+  {
+   "site": "ThemeWagon",
+   "이유": "라이선스가 '비슷한 서비스·생성기(generators)에 쓰는 것'을 금지 (https://themewagon.com/license/)"
+  },
+  {
+   "site": "W3layouts · UIdeck 무료판 · BootstrapMade",
+   "이유": "자체 라이선스(재배포 금지·표기 필수 등). 공개 라이선스가 아니라 보류. BootstrapMade는 라이선스 페이지 접속 거부(403)"
+  },
+  {
+   "site": "Hugo 테마 중 GPL·비상업·라이선스 없음",
+   "이유": "코드 공유 조건이 붙거나 조건이 불분명"
+  },
+  {
+   "site": "Canva",
+   "이유": "약관상 템플릿을 밖으로 빼 모으기 금지. 계정 연결로 캔바 안에서만 사용"
+  },
+  {
+   "site": "CodePen",
+   "이유": "공개 작품은 MIT라 쓸 수 있으나 서버에서 접속이 막힘(403). 필요하면 학교 PC 크롬으로."
+  },
+  {
+   "site": "Codrops(tympanus.net)",
+   "이유": "사이트 접속이 막힘(403). GitHub 저장소 일부는 MIT라 나중에 저장소를 받아 쓸 수 있음."
+  },
+  {
+   "name": "SDXL-Turbo / SD-Turbo",
+   "reason": "비상업 라이선스로 알려짐(확인 필요). 쓰지 않음.",
+   "checked": "2026-12-10"
+  }
+ ],
+ "moods": [
+  {
+   "id": "aic",
+   "name": "시카고 미술관(Art Institute of Chicago) 퍼블릭 도메인 작품",
+   "use": "분위기 카드의 색 팔레트(작품 그림에서 대표색 6개를 계산)",
+   "license": "CC0",
+   "license_url": "https://www.artic.edu/image-licensing",
+   "license_checked": "2026-12-10",
+   "license_note": "퍼블릭 도메인 작품 이미지는 CC0, API 데이터도 CC0. 표기 요청: 작가. 제목, 연도. The Art Institute of Chicago. 작품 그림은 workspace/에만 두고 저장소에는 색 값과 출처만.",
+   "how": "api.artic.edu 검색(is_public_domain=true) → IIIF 200px 그림"
+  },
+  {
+   "id": "wada",
+   "name": "와다 산조 『배색총감(A Dictionary of Colour Combinations)』 1933–34",
+   "use": "분위기 카드의 색 팔레트(3~4색 배색 228가지)",
+   "license": "데이터 MIT / 원작 일본 기준 저작권 만료",
+   "license_url": "https://github.com/mattdesl/dictionary-of-colour-combinations",
+   "license_checked": "2026-12-10",
+   "license_note": "데이터 저장소 LICENSE.md가 MIT. 원작 저자 1967년 사망 → 일본 보호기간(사후 50년) 2017년 말 만료. 다른 나라 기준은 확인 필요. 색 조합 자체는 사실 정보에 가깝다.",
+   "how": "colors.json을 받아 배색 번호별로 묶음"
+  },
+  {
+   "id": "googlefonts",
+   "name": "Google Fonts",
+   "use": "분위기 카드의 제목·본문·한글 글꼴",
+   "license": "OFL-1.1 / Apache-2.0 / UFL-1.0 (글꼴마다 카드에 적음)",
+   "license_url": "https://github.com/google/fonts",
+   "license_checked": "2026-12-10",
+   "license_note": "글꼴마다 google/fonts 저장소의 ofl/·apache/·ufl/ 폴더에 라이선스 파일이 실제로 있는지 확인한 것만 씀. 못 찾은 2개(Tinos, M PLUS Rounded 1c)는 뺌.",
+   "how": "fonts.google.com/metadata/fonts 목록"
+  }
+ ],
+ "images": [
+  {
+   "id": "flux1-schnell",
+   "name": "FLUX.1 [schnell] (Black Forest Labs) 그림 생성 모델",
+   "use": "의뢰 주제에 맞는 그림을 학교 PC에서 직접 생성",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "license_checked": "2026-12-10",
+   "license_note": "모델 페이지: apache-2.0, 개인·과학·상업 목적 사용 가능. 저장소는 게이트(허깅페이스 로그인 후 조건 동의 필요 — 운영자가 직접). 권장 설정 guidance_scale=0, 4단계, max_sequence_length=256. 결과물 소유에 대한 별도 문구는 페이지에 없음(확인 필요: Apache-2.0은 모델에 대한 허락)."
+  },
+  {
+   "id": "sdxl-base",
+   "name": "Stable Diffusion XL base 1.0 (Stability AI)",
+   "use": "FLUX가 안 돌아갈 때 대안",
+   "license": "CreativeML Open RAIL++-M",
+   "license_url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/main/LICENSE.md",
+   "license_checked": "2026-12-10",
+   "license_note": "무료·로열티 없는 사용·배포 허락, 사용 제한(부록 A: 불법, 미성년자 해악, 허위정보, 괴롭힘 등) 준수. 'Licensor claims no rights in the Output'. 단 모델 카드에는 '연구 목적'이라 적혀 있어 상업 사용은 라이선스 본문 기준(확인 필요)."
+  }
+ ]
 }
