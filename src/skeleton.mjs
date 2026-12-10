@@ -4,6 +4,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { IMAGE_TAGS } from './labels.mjs';
+import { briefTraits, matchScore } from './traits.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 export const CARD_DIR = join(ROOT, 'library/skeletons');
@@ -54,9 +55,24 @@ function rng(seed) {
   return () => ((s = (s + 0x6d2b79f5) >>> 0), (((s ^ (s >>> 15)) * (s | 1)) >>> 0) / 4294967296);
 }
 
+// 한 장짜리(포스터·SNS) 구성 카드 — data/compositions.json (0.7.0, 1차 실험 반영: 웹페이지 뼈대는 한 장 디자인에 맞지 않음)
+export const ONE_PAGE_KINDS = new Set(['poster', 'sns', 'flyer', 'banner', 'card', 'thumbnail']);
+const COMP_FILE = join(ROOT, 'data/compositions.json');
+export function loadCompositions() { return existsSync(COMP_FILE) ? JSON.parse(readFileSync(COMP_FILE, 'utf8')).compositions.map((c) => ({ ...c, type: 'composition' })) : []; }
+
 // 종류가 맞는 뼈대 n장. 서로 다른 출처·서로 먼 것이 먼저 뽑히게 한다.
-export function pickSkeletons({ kind = 'home', n = 3, seed, cards = loadCards() } = {}) {
+// kind가 poster·sns 같은 한 장짜리면 구성 카드에서 뽑고, brief(의뢰 글)의 성격(차분·세련·강렬 등)에 맞는 것을 먼저.
+export function pickSkeletons({ kind = 'home', n = 3, seed, brief, cards } = {}) {
   const r = rng(seed);
+  if (ONE_PAGE_KINDS.has(kind)) {
+    const want = brief ? briefTraits(brief) : {};
+    const ks = ['energy', 'refined', 'playful'];
+    const w = Object.fromEntries(Object.entries(want).filter(([k]) => ks.includes(k)));
+    const comps = loadCompositions().map((c) => ({ c, s: matchScore(c.traits, w) })).sort((a, b) => b.s - a.s);
+    const top = comps.slice(0, Math.max(n * 2, 6)).sort(() => r() - 0.5).slice(0, n).map((x) => ({ ...x.c, fit: x.s }));
+    return top;
+  }
+  cards ||= loadCards();
   let pool = cards.filter((c) => c.kind === kind);
   if (pool.length < n) pool = cards; // 그 종류가 모자라면 전체에서
   pool = [...pool].sort(() => r() - 0.5);
@@ -75,6 +91,10 @@ function dist(a, b) { return Math.sqrt(a.vector.reduce((s, x, i) => s + (x - b.v
 const pct = (v) => `${Math.round(v * 100)}%`;
 // 카드 → 컨셉 카드 단계에 넣을 글
 export function skeletonToPrompt(card, label = 'A') {
+  if (card.type === 'composition') {
+    const z = Object.entries(card.zones).map(([k, [x, y, w, h]]) => `${k}(가로 ${x}~${x + w}%, 세로 ${y}~${y + h}%)`).join(', ');
+    return [`구성 ${label} — "${card.name}" (CanAG 구성 규칙, 한 장짜리용)`, ...card.rules.map((t) => `- ${t}`), `- 대략의 자리: ${z}`, '이 구성은 출발점 후보다. 의뢰에 맞지 않으면 자리를 옮기거나 버린다.'].join('\n');
+  }
   const p = card.skeleton.pc, m = card.skeleton.mobile;
   const seq = p.sections.map((s) => {
     const bits = [];
@@ -117,6 +137,6 @@ export function skeletonToPrompt(card, label = 'A') {
   }
   if (m) lines.push(`- 모바일: 최대 ${m.maxColumns}단, 메뉴는 ${m.menu === 'hamburger' ? '접는 메뉴' : '링크 나열'}, 길이 ${m.lengthScreens}화면`);
   if (card.tags?.length) lines.push(`- 느낌: ${card.tags.join(', ')}`);
-  lines.push('이 뼈대의 배치와 비율에서 출발하되, 원본의 글·그림·색·로고는 쓰지 않는다.');
+  lines.push('이 뼈대는 출발점 후보다. 배치와 비율에서 출발하되 의뢰에 맞지 않는 구역은 빼고, 원본의 글·그림·색·로고는 쓰지 않는다.');
   return lines.join('\n');
 }

@@ -5,9 +5,13 @@ CanAG = Team AG 디자이너가 쓸 **자유 라이선스 템플릿 "뼈대" 창
 
 ## 1. 독립 프로젝트
 - 이 저장소는 **TEAMAG 없이 혼자 돌아가야 한다.** TEAMAG 코드를 불러오거나(import) 경로를 가정하지 않는다.
-- 나중에 TEAMAG가 붙을 곳은 `src/skeleton.mjs`(`pickSkeletons`, `skeletonToPrompt`), `src/mood.mjs`(`pickMoods`, `moodToPrompt`), `src/credits.mjs`(`creditLines`)이다. 연결 안내는 `docs/TEAMAG-연결.md`. 함수 모양을 바꾸면 CHANGELOG에 적는다.
+- 나중에 TEAMAG가 붙을 곳은 `src/starter.mjs`(`starterPrompt` — 한 번에 쓰는 입구), 그 안에서 쓰는 `src/skeleton.mjs`(`pickSkeletons`, `skeletonToPrompt`), `src/mood.mjs`(`pickMoods`, `moodToPrompt`), `src/credits.mjs`(`creditLines`)이다. 연결 안내는 `docs/TEAMAG-연결.md`. 함수 모양을 바꾸면 CHANGELOG에 적는다.
 - 쓰는 법: 뼈대 카드 3장(구조) × 분위기 카드 3장(색·글꼴·사진 처리·효과)을 짝지어 컨셉 카드 3장을 만든다. 분위기는 의뢰 글로 카테고리를 고를 수 있다(`pickMoods({brief})`). 클래식·빈티지는 10개 카테고리 중 하나일 뿐이다(운영자 결정 12/10).
 - 재즈 앱(jazz-solo-Clu) 관련 내용은 여기에 넣지 않는다.
+
+## 1-1. 실험에서 배운 것 (1차, 12/10)
+- 다르다 ≠ 좋다. 카드는 의뢰 성격에 맞는 것만, 선택지로 준다(`src/traits.mjs`). 포스터·SNS는 웹 뼈대 대신 한 장 구성 카드.
+- 캔바의 가장 큰 무기는 AI로 만든 그림이다. 그림 공급이 다음 숙제.
 
 ## 2. 사실만 쓴다
 - 확인하지 않은 것은 "확인 필요"라고 쓴다. 라이선스는 **원문을 직접 읽고** `sources/sources.json`에 날짜와 주소를 남긴다.

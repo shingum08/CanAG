@@ -24,6 +24,16 @@ npm install github:shingum08/CanAG#<커밋 해시>
 - 불러오는 파일(`src/skeleton.mjs`, `src/mood.mjs`, `src/credits.mjs`)은 다른 패키지를 쓰지 않는다. 다만 CanAG의 의존성(playwright-core·pngjs·jpeg-js, 브라우저는 내려받지 않음)이 함께 설치된다. 싫으면 `git submodule`로 `vendor/canag`에 넣고 경로로 불러와도 된다.
 - CanAG를 고칠 일은 CanAG 저장소에서 한다. TEAMAG 안에 카드 JSON을 복사해 넣지 않는다.
 
+## 3-0. 가장 간단한 방법 (0.7.0부터)
+
+```js
+import { starterPrompt } from 'canag/src/starter.mjs';
+// kind: 웹페이지면 'home'|'blog'|'docs'|'app', 한 장짜리면 'poster'|'sns'|'flyer'|'banner'
+const { text, credits } = starterPrompt({ brief, kind, n: 3, seed });
+// text를 컨셉 카드 단계 입력에 그대로 넣는다. credits는 결과물 바닥글·README에.
+```
+의뢰 글의 형용사(따뜻한·차분한·세련된·강렬한…)로 어울리는 분위기만 고르고, 카드를 "출발점 후보"로 넘긴다. 1차 실험(`docs/실험-캔바비교-1차.md`)에서 카드를 무작위로, 지시처럼 줬을 때 결과가 가장 나빴기 때문이다.
+
 ## 3. 붙일 곳 — 디자인 스튜디오의 컨셉 카드 단계
 
 전달 문서(v1.5) 기준: `server/orchestrator.mjs`의 `runDesignMaker`, 컨셉 카드 3장을 만드는 단계(`cardText`). 지금 있는 시드(`server/designSeed.mjs`의 `conceptSeedNote`) 옆에 넣는다. **실제 파일 모양은 TEAMAG 쪽에서 확인할 것 — 이 글을 쓴 쪽은 TEAMAG 코드를 보지 못했다.**
