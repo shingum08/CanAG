@@ -3,6 +3,7 @@
 ## 0.8.0 (진행 중) — 2026-12-10 그림 공급
 
 - 그림 생성(학교 PC): `scripts/images/generate.py`(FLUX.1 schnell, 대안 SDXL; 아직 GPU에서 안 돌려 봄), 주문 목록 `data/images/prompts.json`(벤치 의뢰 3묶음 × 4주문), 안내서 `docs/그림-생성.md`. 모델 라이선스 원문 확인해 `sources.json`의 `images`에 기록.
+- 무료 사진 찾기: `scripts/photos/search.mjs`(`npm run photos`) — Openverse·위키미디어 공용(열쇠 없음)·Pexels(열쇠 필요)를 한 번에 찾고, 라이선스(CC0·PD·CC BY·Pexels, SA는 기본 제외)·크기·방향·주제 일치 점수로 거름. 출처 표기 문구 자동. 시험 결과와 출처별 라이선스 `docs/무료사진.md`, `sources.json`의 `photos`.
 
 ## 0.7.2 — 2026-12-10 2차 실험 결과 기록
 
