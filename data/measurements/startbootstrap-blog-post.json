@@ -1,0 +1,377 @@
+{
+ "id": "startbootstrap-blog-post",
+ "source": "startbootstrap",
+ "name": "blog-post",
+ "kind": "home",
+ "page": "https://github.com/StartBootstrap/startbootstrap-blog-post",
+ "license": "MIT",
+ "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC",
+ "url": "./workspace/raw/startbootstrap/blog-post/dist/index.html",
+ "measuredAt": "2026-12-10T02:20:00.223Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 56,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 35,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1747,
+    "hScreens": 1.94,
+    "columns": 2,
+    "imgShare": 0.14,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 1999,
+    "buttons": 1,
+    "inputs": 2,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 120,
+    "hScreens": 0.13,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 29,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 48,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.94,
+   "imgPos": "top",
+   "align": "start",
+   "headSize": 40,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 20,
+   "max": 40,
+   "ratio": 2,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.542
+    },
+    {
+     "px": 16,
+     "share": 0.421
+    },
+    {
+     "px": 32,
+     "share": 0.017
+    },
+    {
+     "px": 40,
+     "share": 0.01
+    },
+    {
+     "px": 12,
+     "share": 0.009
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.02,
+   "upperShare": 0,
+   "chars": 2063
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 48,
+   "padToBody": 2.4,
+   "pads": [
+    8,
+    8,
+    48,
+    48
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.75,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.115,
+   "accentShare": 0.002,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.75
+    },
+    {
+     "hex": "#222222",
+     "share": 0.104
+    },
+    {
+     "hex": "#cccccc",
+     "share": 0.014
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 942,
+   "imageShare": 0.115,
+   "whitespace": 0.75
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 7,
+   "menuToggle": false
+  }
+ },
+ "title": "Blog Post - Start Bootstrap Template",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 56,
+    "hScreens": 0.07,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 15,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2907,
+    "hScreens": 3.44,
+    "columns": 1,
+    "imgShare": 0.05,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 1999,
+    "buttons": 1,
+    "inputs": 2,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 120,
+    "hScreens": 0.14,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 29,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 48,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 3.44,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 28,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 20,
+   "max": 28,
+   "ratio": 1.39,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.548
+    },
+    {
+     "px": 16,
+     "share": 0.416
+    },
+    {
+     "px": 25,
+     "share": 0.018
+    },
+    {
+     "px": 28,
+     "share": 0.01
+    },
+    {
+     "px": 12,
+     "share": 0.009
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.02,
+   "upperShare": 0,
+   "chars": 2043
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 48,
+   "padToBody": 2.4,
+   "pads": [
+    8,
+    8,
+    48,
+    48
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.796,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.049,
+   "accentShare": 0.003,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.796
+    },
+    {
+     "hex": "#222222",
+     "share": 0.086
+    },
+    {
+     "hex": "#cccccc",
+     "share": 0.028
+    },
+    {
+     "hex": "#888888",
+     "share": 0.018
+    },
+    {
+     "hex": "#666666",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 551,
+   "imageShare": 0.049,
+   "whitespace": 0.796
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.147,
+  0.188,
+  0.333,
+  0.333,
+  1,
+  0.6,
+  0.333,
+  0.25,
+  0.25,
+  0.02,
+  0,
+  1,
+  0.008,
+  0.375,
+  0.115,
+  0.377,
+  0.24,
+  0.123
+ ],
+ "warnings": []
+}

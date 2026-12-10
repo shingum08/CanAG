@@ -1,0 +1,627 @@
+{
+ "id": "htmldesign-greem",
+ "source": "htmldesign",
+ "name": "greem",
+ "kind": "home",
+ "page": "https://html.design/download/greem-garden-html-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/greem/index.html",
+ "measuredAt": "2026-12-10T02:27:00.939Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 11.4,
+  "overflowX": true,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "section",
+    "h": 1235,
+    "hScreens": 1.37,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 5,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 170,
+    "topHeadTag": "h3",
+    "align": "right",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 1850,
+    "hScreens": 2.06,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 172,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 50,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 295,
+    "padBottom": 295,
+    "role": "split"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1474,
+    "hScreens": 1.64,
+    "columns": 3,
+    "imgShare": 1,
+    "imgs": 8,
+    "imgPos": "background",
+    "chars": 214,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 50,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 250,
+    "padBottom": 250,
+    "role": "gallery"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 1892,
+    "hScreens": 2.1,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 9,
+    "imgPos": "background",
+    "chars": 787,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 50,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 295,
+    "padBottom": 295,
+    "role": "gallery"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 1862,
+    "hScreens": 2.07,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 7,
+    "imgPos": "background",
+    "chars": 385,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 50,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 250,
+    "padBottom": 250,
+    "role": "gallery"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 1550,
+    "hScreens": 1.72,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 187,
+    "buttons": 3,
+    "inputs": 4,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 50,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 295,
+    "padBottom": 295,
+    "role": "form"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 1700,
+    "hScreens": 1.89,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 4,
+    "imgPos": "background",
+    "chars": 493,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 50,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 250,
+    "padBottom": 250,
+    "role": "gallery"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 840,
+    "hScreens": 0.93,
+    "columns": 4,
+    "imgShare": 0.36,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 374,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 13,
+    "fixed": false,
+    "topHeadSize": 22,
+    "topHeadTag": "h3",
+    "align": "left",
+    "padTop": 380,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "split",
+   "gallery",
+   "gallery",
+   "gallery",
+   "form",
+   "gallery",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.37,
+   "imgPos": "background",
+   "align": "right",
+   "headSize": 170,
+   "columns": 2
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.38
+  },
+  "type": {
+   "body": 20,
+   "max": 170,
+   "ratio": 8.5,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.369
+    },
+    {
+     "px": 16,
+     "share": 0.227
+    },
+    {
+     "px": 18,
+     "share": 0.177
+    },
+    {
+     "px": 15,
+     "share": 0.107
+    },
+    {
+     "px": 50,
+     "share": 0.035
+    },
+    {
+     "px": 30,
+     "share": 0.03
+    },
+    {
+     "px": 14,
+     "share": 0.018
+    },
+    {
+     "px": 22,
+     "share": 0.016
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    600,
+    700
+   ],
+   "centerShare": 0.76,
+   "upperShare": 0.11,
+   "chars": 2617
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 295,
+   "padToBody": 14.8,
+   "pads": [
+    295,
+    295,
+    250,
+    250,
+    295,
+    295,
+    250,
+    250,
+    295,
+    295,
+    250,
+    250,
+    380
+   ]
+  },
+  "color": {
+   "bg": "#111111",
+   "bgShare": 0.049,
+   "bgLightness": 0.07,
+   "dark": true,
+   "imageShare": 0.947,
+   "accentShare": 0.003,
+   "accent": "#005500",
+   "palette": [
+    {
+     "hex": "#111111",
+     "share": 0.049
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 230,
+   "imageShare": 0.947,
+   "whitespace": 0.049
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "title": "Greem - Plants Care Responsive HTML5 Template",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 13.6,
+  "overflowX": true,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "section",
+    "h": 421,
+    "hScreens": 0.5,
+    "columns": 1,
+    "imgShare": 0.6,
+    "imgs": 1,
+    "imgPos": "bottom",
+    "chars": 11,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 55,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 733,
+    "hScreens": 0.87,
+    "columns": 1,
+    "imgShare": 0.24,
+    "imgs": 1,
+    "imgPos": "bottom",
+    "chars": 172,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 65,
+    "padBottom": 65,
+    "role": "text"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 2323,
+    "hScreens": 2.75,
+    "columns": 1,
+    "imgShare": 0.46,
+    "imgs": 5,
+    "imgPos": "none",
+    "chars": 214,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 65,
+    "padBottom": 65,
+    "role": "gallery"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 2150,
+    "hScreens": 2.55,
+    "columns": 1,
+    "imgShare": 0.06,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 787,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 65,
+    "padBottom": 65,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 2212,
+    "hScreens": 2.62,
+    "columns": 1,
+    "imgShare": 0.17,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 385,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 65,
+    "padBottom": 65,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 1121,
+    "hScreens": 1.33,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 187,
+    "buttons": 3,
+    "inputs": 4,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 65,
+    "padBottom": 65,
+    "role": "form"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 1333,
+    "hScreens": 1.58,
+    "columns": 1,
+    "imgShare": 0.14,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 493,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 65,
+    "padBottom": 125,
+    "role": "text"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 1210,
+    "hScreens": 1.43,
+    "columns": 1,
+    "imgShare": 0.03,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 374,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 13,
+    "fixed": false,
+    "topHeadSize": 22,
+    "topHeadTag": "h3",
+    "align": "left",
+    "padTop": 70,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "image",
+   "text",
+   "gallery",
+   "text",
+   "text",
+   "form",
+   "text",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 2,
+   "mean": 1.13
+  },
+  "type": {
+   "body": 17,
+   "max": 78,
+   "ratio": 4.59,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.468
+    },
+    {
+     "px": 15,
+     "share": 0.31
+    },
+    {
+     "px": 18,
+     "share": 0.063
+    },
+    {
+     "px": 30,
+     "share": 0.035
+    },
+    {
+     "px": 26,
+     "share": 0.03
+    },
+    {
+     "px": 16,
+     "share": 0.023
+    },
+    {
+     "px": 14,
+     "share": 0.018
+    },
+    {
+     "px": 22,
+     "share": 0.016
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.76,
+   "upperShare": 0.11,
+   "chars": 2623
+  },
+  "fonts": [
+   "Poppins",
+   "Russo One"
+  ],
+  "spacing": {
+   "sectionPadMedian": 65,
+   "padToBody": 3.8,
+   "pads": [
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    65,
+    125,
+    70
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.594,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.194,
+   "accentShare": 0.058,
+   "accent": "#009911",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.594
+    },
+    {
+     "hex": "#111111",
+     "share": 0.132
+    },
+    {
+     "hex": "#009911",
+     "share": 0.032
+    },
+    {
+     "hex": "#005500",
+     "share": 0.026
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 192,
+   "imageShare": 0.194,
+   "whitespace": 0.594
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.76,
+  0.5,
+  0.595,
+  0.667,
+  1,
+  1,
+  1,
+  0.75,
+  0.25,
+  0.76,
+  0.11,
+  0.07,
+  0.012,
+  0.125,
+  0.947,
+  0.092,
+  1,
+  0.453
+ ],
+ "warnings": []
+}

@@ -1,0 +1,275 @@
+{
+ "id": "startbootstrap-coming-soon",
+ "source": "startbootstrap",
+ "name": "coming-soon",
+ "kind": "home",
+ "page": "https://github.com/StartBootstrap/startbootstrap-coming-soon",
+ "license": "MIT",
+ "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC",
+ "url": "./workspace/raw/startbootstrap/coming-soon/dist/index.html",
+ "measuredAt": "2026-12-10T02:19:54.374Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "video",
+    "h": 1080,
+    "hScreens": 1.2,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 162,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 56,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "split"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "split"
+  ],
+  "hero": {
+   "hScreens": 1.2,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.5
+  },
+  "type": {
+   "body": 21,
+   "max": 56,
+   "ratio": 2.67,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 21,
+     "share": 0.778
+    },
+    {
+     "px": 56,
+     "share": 0.16
+    },
+    {
+     "px": 14,
+     "share": 0.062
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.06,
+   "upperShare": 0.06,
+   "chars": 162
+  },
+  "fonts": [
+   "DM Sans",
+   "Tinos"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 162,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Coming Soon - Start Bootstrap Theme",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 486,
+    "hScreens": 0.58,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 162,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 96,
+    "hScreens": 0.11,
+    "columns": 3,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.58,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 40,
+   "columns": 2
+  },
+  "columns": {
+   "max": 3,
+   "mean": 2.5
+  },
+  "type": {
+   "body": 19,
+   "max": 40,
+   "ratio": 2.11,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 19,
+     "share": 0.778
+    },
+    {
+     "px": 40,
+     "share": 0.16
+    },
+    {
+     "px": 14,
+     "share": 0.062
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.06,
+   "upperShare": 0.06,
+   "chars": 162
+  },
+  "fonts": [
+   "DM Sans",
+   "Tinos"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 162,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.375,
+  0.333,
+  1,
+  1,
+  0.445,
+  0.375,
+  0.5,
+  0.06,
+  0.06,
+  1,
+  0,
+  0,
+  1,
+  0.065,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

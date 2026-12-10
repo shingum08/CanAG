@@ -1,0 +1,695 @@
+{
+ "id": "htmldesign-sonomir",
+ "source": "htmldesign",
+ "name": "sonomir",
+ "kind": "home",
+ "page": "https://html.design/download/sonomir-music-label-website-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/sonomir/index.html",
+ "measuredAt": "2026-12-10T02:20:54.090Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 6.6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 75,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 64,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 18,
+    "padBottom": 18,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 1192,
+    "hScreens": 1.32,
+    "columns": 8,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 909,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 288,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 24,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 742,
+    "hScreens": 0.82,
+    "columns": 1,
+    "imgShare": 0.04,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 334,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 126,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 118,
+    "padBottom": 118,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 1080,
+    "hScreens": 1.2,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 1066,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 126,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 118,
+    "padBottom": 118,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 747,
+    "hScreens": 0.83,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 388,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 126,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 118,
+    "padBottom": 118,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 442,
+    "hScreens": 0.49,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 115,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 126,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 118,
+    "padBottom": 118,
+    "role": "text"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 572,
+    "hScreens": 0.64,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 472,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 126,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 118,
+    "padBottom": 118,
+    "role": "text"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 722,
+    "hScreens": 0.8,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 202,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 83,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 118,
+    "padBottom": 118,
+    "role": "cta"
+   },
+   {
+    "i": 8,
+    "tag": "footer",
+    "h": 287,
+    "hScreens": 0.32,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 401,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 12,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 48,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "text",
+   "text",
+   "text",
+   "text",
+   "cta",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.32,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 288,
+   "columns": 8
+  },
+  "columns": {
+   "max": 8,
+   "mean": 2.11
+  },
+  "type": {
+   "body": 14,
+   "max": 288,
+   "ratio": 20.57,
+   "levels": 8,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.285
+    },
+    {
+     "px": 11,
+     "share": 0.249
+    },
+    {
+     "px": 12,
+     "share": 0.142
+    },
+    {
+     "px": 17,
+     "share": 0.096
+    },
+    {
+     "px": 80,
+     "share": 0.056
+    },
+    {
+     "px": 16,
+     "share": 0.036
+    },
+    {
+     "px": 211,
+     "share": 0.03
+    },
+    {
+     "px": 35,
+     "share": 0.02
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.1,
+   "upperShare": 0.46,
+   "chars": 3984
+  },
+  "fonts": [
+   "Syne",
+   "JetBrains Mono",
+   "Bebas Neue"
+  ],
+  "spacing": {
+   "sectionPadMedian": 118,
+   "padToBody": 8.4,
+   "pads": [
+    18,
+    18,
+    24,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    118,
+    48,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#000000",
+   "bgShare": 0.814,
+   "bgLightness": 0,
+   "dark": true,
+   "imageShare": 0.005,
+   "accentShare": 0.046,
+   "accent": "#441144",
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.814
+    },
+    {
+     "hex": "#221122",
+     "share": 0.102
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.028
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 607,
+   "imageShare": 0.005,
+   "whitespace": 0.814
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "title": "Sonomir — Independent Music Label & Artist Catalogue",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 8.5,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 64,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 4,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 14,
+    "padBottom": 14,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 1390,
+    "hScreens": 1.65,
+    "columns": 8,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 909,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 104,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 24,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1061,
+    "hScreens": 1.26,
+    "columns": 1,
+    "imgShare": 0.1,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 334,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 54,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 878,
+    "hScreens": 1.04,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 152,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 54,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 1050,
+    "hScreens": 1.24,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 238,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 54,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 499,
+    "hScreens": 0.59,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 115,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 54,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 914,
+    "hScreens": 1.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 472,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 54,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 552,
+    "hScreens": 0.65,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 202,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "cta"
+   },
+   {
+    "i": 8,
+    "tag": "footer",
+    "h": 674,
+    "hScreens": 0.8,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 361,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 48,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "text",
+   "text",
+   "text",
+   "text",
+   "cta",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.65,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 104,
+   "columns": 8
+  },
+  "columns": {
+   "max": 8,
+   "mean": 2
+  },
+  "type": {
+   "body": 11,
+   "max": 104,
+   "ratio": 9.45,
+   "levels": 10,
+   "scale": [
+    {
+     "px": 11,
+     "share": 0.303
+    },
+    {
+     "px": 12,
+     "share": 0.188
+    },
+    {
+     "px": 17,
+     "share": 0.137
+    },
+    {
+     "px": 32,
+     "share": 0.08
+    },
+    {
+     "px": 22,
+     "share": 0.056
+    },
+    {
+     "px": 16,
+     "share": 0.051
+    },
+    {
+     "px": 14,
+     "share": 0.051
+    },
+    {
+     "px": 74,
+     "share": 0.042
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.14,
+   "upperShare": 0.6,
+   "chars": 2787
+  },
+  "fonts": [
+   "JetBrains Mono",
+   "Bebas Neue",
+   "Syne"
+  ],
+  "spacing": {
+   "sectionPadMedian": 64,
+   "padToBody": 5.8,
+   "pads": [
+    14,
+    14,
+    24,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    48,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#000000",
+   "bgShare": 0.841,
+   "bgLightness": 0,
+   "dark": true,
+   "imageShare": 0.014,
+   "accentShare": 0.045,
+   "accent": "#223344",
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.841
+    },
+    {
+     "hex": "#221122",
+     "share": 0.077
+    },
+    {
+     "hex": "#223344",
+     "share": 0.015
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 330,
+   "imageShare": 0.014,
+   "whitespace": 0.841
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 6,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.44,
+  0.563,
+  0.527,
+  1,
+  1,
+  0,
+  1,
+  1,
+  0.75,
+  0.1,
+  0.46,
+  0,
+  0.184,
+  0.375,
+  0.005,
+  0.243,
+  0.84,
+  0.283
+ ],
+ "warnings": []
+}

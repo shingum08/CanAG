@@ -1,0 +1,42 @@
+{
+  "_설명": "후보를 가져오는 곳. license_checked는 원문을 직접 읽은 날과 주소. 원문을 못 읽은 곳은 넣지 않는다.",
+  "sources": [
+    {
+      "id": "html5up",
+      "name": "HTML5 UP",
+      "home": "https://html5up.net/",
+      "license": "CC BY 3.0",
+      "license_url": "https://html5up.net/license",
+      "license_checked": "2026-12-10",
+      "license_note": "개인·상업 사용, 수정 가능. HTML5 UP에 디자인 출처 표기 필요.",
+      "attribution": "Design based on a template by HTML5 UP (https://html5up.net), CC BY 3.0",
+      "how": "공식 데모 주소(https://html5up.net/uploads/demos/<이름>/)를 그대로 연다. 원본을 저장소에 넣지 않는다."
+    },
+    {
+      "id": "startbootstrap",
+      "name": "Start Bootstrap",
+      "home": "https://startbootstrap.com/",
+      "license": "MIT",
+      "license_url": "각 저장소의 LICENSE 파일 (예: https://github.com/StartBootstrap/startbootstrap-agency/blob/master/LICENSE)",
+      "license_checked": "2026-12-10",
+      "license_note": "무료 테마 29개 저장소의 LICENSE 첫 줄이 모두 'The MIT License (MIT)'인 것을 확인. 저작권 표시 유지 필요.",
+      "attribution": "Structure inspired by Start Bootstrap (https://startbootstrap.com), MIT License, Copyright Start Bootstrap LLC",
+      "how": "GitHub 저장소를 얕게 받아(workspace/raw) dist/index.html을 연다."
+    },
+    {
+      "id": "htmldesign",
+      "name": "html.design",
+      "home": "https://html.design/",
+      "license": "CC BY 3.0",
+      "license_url": "https://html.design/license/",
+      "license_checked": "2026-12-10",
+      "license_note": "800개 이상 무료, 상업 사용·수정 가능. 출처 표기 필요(많이 고쳤으면 README·소개 페이지 표기로 충분). 원본 그대로 재판매 금지, 로고 사용 금지.",
+      "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+      "how": "템플릿 페이지의 미리보기에서 데모 주소(https://download.html.design/demo/<이름>/index.html)를 찾아 연다."
+    }
+  ],
+  "확인_필요": [
+    "피그마 커뮤니티 파일: 파일마다 라이선스가 다를 수 있음. .fig를 받아 여는 방법 미확인.",
+    "Penpot 무료 클라우드 요금제의 MCP 포함 여부."
+  ]
+}

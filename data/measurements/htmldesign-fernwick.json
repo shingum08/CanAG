@@ -1,0 +1,675 @@
+{
+ "id": "htmldesign-fernwick",
+ "source": "htmldesign",
+ "name": "fernwick",
+ "kind": "home",
+ "page": "https://html.design/download/fernwick-plant-shop-ecommerce-html-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/fernwick/index.html",
+ "measuredAt": "2026-12-10T02:20:21.148Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 3.8,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 71,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 40,
+    "buttons": 2,
+    "inputs": 1,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 322,
+    "hScreens": 0.36,
+    "columns": 7,
+    "imgShare": 0.43,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 71,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "gallery"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 678,
+    "hScreens": 0.75,
+    "columns": 4,
+    "imgShare": 0.51,
+    "imgs": 4,
+    "imgPos": "left",
+    "chars": 493,
+    "buttons": 9,
+    "inputs": 0,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 42,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "gallery"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 550,
+    "hScreens": 0.61,
+    "columns": 1,
+    "imgShare": 0.31,
+    "imgs": 1,
+    "imgPos": "right",
+    "chars": 340,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 662,
+    "hScreens": 0.74,
+    "columns": 4,
+    "imgShare": 0.52,
+    "imgs": 4,
+    "imgPos": "left",
+    "chars": 419,
+    "buttons": 9,
+    "inputs": 0,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "gallery"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 545,
+    "hScreens": 0.61,
+    "columns": 3,
+    "imgShare": 0.47,
+    "imgs": 3,
+    "imgPos": "right",
+    "chars": 452,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "grid"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 190,
+    "hScreens": 0.21,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 313,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 48,
+    "padBottom": 48,
+    "role": "grid"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 322,
+    "hScreens": 0.36,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 362,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 48,
+    "padBottom": 24,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "gallery",
+   "gallery",
+   "cta",
+   "gallery",
+   "grid",
+   "grid",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 7,
+   "mean": 3.5
+  },
+  "type": {
+   "body": 14,
+   "max": 42,
+   "ratio": 2.97,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.388
+    },
+    {
+     "px": 12,
+     "share": 0.284
+    },
+    {
+     "px": 15,
+     "share": 0.137
+    },
+    {
+     "px": 11,
+     "share": 0.085
+    },
+    {
+     "px": 17,
+     "share": 0.057
+    },
+    {
+     "px": 28,
+     "share": 0.032
+    },
+    {
+     "px": 42,
+     "share": 0.009
+    },
+    {
+     "px": 20,
+     "share": 0.006
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.09,
+   "upperShare": 0.1,
+   "chars": 2637
+  },
+  "fonts": [
+   "Be Vietnam Pro",
+   "Epilogue",
+   "Sometype Mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2.3,
+   "pads": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    48,
+    48,
+    48,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#eeffee",
+   "bgShare": 0.538,
+   "bgLightness": 0.98,
+   "dark": false,
+   "imageShare": 0.355,
+   "accentShare": 0.002,
+   "accent": "#cc8811",
+   "palette": [
+    {
+     "hex": "#eeffee",
+     "share": 0.538
+    },
+    {
+     "hex": "#112211",
+     "share": 0.09
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 689,
+   "imageShare": 0.355,
+   "whitespace": 0.538
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "title": "Fernwick — Houseplants, Grown Well",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 6.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 52,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 50,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "aside",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0.12,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 97,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 1,
+    "fixed": true,
+    "topHeadSize": 17,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "header",
+    "h": 63,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 40,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 272,
+    "hScreens": 0.32,
+    "columns": 7,
+    "imgShare": 0.33,
+    "imgs": 2,
+    "imgPos": "left",
+    "chars": 71,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "grid"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 928,
+    "hScreens": 1.1,
+    "columns": 2,
+    "imgShare": 0.39,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 493,
+    "buttons": 9,
+    "inputs": 0,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "split"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 842,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0.04,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 340,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "text"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 929,
+    "hScreens": 1.1,
+    "columns": 2,
+    "imgShare": 0.38,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 419,
+    "buttons": 9,
+    "inputs": 0,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "split"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 795,
+    "hScreens": 0.94,
+    "columns": 2,
+    "imgShare": 0.18,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 452,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "text"
+   },
+   {
+    "i": 8,
+    "tag": "section",
+    "h": 347,
+    "hScreens": 0.41,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 313,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 48,
+    "padBottom": 48,
+    "role": "text"
+   },
+   {
+    "i": 9,
+    "tag": "footer",
+    "h": 949,
+    "hScreens": 1.12,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 362,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 48,
+    "padBottom": 24,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero",
+   "nav",
+   "grid",
+   "split",
+   "text",
+   "split",
+   "text",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 17,
+   "columns": 1
+  },
+  "columns": {
+   "max": 7,
+   "mean": 2.1
+  },
+  "type": {
+   "body": 14,
+   "max": 28,
+   "ratio": 2,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.376
+    },
+    {
+     "px": 12,
+     "share": 0.284
+    },
+    {
+     "px": 15,
+     "share": 0.137
+    },
+    {
+     "px": 11,
+     "share": 0.085
+    },
+    {
+     "px": 17,
+     "share": 0.069
+    },
+    {
+     "px": 28,
+     "share": 0.042
+    },
+    {
+     "px": 20,
+     "share": 0.006
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.09,
+   "upperShare": 0.1,
+   "chars": 2637
+  },
+  "fonts": [
+   "Be Vietnam Pro",
+   "Epilogue",
+   "Sometype Mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2.3,
+   "pads": [
+    8,
+    8,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    48,
+    48,
+    48,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#eeffee",
+   "bgShare": 0.649,
+   "bgLightness": 0.98,
+   "dark": false,
+   "imageShare": 0.185,
+   "accentShare": 0.004,
+   "accent": "#cc8811",
+   "palette": [
+    {
+     "hex": "#eeffee",
+     "share": 0.649
+    },
+    {
+     "hex": "#112211",
+     "share": 0.128
+    },
+    {
+     "hex": "#ccddcc",
+     "share": 0.01
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 424,
+   "imageShare": 0.185,
+   "whitespace": 0.649
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.253,
+  0.5,
+  0.875,
+  1,
+  0,
+  0,
+  0.495,
+  0.75,
+  0.75,
+  0.09,
+  0.1,
+  0.98,
+  0.008,
+  0.25,
+  0.355,
+  0.276,
+  0.23,
+  0.207
+ ],
+ "warnings": []
+}

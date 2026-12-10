@@ -1,0 +1,627 @@
+{
+ "id": "htmldesign-diwali",
+ "source": "htmldesign",
+ "name": "diwali",
+ "kind": "home",
+ "page": "https://html.design/download/diwali-landing-website-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/diwali/index.html",
+ "measuredAt": "2026-12-10T02:28:09.859Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 5.6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 109,
+    "hScreens": 0.12,
+    "columns": 2,
+    "imgShare": 0.63,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 40,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 20,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 930,
+    "hScreens": 1.03,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 280,
+    "padBottom": 280,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 1460,
+    "hScreens": 1.62,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 706,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 55,
+    "topHeadTag": "h2",
+    "align": "left",
+    "padTop": 350,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 476,
+    "hScreens": 0.53,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 80,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 60,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "image"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 776,
+    "hScreens": 0.86,
+    "columns": 4,
+    "imgShare": 0.22,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 175,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 60,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "grid"
+   },
+   {
+    "i": 5,
+    "tag": "div",
+    "h": 809,
+    "hScreens": 0.9,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 398,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 75,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "split"
+   },
+   {
+    "i": 6,
+    "tag": "div",
+    "h": 628,
+    "hScreens": 0.7,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 116,
+    "buttons": 2,
+    "inputs": 4,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 60,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "form"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 68,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 66,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 20,
+    "padBottom": 20,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "image",
+   "image",
+   "grid",
+   "split",
+   "form",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.03,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 1.75
+  },
+  "type": {
+   "body": 20,
+   "max": 75,
+   "ratio": 3.75,
+   "levels": 8,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.44
+    },
+    {
+     "px": 17,
+     "share": 0.25
+    },
+    {
+     "px": 15,
+     "share": 0.094
+    },
+    {
+     "px": 24,
+     "share": 0.047
+    },
+    {
+     "px": 11,
+     "share": 0.033
+    },
+    {
+     "px": 60,
+     "share": 0.03
+    },
+    {
+     "px": 16,
+     "share": 0.025
+    },
+    {
+     "px": 30,
+     "share": 0.022
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700,
+    900
+   ],
+   "centerShare": 0.22,
+   "upperShare": 0.04,
+   "chars": 1581
+  },
+  "fonts": [
+   "Montserrat",
+   "Abril Fatface",
+   "raleway"
+  ],
+  "spacing": {
+   "sectionPadMedian": 70,
+   "padToBody": 3.5,
+   "pads": [
+    20,
+    280,
+    280,
+    350,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    20,
+    20
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.134,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.849,
+   "accentShare": 0.001,
+   "accent": "#ffdd33",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.134
+    },
+    {
+     "hex": "#551100",
+     "share": 0.015
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 283,
+   "imageShare": 0.849,
+   "whitespace": 0.134
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "title": "Diwali - Responsive HTML5 Template",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 7.9,
+  "overflowX": true,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 130,
+    "hScreens": 0.15,
+    "columns": 1,
+    "imgShare": 0.31,
+    "imgs": 1,
+    "imgPos": "right",
+    "chars": 0,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 20,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 274,
+    "hScreens": 0.32,
+    "columns": 1,
+    "imgShare": 0.89,
+    "imgs": 2,
+    "imgPos": "top",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 1395,
+    "hScreens": 1.65,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 706,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 35,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 633,
+    "hScreens": 0.75,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 80,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 38,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "image"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 1981,
+    "hScreens": 2.35,
+    "columns": 1,
+    "imgShare": 0.32,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 175,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 38,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "div",
+    "h": 1157,
+    "hScreens": 1.37,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 398,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 38,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 50,
+    "padBottom": 50,
+    "role": "image"
+   },
+   {
+    "i": 6,
+    "tag": "div",
+    "h": 962,
+    "hScreens": 1.14,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 116,
+    "buttons": 2,
+    "inputs": 4,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 38,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "form"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 88,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 66,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 20,
+    "padBottom": 20,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "image",
+   "image",
+   "image",
+   "text",
+   "image",
+   "form",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 50,
+   "ratio": 3.13,
+   "levels": 7,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.432
+    },
+    {
+     "px": 17,
+     "share": 0.257
+    },
+    {
+     "px": 15,
+     "share": 0.096
+    },
+    {
+     "px": 24,
+     "share": 0.048
+    },
+    {
+     "px": 38,
+     "share": 0.035
+    },
+    {
+     "px": 11,
+     "share": 0.034
+    },
+    {
+     "px": 30,
+     "share": 0.023
+    },
+    {
+     "px": 20,
+     "share": 0.019
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700,
+    900
+   ],
+   "centerShare": 0.68,
+   "upperShare": 0.04,
+   "chars": 1541
+  },
+  "fonts": [
+   "Montserrat",
+   "Abril Fatface"
+  ],
+  "spacing": {
+   "sectionPadMedian": 70,
+   "padToBody": 4.4,
+   "pads": [
+    20,
+    70,
+    70,
+    70,
+    70,
+    50,
+    50,
+    70,
+    70,
+    20,
+    20
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.221,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.758,
+   "accentShare": 0.002,
+   "accent": "#88bb55",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.221
+    },
+    {
+     "hex": "#551100",
+     "share": 0.014
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 196,
+   "imageShare": 0.758,
+   "whitespace": 0.221
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 6,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.373,
+  0.5,
+  0.438,
+  0.667,
+  0.858,
+  1,
+  0.625,
+  1,
+  0.75,
+  0.22,
+  0.04,
+  1,
+  0.004,
+  0.25,
+  0.849,
+  0.113,
+  0.35,
+  0.263
+ ],
+ "warnings": []
+}

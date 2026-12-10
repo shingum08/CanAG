@@ -1,0 +1,637 @@
+{
+ "id": "htmldesign-meridia-real-estate-website-template",
+ "source": "htmldesign",
+ "name": "meridia-real-estate-website-template",
+ "kind": "home",
+ "page": "https://html.design/download/meridia-real-estate-website-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/meridia-real-estate-website-template/index.html",
+ "measuredAt": "2026-12-10T02:21:05.027Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 5.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 109,
+    "hScreens": 0.12,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 77,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 268,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 109,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1138,
+    "hScreens": 1.26,
+    "columns": 3,
+    "imgShare": 0.22,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 442,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 51,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 144,
+    "padBottom": 144,
+    "role": "grid"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 422,
+    "hScreens": 0.47,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 378,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 115,
+    "padBottom": 115,
+    "role": "grid"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 917,
+    "hScreens": 1.02,
+    "columns": 1,
+    "imgShare": 0.26,
+    "imgs": 1,
+    "imgPos": "left",
+    "chars": 554,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 51,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 144,
+    "padBottom": 144,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 472,
+    "hScreens": 0.52,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 233,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 115,
+    "padBottom": 115,
+    "role": "text"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 675,
+    "hScreens": 0.75,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 231,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 69,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 173,
+    "padBottom": 173,
+    "role": "cta"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 460,
+    "hScreens": 0.51,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 400,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 120,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "grid",
+   "grid",
+   "text",
+   "text",
+   "cta",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 109,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.13
+  },
+  "type": {
+   "body": 17,
+   "max": 109,
+   "ratio": 6.4,
+   "levels": 11,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.264
+    },
+    {
+     "px": 14,
+     "share": 0.19
+    },
+    {
+     "px": 12,
+     "share": 0.125
+    },
+    {
+     "px": 38,
+     "share": 0.074
+    },
+    {
+     "px": 13,
+     "share": 0.07
+    },
+    {
+     "px": 15,
+     "share": 0.066
+    },
+    {
+     "px": 19,
+     "share": 0.05
+    },
+    {
+     "px": 18,
+     "share": 0.038
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.39,
+   "upperShare": 0.2,
+   "chars": 2583
+  },
+  "fonts": [
+   "Inter",
+   "Cormorant Garamond"
+  ],
+  "spacing": {
+   "sectionPadMedian": 120,
+   "padToBody": 7.1,
+   "pads": [
+    24,
+    24,
+    144,
+    144,
+    115,
+    115,
+    144,
+    144,
+    115,
+    115,
+    173,
+    173,
+    120,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#ffffee",
+   "bgShare": 0.423,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.264,
+   "accentShare": 0.299,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffee",
+     "share": 0.423
+    },
+    {
+     "hex": "#112233",
+     "share": 0.296
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 456,
+   "imageShare": 0.264,
+   "whitespace": 0.423
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 13,
+   "menuToggle": false
+  }
+ },
+ "title": "Meridia — Luxury real estate advisors",
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 5.8,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 109,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 31,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 844,
+    "hScreens": 0.74,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 268,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 46,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 2044,
+    "hScreens": 1.79,
+    "columns": 1,
+    "imgShare": 0.34,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 442,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 29,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 80,
+    "padBottom": 80,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 702,
+    "hScreens": 0.62,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 378,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 1246,
+    "hScreens": 1.09,
+    "columns": 1,
+    "imgShare": 0.32,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 554,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 29,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 80,
+    "padBottom": 80,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 453,
+    "hScreens": 0.4,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 233,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 64,
+    "padBottom": 64,
+    "role": "text"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 552,
+    "hScreens": 0.48,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 231,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 38,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 96,
+    "padBottom": 96,
+    "role": "cta"
+   },
+   {
+    "i": 7,
+    "tag": "footer",
+    "h": 724,
+    "hScreens": 0.64,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 400,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 72,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "text",
+   "text",
+   "text",
+   "cta",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.74,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 46,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.25
+  },
+  "type": {
+   "body": 17,
+   "max": 46,
+   "ratio": 2.69,
+   "levels": 11,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.245
+    },
+    {
+     "px": 14,
+     "share": 0.181
+    },
+    {
+     "px": 12,
+     "share": 0.127
+    },
+    {
+     "px": 23,
+     "share": 0.075
+    },
+    {
+     "px": 16,
+     "share": 0.075
+    },
+    {
+     "px": 15,
+     "share": 0.067
+    },
+    {
+     "px": 13,
+     "share": 0.066
+    },
+    {
+     "px": 18,
+     "share": 0.038
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.4,
+   "upperShare": 0.18,
+   "chars": 2537
+  },
+  "fonts": [
+   "Inter",
+   "Cormorant Garamond"
+  ],
+  "spacing": {
+   "sectionPadMedian": 72,
+   "padToBody": 4.2,
+   "pads": [
+    24,
+    24,
+    80,
+    80,
+    64,
+    64,
+    80,
+    80,
+    64,
+    64,
+    96,
+    96,
+    72,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#ffffee",
+   "bgShare": 0.391,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.292,
+   "accentShare": 0.281,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffee",
+     "share": 0.391
+    },
+    {
+     "hex": "#112233",
+     "share": 0.275
+    },
+    {
+     "hex": "#444444",
+     "share": 0.015
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 436,
+   "imageShare": 0.292,
+   "whitespace": 0.391
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 13,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.38,
+  0.5,
+  0.532,
+  0.667,
+  0.833,
+  1,
+  1,
+  1,
+  0.5,
+  0.39,
+  0.2,
+  1,
+  1,
+  0.25,
+  0.264,
+  0.182,
+  0.71,
+  0.193
+ ],
+ "warnings": []
+}

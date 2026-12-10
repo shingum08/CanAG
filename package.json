@@ -1,0 +1,29 @@
+{
+  "name": "canag",
+  "version": "0.1.0",
+  "description": "Team AG 디자인 뼈대 창고 (자유 라이선스 템플릿의 구조만 숫자로)",
+  "main": "src/skeleton.mjs",
+  "scripts": {
+    "collect": "node scripts/collect.mjs all",
+    "measure": "node scripts/measure-all.mjs",
+    "dedupe": "node scripts/dedupe.mjs",
+    "sheet": "node scripts/contact-sheet.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shingum08/canag.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shingum08/canag/issues"
+  },
+  "homepage": "https://github.com/shingum08/canag#readme",
+  "dependencies": {
+    "playwright-core": "^1.65.2",
+    "pngjs": "^7.0.0"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
