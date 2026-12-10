@@ -5,6 +5,17 @@
 import { pickSkeletons, skeletonToPrompt } from './skeleton.mjs';
 import { pickMoods, moodToPrompt } from './mood.mjs';
 import { creditLines } from './credits.mjs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+const CRAFT = join(resolve(import.meta.dirname, '..'), 'data/craft-rules.json');
+// 디자인 기본기 점검표 (1차 실험에서 이긴 캔바 시안을 분석한 원칙, data/craft-rules.json)
+export function craftChecklist(kind = 'home') {
+  if (!existsSync(CRAFT)) return '';
+  const c = JSON.parse(readFileSync(CRAFT, 'utf8'));
+  const k = c.byKind[kind] || c.byKind[kind === 'flyer' || kind === 'banner' ? 'poster' : 'home'] || [];
+  return ['## 기본기 점검표 (어느 출발점을 쓰든 지킨다)', ...c.rules.map((r) => `- ${r.text}`), ...(k.length ? [`- ${kind}일 때: ${k.join(' / ')}`] : [])].join('\n');
+}
 
 export function starterPrompt({ brief = '', kind = 'home', n = 3, seed, category } = {}) {
   const skeletons = pickSkeletons({ kind, n, seed, brief });
@@ -18,6 +29,8 @@ export function starterPrompt({ brief = '', kind = 'home', n = 3, seed, category
     '- 시안끼리는 서로 확실히 다르게 만든다 (배치·색·글꼴 중 둘 이상이 다르게).',
     '',
     ...pairs,
+    '',
+    craftChecklist(kind),
   ].join('\n');
   return { text, skeletons, moods, credits: creditLines({ skeletons, moods }) };
 }
