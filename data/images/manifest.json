@@ -977,6 +977,486 @@
    "offload": "model",
    "quant": "nf4",
    "operator_ok": false
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain solid black snapback cap with a completely blank front panel, plain black sunglasses and plain all-white leather sneakers with smooth blank sides, on a concrete step at night under a single hard streetlight, high contrast editorial photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 21.9,
+   "file": "workspace/images/hiphop2/props-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-photo",
+   "style": "photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain solid black snapback cap with a completely blank front panel, plain black sunglasses and plain all-white leather sneakers with smooth blank sides, on a concrete step at night under a single hard streetlight, high contrast editorial photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 16.9,
+   "file": "workspace/images/hiphop2/props-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-graffiti",
+   "style": "graffiti",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain snapback cap with a blank front, sunglasses and plain sneakers with smooth blank sides, painted as a graffiti mural on a concrete wall, spray paint, drips and overspray, bold red yellow and black, abstract shapes only, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 16.3,
+   "file": "workspace/images/hiphop2/props-graffiti-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-graffiti",
+   "style": "graffiti",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain snapback cap with a blank front, sunglasses and plain sneakers with smooth blank sides, painted as a graffiti mural on a concrete wall, spray paint, drips and overspray, bold red yellow and black, abstract shapes only, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 16.4,
+   "file": "workspace/images/hiphop2/props-graffiti-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-cartoon",
+   "style": "cartoon",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain snapback cap with a blank front, sunglasses and a pair of plain high-top sneakers with smooth blank sides, cartoon illustration, bold clean black outlines, flat red yellow and black colors, playful, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 16.0,
+   "file": "workspace/images/hiphop2/props-cartoon-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-cartoon",
+   "style": "cartoon",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain snapback cap with a blank front, sunglasses and a pair of plain high-top sneakers with smooth blank sides, cartoon illustration, bold clean black outlines, flat red yellow and black colors, playful, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 16.2,
+   "file": "workspace/images/hiphop2/props-cartoon-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-screenprint",
+   "style": "screenprint",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain baseball cap with a blank front, sunglasses and plain sneakers with smooth blank sides, two-color red and black screen print poster art, halftone texture, slight misregistration, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 16.5,
+   "file": "workspace/images/hiphop2/props-screenprint-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-screenprint",
+   "style": "screenprint",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain baseball cap with a blank front, sunglasses and plain sneakers with smooth blank sides, two-color red and black screen print poster art, halftone texture, slight misregistration, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 68.5,
+   "file": "workspace/images/hiphop2/props-screenprint-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-clay",
+   "style": "clay",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain snapback cap with a blank front, sunglasses and plain chunky sneakers with smooth blank sides, 3D clay render, soft rounded shapes, bold colors, studio lighting, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 32.6,
+   "file": "workspace/images/hiphop2/props-clay-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "props-clay",
+   "style": "clay",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a plain snapback cap with a blank front, sunglasses and plain chunky sneakers with smooth blank sides, 3D clay render, soft rounded shapes, bold colors, studio lighting, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 33.7,
+   "file": "workspace/images/hiphop2/props-clay-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "turntable-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a DJ's hands on a plain black turntable and mixer in a dark club, purple and red neon light, motion blur on the vinyl record, gritty high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 34.7,
+   "file": "workspace/images/hiphop2/turntable-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "turntable-photo",
+   "style": "photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a DJ's hands on a plain black turntable and mixer in a dark club, purple and red neon light, motion blur on the vinyl record, gritty high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 35.4,
+   "file": "workspace/images/hiphop2/turntable-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "turntable-graffiti",
+   "style": "graffiti",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a turntable with a vinyl record painted as a graffiti mural on a concrete wall, spray paint, drips and overspray, bold colors, abstract shapes only, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 40.2,
+   "file": "workspace/images/hiphop2/turntable-graffiti-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "turntable-graffiti",
+   "style": "graffiti",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a turntable with a vinyl record painted as a graffiti mural on a concrete wall, spray paint, drips and overspray, bold colors, abstract shapes only, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 37.5,
+   "file": "workspace/images/hiphop2/turntable-graffiti-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "mic-hand-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a hand wearing silver rings gripping a modern plain black wireless handheld microphone, face not visible, hard stage spotlight, deep black background, sweat and grain, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 37.2,
+   "file": "workspace/images/hiphop2/mic-hand-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "mic-hand-photo",
+   "style": "photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a hand wearing silver rings gripping a modern plain black wireless handheld microphone, face not visible, hard stage spotlight, deep black background, sweat and grain, high contrast photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 37.7,
+   "file": "workspace/images/hiphop2/mic-hand-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "wall-night-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "an empty concrete underpass wall at night covered in abstract colorful spray paint shapes and drips, wet pavement reflecting sodium street light, moody photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 37.4,
+   "file": "workspace/images/hiphop2/wall-night-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "hiphop2",
+   "item": "wall-night-photo",
+   "style": "photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "an empty concrete underpass wall at night covered in abstract colorful spray paint shapes and drips, wet pavement reflecting sodium street light, moody photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1536
+   ],
+   "seconds": 66.7,
+   "file": "workspace/images/hiphop2/wall-night-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread2",
+   "item": "bread2-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll: a small crescent-shaped rolled bread like a mini croissant without layers, smooth glossy golden crust, coarse sea salt on top, crispy flat caramelized bottom, cut in half showing black sesame cream, on a light ceramic plate, soft window light, food photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 259.0,
+   "file": "workspace/images/saltbread2/bread2-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread2",
+   "item": "bread2-photo",
+   "style": "photo",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll: a small crescent-shaped rolled bread like a mini croissant without layers, smooth glossy golden crust, coarse sea salt on top, crispy flat caramelized bottom, cut in half showing black sesame cream, on a light ceramic plate, soft window light, food photograph, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 43.1,
+   "file": "workspace/images/saltbread2/bread2-photo-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread2",
+   "item": "bread2-watercolor",
+   "style": "watercolor",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll: a small crescent-shaped rolled bread with smooth golden crust and sea salt on top, cut open showing black sesame cream, loose watercolor painting, soft washes of color, visible paper texture, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 107.6,
+   "file": "workspace/images/saltbread2/bread2-watercolor-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread2",
+   "item": "bread2-watercolor",
+   "style": "watercolor",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll: a small crescent-shaped rolled bread with smooth golden crust and sea salt on top, cut open showing black sesame cream, loose watercolor painting, soft washes of color, visible paper texture, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 99.9,
+   "file": "workspace/images/saltbread2/bread2-watercolor-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread2",
+   "item": "bread2-clay",
+   "style": "clay",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll: a small crescent-shaped rolled bread with smooth golden crust and sea salt on top, cut open showing black sesame cream, 3D clay render, soft rounded shapes, warm pastel colors, studio lighting, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 180.3,
+   "file": "workspace/images/saltbread2/bread2-clay-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "saltbread2",
+   "item": "bread2-clay",
+   "style": "clay",
+   "seed": 2,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese shio pan salt butter roll: a small crescent-shaped rolled bread with smooth golden crust and sea salt on top, cut open showing black sesame cream, 3D clay render, soft rounded shapes, warm pastel colors, studio lighting, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 51.9,
+   "file": "workspace/images/saltbread2/bread2-clay-flux-s2.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
   }
  ]
 }

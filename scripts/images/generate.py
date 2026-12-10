@@ -110,7 +110,7 @@ def main():
     pipe, offload = load(a.model, a.offload, quant)
     print("offload:", offload, "quant:", quant)
     for s in spec["sets"]:
-        if a.set and s["id"] != a.set:
+        if a.set and s["id"] not in a.set.split(","):  # 여러 묶음은 쉼표로: --set hiphop2,saltbread2
             continue
         w, h = s["size"]
         if a.model == "sdxl":  # SDXL은 약 1메가픽셀이 맞음
