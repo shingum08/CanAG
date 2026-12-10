@@ -1,0 +1,1376 @@
+{
+ "arms": {
+  "canag": {
+   "n": 9,
+   "diversityPalette": 0.247,
+   "diversityComposition": 0.37,
+   "acrossBriefPalette": 0.262,
+   "colorfulness": 75.922,
+   "colors": 4.778,
+   "maxChroma": 56.244,
+   "whitespace": 0.623,
+   "edgeDensity": 0.178,
+   "lightRange": 73.811
+  },
+  "canva": {
+   "n": 3,
+   "diversityPalette": null,
+   "diversityComposition": null,
+   "acrossBriefPalette": 0.371,
+   "colorfulness": 60.733,
+   "colors": 5,
+   "maxChroma": 61.1,
+   "whitespace": 0.567,
+   "edgeDensity": 0.226,
+   "lightRange": 74.467
+  },
+  "solo": {
+   "n": 9,
+   "diversityPalette": 0.245,
+   "diversityComposition": 0.402,
+   "acrossBriefPalette": 0.288,
+   "colorfulness": 53.567,
+   "colors": 4.778,
+   "maxChroma": 46.789,
+   "whitespace": 0.57,
+   "edgeDensity": 0.142,
+   "lightRange": 75.556
+  }
+ },
+ "byKind": {
+  "poster": {
+   "canag": {
+    "vsCanvaPalette": 0.365,
+    "vsCanvaComposition": 0.317
+   },
+   "solo": {
+    "vsCanvaPalette": 0.393,
+    "vsCanvaComposition": 0.284
+   }
+  },
+  "sns": {
+   "canag": {
+    "vsCanvaPalette": 0.173,
+    "vsCanvaComposition": 0.411
+   },
+   "solo": {
+    "vsCanvaPalette": 0.12,
+    "vsCanvaComposition": 0.319
+   }
+  },
+  "web": {
+   "canag": {
+    "vsCanvaPalette": 0.22,
+    "vsCanvaComposition": 0.43
+   },
+   "solo": {
+    "vsCanvaPalette": 0.101,
+    "vsCanvaComposition": 0.303
+   }
+  }
+ },
+ "items": [
+  {
+   "arm": "canag",
+   "kind": "poster",
+   "no": 1,
+   "file": "canag/poster-1.png",
+   "palette": [
+    {
+     "lab": [
+      9.7,
+      0.2,
+      -0.5
+     ],
+     "share": 0.342
+    },
+    {
+     "lab": [
+      86.5,
+      -3.8,
+      84.3
+     ],
+     "share": 0.335
+    },
+    {
+     "lab": [
+      42.2,
+      49.7,
+      -90.9
+     ],
+     "share": 0.173
+    },
+    {
+     "lab": [
+      87.6,
+      0.1,
+      0
+     ],
+     "share": 0.149
+    },
+    {
+     "lab": [
+      57.6,
+      16.3,
+      -55
+     ],
+     "share": 0
+    },
+    {
+     "lab": [
+      41.5,
+      46.7,
+      -87.5
+     ],
+     "share": 0
+    }
+   ],
+   "colors": 4,
+   "colorfulness": 166.5,
+   "whitespace": 0.282,
+   "edgeDensity": 0.201,
+   "maxChroma": 103.6,
+   "lightRange": 77.9
+  },
+  {
+   "arm": "canag",
+   "kind": "poster",
+   "no": 2,
+   "file": "canag/poster-2.png",
+   "palette": [
+    {
+     "lab": [
+      4.3,
+      -0.3,
+      -0.1
+     ],
+     "share": 0.635
+    },
+    {
+     "lab": [
+      96.8,
+      0.5,
+      0.3
+     ],
+     "share": 0.113
+    },
+    {
+     "lab": [
+      63.7,
+      72.7,
+      -36.9
+     ],
+     "share": 0.089
+    },
+    {
+     "lab": [
+      46.2,
+      70.3,
+      18.2
+     ],
+     "share": 0.088
+    },
+    {
+     "lab": [
+      0.6,
+      1.2,
+      0.2
+     ],
+     "share": 0.059
+    },
+    {
+     "lab": [
+      24.2,
+      28.9,
+      10.5
+     ],
+     "share": 0.016
+    }
+   ],
+   "colors": 5,
+   "colorfulness": 85.1,
+   "whitespace": 0.691,
+   "edgeDensity": 0.178,
+   "maxChroma": 81.6,
+   "lightRange": 96.2
+  },
+  {
+   "arm": "canag",
+   "kind": "poster",
+   "no": 3,
+   "file": "canag/poster-3.png",
+   "palette": [
+    {
+     "lab": [
+      42.3,
+      61,
+      48.3
+     ],
+     "share": 0.613
+    },
+    {
+     "lab": [
+      17.1,
+      0,
+      0
+     ],
+     "share": 0.159
+    },
+    {
+     "lab": [
+      72.7,
+      7.4,
+      66.8
+     ],
+     "share": 0.144
+    },
+    {
+     "lab": [
+      95.3,
+      1.1,
+      1.4
+     ],
+     "share": 0.078
+    },
+    {
+     "lab": [
+      54.3,
+      39.8,
+      54.3
+     ],
+     "share": 0.003
+    },
+    {
+     "lab": [
+      46.6,
+      54.8,
+      45.3
+     ],
+     "share": 0.002
+    }
+   ],
+   "colors": 4,
+   "colorfulness": 126.3,
+   "whitespace": 0.615,
+   "edgeDensity": 0.235,
+   "maxChroma": 77.8,
+   "lightRange": 78.2
+  },
+  {
+   "arm": "canag",
+   "kind": "sns",
+   "no": 1,
+   "file": "canag/sns-1.png",
+   "palette": [
+    {
+     "lab": [
+      32.8,
+      5,
+      16.7
+     ],
+     "share": 0.474
+    },
+    {
+     "lab": [
+      22.8,
+      14.2,
+      18.1
+     ],
+     "share": 0.203
+    },
+    {
+     "lab": [
+      43,
+      26,
+      39.1
+     ],
+     "share": 0.101
+    },
+    {
+     "lab": [
+      56.6,
+      10.3,
+      23.8
+     ],
+     "share": 0.09
+    },
+    {
+     "lab": [
+      8.1,
+      8.5,
+      6.4
+     ],
+     "share": 0.087
+    },
+    {
+     "lab": [
+      94.1,
+      0,
+      5.4
+     ],
+     "share": 0.045
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 42.3,
+   "whitespace": 0.454,
+   "edgeDensity": 0.104,
+   "maxChroma": 47,
+   "lightRange": 86
+  },
+  {
+   "arm": "canag",
+   "kind": "sns",
+   "no": 2,
+   "file": "canag/sns-2.png",
+   "palette": [
+    {
+     "lab": [
+      79,
+      -26.9,
+      13.3
+     ],
+     "share": 0.577
+    },
+    {
+     "lab": [
+      7.6,
+      10.8,
+      7.1
+     ],
+     "share": 0.146
+    },
+    {
+     "lab": [
+      43.2,
+      34.5,
+      35.1
+     ],
+     "share": 0.127
+    },
+    {
+     "lab": [
+      78,
+      11.7,
+      28.1
+     ],
+     "share": 0.072
+    },
+    {
+     "lab": [
+      61.5,
+      27.3,
+      -14.4
+     ],
+     "share": 0.046
+    },
+    {
+     "lab": [
+      58.1,
+      0.8,
+      1.3
+     ],
+     "share": 0.032
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 73.4,
+   "whitespace": 0.575,
+   "edgeDensity": 0.178,
+   "maxChroma": 49.3,
+   "lightRange": 71.5
+  },
+  {
+   "arm": "canag",
+   "kind": "sns",
+   "no": 3,
+   "file": "canag/sns-3.png",
+   "palette": [
+    {
+     "lab": [
+      3.1,
+      -0.8,
+      2.3
+     ],
+     "share": 0.796
+    },
+    {
+     "lab": [
+      82.7,
+      0.9,
+      3.3
+     ],
+     "share": 0.05
+    },
+    {
+     "lab": [
+      33.5,
+      23.1,
+      30.9
+     ],
+     "share": 0.05
+    },
+    {
+     "lab": [
+      64.7,
+      20.2,
+      39.6
+     ],
+     "share": 0.043
+    },
+    {
+     "lab": [
+      10.8,
+      19.6,
+      12.7
+     ],
+     "share": 0.033
+    },
+    {
+     "lab": [
+      1.6,
+      5.8,
+      1.8
+     ],
+     "share": 0.028
+    }
+   ],
+   "colors": 5,
+   "colorfulness": 35.2,
+   "whitespace": 0.816,
+   "edgeDensity": 0.161,
+   "maxChroma": 44.4,
+   "lightRange": 79.6
+  },
+  {
+   "arm": "canag",
+   "kind": "web",
+   "no": 1,
+   "file": "canag/web-1.png",
+   "palette": [
+    {
+     "lab": [
+      25,
+      -3.2,
+      -0.4
+     ],
+     "share": 0.812
+    },
+    {
+     "lab": [
+      85.7,
+      -2.3,
+      3.1
+     ],
+     "share": 0.083
+    },
+    {
+     "lab": [
+      54.2,
+      3.7,
+      11.1
+     ],
+     "share": 0.043
+    },
+    {
+     "lab": [
+      28.2,
+      15.2,
+      9.6
+     ],
+     "share": 0.036
+    },
+    {
+     "lab": [
+      12.1,
+      6.8,
+      5.4
+     ],
+     "share": 0.017
+    },
+    {
+     "lab": [
+      41.9,
+      -5.1,
+      2.8
+     ],
+     "share": 0.011
+    }
+   ],
+   "colors": 4,
+   "colorfulness": 15,
+   "whitespace": 0.809,
+   "edgeDensity": 0.154,
+   "maxChroma": 18,
+   "lightRange": 60.7
+  },
+  {
+   "arm": "canag",
+   "kind": "web",
+   "no": 2,
+   "file": "canag/web-2.png",
+   "palette": [
+    {
+     "lab": [
+      8.1,
+      6.8,
+      8.2
+     ],
+     "share": 0.532
+    },
+    {
+     "lab": [
+      72.4,
+      -0.4,
+      29.1
+     ],
+     "share": 0.347
+    },
+    {
+     "lab": [
+      13.4,
+      0.5,
+      7.5
+     ],
+     "share": 0.043
+    },
+    {
+     "lab": [
+      48.5,
+      1.7,
+      20.6
+     ],
+     "share": 0.04
+    },
+    {
+     "lab": [
+      27.7,
+      0.6,
+      12.2
+     ],
+     "share": 0.037
+    },
+    {
+     "lab": [
+      14.8,
+      6.5,
+      11.9
+     ],
+     "share": 0.002
+    }
+   ],
+   "colors": 5,
+   "colorfulness": 34.1,
+   "whitespace": 0.568,
+   "edgeDensity": 0.221,
+   "maxChroma": 29.1,
+   "lightRange": 64.3
+  },
+  {
+   "arm": "canag",
+   "kind": "web",
+   "no": 3,
+   "file": "canag/web-3.png",
+   "palette": [
+    {
+     "lab": [
+      73.2,
+      23.1,
+      50.4
+     ],
+     "share": 0.751
+    },
+    {
+     "lab": [
+      68.9,
+      -8.7,
+      -9.1
+     ],
+     "share": 0.118
+    },
+    {
+     "lab": [
+      23.3,
+      6.7,
+      4.8
+     ],
+     "share": 0.04
+    },
+    {
+     "lab": [
+      70.2,
+      21.3,
+      47.3
+     ],
+     "share": 0.039
+    },
+    {
+     "lab": [
+      51.8,
+      7.7,
+      16.5
+     ],
+     "share": 0.028
+    },
+    {
+     "lab": [
+      64.1,
+      17,
+      40.1
+     ],
+     "share": 0.025
+    }
+   ],
+   "colors": 4,
+   "colorfulness": 105.4,
+   "whitespace": 0.794,
+   "edgeDensity": 0.167,
+   "maxChroma": 55.4,
+   "lightRange": 49.9
+  },
+  {
+   "arm": "canva",
+   "kind": "poster",
+   "no": 1,
+   "file": "canva/poster-1.png",
+   "palette": [
+    {
+     "lab": [
+      4.6,
+      13.9,
+      -15.5
+     ],
+     "share": 0.629
+    },
+    {
+     "lab": [
+      43.2,
+      75.7,
+      -81.4
+     ],
+     "share": 0.203
+    },
+    {
+     "lab": [
+      25.3,
+      47,
+      -49.5
+     ],
+     "share": 0.068
+    },
+    {
+     "lab": [
+      89.1,
+      -30.8,
+      73.5
+     ],
+     "share": 0.063
+    },
+    {
+     "lab": [
+      60.3,
+      -5.9,
+      31.8
+     ],
+     "share": 0.023
+    },
+    {
+     "lab": [
+      40.3,
+      13.3,
+      -2.6
+     ],
+     "share": 0.015
+    }
+   ],
+   "colors": 4,
+   "colorfulness": 101,
+   "whitespace": 0.595,
+   "edgeDensity": 0.313,
+   "maxChroma": 111.2,
+   "lightRange": 84.5
+  },
+  {
+   "arm": "canva",
+   "kind": "sns",
+   "no": 1,
+   "file": "canva/sns-1.png",
+   "palette": [
+    {
+     "lab": [
+      94.4,
+      0.5,
+      13.7
+     ],
+     "share": 0.399
+    },
+    {
+     "lab": [
+      58,
+      30.1,
+      53.1
+     ],
+     "share": 0.151
+    },
+    {
+     "lab": [
+      72.2,
+      16.1,
+      41.4
+     ],
+     "share": 0.14
+    },
+    {
+     "lab": [
+      41.1,
+      26.5,
+      39.7
+     ],
+     "share": 0.135
+    },
+    {
+     "lab": [
+      20.9,
+      9.6,
+      15.1
+     ],
+     "share": 0.119
+    },
+    {
+     "lab": [
+      75.4,
+      7.2,
+      21.3
+     ],
+     "share": 0.056
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 70.9,
+   "whitespace": 0.391,
+   "edgeDensity": 0.245,
+   "maxChroma": 61.1,
+   "lightRange": 73.5
+  },
+  {
+   "arm": "canva",
+   "kind": "web",
+   "no": 1,
+   "file": "canva/web-1.png",
+   "palette": [
+    {
+     "lab": [
+      94.2,
+      -0.2,
+      5.4
+     ],
+     "share": 0.71
+    },
+    {
+     "lab": [
+      55.5,
+      0.3,
+      10.3
+     ],
+     "share": 0.09
+    },
+    {
+     "lab": [
+      65.5,
+      0.5,
+      10.4
+     ],
+     "share": 0.062
+    },
+    {
+     "lab": [
+      45.8,
+      0.4,
+      11
+     ],
+     "share": 0.06
+    },
+    {
+     "lab": [
+      28.8,
+      -1.2,
+      9.2
+     ],
+     "share": 0.058
+    },
+    {
+     "lab": [
+      80.7,
+      0.8,
+      9.7
+     ],
+     "share": 0.019
+    }
+   ],
+   "colors": 5,
+   "colorfulness": 10.3,
+   "whitespace": 0.715,
+   "edgeDensity": 0.119,
+   "maxChroma": 11,
+   "lightRange": 65.4
+  },
+  {
+   "arm": "solo",
+   "kind": "poster",
+   "no": 1,
+   "file": "solo/poster-1.png",
+   "palette": [
+    {
+     "lab": [
+      3.3,
+      1.9,
+      -0.6
+     ],
+     "share": 0.439
+    },
+    {
+     "lab": [
+      65,
+      80.2,
+      -43.5
+     ],
+     "share": 0.195
+    },
+    {
+     "lab": [
+      52.7,
+      78.6,
+      1.3
+     ],
+     "share": 0.143
+    },
+    {
+     "lab": [
+      23.2,
+      44.5,
+      10.2
+     ],
+     "share": 0.08
+    },
+    {
+     "lab": [
+      95.7,
+      4.7,
+      -3.1
+     ],
+     "share": 0.073
+    },
+    {
+     "lab": [
+      0.8,
+      0.1,
+      0
+     ],
+     "share": 0.07
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 119.6,
+   "whitespace": 0.48,
+   "edgeDensity": 0.114,
+   "maxChroma": 91.2,
+   "lightRange": 94.9
+  },
+  {
+   "arm": "solo",
+   "kind": "poster",
+   "no": 2,
+   "file": "solo/poster-2.png",
+   "palette": [
+    {
+     "lab": [
+      58.6,
+      65,
+      69.4
+     ],
+     "share": 0.86
+    },
+    {
+     "lab": [
+      5.1,
+      0.1,
+      0.1
+     ],
+     "share": 0.13
+    },
+    {
+     "lab": [
+      21.8,
+      24.3,
+      26.9
+     ],
+     "share": 0.005
+    },
+    {
+     "lab": [
+      43.6,
+      49.4,
+      53.8
+     ],
+     "share": 0.005
+    },
+    {
+     "lab": [
+      52.4,
+      58.9,
+      63.3
+     ],
+     "share": 0.001
+    },
+    {
+     "lab": [
+      56.2,
+      63,
+      67.2
+     ],
+     "share": 0
+    }
+   ],
+   "colors": 2,
+   "colorfulness": 145.4,
+   "whitespace": 0.86,
+   "edgeDensity": 0.141,
+   "maxChroma": 95.1,
+   "lightRange": 53.5
+  },
+  {
+   "arm": "solo",
+   "kind": "poster",
+   "no": 3,
+   "file": "solo/poster-3.png",
+   "palette": [
+    {
+     "lab": [
+      1.7,
+      0.9,
+      -1.5
+     ],
+     "share": 0.345
+    },
+    {
+     "lab": [
+      17.4,
+      17.7,
+      -23.1
+     ],
+     "share": 0.189
+    },
+    {
+     "lab": [
+      42.9,
+      10.9,
+      -15.1
+     ],
+     "share": 0.158
+    },
+    {
+     "lab": [
+      20.1,
+      4,
+      -5.6
+     ],
+     "share": 0.143
+    },
+    {
+     "lab": [
+      42.2,
+      36.3,
+      -45.3
+     ],
+     "share": 0.093
+    },
+    {
+     "lab": [
+      94.9,
+      -0.1,
+      3.6
+     ],
+     "share": 0.072
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 33.3,
+   "whitespace": 0.327,
+   "edgeDensity": 0.132,
+   "maxChroma": 58.1,
+   "lightRange": 93.2
+  },
+  {
+   "arm": "solo",
+   "kind": "sns",
+   "no": 1,
+   "file": "solo/sns-1.png",
+   "palette": [
+    {
+     "lab": [
+      94.2,
+      0.3,
+      6.4
+     ],
+     "share": 0.551
+    },
+    {
+     "lab": [
+      5.5,
+      8,
+      4.9
+     ],
+     "share": 0.185
+    },
+    {
+     "lab": [
+      25,
+      25.3,
+      24.9
+     ],
+     "share": 0.1
+    },
+    {
+     "lab": [
+      59,
+      -1,
+      -0.2
+     ],
+     "share": 0.067
+    },
+    {
+     "lab": [
+      48.1,
+      33,
+      47.2
+     ],
+     "share": 0.052
+    },
+    {
+     "lab": [
+      69.6,
+      18,
+      31
+     ],
+     "share": 0.045
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 47.6,
+   "whitespace": 0.528,
+   "edgeDensity": 0.185,
+   "maxChroma": 57.6,
+   "lightRange": 88.7
+  },
+  {
+   "arm": "solo",
+   "kind": "sns",
+   "no": 2,
+   "file": "solo/sns-2.png",
+   "palette": [
+    {
+     "lab": [
+      13.1,
+      5.6,
+      8.6
+     ],
+     "share": 0.305
+    },
+    {
+     "lab": [
+      1.4,
+      4.7,
+      1.5
+     ],
+     "share": 0.186
+    },
+    {
+     "lab": [
+      37.8,
+      30.5,
+      35.9
+     ],
+     "share": 0.14
+    },
+    {
+     "lab": [
+      73.4,
+      2,
+      3.3
+     ],
+     "share": 0.138
+    },
+    {
+     "lab": [
+      15.1,
+      21.8,
+      17
+     ],
+     "share": 0.134
+    },
+    {
+     "lab": [
+      68.4,
+      21.4,
+      42.5
+     ],
+     "share": 0.098
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 59.8,
+   "whitespace": 0.283,
+   "edgeDensity": 0.212,
+   "maxChroma": 47.6,
+   "lightRange": 72.1
+  },
+  {
+   "arm": "solo",
+   "kind": "sns",
+   "no": 3,
+   "file": "solo/sns-3.png",
+   "palette": [
+    {
+     "lab": [
+      90.3,
+      0.2,
+      14.3
+     ],
+     "share": 0.787
+    },
+    {
+     "lab": [
+      74.7,
+      11.1,
+      49
+     ],
+     "share": 0.164
+    },
+    {
+     "lab": [
+      20.4,
+      4.3,
+      8.1
+     ],
+     "share": 0.043
+    },
+    {
+     "lab": [
+      48.6,
+      3.3,
+      13.5
+     ],
+     "share": 0.004
+    },
+    {
+     "lab": [
+      71,
+      1.3,
+      13.1
+     ],
+     "share": 0.002
+    },
+    {
+     "lab": [
+      86.9,
+      2.3,
+      29.1
+     ],
+     "share": 0.001
+    }
+   ],
+   "colors": 3,
+   "colorfulness": 47.4,
+   "whitespace": 0.787,
+   "edgeDensity": 0.078,
+   "maxChroma": 50.3,
+   "lightRange": 69.9
+  },
+  {
+   "arm": "solo",
+   "kind": "web",
+   "no": 1,
+   "file": "solo/web-1.png",
+   "palette": [
+    {
+     "lab": [
+      98.3,
+      -0.2,
+      1.5
+     ],
+     "share": 0.542
+    },
+    {
+     "lab": [
+      81.7,
+      -3.9,
+      3.9
+     ],
+     "share": 0.178
+    },
+    {
+     "lab": [
+      64.8,
+      -4.1,
+      1.8
+     ],
+     "share": 0.126
+    },
+    {
+     "lab": [
+      22.2,
+      -2,
+      -1
+     ],
+     "share": 0.111
+    },
+    {
+     "lab": [
+      90,
+      -4.1,
+      3.6
+     ],
+     "share": 0.04
+    },
+    {
+     "lab": [
+      95.7,
+      -2.7,
+      3
+     ],
+     "share": 0.003
+    }
+   ],
+   "colors": 5,
+   "colorfulness": 9.2,
+   "whitespace": 0.566,
+   "edgeDensity": 0.141,
+   "maxChroma": 5.5,
+   "lightRange": 76
+  },
+  {
+   "arm": "solo",
+   "kind": "web",
+   "no": 2,
+   "file": "solo/web-2.png",
+   "palette": [
+    {
+     "lab": [
+      30.5,
+      2.9,
+      9.6
+     ],
+     "share": 0.302
+    },
+    {
+     "lab": [
+      20.9,
+      5.5,
+      7.9
+     ],
+     "share": 0.293
+    },
+    {
+     "lab": [
+      12.1,
+      9,
+      6.1
+     ],
+     "share": 0.178
+    },
+    {
+     "lab": [
+      15.6,
+      -1.7,
+      9.8
+     ],
+     "share": 0.09
+    },
+    {
+     "lab": [
+      5.7,
+      3.6,
+      4.3
+     ],
+     "share": 0.073
+    },
+    {
+     "lab": [
+      60.3,
+      0.1,
+      5.2
+     ],
+     "share": 0.063
+    }
+   ],
+   "colors": 6,
+   "colorfulness": 13.1,
+   "whitespace": 0.428,
+   "edgeDensity": 0.125,
+   "maxChroma": 10.9,
+   "lightRange": 54.7
+  },
+  {
+   "arm": "solo",
+   "kind": "web",
+   "no": 3,
+   "file": "solo/web-3.png",
+   "palette": [
+    {
+     "lab": [
+      92.1,
+      -0.2,
+      4.8
+     ],
+     "share": 0.851
+    },
+    {
+     "lab": [
+      15.1,
+      0,
+      2.1
+     ],
+     "share": 0.066
+    },
+    {
+     "lab": [
+      78,
+      0,
+      0.1
+     ],
+     "share": 0.037
+    },
+    {
+     "lab": [
+      57.5,
+      0,
+      0.9
+     ],
+     "share": 0.025
+    },
+    {
+     "lab": [
+      87.1,
+      0,
+      0
+     ],
+     "share": 0.02
+    },
+    {
+     "lab": [
+      84.2,
+      -0.2,
+      4.6
+     ],
+     "share": 0.001
+    }
+   ],
+   "colors": 3,
+   "colorfulness": 6.7,
+   "whitespace": 0.874,
+   "edgeDensity": 0.149,
+   "maxChroma": 4.8,
+   "lightRange": 77
+  }
+ ]
+}
