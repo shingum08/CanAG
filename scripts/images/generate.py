@@ -131,7 +131,7 @@ def main():
                 f = d / f'{it["id"]}-{a.model}-s{seed}.png'
                 img.save(f)
                 manifest["items"].append({
-                    "set": s["id"], "item": it["id"], "seed": seed, "model": a.model,
+                    "set": s["id"], "item": it["id"], "style": it.get("style"), "seed": seed, "model": a.model,
                     "repo": MODELS[a.model]["repo"], "license": MODELS[a.model]["license"],
                     "license_url": MODELS[a.model]["license_url"], "prompt": prompt,
                     "size": [w, h], "seconds": sec, "file": str(f.relative_to(ROOT)).replace("\\", "/"),

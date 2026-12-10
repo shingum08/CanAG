@@ -34,6 +34,27 @@
     {"id": "light-curtain", "prompt": "sheer white curtain glowing in morning light by a window, soft shadows, calm, minimal, muted gray tones, fine art photograph"},
     {"id": "light-frame", "prompt": "a single empty picture frame hanging on a white wall lit by a narrow beam of light, long shadow, minimal gallery interior photograph"}
    ]
+  },
+  {
+   "id": "styles",
+   "brief": "화풍 시험: 같은 소재 2개(스트리트 소품, 소금빵) × 화풍 7개, 시드 1. 이 모델이 잘하는 화풍을 가린다(2026-12-10 운영자 요청).",
+   "size": [1024, 1024],
+   "items": [
+    {"id": "street-photo", "style": "photo", "prompt": "a pair of white sneakers, a black snapback cap and dark sunglasses arranged on a concrete step, high quality editorial photograph, natural light"},
+    {"id": "street-cartoon", "style": "cartoon", "prompt": "a pair of sneakers, a snapback cap and sunglasses, cartoon illustration, bold clean black outlines, flat bright colors, playful"},
+    {"id": "street-graffiti", "style": "graffiti", "prompt": "a pair of sneakers, a snapback cap and sunglasses painted as graffiti street art on a concrete wall, spray paint, drips and overspray, vivid colors, no tags"},
+    {"id": "street-watercolor", "style": "watercolor", "prompt": "a pair of sneakers, a snapback cap and sunglasses, loose watercolor painting, soft washes of color, visible paper texture"},
+    {"id": "street-screenprint", "style": "screenprint", "prompt": "a pair of sneakers, a snapback cap and sunglasses, two-color screen print poster art, halftone texture, slight misregistration"},
+    {"id": "street-clay", "style": "clay", "prompt": "a pair of sneakers, a snapback cap and sunglasses, 3D clay render, soft rounded shapes, pastel colors, studio lighting"},
+    {"id": "street-line", "style": "line", "prompt": "a pair of sneakers, a snapback cap and sunglasses, minimal continuous line drawing in black ink on off-white paper"},
+    {"id": "bread-photo", "style": "photo", "prompt": "a Japanese salt butter roll (shio pan), an elongated teardrop-shaped rolled bread with a crisp flat golden bottom, cut open showing black sesame cream, high quality food photograph, natural light"},
+    {"id": "bread-cartoon", "style": "cartoon", "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread cut open showing black sesame cream, cartoon illustration, bold clean black outlines, flat bright colors, playful"},
+    {"id": "bread-graffiti", "style": "graffiti", "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread with black sesame cream, painted as graffiti street art on a concrete wall, spray paint, drips and overspray, vivid colors, no tags"},
+    {"id": "bread-watercolor", "style": "watercolor", "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread cut open showing black sesame cream, loose watercolor painting, soft washes of color, visible paper texture"},
+    {"id": "bread-screenprint", "style": "screenprint", "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread with black sesame cream, two-color screen print poster art, halftone texture, slight misregistration"},
+    {"id": "bread-clay", "style": "clay", "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread cut open showing black sesame cream, 3D clay render, soft rounded shapes, pastel colors, studio lighting"},
+    {"id": "bread-line", "style": "line", "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread, minimal continuous line drawing in black ink on off-white paper"}
+   ]
   }
  ]
 }

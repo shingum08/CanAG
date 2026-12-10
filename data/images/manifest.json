@@ -683,6 +683,286 @@
    "gpu": "NVIDIA GeForce RTX 4070",
    "offload": "model",
    "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of white sneakers, a black snapback cap and dark sunglasses arranged on a concrete step, high quality editorial photograph, natural light, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 29.7,
+   "file": "workspace/images/styles/street-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-cartoon",
+   "style": "cartoon",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of sneakers, a snapback cap and sunglasses, cartoon illustration, bold clean black outlines, flat bright colors, playful, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 24.4,
+   "file": "workspace/images/styles/street-cartoon-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-graffiti",
+   "style": "graffiti",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of sneakers, a snapback cap and sunglasses painted as graffiti street art on a concrete wall, spray paint, drips and overspray, vivid colors, no tags, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 23.5,
+   "file": "workspace/images/styles/street-graffiti-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-watercolor",
+   "style": "watercolor",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of sneakers, a snapback cap and sunglasses, loose watercolor painting, soft washes of color, visible paper texture, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 23.3,
+   "file": "workspace/images/styles/street-watercolor-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-screenprint",
+   "style": "screenprint",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of sneakers, a snapback cap and sunglasses, two-color screen print poster art, halftone texture, slight misregistration, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 23.4,
+   "file": "workspace/images/styles/street-screenprint-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-clay",
+   "style": "clay",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of sneakers, a snapback cap and sunglasses, 3D clay render, soft rounded shapes, pastel colors, studio lighting, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 170.3,
+   "file": "workspace/images/styles/street-clay-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "street-line",
+   "style": "line",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a pair of sneakers, a snapback cap and sunglasses, minimal continuous line drawing in black ink on off-white paper, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 29.4,
+   "file": "workspace/images/styles/street-line-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-photo",
+   "style": "photo",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll (shio pan), an elongated teardrop-shaped rolled bread with a crisp flat golden bottom, cut open showing black sesame cream, high quality food photograph, natural light, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 82.8,
+   "file": "workspace/images/styles/bread-photo-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-cartoon",
+   "style": "cartoon",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread cut open showing black sesame cream, cartoon illustration, bold clean black outlines, flat bright colors, playful, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 96.3,
+   "file": "workspace/images/styles/bread-cartoon-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-graffiti",
+   "style": "graffiti",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread with black sesame cream, painted as graffiti street art on a concrete wall, spray paint, drips and overspray, vivid colors, no tags, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 17.5,
+   "file": "workspace/images/styles/bread-graffiti-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-watercolor",
+   "style": "watercolor",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread cut open showing black sesame cream, loose watercolor painting, soft washes of color, visible paper texture, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 28.6,
+   "file": "workspace/images/styles/bread-watercolor-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-screenprint",
+   "style": "screenprint",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread with black sesame cream, two-color screen print poster art, halftone texture, slight misregistration, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 49.3,
+   "file": "workspace/images/styles/bread-screenprint-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-clay",
+   "style": "clay",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread cut open showing black sesame cream, 3D clay render, soft rounded shapes, pastel colors, studio lighting, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 99.2,
+   "file": "workspace/images/styles/bread-clay-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
+  },
+  {
+   "set": "styles",
+   "item": "bread-line",
+   "style": "line",
+   "seed": 1,
+   "model": "flux",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "license": "Apache-2.0",
+   "license_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "prompt": "a Japanese salt butter roll, an elongated teardrop-shaped rolled bread, minimal continuous line drawing in black ink on off-white paper, no text, no letters, no watermark, no logo",
+   "size": [
+    1024,
+    1024
+   ],
+   "seconds": 157.2,
+   "file": "workspace/images/styles/bread-line-flux-s1.png",
+   "gpu": "NVIDIA GeForce RTX 4070",
+   "offload": "model",
+   "quant": "nf4"
   }
  ]
 }
