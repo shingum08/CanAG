@@ -1,0 +1,278 @@
+{
+ "id": "htmldesign-login_registration_form",
+ "source": "htmldesign",
+ "name": "login_registration_form",
+ "kind": "home",
+ "page": "https://html.design/download/login-register-tabbed-form/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/login_registration_form/index.html",
+ "measuredAt": "2026-12-10T02:59:55.855Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 147,
+    "buttons": 3,
+    "inputs": 3,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "canvas",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "image"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 0,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.5
+  },
+  "type": {
+   "body": 14,
+   "max": 16,
+   "ratio": 1.14,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.558
+    },
+    {
+     "px": 16,
+     "share": 0.279
+    },
+    {
+     "px": 15,
+     "share": 0.163
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.93,
+   "upperShare": 0,
+   "chars": 147
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 147,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Login and Register tabbed form",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 147,
+    "buttons": 3,
+    "inputs": 3,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "canvas",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "image"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 16,
+   "ratio": 1.14,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.558
+    },
+    {
+     "px": 16,
+     "share": 0.279
+    },
+    {
+     "px": 15,
+     "share": 0.088
+    },
+    {
+     "px": 12,
+     "share": 0.075
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.93,
+   "upperShare": 0,
+   "chars": 147
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 147,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.375,
+  0.333,
+  0.833,
+  1,
+  0.19,
+  0.375,
+  0.25,
+  0.93,
+  0,
+  1,
+  0,
+  0,
+  1,
+  0.059,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

@@ -1,0 +1,328 @@
+{
+ "id": "github-tt-profile-card",
+ "source": "github",
+ "name": "tt-profile-card",
+ "kind": "home",
+ "page": "https://github.com/tailwindtoolbox/Profile-Card",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by tailwindtoolbox/Profile-Card (https://github.com/tailwindtoolbox/Profile-Card), MIT",
+ "url": "https://tailwindtoolbox.github.io/Profile-Card/",
+ "measuredAt": "2026-12-10T03:03:54.033Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 145,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h1",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "left",
+   "headSize": 30,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 30,
+   "ratio": 2.14,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.766
+    },
+    {
+     "px": 16,
+     "share": 0.172
+    },
+    {
+     "px": 30,
+     "share": 0.062
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.1,
+   "upperShare": 0,
+   "chars": 145
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 145,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Tailwind Profile Card Template : Tailwind Toolbox",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "h1",
+    "h": 68,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 9,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "p",
+    "h": 40,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 11,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "p",
+    "h": 72,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 73,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 120,
+    "hScreens": 0.14,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 12,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 32,
+    "role": "strip"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 88,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 64,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "strip",
+   "strip",
+   "strip",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 30,
+   "ratio": 2.14,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.503
+    },
+    {
+     "px": 12,
+     "share": 0.262
+    },
+    {
+     "px": 16,
+     "share": 0.172
+    },
+    {
+     "px": 30,
+     "share": 0.062
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 145
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2.3,
+   "pads": [
+    32,
+    16,
+    32,
+    48,
+    32,
+    64
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.268,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.73,
+   "accentShare": 0,
+   "accent": "#ffcc22",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.268
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 141,
+   "imageShare": 0.73,
+   "whitespace": 0.268
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  0.25,
+  0.167,
+  0.833,
+  1,
+  0.357,
+  0.375,
+  0.25,
+  0.1,
+  0,
+  1,
+  0,
+  0,
+  1,
+  0.058,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

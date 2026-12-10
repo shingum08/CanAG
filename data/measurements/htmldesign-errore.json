@@ -1,0 +1,401 @@
+{
+ "id": "htmldesign-errore",
+ "source": "htmldesign",
+ "name": "errore",
+ "kind": "home",
+ "page": "https://html.design/download/errore-error-html-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/errore/index.html",
+ "measuredAt": "2026-12-10T02:53:22.447Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 97,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0.04,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 14,
+    "padBottom": 14,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 377,
+    "hScreens": 0.42,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 25,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 70,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 1165,
+    "hScreens": 1.29,
+    "columns": 2,
+    "imgShare": 0.46,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 24,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 5,
+    "padBottom": 95,
+    "role": "gallery"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 77,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 56,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero",
+   "gallery",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.42,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 70,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.25
+  },
+  "type": {
+   "body": 17,
+   "max": 70,
+   "ratio": 4.12,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.533
+    },
+    {
+     "px": 70,
+     "share": 0.238
+    },
+    {
+     "px": 30,
+     "share": 0.229
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 105
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 14,
+   "padToBody": 0.8,
+   "pads": [
+    14,
+    14,
+    95
+   ]
+  },
+  "color": {
+   "bg": "#222244",
+   "bgShare": 0.338,
+   "bgLightness": 0.14,
+   "dark": true,
+   "imageShare": 0.532,
+   "accentShare": 0.084,
+   "accent": "#55aaaa",
+   "palette": [
+    {
+     "hex": "#222244",
+     "share": 0.338
+    },
+    {
+     "hex": "#55aaaa",
+     "share": 0.084
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.044
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 55,
+   "imageShare": 0.532,
+   "whitespace": 0.338
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "error",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 97,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0.13,
+    "imgs": 1,
+    "imgPos": "right",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 14,
+    "padBottom": 14,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 169,
+    "hScreens": 0.2,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 25,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 35,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 1617,
+    "hScreens": 1.92,
+    "columns": 1,
+    "imgShare": 0.51,
+    "imgs": 4,
+    "imgPos": "bottom",
+    "chars": 24,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 45,
+    "padBottom": 95,
+    "role": "hero"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 99,
+    "hScreens": 0.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 56,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.2,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 35,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 17,
+   "max": 35,
+   "ratio": 2.06,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.533
+    },
+    {
+     "px": 35,
+     "share": 0.238
+    },
+    {
+     "px": 30,
+     "share": 0.229
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 105
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 45,
+   "padToBody": 2.6,
+   "pads": [
+    14,
+    14,
+    45,
+    95
+   ]
+  },
+  "color": {
+   "bg": "#222244",
+   "bgShare": 0.299,
+   "bgLightness": 0.14,
+   "dark": true,
+   "imageShare": 0.51,
+   "accentShare": 0.136,
+   "accent": "#55aaaa",
+   "palette": [
+    {
+     "hex": "#222244",
+     "share": 0.299
+    },
+    {
+     "hex": "#55aaaa",
+     "share": 0.136
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.05
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 45,
+   "imageShare": 0.51,
+   "whitespace": 0.299
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.127,
+  0.25,
+  0.313,
+  0.333,
+  0.35,
+  1,
+  0.687,
+  0.375,
+  0.25,
+  1,
+  0,
+  0.14,
+  0.336,
+  0.375,
+  0.532,
+  0.022,
+  0.08,
+  0.077
+ ],
+ "warnings": [
+  "오류·만료 페이지"
+ ]
+}

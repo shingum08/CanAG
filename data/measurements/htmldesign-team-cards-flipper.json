@@ -1,0 +1,530 @@
+{
+ "id": "htmldesign-team-cards-flipper",
+ "source": "htmldesign",
+ "name": "team-cards-flipper",
+ "kind": "home",
+ "page": "https://html.design/download/card-flipper-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/team-cards-flipper/index.html",
+ "measuredAt": "2026-12-10T02:59:21.716Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 66,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 29,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 930,
+    "hScreens": 1.03,
+    "columns": 4,
+    "imgShare": 1,
+    "imgs": 16,
+    "imgPos": "none",
+    "chars": 2209,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 64,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 46,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 68,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "text",
+   "hero",
+   "strip"
+  ],
+  "hero": {
+   "hScreens": 1.03,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 25,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2
+  },
+  "type": {
+   "body": 16,
+   "max": 28,
+   "ratio": 1.75,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.871
+    },
+    {
+     "px": 25,
+     "share": 0.041
+    },
+    {
+     "px": 20,
+     "share": 0.041
+    },
+    {
+     "px": 14,
+     "share": 0.035
+    },
+    {
+     "px": 28,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0.12,
+   "upperShare": 0,
+   "chars": 2306
+  },
+  "fonts": [
+   "Montserrat"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#224444",
+   "bgShare": 0.133,
+   "bgLightness": 0.24,
+   "dark": true,
+   "imageShare": 0.558,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#224444",
+     "share": 0.133
+    },
+    {
+     "hex": "#eedddd",
+     "share": 0.109
+    },
+    {
+     "hex": "#aaaaaa",
+     "share": 0.088
+    },
+    {
+     "hex": "#556666",
+     "share": 0.07
+    },
+    {
+     "hex": "#778888",
+     "share": 0.036
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 1883,
+   "imageShare": 0.558,
+   "whitespace": 0.133
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Responsive Team Cards Flipper - Responsive",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 4.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 103,
+    "hScreens": 0.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 29,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 278,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 277,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 276,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 274,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 5,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 276,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 6,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 274,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 7,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 274,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 8,
+    "tag": "div",
+    "h": 465,
+    "hScreens": 0.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 280,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 9,
+    "tag": "div",
+    "h": 62,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 68,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "text",
+   "hero",
+   "image",
+   "image",
+   "image",
+   "image",
+   "image",
+   "image",
+   "image",
+   "strip"
+  ],
+  "hero": {
+   "hScreens": 0.55,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 25,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 28,
+   "ratio": 1.75,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.871
+    },
+    {
+     "px": 25,
+     "share": 0.041
+    },
+    {
+     "px": 20,
+     "share": 0.041
+    },
+    {
+     "px": 14,
+     "share": 0.035
+    },
+    {
+     "px": 28,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0.12,
+   "upperShare": 0,
+   "chars": 2306
+  },
+  "fonts": [
+   "Montserrat"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#bbbbbb",
+   "bgShare": 0.066,
+   "bgLightness": 0.73,
+   "dark": false,
+   "imageShare": 0.814,
+   "accentShare": 0.06,
+   "accent": "#224444",
+   "palette": [
+    {
+     "hex": "#bbbbbb",
+     "share": 0.066
+    },
+    {
+     "hex": "#224444",
+     "share": 0.06
+    },
+    {
+     "hex": "#556666",
+     "share": 0.027
+    },
+    {
+     "hex": "#999999",
+     "share": 0.024
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 493,
+   "imageShare": 0.814,
+   "whitespace": 0.066
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.08,
+  0.188,
+  0.5,
+  0.667,
+  0.858,
+  0,
+  0.292,
+  0.5,
+  0.25,
+  0.12,
+  0,
+  0.24,
+  0,
+  0.625,
+  0.558,
+  0.753,
+  0,
+  0.157
+ ],
+ "warnings": []
+}

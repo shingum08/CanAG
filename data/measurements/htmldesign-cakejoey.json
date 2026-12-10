@@ -1,0 +1,609 @@
+{
+ "id": "htmldesign-cakejoey",
+ "source": "htmldesign",
+ "name": "cakejoey",
+ "kind": "home",
+ "page": "https://html.design/download/cakejoey-html-website-for-cake-shop/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/cakejoey/index.html",
+ "measuredAt": "2026-12-10T02:49:14.865Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 4.6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 64,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 32,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 836,
+    "hScreens": 0.93,
+    "columns": 1,
+    "imgShare": 0.06,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 173,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 56,
+    "topHeadTag": "h1",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 90,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 925,
+    "hScreens": 1.03,
+    "columns": 3,
+    "imgShare": 0.1,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 443,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "grid"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 398,
+    "hScreens": 0.44,
+    "columns": 1,
+    "imgShare": 0.27,
+    "imgs": 1,
+    "imgPos": "left",
+    "chars": 178,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 705,
+    "hScreens": 0.78,
+    "columns": 2,
+    "imgShare": 0.04,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 470,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 837,
+    "hScreens": 0.93,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 50,
+    "buttons": 1,
+    "inputs": 4,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "form"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 303,
+    "hScreens": 0.34,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 195,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 64,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 47,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "grid",
+   "text",
+   "text",
+   "form",
+   "text",
+   "strip"
+  ],
+  "hero": {
+   "hScreens": 0.93,
+   "imgPos": "none",
+   "align": "left",
+   "headSize": 56,
+   "columns": 1
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.63
+  },
+  "type": {
+   "body": 16,
+   "max": 56,
+   "ratio": 3.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.915
+    },
+    {
+     "px": 32,
+     "share": 0.03
+    },
+    {
+     "px": 22,
+     "share": 0.028
+    },
+    {
+     "px": 56,
+     "share": 0.015
+    },
+    {
+     "px": 18,
+     "share": 0.011
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.77,
+   "upperShare": 0,
+   "chars": 1588
+  },
+  "fonts": [
+   "Poppins",
+   "Lobster"
+  ],
+  "spacing": {
+   "sectionPadMedian": 90,
+   "padToBody": 5.6,
+   "pads": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.523,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.066,
+   "accentShare": 0.373,
+   "accent": "#ff8866",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.523
+    },
+    {
+     "hex": "#ff8866",
+     "share": 0.368
+    },
+    {
+     "hex": "#ffccbb",
+     "share": 0.031
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 346,
+   "imageShare": 0.066,
+   "whitespace": 0.523
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "title": "Cakejoey",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 7.4,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 64,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 8,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 880,
+    "hScreens": 1.04,
+    "columns": 1,
+    "imgShare": 0.09,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 173,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 56,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 55,
+    "padBottom": 75,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1962,
+    "hScreens": 2.33,
+    "columns": 1,
+    "imgShare": 0.13,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 443,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 641,
+    "hScreens": 0.76,
+    "columns": 1,
+    "imgShare": 0.31,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 178,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 1283,
+    "hScreens": 1.52,
+    "columns": 1,
+    "imgShare": 0.07,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 470,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 975,
+    "hScreens": 1.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 50,
+    "buttons": 1,
+    "inputs": 4,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "form"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 375,
+    "hScreens": 0.44,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 195,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 88,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 47,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "text",
+   "text",
+   "form",
+   "text",
+   "strip"
+  ],
+  "hero": {
+   "hScreens": 1.04,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 56,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 56,
+   "ratio": 3.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.914
+    },
+    {
+     "px": 32,
+     "share": 0.031
+    },
+    {
+     "px": 22,
+     "share": 0.029
+    },
+    {
+     "px": 56,
+     "share": 0.015
+    },
+    {
+     "px": 18,
+     "share": 0.012
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.88,
+   "upperShare": 0,
+   "chars": 1564
+  },
+  "fonts": [
+   "Poppins",
+   "Lobster"
+  ],
+  "spacing": {
+   "sectionPadMedian": 90,
+   "padToBody": 5.6,
+   "pads": [
+    55,
+    75,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.526,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.102,
+   "accentShare": 0.34,
+   "accent": "#ff8866",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.526
+    },
+    {
+     "hex": "#ff8866",
+     "share": 0.328
+    },
+    {
+     "hex": "#ffccbb",
+     "share": 0.017
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 211,
+   "imageShare": 0.102,
+   "whitespace": 0.526
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 5,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.307,
+  0.5,
+  0.407,
+  0.5,
+  0.775,
+  0,
+  0.583,
+  0.375,
+  0.5,
+  0.77,
+  0,
+  1,
+  1,
+  0.375,
+  0.066,
+  0.138,
+  0.56,
+  0.247
+ ],
+ "warnings": []
+}

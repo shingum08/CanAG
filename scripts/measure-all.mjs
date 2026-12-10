@@ -5,6 +5,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { openBrowser } from '../src/browser.mjs';
 import { measureUrl } from '../src/measure.mjs';
+import { titleWarnings } from './validate-rules.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const args = process.argv.slice(2);
@@ -41,6 +42,7 @@ async function worker() {
       if ((m.pc.type.chars || 0) < 40) bad.push('글자가 거의 없음(빈 화면?)');
       if (m.pc.sections.length < 1) bad.push('구역 없음');
       if (m.placeholder) bad.push('미리보기 없음 안내 화면');
+      if (!/404 Page by|404 template/i.test(m.title || '')) bad.push(...titleWarnings(m.title));
       const rec = { id: c.id, source: c.source, name: c.name, kind: c.kind, page: c.page, license: c.license, attribution: c.attribution, ...m, url: c.url, warnings: bad };
       writeFileSync(join(MDIR, `${c.id}.json`), JSON.stringify(rec, null, 1));
       done++;

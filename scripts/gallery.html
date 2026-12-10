@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CanAG 뼈대 고르기</title>
+<meta name="claude:search" content="자유 라이선스 웹 템플릿 수백 개의 화면 캡처를 사진가의 밀착 인화지처럼 한 장에 늘어놓고, 마음에 드는 것을 골라 표시하는 고르기 화면. 출처·종류로 거르고, 크게 보고, 고른 수를 100개까지 셉니다. 레퍼런스 보드, 무드보드, 콘택트 시트와 비슷합니다.">
+<style>
+/* VOICE: 작업 도구. 조용하고 빠르게, 사진이 주인공.
+   IDEA: 사진가의 밀착 인화지(콘택트 시트) — 고른 컷에 빨간 그리스 펜 테두리.
+   PICTURE: 캡처 격자 자체가 그림. 위쪽 띠에 고른 수 막대.
+   COLOUR/TYPE: 종이 흰색·먹색·그리스 펜 빨강 하나. Archivo.
+   LAYOUT: 고정 위 띠(세는 수·거르기) + 꽉 찬 격자, 좁으면 2열. */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#f4f3ef,#121212);--card:light-dark(#fff,#1c1c1c);--ink:light-dark(#141414,#ecebe6);--mute:light-dark(#66645e,#9c9a93);--line:light-dark(#dddad2,#2e2e2e);--red:#e4002b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--ink);padding:14px max(3vw,14px) 12px}
+.row1{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+h1{font-size:clamp(22px,3vw,32px);line-height:1.05;margin:0;font-stretch:112%;font-weight:800}
+.tally{font-variant-numeric:tabular-nums;font-size:clamp(22px,3vw,32px);font-weight:800;font-stretch:112%}
+.tally small{font-size:15px;font-weight:500;color:var(--mute)}
+.bar{flex:1 1 200px;height:8px;background:var(--line);align-self:center;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--red);width:0;transition:width .3s}
+.save{font-size:13px;color:var(--mute)}
+.row2{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.row2 select,.row2 input{height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;padding:0 10px;font-size:16px}
+.row2 input{width:180px}
+.seg{display:flex;border:1px solid var(--ink);border-radius:4px;overflow:hidden}
+.seg button{border:0;background:none;padding:0 12px;height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.shown{font-size:13px;color:var(--mute);margin-left:auto}
+.ghost{height:40px;border:1px solid var(--line);background:var(--card);border-radius:4px;padding:0 12px;cursor:pointer}
+</style>
+<header class="top">
+  <div class="row1">
+    <h1>뼈대 고르기</h1>
+    <span class="tally"><span id="n">0</span><small> / 100 골랐음</small></span>
+    <div class="bar" aria-hidden="true"><i id="barfill"></i></div>
+    <span class="save" id="save">저장 연결 중…</span>
+  </div>
+  <div class="row2">
+    <div class="seg" role="group" aria-label="보기">
+      <button data-v="rep" aria-pressed="true">대표만</button><button data-v="all" aria-pressed="false">전체</button><button data-v="picked" aria-pressed="false">고른 것</button>
+    </div>
+    <select id="fs" aria-label="출처"><option value="">출처 전체</option></select>
+    <select id="fk" aria-label="종류"><option value="">종류 전체</option></select>
+    <select id="fd" aria-label="바탕"><option value="">바탕 전체</option><option value="light">밝은 바탕</option><option value="dark">어두운 바탕</option></select>
+    <input id="q" type="search" placeholder="이름 찾기" aria-label="이름 찾기">
+    <button class="ghost" id="copy">고른 목록 복사</button>
+    <span class="shown" id="shown"></span>
+  </div>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;padding:20px max(3vw,14px) 40px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.row2 input{width:100%}.shown{margin-left:0}}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;position:relative}
+.card.on{border-color:var(--red);box-shadow:0 0 0 3px var(--red)}
+.shot{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border:0;padding:0;background:var(--line);cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.meta{padding:9px 10px 10px;display:flex;flex-direction:column;gap:3px;flex:1}
+.name{font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.sub{font-size:13px;color:var(--mute)}
+.seq{font-size:13px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pick{margin-top:auto;height:44px;border:1px solid var(--ink);background:none;cursor:pointer;font-weight:700;border-radius:4px}
+.card.on .pick{background:var(--red);border-color:var(--red);color:#fff}
+.num{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:2px 7px;display:none}
+.card.on .num{display:block}
+.more{display:block;margin:0 auto 40px;height:44px;padding:0 24px;border:1px solid var(--ink);background:none;cursor:pointer;border-radius:4px}
+.empty{padding:60px 20px;text-align:center;color:var(--mute)}
+</style>
+<main><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>조건에 맞는 템플릿이 없습니다.</div><button class="more" id="more" hidden>더 보기</button></main>
+
+<style>
+.view{position:fixed;inset:0;z-index:20;background:rgb(0 0 0/.82);display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0}
+.view[hidden]{display:none}
+.vimg{overflow:auto;display:flex;justify-content:center;padding:24px}
+.vimg img{width:min(100%,560px);height:auto;align-self:flex-start;background:#fff}
+.vside{background:var(--card);padding:22px;display:flex;flex-direction:column;gap:10px;overflow:auto}
+.vside h2{margin:0;font-size:24px;line-height:1.1;font-stretch:112%}
+.vside .pick{margin-top:6px;flex:none}
+.vside a{color:var(--ink)}
+.vnav{display:flex;gap:8px}.vnav button{flex:1;height:44px;border:1px solid var(--line);background:none;cursor:pointer;border-radius:4px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}dt{color:var(--mute)}dd{margin:0}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.view{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.vside{max-height:46vh}}
+</style>
+<div class="view" id="view" hidden role="dialog" aria-modal="true" aria-label="크게 보기">
+  <div class="vimg" id="vimg"><img id="vpic" alt=""></div>
+  <aside class="vside">
+    <div class="vnav"><button id="prev">← 이전</button><button id="next">다음 →</button><button id="close">닫기</button></div>
+    <h2 id="vname"></h2>
+    <div class="sub" id="vsite"></div>
+    <dl id="vdl"></dl>
+    <button class="pick" id="vpick">고르기</button>
+    <a id="vdemo" href="#" target="_blank" rel="noopener">원본 데모 열기 ↗</a>
+    <a id="vpage" href="#" target="_blank" rel="noopener">출처 페이지 ↗</a>
+    <p class="note">캡처는 PC 화면(폭 1440) 위쪽 약 2.5화면입니다. 고른 것은 구조(배치·비율)만 숫자로 창고에 넣고, 원본의 글·그림·로고는 쓰지 않습니다.</p>
+  </aside>
+</div>
+
+<script>
+{
+const KIND={home:'홈페이지',app:'앱·관리자 화면',blog:'블로그',docs:'문서'};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let rows=[],list=[],shown=0,view='rep',cur=-1;
+const STEP=96;
+let picked=new Map(); // id -> 고른 순서(시각)
+let db=null,LS='canag-picks';
+function loadLocal(){try{const a=JSON.parse(localStorage.getItem(LS)||'[]');picked=new Map(a.map(x=>[x.id,x.at]))}catch(e){}}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify([...picked].map(([id,at])=>({id,at}))))}catch(e){}}
+const docId=id=>id.replace(/[\/#?]/g,'_');
+
+function tally(){const n=picked.size;$('#n').textContent=n;$('#barfill').style.width=Math.min(100,n)+'%'}
+function order(){return [...picked].sort((a,b)=>a[1]<b[1]?-1:1).map(x=>x[0])}
+
+function filter(){
+  const s=$('#fs').value,k=$('#fk').value,d=$('#fd').value,q=$('#q').value.trim().toLowerCase();
+  list=rows.filter(r=>(view==='all'||(view==='rep'&&r.rep)||(view==='picked'&&picked.has(r.id)))&&(!s||r.site===s)&&(!k||r.kind===k)&&(!d||(d==='dark')===r.dark)&&(!q||(r.name+' '+r.site).toLowerCase().includes(q)));
+  shown=0;$('#grid').innerHTML='';more();
+  $('#shown').textContent=`${list.length}개 보임 · 전체 ${rows.length}개`;
+  $('#empty').hidden=list.length>0;
+}
+function cardHtml(r,i){
+  const on=picked.has(r.id);const no=on?order().indexOf(r.id)+1:'';
+  return `<article class="card${on?' on':''}" data-i="${i}" data-id="${esc(r.id)}">
+<span class="num">${no}</span>
+<button class="shot" data-act="view" aria-label="${esc(r.name)} 크게 보기"><img data-id="${esc(r.id)}" alt="" width="480" height="750"></button>
+<div class="meta"><div class="name">${esc(r.name)}</div><div class="sub">${esc(r.site)} · ${esc(KIND[r.kind]||r.kind)} · ${esc(r.lic)}</div>
+<div class="seq">${esc(r.seq)}</div><div class="sub">${r.dark?'어두운':'밝은'} 바탕 · ${esc(r.len)}화면 · 최대 ${esc(r.cols)}단</div>
+<button class="pick" data-act="pick" aria-pressed="${on}">${on?'골랐음 ✓':'고르기'}</button></div></article>`;
+}
+function more(){
+  const part=list.slice(shown,shown+STEP);
+  $('#grid').insertAdjacentHTML('beforeend',part.map((r,j)=>cardHtml(r,shown+j)).join(''));
+  shown+=part.length;$('#more').hidden=shown>=list.length;
+  document.querySelectorAll('.shot img[data-id]:not([data-w])').forEach(im=>{im.dataset.w=1;io.observe(im)});
+}
+// 작은 캡처 묶음(chunks/cNN.json)을 필요할 때만 받아 그림 주소로 바꾼다
+const chunkP=new Map(),urls=new Map(),byId=new Map();
+function loadChunk(c){
+  if(!chunkP.has(c))chunkP.set(c,fetch('chunks/c'+String(c).padStart(2,'0')+'.json').then(r=>r.json()).then(o=>{
+    for(const [id,b64] of Object.entries(o)){const bin=atob(b64),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);urls.set(id,URL.createObjectURL(new Blob([u],{type:'image/jpeg'})))}
+  }).catch(()=>chunkP.delete(c)));
+  return chunkP.get(c);
+}
+async function thumb(id){if(urls.has(id))return urls.get(id);const r=byId.get(id);if(!r)return '';await loadChunk(r.c);return urls.get(id)||''}
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const im=e.target;io.unobserve(im);thumb(im.dataset.id).then(u=>{if(u)im.src=u})}},{rootMargin:'1200px'});
+function paintCard(id){
+  const ord=order();
+  document.querySelectorAll('.card').forEach(c=>{const on=picked.has(c.dataset.id);c.classList.toggle('on',on);const b=c.querySelector('.pick');b.textContent=on?'골랐음 ✓':'고르기';b.setAttribute('aria-pressed',on);c.querySelector('.num').textContent=on?ord.indexOf(c.dataset.id)+1:''});
+  if(cur>=0)paintView();tally();
+}
+async function toggle(id){
+  const was=picked.has(id);
+  if(was)picked.delete(id);else picked.set(id,new Date().toISOString());
+  paintCard(id);saveLocal();
+  if(db){
+    $('#save').textContent='저장 중…';
+    try{
+      const ref=db.doc('picks/'+docId(id));
+      if(was)await ref.delete();else{const r=rows.find(x=>x.id===id);await ref.set({id,name:r?.name||'',site:r?.site||'',at:picked.get(id)})}
+      $('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음';
+    }catch(e){$('#save').textContent='저장 실패 — 이 브라우저에만 남음';}
+  }
+}
+function paintView(){
+  const r=list[cur];if(!r)return;
+  $('#vpic').removeAttribute('src');$('#vpic').alt=r.name+' 캡처';thumb(r.id).then(u=>{if(list[cur]===r&&u)$('#vpic').src=u});
+  $('#vname').textContent=r.name;$('#vsite').textContent=`${r.site} · ${KIND[r.kind]||r.kind} · ${r.lic}`;
+  $('#vdl').innerHTML=[['구역 순서',r.seq],['길이',r.len+'화면'],['제목/본문',r.ratio+'배'],['바탕',r.dark?'어두움':'밝음'],['그림 면적',r.img+'%'],['최대 단 수',r.cols+'단'],['비슷한 대표',r.dup||'—']].map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('');
+  const on=picked.has(r.id);$('#vpick').textContent=on?'골랐음 ✓ (다시 누르면 취소)':'고르기';$('#vpick').style.cssText=on?'background:var(--red);border-color:var(--red);color:#fff':'';
+  for(const [sel,url] of [['#vdemo',r.demo],['#vpage',r.page]]){const a=$(sel);a.hidden=!url;if(url)a.href=url}
+  $('#vimg').scrollTop=0;
+}
+function openView(i){cur=i;$('#view').hidden=false;paintView();$('#close').focus()}
+function closeView(){const i=cur;cur=-1;$('#view').hidden=true;document.querySelector(`.card[data-i="${i}"] .shot`)?.focus()}
+
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const c=b.closest('.card');if(b.dataset.act==='pick')toggle(c.dataset.id);else openView(+c.dataset.i)});
+$('#more').onclick=more;
+new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)&&shown<list.length)more()},{rootMargin:'800px'}).observe($('#more'));
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));filter()});
+['#fs','#fk','#fd'].forEach(s=>$(s).addEventListener('change',filter));
+let qt;$('#q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(filter,200)});
+$('#vpick').onclick=()=>{const r=list[cur];if(r)toggle(r.id)};
+$('#prev').onclick=()=>{if(cur>0){cur--;paintView()}};
+$('#next').onclick=()=>{if(cur<list.length-1){cur++;if(cur>=shown)more();paintView()}};
+$('#close').onclick=closeView;
+$('#view').addEventListener('click',e=>{if(e.target.id==='view')closeView()});
+document.addEventListener('keydown',e=>{if($('#view').hidden)return;if(e.key==='Escape')closeView();if(e.key==='ArrowLeft')$('#prev').click();if(e.key==='ArrowRight')$('#next').click();if(e.key===' '||e.key==='Enter'){if(document.activeElement===document.body){e.preventDefault();$('#vpick').click()}}});
+$('#copy').onclick=async()=>{const t=order().join('\n');try{await navigator.clipboard.writeText(t);$('#copy').textContent=`${picked.size}개 복사됨`}catch(e){$('#copy').textContent='복사 안 됨'}setTimeout(()=>$('#copy').textContent='고른 목록 복사',2000)};
+
+loadLocal();tally();
+fetch('data.json').then(r=>r.json()).then(d=>{
+  rows=d;d.forEach(r=>byId.set(r.id,r));
+  const sites=[...new Set(d.map(r=>r.site))];$('#fs').insertAdjacentHTML('beforeend',sites.map(s=>`<option>${esc(s)}</option>`).join(''));
+  const kinds=[...new Set(d.map(r=>r.kind))];$('#fk').insertAdjacentHTML('beforeend',kinds.map(k=>`<option value="${esc(k)}">${esc(KIND[k]||k)}</option>`).join(''));
+  filter();
+}).catch(()=>{$('#empty').hidden=false;$('#empty').textContent='목록을 불러오지 못했습니다. 새로 고침해 주세요.'});
+
+// 저장: 페이지 밖 데이터베이스(Claude가 읽음). 없으면 이 브라우저에만.
+const timer=setTimeout(()=>{if(!db)$('#save').textContent='이 브라우저에만 저장됨'},10000);
+(async()=>{
+  try{db=await window.claude?.use?.('db')}catch(e){db=null}
+  if(!db){clearTimeout(timer);$('#save').textContent='이 브라우저에만 저장됨';return}
+  db.collection('picks').onSnapshot(snap=>{
+    clearTimeout(timer);
+    if(snap.metadata?.fromCache&&!snap.docs.length)return;
+    const server=new Map(snap.docs.map(s=>{const v=s.data();return [v.id,v.at]}));
+    // 이 브라우저에만 있던 것은 올린다(처음 연결될 때 한 번)
+    if(!window.__synced){window.__synced=1;for(const [id,at] of picked)if(!server.has(id)){server.set(id,at);db.doc('picks/'+docId(id)).set({id,at}).catch(()=>{})}}
+    picked=server;saveLocal();paintCard();if(view==='picked')filter();
+    $('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음';
+  },()=>{clearTimeout(timer);$('#save').textContent='저장 연결 실패 — 이 브라우저에만 남음'});
+})();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+{
+ "id": "hugo-vellum",
+ "source": "hugo",
+ "name": "vellum",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/vellum/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"vellum\" Hugo theme (https://github.com/cebor/vellum), MIT",
+ "url": "https://pages.stkn.org/felix/vellum",
+ "measuredAt": "2026-12-10T03:14:24.405Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 57,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 39,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 7,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1746,
+    "hScreens": 1.94,
+    "columns": 1,
+    "imgShare": 0.01,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 1129,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 17,
+    "fixed": false,
+    "topHeadSize": 56,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.94,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 56,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 15,
+   "max": 56,
+   "ratio": 3.73,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 15,
+     "share": 0.523
+    },
+    {
+     "px": 13,
+     "share": 0.228
+    },
+    {
+     "px": 20,
+     "share": 0.161
+    },
+    {
+     "px": 26,
+     "share": 0.081
+    },
+    {
+     "px": 56,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400,
+    600,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0.15,
+   "chars": 1216
+  },
+  "fonts": [
+   "Archivo",
+   "JetBrains Mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#eeffee",
+   "bgShare": 0.961,
+   "bgLightness": 0.98,
+   "dark": false,
+   "imageShare": 0.005,
+   "accentShare": 0,
+   "accent": "#aa2211",
+   "palette": [
+    {
+     "hex": "#eeffee",
+     "share": 0.961
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 587,
+   "imageShare": 0.005,
+   "whitespace": 0.961
+  },
+  "nav": {
+   "linksVisible": 12,
+   "linksAll": 12,
+   "menuToggle": true
+  }
+ },
+ "title": "Vellum",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 122,
+    "hScreens": 0.14,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 39,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2095,
+    "hScreens": 2.48,
+    "columns": 2,
+    "imgShare": 0.02,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 1129,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 17,
+    "fixed": false,
+    "topHeadSize": 42,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 78,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 2.48,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 42,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 15,
+   "max": 42,
+   "ratio": 2.8,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 15,
+     "share": 0.523
+    },
+    {
+     "px": 13,
+     "share": 0.228
+    },
+    {
+     "px": 18,
+     "share": 0.161
+    },
+    {
+     "px": 22,
+     "share": 0.081
+    },
+    {
+     "px": 42,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400,
+    600,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0.15,
+   "chars": 1216
+  },
+  "fonts": [
+   "Archivo",
+   "JetBrains Mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#eeffee",
+   "bgShare": 0.917,
+   "bgLightness": 0.98,
+   "dark": false,
+   "imageShare": 0.016,
+   "accentShare": 0.001,
+   "accent": "#aa2211",
+   "palette": [
+    {
+     "hex": "#eeffee",
+     "share": 0.917
+    },
+    {
+     "hex": "#111111",
+     "share": 0.019
+    },
+    {
+     "hex": "#889988",
+     "share": 0.015
+    },
+    {
+     "hex": "#445566",
+     "share": 0.014
+    },
+    {
+     "hex": "#cccccc",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 447,
+   "imageShare": 0.016,
+   "whitespace": 0.917
+  },
+  "nav": {
+   "linksVisible": 12,
+   "linksAll": 12,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.14,
+  0.188,
+  0.25,
+  0.167,
+  1,
+  0,
+  0.622,
+  0.5,
+  0.5,
+  0,
+  0.15,
+  0.98,
+  0,
+  0.125,
+  0.005,
+  0.235,
+  0,
+  0.09
+ ],
+ "warnings": []
+}

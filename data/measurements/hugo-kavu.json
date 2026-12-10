@@ -1,0 +1,394 @@
+{
+ "id": "hugo-kavu",
+ "source": "hugo",
+ "name": "kavu",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/kavu/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"kavu\" Hugo theme (https://github.com/stultus/kavu), MIT",
+ "url": "https://stultus.in/notes",
+ "measuredAt": "2026-12-10T03:16:13.021Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 5.4,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 72,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 32,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 21,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 4557,
+    "hScreens": 5.06,
+    "columns": 2,
+    "imgShare": 0.07,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 11376,
+    "buttons": 10,
+    "inputs": 1,
+    "links": 319,
+    "fixed": false,
+    "topHeadSize": 15,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 205,
+    "hScreens": 0.23,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 114,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 12,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 5.06,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 15,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 11,
+   "max": 20,
+   "ratio": 1.78,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 11,
+     "share": 0.765
+    },
+    {
+     "px": 10,
+     "share": 0.124
+    },
+    {
+     "px": 12,
+     "share": 0.055
+    },
+    {
+     "px": 13,
+     "share": 0.042
+    },
+    {
+     "px": 9,
+     "share": 0.007
+    },
+    {
+     "px": 15,
+     "share": 0.005
+    },
+    {
+     "px": 14,
+     "share": 0.001
+    },
+    {
+     "px": 20,
+     "share": 0.001
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 11522
+  },
+  "fonts": [
+   "IBM Plex Mono",
+   "JetBrains Mono",
+   "Fira Code",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 21,
+   "padToBody": 1.9,
+   "pads": [
+    21
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.917,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.061,
+   "accentShare": 0.001,
+   "accent": "#ff9900",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.917
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 2124,
+   "imageShare": 0.061,
+   "whitespace": 0.917
+  },
+  "nav": {
+   "linksVisible": 15,
+   "linksAll": 15,
+   "menuToggle": true
+  }
+ },
+ "title": "stultus notes — Digital Garden by Hrishikesh Bhaskaran",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 9.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 95,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 32,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 20,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 7288,
+    "hScreens": 8.63,
+    "columns": 1,
+    "imgShare": 0.07,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 11373,
+    "buttons": 10,
+    "inputs": 1,
+    "links": 319,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 226,
+    "hScreens": 0.27,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 114,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 12,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 8.63,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 14,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 11,
+   "max": 18,
+   "ratio": 1.65,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 11,
+     "share": 0.795
+    },
+    {
+     "px": 9,
+     "share": 0.124
+    },
+    {
+     "px": 12,
+     "share": 0.042
+    },
+    {
+     "px": 10,
+     "share": 0.025
+    },
+    {
+     "px": 8,
+     "share": 0.006
+    },
+    {
+     "px": 14,
+     "share": 0.005
+    },
+    {
+     "px": 18,
+     "share": 0.001
+    },
+    {
+     "px": 13,
+     "share": 0.001
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 11519
+  },
+  "fonts": [
+   "IBM Plex Mono",
+   "JetBrains Mono",
+   "Fira Code",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 20,
+   "padToBody": 1.8,
+   "pads": [
+    20
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.876,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.071,
+   "accentShare": 0.004,
+   "accent": "#223344",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.876
+    },
+    {
+     "hex": "#aaaabb",
+     "share": 0.021
+    },
+    {
+     "hex": "#777788",
+     "share": 0.013
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.013
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 1270,
+   "imageShare": 0.071,
+   "whitespace": 0.876
+  },
+  "nav": {
+   "linksVisible": 15,
+   "linksAll": 15,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.36,
+  0.188,
+  0.333,
+  0.333,
+  1,
+  0,
+  0.297,
+  0.5,
+  1,
+  0.01,
+  0,
+  1,
+  0.004,
+  0.125,
+  0.061,
+  0.85,
+  0.19,
+  0.303
+ ],
+ "warnings": []
+}

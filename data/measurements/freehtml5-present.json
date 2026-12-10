@@ -1,0 +1,332 @@
+{
+ "id": "freehtml5-present",
+ "source": "freehtml5",
+ "name": "present",
+ "kind": "home",
+ "page": "https://freehtml5.co/present-free-website-template-using-bootstrap-for-portfolio/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
+ "url": "https://demos.freehtml5.co/present/",
+ "measuredAt": "2026-12-10T03:06:57.629Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 3.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 202,
+    "hScreens": 0.22,
+    "columns": 1,
+    "imgShare": 0.15,
+    "imgs": 1,
+    "imgPos": "right",
+    "chars": 25,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 40,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2491,
+    "hScreens": 2.77,
+    "columns": 4,
+    "imgShare": 0.54,
+    "imgs": 20,
+    "imgPos": "none",
+    "chars": 460,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 20,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 70,
+    "padBottom": 70,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 146,
+    "hScreens": 0.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 81,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 20,
+    "padBottom": 20,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 2.77,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 14,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 15,
+   "ratio": 1.07,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.956
+    },
+    {
+     "px": 15,
+     "share": 0.044
+    }
+   ],
+   "weights": [
+    300,
+    400
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 566
+  },
+  "fonts": [
+   "Roboto"
+  ],
+  "spacing": {
+   "sectionPadMedian": 40,
+   "padToBody": 2.9,
+   "pads": [
+    40,
+    70,
+    70,
+    20,
+    20
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.524,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.473,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.524
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 178,
+   "imageShare": 0.473,
+   "whitespace": 0.524
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "title": "Present — 100% Free Fully Responsive HTML5 Template by FREEHTML5.co",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 10.4,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 196,
+    "hScreens": 0.23,
+    "columns": 1,
+    "imgShare": 0.51,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 25,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 40,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 8408,
+    "hScreens": 9.96,
+    "columns": 1,
+    "imgShare": 0.59,
+    "imgs": 20,
+    "imgPos": "none",
+    "chars": 460,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 20,
+    "fixed": false,
+    "topHeadSize": 14,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 30,
+    "padBottom": 30,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 146,
+    "hScreens": 0.17,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 81,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 20,
+    "padBottom": 20,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 9.96,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 14,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 15,
+   "ratio": 1.07,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.956
+    },
+    {
+     "px": 15,
+     "share": 0.044
+    }
+   ],
+   "weights": [
+    300,
+    400
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 566
+  },
+  "fonts": [
+   "Roboto"
+  ],
+  "spacing": {
+   "sectionPadMedian": 30,
+   "padToBody": 2.1,
+   "pads": [
+    40,
+    30,
+    30,
+    20,
+    20
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.427,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.57,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.427
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 54,
+   "imageShare": 0.57,
+   "whitespace": 0.427
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.213,
+  0.188,
+  0.5,
+  0.667,
+  1,
+  0,
+  0.178,
+  0.25,
+  0.25,
+  1,
+  0,
+  1,
+  0,
+  0.125,
+  0.473,
+  0.071,
+  0.29,
+  0.347
+ ],
+ "warnings": []
+}

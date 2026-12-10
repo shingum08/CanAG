@@ -1,0 +1,268 @@
+{
+ "id": "bootstrap-sidebars",
+ "source": "bootstrap",
+ "name": "sidebars",
+ "kind": "app",
+ "page": "https://getbootstrap.com/docs/5.3/examples/sidebars/",
+ "license": "MIT",
+ "attribution": "Structure inspired by Bootstrap examples (https://getbootstrap.com), MIT License, Copyright the Bootstrap Authors",
+ "url": "https://getbootstrap.com/docs/5.3/examples/sidebars/",
+ "measuredAt": "2026-12-10T03:02:37.196Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 1281,
+    "buttons": 5,
+    "inputs": 0,
+    "links": 38,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 4
+  },
+  "type": {
+   "body": 14,
+   "max": 24,
+   "ratio": 1.71,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.676
+    },
+    {
+     "px": 16,
+     "share": 0.297
+    },
+    {
+     "px": 20,
+     "share": 0.016
+    },
+    {
+     "px": 24,
+     "share": 0.011
+    }
+   ],
+   "weights": [
+    400,
+    600,
+    700
+   ],
+   "centerShare": 0.02,
+   "upperShare": 0,
+   "chars": 1281
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.658,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.048,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.658
+    },
+    {
+     "hex": "#222222",
+     "share": 0.186
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.086
+    },
+    {
+     "hex": "#0066ff",
+     "share": 0.044
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 1281,
+   "imageShare": 0,
+   "whitespace": 0.658
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "title": "Sidebars · Bootstrap v5.3",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "body",
+    "h": 844,
+    "hScreens": 0.59,
+    "columns": 5,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 1281,
+    "buttons": 6,
+    "inputs": 0,
+    "links": 38,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 5,
+   "mean": 5
+  },
+  "type": {
+   "body": 14,
+   "max": 22,
+   "ratio": 1.54,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.676
+    },
+    {
+     "px": 16,
+     "share": 0.297
+    },
+    {
+     "px": 20,
+     "share": 0.016
+    },
+    {
+     "px": 22,
+     "share": 0.011
+    }
+   ],
+   "weights": [
+    400,
+    600,
+    700
+   ],
+   "centerShare": 0.02,
+   "upperShare": 0,
+   "chars": 1281
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.532,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.023,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.532
+    },
+    {
+     "hex": "#222222",
+     "share": 0.402
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.037
+    },
+    {
+     "hex": "#0066ff",
+     "share": 0.021
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 1281,
+   "imageShare": 0,
+   "whitespace": 0.532
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  1,
+  0.667,
+  0.833,
+  0,
+  0.285,
+  0.25,
+  0.25,
+  0.02,
+  0,
+  1,
+  0.192,
+  0.5,
+  0,
+  0.512,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

@@ -1,0 +1,410 @@
+{
+ "id": "github-materio",
+ "source": "github",
+ "name": "materio",
+ "kind": "app",
+ "page": "https://github.com/themeselection/materio-bootstrap-html-admin-template-free",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by themeselection/materio-bootstrap-html-admin-template-free (https://github.com/themeselection/materio-bootstrap-html-admin-template-free), MIT",
+ "url": "https://demos.themeselection.com/materio-bootstrap-html-admin-template-free/html/",
+ "measuredAt": "2026-12-10T03:03:09.674Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 64,
+    "hScreens": 0.07,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 1,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1701,
+    "hScreens": 1.89,
+    "columns": 4,
+    "imgShare": 0.05,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 1592,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 53,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 99,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.89,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 28,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.33
+  },
+  "type": {
+   "body": 15,
+   "max": 28,
+   "ratio": 1.87,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 15,
+     "share": 0.765
+    },
+    {
+     "px": 13,
+     "share": 0.119
+    },
+    {
+     "px": 18,
+     "share": 0.058
+    },
+    {
+     "px": 12,
+     "share": 0.02
+    },
+    {
+     "px": 11,
+     "share": 0.016
+    },
+    {
+     "px": 24,
+     "share": 0.014
+    },
+    {
+     "px": 20,
+     "share": 0.003
+    },
+    {
+     "px": 28,
+     "share": 0.003
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0.07,
+   "upperShare": 0.04,
+   "chars": 2020
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 1.6,
+   "pads": [
+    24,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.904,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.036,
+   "accentShare": 0.027,
+   "accent": "#8855ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.904
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.015
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 1001,
+   "imageShare": 0.036,
+   "whitespace": 0.904
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "title": "Demo: Dashboard - Analytics | Materio - Bootstrap Dashboard FREE",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 4.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "aside",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 315,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 27,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 64,
+    "hScreens": 0.08,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 1,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 4026,
+    "hScreens": 4.77,
+    "columns": 4,
+    "imgShare": 0.09,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 1592,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 23,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "grid"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 61,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 38,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "nav",
+   "grid",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2
+  },
+  "type": {
+   "body": 15,
+   "max": 23,
+   "ratio": 1.54,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 15,
+     "share": 0.758
+    },
+    {
+     "px": 13,
+     "share": 0.123
+    },
+    {
+     "px": 18,
+     "share": 0.06
+    },
+    {
+     "px": 12,
+     "share": 0.02
+    },
+    {
+     "px": 11,
+     "share": 0.017
+    },
+    {
+     "px": 22,
+     "share": 0.015
+    },
+    {
+     "px": 20,
+     "share": 0.004
+    },
+    {
+     "px": 23,
+     "share": 0.004
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0.07,
+   "upperShare": 0.04,
+   "chars": 1959
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 1.6,
+   "pads": [
+    24,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.843,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.087,
+   "accentShare": 0.03,
+   "accent": "#8855ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.843
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.018
+    },
+    {
+     "hex": "#8855ff",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 398,
+   "imageShare": 0.087,
+   "whitespace": 0.843
+  },
+  "nav": {
+   "linksVisible": 2,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.133,
+  0.188,
+  0.583,
+  0.667,
+  1,
+  0,
+  0.312,
+  0.375,
+  0.25,
+  0.07,
+  0.04,
+  1,
+  0.108,
+  0.25,
+  0.036,
+  0.4,
+  0.16,
+  0.163
+ ],
+ "warnings": []
+}

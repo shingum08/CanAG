@@ -1,0 +1,272 @@
+{
+ "id": "hugo-hugoplate",
+ "source": "hugo",
+ "name": "hugoplate",
+ "kind": "home",
+ "page": "https://themes.gohugo.io/themes/hugoplate/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugoplate\" Hugo theme (https://github.com/zeon-studio/hugoplate), MIT",
+ "url": "https://zeon.studio/preview?project=hugoplate",
+ "measuredAt": "2026-12-10T03:11:07.988Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 49,
+    "buttons": 5,
+    "inputs": 0,
+    "links": 4,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 840,
+    "hScreens": 0.93,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.93,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 16,
+   "ratio": 1.14,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.98
+    },
+    {
+     "px": 16,
+     "share": 0.02
+    }
+   ],
+   "weights": [
+    400,
+    500
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 49
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.059,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.933,
+   "accentShare": 0.006,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.059
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 49,
+   "imageShare": 0.933,
+   "whitespace": 0.059
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 4,
+   "menuToggle": false
+  }
+ },
+ "title": "Preview - Zeon Studio",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 56,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 29,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 2,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 788,
+    "hScreens": 0.93,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.93,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 11,
+   "max": 11,
+   "ratio": 1.02,
+   "levels": 1,
+   "scale": [
+    {
+     "px": 11,
+     "share": 1
+    }
+   ],
+   "weights": [
+    400,
+    500
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 29
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.065,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.933,
+   "accentShare": 0,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.065
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 29,
+   "imageShare": 0.933,
+   "whitespace": 0.065
+  },
+  "nav": {
+   "linksVisible": 2,
+   "linksAll": 4,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.25,
+  0.167,
+  0.775,
+  1,
+  0.19,
+  0.25,
+  0.25,
+  0,
+  0,
+  1,
+  0.024,
+  0.125,
+  0.933,
+  0.02,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

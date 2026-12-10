@@ -1,0 +1,336 @@
+{
+ "id": "github-tt-admin-day",
+ "source": "github",
+ "name": "tt-admin-day",
+ "kind": "app",
+ "page": "https://github.com/tailwindtoolbox/Admin-Template-Day",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by tailwindtoolbox/Admin-Template-Day (https://github.com/tailwindtoolbox/Admin-Template-Day), MIT",
+ "url": "https://tailwindtoolbox.github.io/Admin-Template-Day/",
+ "measuredAt": "2026-12-10T03:03:36.733Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 94,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 56,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 6,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1339,
+    "hScreens": 1.49,
+    "columns": 3,
+    "imgShare": 0.27,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 210,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 80,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 281,
+    "hScreens": 0.31,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 215,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 16,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.49,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 30,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 30,
+   "ratio": 2.14,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.511
+    },
+    {
+     "px": 16,
+     "share": 0.407
+    },
+    {
+     "px": 30,
+     "share": 0.052
+    },
+    {
+     "px": 20,
+     "share": 0.029
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.2,
+   "upperShare": 0.2,
+   "chars": 481
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 80,
+   "padToBody": 5.7,
+   "pads": [
+    80
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.788,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.19,
+   "accentShare": 0.01,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.788
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 257,
+   "imageShare": 0.19,
+   "whitespace": 0.788
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 9,
+   "menuToggle": false
+  }
+ },
+ "title": "Tailwind Starter Template - Day Admin Template: Tailwind Toolbox",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 56,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 14,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 1,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2177,
+    "hScreens": 2.58,
+    "columns": 2,
+    "imgShare": 0.2,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 210,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h3",
+    "align": "right",
+    "padTop": 80,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 321,
+    "hScreens": 0.38,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 215,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 16,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 2.58,
+   "imgPos": "none",
+   "align": "right",
+   "headSize": 30,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.478
+    },
+    {
+     "px": 14,
+     "share": 0.465
+    },
+    {
+     "px": 30,
+     "share": 0.057
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0.22,
+   "chars": 439
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 80,
+   "padToBody": 5,
+   "pads": [
+    80
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.782,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.168,
+   "accentShare": 0.025,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.782
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 145,
+   "imageShare": 0.168,
+   "whitespace": 0.782
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 9,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.127,
+  0.188,
+  0.5,
+  0.5,
+  1,
+  0,
+  0.357,
+  0.5,
+  0.25,
+  0.2,
+  0.2,
+  1,
+  0.04,
+  0.125,
+  0.19,
+  0.103,
+  0.57,
+  0.1
+ ],
+ "warnings": []
+}

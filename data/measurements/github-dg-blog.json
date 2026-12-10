@@ -1,0 +1,386 @@
+{
+ "id": "github-dg-blog",
+ "source": "github",
+ "name": "dg-blog",
+ "kind": "blog",
+ "page": "https://github.com/davidgrzyb/tailwind-blog-template",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by davidgrzyb/tailwind-blog-template (https://github.com/davidgrzyb/tailwind-blog-template), MIT",
+ "url": "https://davidgrzyb.github.io/tailwind-blog-template/",
+ "measuredAt": "2026-12-10T03:03:56.668Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "h1",
+    "h": 51,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 10,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "h1",
+    "h": 51,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 10,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "p",
+    "h": 48,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 148,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 41,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 44,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "right",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "strip",
+   "strip",
+   "strip"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.845
+    },
+    {
+     "px": 32,
+     "share": 0.155
+    }
+   ],
+   "weights": [
+    400,
+    600
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 283
+  },
+  "fonts": [
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 10,
+   "padToBody": 0.6,
+   "pads": [
+    10,
+    10,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.987,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.004,
+   "accent": "#0066dd",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.987
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 283,
+   "imageShare": 0,
+   "whitespace": 0.987
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Tailwind Blog Template | tailwind-blog-template",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "h1",
+    "h": 51,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 10,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "h1",
+    "h": 51,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 10,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "p",
+    "h": 96,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 148,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "p",
+    "h": 48,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 47,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 41,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 44,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "right",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "strip",
+   "strip",
+   "strip",
+   "strip"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.845
+    },
+    {
+     "px": 32,
+     "share": 0.155
+    }
+   ],
+   "weights": [
+    400,
+    600
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 283
+  },
+  "fonts": [
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 10,
+   "padToBody": 0.6,
+   "pads": [
+    10,
+    10,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.948,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.015,
+   "accent": "#0066dd",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.948
+    },
+    {
+     "hex": "#222222",
+     "share": 0.013
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 283,
+   "imageShare": 0,
+   "whitespace": 0.948
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.25,
+  0.25,
+  0.167,
+  0,
+  0,
+  0.333,
+  0.25,
+  0.25,
+  0,
+  0,
+  1,
+  0.016,
+  0.125,
+  0,
+  0.113,
+  0.06,
+  0.033
+ ],
+ "warnings": []
+}

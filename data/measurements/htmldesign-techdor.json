@@ -1,0 +1,599 @@
+{
+ "id": "htmldesign-techdor",
+ "source": "htmldesign",
+ "name": "techdor",
+ "kind": "home",
+ "page": "https://html.design/download/techdor-software-application-html-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/techdor/index.html",
+ "measuredAt": "2026-12-10T02:49:56.815Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 4.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 73,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 39,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 810,
+    "hScreens": 0.9,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 152,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 90,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 682,
+    "hScreens": 0.76,
+    "columns": 3,
+    "imgShare": 0.02,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 347,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "grid"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 616,
+    "hScreens": 0.68,
+    "columns": 1,
+    "imgShare": 0.29,
+    "imgs": 1,
+    "imgPos": "left",
+    "chars": 306,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 985,
+    "hScreens": 1.09,
+    "columns": 3,
+    "imgShare": 0.42,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 98,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "gallery"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 688,
+    "hScreens": 0.76,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 23,
+    "buttons": 1,
+    "inputs": 4,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 90,
+    "role": "form"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 489,
+    "hScreens": 0.54,
+    "columns": 4,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 168,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 195,
+    "padBottom": 75,
+    "role": "grid"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 65,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 48,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "grid",
+   "text",
+   "gallery",
+   "form",
+   "grid",
+   "strip"
+  ],
+  "hero": {
+   "hScreens": 0.9,
+   "imgPos": "background",
+   "align": "left",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 1.88
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.831
+    },
+    {
+     "px": 24,
+     "share": 0.041
+    },
+    {
+     "px": 32,
+     "share": 0.041
+    },
+    {
+     "px": 15,
+     "share": 0.035
+    },
+    {
+     "px": 40,
+     "share": 0.029
+    },
+    {
+     "px": 20,
+     "share": 0.025
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.47,
+   "upperShare": 0.08,
+   "chars": 1181
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 90,
+   "padToBody": 5.6,
+   "pads": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    195,
+    75
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.525,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.462,
+   "accentShare": 0.004,
+   "accent": "#5522dd",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.525
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 241,
+   "imageShare": 0.462,
+   "whitespace": 0.525
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "title": "Techdor",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 8.8,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 62,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 7,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 1077,
+    "hScreens": 1.28,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 152,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 75,
+    "padBottom": 150,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1353,
+    "hScreens": 1.6,
+    "columns": 1,
+    "imgShare": 0.03,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 347,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 872,
+    "hScreens": 1.03,
+    "columns": 1,
+    "imgShare": 0.28,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 306,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 2159,
+    "hScreens": 2.56,
+    "columns": 1,
+    "imgShare": 0.71,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 98,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "gallery"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 688,
+    "hScreens": 0.82,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 23,
+    "buttons": 1,
+    "inputs": 4,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 90,
+    "role": "form"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 1139,
+    "hScreens": 1.35,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 168,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 195,
+    "padBottom": 75,
+    "role": "split"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 89,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 48,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "text",
+   "gallery",
+   "form",
+   "split",
+   "strip"
+  ],
+  "hero": {
+   "hScreens": 1.28,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.13
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.854
+    },
+    {
+     "px": 24,
+     "share": 0.042
+    },
+    {
+     "px": 32,
+     "share": 0.042
+    },
+    {
+     "px": 40,
+     "share": 0.03
+    },
+    {
+     "px": 20,
+     "share": 0.025
+    },
+    {
+     "px": 15,
+     "share": 0.008
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.73,
+   "upperShare": 0.06,
+   "chars": 1149
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 90,
+   "padToBody": 5.6,
+   "pads": [
+    75,
+    150,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    195,
+    75
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.412,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.561,
+   "accentShare": 0.009,
+   "accent": "#5522dd",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.412
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 130,
+   "imageShare": 0.561,
+   "whitespace": 0.412
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 6,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.327,
+  0.5,
+  0.47,
+  0.667,
+  0.75,
+  1,
+  0.417,
+  0.75,
+  0.25,
+  0.47,
+  0.08,
+  1,
+  0.016,
+  0.125,
+  0.462,
+  0.096,
+  0.56,
+  0.293
+ ],
+ "warnings": []
+}

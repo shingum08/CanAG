@@ -1,0 +1,512 @@
+{
+ "id": "bootstrap-checkout",
+ "source": "bootstrap",
+ "name": "checkout",
+ "kind": "app",
+ "page": "https://getbootstrap.com/docs/5.3/examples/checkout/",
+ "license": "MIT",
+ "attribution": "Structure inspired by Bootstrap examples (https://getbootstrap.com), MIT License, Copyright the Bootstrap Authors",
+ "url": "https://getbootstrap.com/docs/5.3/examples/checkout/",
+ "measuredAt": "2026-12-10T03:02:45.413Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.8,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 299,
+    "hScreens": 0.33,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 210,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 48,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1155,
+    "hScreens": 1.28,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 459,
+    "buttons": 2,
+    "inputs": 19,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "form"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 100,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 43,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "form",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.33,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.503
+    },
+    {
+     "px": 20,
+     "share": 0.305
+    },
+    {
+     "px": 14,
+     "share": 0.129
+    },
+    {
+     "px": 24,
+     "share": 0.044
+    },
+    {
+     "px": 32,
+     "share": 0.018
+    },
+    {
+     "px": 18,
+     "share": 0.001
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.39,
+   "upperShare": 0,
+   "chars": 712
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 48,
+   "padToBody": 3,
+   "pads": [
+    48,
+    48,
+    48
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.968,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.016,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.968
+    },
+    {
+     "hex": "#0066ff",
+     "share": 0.013
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 400,
+   "imageShare": 0,
+   "whitespace": 0.968
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "title": "Checkout example · Bootstrap v5.3",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 411,
+    "hScreens": 0.47,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 210,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 25,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 48,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "li",
+    "h": 57,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 32,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "li",
+    "h": 56,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "li",
+    "h": 56,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 29,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 4,
+    "tag": "li",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 24,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 5,
+    "tag": "li",
+    "h": 41,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 14,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 6,
+    "tag": "form",
+    "h": 56,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 6,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "strip"
+   },
+   {
+    "i": 7,
+    "tag": "div",
+    "h": 1555,
+    "hScreens": 1.79,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 311,
+    "buttons": 1,
+    "inputs": 18,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "form"
+   },
+   {
+    "i": 8,
+    "tag": "footer",
+    "h": 100,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 43,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 48,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "strip",
+   "strip",
+   "strip",
+   "strip",
+   "strip",
+   "strip",
+   "form",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.47,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 25,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 25,
+   "ratio": 1.54,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.504
+    },
+    {
+     "px": 20,
+     "share": 0.305
+    },
+    {
+     "px": 14,
+     "share": 0.129
+    },
+    {
+     "px": 22,
+     "share": 0.044
+    },
+    {
+     "px": 25,
+     "share": 0.018
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.39,
+   "upperShare": 0,
+   "chars": 712
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 8,
+   "padToBody": 0.5,
+   "pads": [
+    48,
+    48,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    48
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.942,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.024,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.942
+    },
+    {
+     "hex": "#0066ff",
+     "share": 0.017
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 239,
+   "imageShare": 0,
+   "whitespace": 0.942
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.12,
+  0.188,
+  0.333,
+  0.333,
+  0.275,
+  0,
+  0.333,
+  0.5,
+  0.25,
+  0.39,
+  0,
+  1,
+  0.064,
+  0.25,
+  0,
+  0.16,
+  0.3,
+  0.1
+ ],
+ "warnings": []
+}

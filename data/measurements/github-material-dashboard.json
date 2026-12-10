@@ -1,0 +1,310 @@
+{
+ "id": "github-material-dashboard",
+ "source": "github",
+ "name": "material-dashboard",
+ "kind": "app",
+ "page": "https://github.com/creativetimofficial/material-dashboard",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by creativetimofficial/material-dashboard (https://github.com/creativetimofficial/material-dashboard), MIT",
+ "url": "https://demos.creative-tim.com/material-dashboard/pages/dashboard.html",
+ "measuredAt": "2026-12-10T03:03:14.076Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 75,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 34,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 7,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 25,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 4,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 124,
+    "buttons": 2,
+    "inputs": 1,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 180,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 180,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.5
+  },
+  "type": {
+   "body": 12,
+   "max": 180,
+   "ratio": 15,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 12,
+     "share": 0.354
+    },
+    {
+     "px": 18,
+     "share": 0.266
+    },
+    {
+     "px": 14,
+     "share": 0.177
+    },
+    {
+     "px": 22,
+     "share": 0.108
+    },
+    {
+     "px": 20,
+     "share": 0.076
+    },
+    {
+     "px": 180,
+     "share": 0.019
+    }
+   ],
+   "weights": [
+    100,
+    200,
+    300,
+    400,
+    600
+   ],
+   "centerShare": 0.92,
+   "upperShare": 0.35,
+   "chars": 158
+  },
+  "fonts": [
+   "Helvetica Neue"
+  ],
+  "spacing": {
+   "sectionPadMedian": 25,
+   "padToBody": 2.1,
+   "pads": [
+    25
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 158,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 7,
+   "menuToggle": false
+  }
+ },
+ "title": "The page you were looking for doesn't exist (404 demos)",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 75,
+    "hScreens": 0.04,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 34,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 7,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 25,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2120,
+    "hScreens": 1,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 124,
+    "buttons": 2,
+    "inputs": 1,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 180,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 180,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.5
+  },
+  "type": {
+   "body": 12,
+   "max": 180,
+   "ratio": 15,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 12,
+     "share": 0.354
+    },
+    {
+     "px": 18,
+     "share": 0.266
+    },
+    {
+     "px": 14,
+     "share": 0.177
+    },
+    {
+     "px": 22,
+     "share": 0.108
+    },
+    {
+     "px": 20,
+     "share": 0.076
+    },
+    {
+     "px": 180,
+     "share": 0.019
+    }
+   ],
+   "weights": [
+    100,
+    200,
+    300,
+    400,
+    600
+   ],
+   "centerShare": 0.92,
+   "upperShare": 0.35,
+   "chars": 158
+  },
+  "fonts": [
+   "Helvetica Neue"
+  ],
+  "spacing": {
+   "sectionPadMedian": 25,
+   "padToBody": 2.1,
+   "pads": [
+    25
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 158,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 7,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.625,
+  0.667,
+  0.833,
+  1,
+  1,
+  0.625,
+  0.25,
+  0.92,
+  0.35,
+  1,
+  0,
+  0,
+  1,
+  0.063,
+  0.21,
+  0.033
+ ],
+ "warnings": [
+  "없는 페이지"
+ ]
+}

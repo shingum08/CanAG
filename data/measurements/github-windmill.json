@@ -1,0 +1,322 @@
+{
+ "id": "github-windmill",
+ "source": "github",
+ "name": "windmill",
+ "kind": "app",
+ "page": "https://github.com/estevanmaito/windmill-dashboard",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by estevanmaito/windmill-dashboard (https://github.com/estevanmaito/windmill-dashboard), MIT",
+ "url": "https://windmill-dashboard.vercel.app/",
+ "measuredAt": "2026-12-10T03:03:29.558Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 69,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 3,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 831,
+    "hScreens": 0.92,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 627,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.92,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.5
+  },
+  "type": {
+   "body": 14,
+   "max": 24,
+   "ratio": 1.71,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.637
+    },
+    {
+     "px": 12,
+     "share": 0.282
+    },
+    {
+     "px": 18,
+     "share": 0.04
+    },
+    {
+     "px": 24,
+     "share": 0.021
+    },
+    {
+     "px": 16,
+     "share": 0.02
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.04,
+   "upperShare": 0.06,
+   "chars": 699
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1.1,
+   "pads": [
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.915,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.055,
+   "accent": "#7733ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.915
+    },
+    {
+     "hex": "#7733ff",
+     "share": 0.052
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 699,
+   "imageShare": 0,
+   "whitespace": 0.915
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Windmill Dashboard",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 69,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 4,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 775,
+    "hScreens": 0.92,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 627,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.92,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.5
+  },
+  "type": {
+   "body": 14,
+   "max": 24,
+   "ratio": 1.71,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.608
+    },
+    {
+     "px": 12,
+     "share": 0.314
+    },
+    {
+     "px": 18,
+     "share": 0.032
+    },
+    {
+     "px": 24,
+     "share": 0.024
+    },
+    {
+     "px": 16,
+     "share": 0.022
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0.07,
+   "chars": 627
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1.1,
+   "pads": [
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.909,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.058,
+   "accent": "#7733ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.909
+    },
+    {
+     "hex": "#7733ff",
+     "share": 0.051
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 627,
+   "imageShare": 0,
+   "whitespace": 0.909
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.625,
+  0.667,
+  0.767,
+  0,
+  0.285,
+  0.625,
+  0.25,
+  0.04,
+  0.06,
+  1,
+  0.22,
+  0.375,
+  0,
+  0.28,
+  0.11,
+  0.033
+ ],
+ "warnings": []
+}

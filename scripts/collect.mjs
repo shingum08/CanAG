@@ -37,7 +37,8 @@ async function html5up() {
 const SB = ['agency', 'freelancer', 'creative', 'grayscale', 'new-age', 'clean-blog', 'landing-page', 'resume', 'stylish-portfolio',
   'one-page-wonder', 'business-casual', 'business-frontpage', 'modern-business', 'small-business', 'coming-soon', 'scrolling-nav', 'bare',
   'blog-home', 'blog-post', 'shop-homepage', 'shop-item', 'portfolio-item', 'heroic-features', 'the-big-picture', 'full-width-pics',
-  'logo-nav', 'simple-sidebar', 'sb-admin', 'sb-admin-2', 'personal'];
+  'logo-nav', 'simple-sidebar', 'sb-admin', 'sb-admin-2', 'personal',
+  '1-col-portfolio', '2-col-portfolio', '3-col-portfolio', '4-col-portfolio', 'round-about', 'half-slider', 'full-slider', 'thumbnail-gallery'];
 const SB_APP = new Set(['sb-admin', 'sb-admin-2', 'simple-sidebar']);
 
 async function startbootstrap() {
@@ -64,7 +65,7 @@ async function startbootstrap() {
 }
 
 // ---------- html.design ----------
-async function htmldesign(limit = 400) {
+async function htmldesign(limit = 2000) {
   const slugs = new Set();
   for (let p = 1; p <= 60 && slugs.size < limit; p++) {
     let html;
@@ -75,7 +76,10 @@ async function htmldesign(limit = 400) {
     await sleep(400);
   }
   const out = [];
+  const known = new Set(existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')).filter((c) => c.source === 'htmldesign').map((c) => c.slug) : []);
   for (const slug of [...slugs].slice(0, limit)) {
+    if (/psd/.test(slug)) continue; // 포토샵 파일만 있는 것은 미리보기가 없다
+    if (known.has(slug)) continue; // 이미 받은 것
     try {
       const html = await get(`https://html.design/download/${slug}/`);
       const theme = html.match(/preview\/\?theme=([a-z0-9-_]+)/i)?.[1];

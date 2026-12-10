@@ -1,0 +1,246 @@
+{
+ "id": "hugo-hudocs",
+ "source": "hugo",
+ "name": "hudocs",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/hudocs/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hudocs\" Hugo theme (https://github.com/zkreations/hudocs), MIT",
+ "url": "https://hudocs.com",
+ "measuredAt": "2026-12-10T03:15:14.862Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 46,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 48,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 48,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 48,
+   "ratio": 3,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.656
+    },
+    {
+     "px": 14,
+     "share": 0.246
+    },
+    {
+     "px": 48,
+     "share": 0.098
+    }
+   ],
+   "weights": [
+    400,
+    500
+   ],
+   "centerShare": 0.1,
+   "upperShare": 0,
+   "chars": 61
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2,
+   "pads": [
+    32,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.996,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": "#007766",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.996
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 61,
+   "imageShare": 0,
+   "whitespace": 0.996
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 4,
+   "menuToggle": true
+  }
+ },
+ "title": "Hudocs",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 46,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 24,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 24,
+   "ratio": 1.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.656
+    },
+    {
+     "px": 14,
+     "share": 0.246
+    },
+    {
+     "px": 24,
+     "share": 0.098
+    }
+   ],
+   "weights": [
+    400,
+    500
+   ],
+   "centerShare": 0.1,
+   "upperShare": 0,
+   "chars": 61
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2,
+   "pads": [
+    32,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.99,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.001,
+   "accent": "#007766",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.99
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 61,
+   "imageShare": 0,
+   "whitespace": 0.99
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 4,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  0.25,
+  0.167,
+  0.833,
+  0,
+  0.5,
+  0.375,
+  0.25,
+  0.1,
+  0,
+  1,
+  0,
+  0.125,
+  0,
+  0.024,
+  0.2,
+  0.033
+ ],
+ "warnings": []
+}

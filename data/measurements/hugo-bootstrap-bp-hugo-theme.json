@@ -1,0 +1,392 @@
+{
+ "id": "hugo-bootstrap-bp-hugo-theme",
+ "source": "hugo",
+ "name": "bootstrap-bp-hugo-theme",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/bootstrap-bp-hugo-theme/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"bootstrap-bp-hugo-theme\" Hugo theme (https://github.com/spech66/bootstrap-bp-hugo-theme), MIT",
+ "url": "https://www.spech.de/",
+ "measuredAt": "2026-12-10T03:13:45.750Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 57,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 8,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 1152,
+    "hScreens": 1.28,
+    "columns": 3,
+    "imgShare": 0.35,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 3176,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 49,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 299,
+    "hScreens": 0.33,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 470,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 11,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.28,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 2.33
+  },
+  "type": {
+   "body": 16,
+   "max": 24,
+   "ratio": 1.5,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.738
+    },
+    {
+     "px": 24,
+     "share": 0.085
+    },
+    {
+     "px": 11,
+     "share": 0.076
+    },
+    {
+     "px": 13,
+     "share": 0.055
+    },
+    {
+     "px": 12,
+     "share": 0.044
+    },
+    {
+     "px": 20,
+     "share": 0.002
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0,
+   "upperShare": 0.08,
+   "chars": 3654
+  },
+  "fonts": [
+   "roboto",
+   "oswald"
+  ],
+  "spacing": {
+   "sectionPadMedian": 8,
+   "padToBody": 0.5,
+   "pads": [
+    8,
+    8,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#111111",
+   "bgShare": 0.679,
+   "bgLightness": 0.07,
+   "dark": true,
+   "imageShare": 0.266,
+   "accentShare": 0.003,
+   "accent": "#77bbee",
+   "palette": [
+    {
+     "hex": "#111111",
+     "share": 0.679
+    },
+    {
+     "hex": "#ccccdd",
+     "share": 0.011
+    },
+    {
+     "hex": "#999999",
+     "share": 0.01
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.01
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 2171,
+   "imageShare": 0.266,
+   "whitespace": 0.679
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 5,
+   "menuToggle": true
+  }
+ },
+ "title": "SPech.de",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 4.6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 57,
+    "hScreens": 0.07,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 8,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 3286,
+    "hScreens": 3.89,
+    "columns": 1,
+    "imgShare": 0.35,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 3176,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 49,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 526,
+    "hScreens": 0.62,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 470,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 11,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 3.89,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 16,
+   "max": 24,
+   "ratio": 1.5,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.738
+    },
+    {
+     "px": 24,
+     "share": 0.085
+    },
+    {
+     "px": 11,
+     "share": 0.076
+    },
+    {
+     "px": 13,
+     "share": 0.055
+    },
+    {
+     "px": 12,
+     "share": 0.044
+    },
+    {
+     "px": 20,
+     "share": 0.002
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0,
+   "upperShare": 0.08,
+   "chars": 3654
+  },
+  "fonts": [
+   "roboto",
+   "oswald"
+  ],
+  "spacing": {
+   "sectionPadMedian": 8,
+   "padToBody": 0.5,
+   "pads": [
+    8,
+    8,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#222222",
+   "bgShare": 0.636,
+   "bgLightness": 0.13,
+   "dark": true,
+   "imageShare": 0.294,
+   "accentShare": 0.005,
+   "accent": "#77bbee",
+   "palette": [
+    {
+     "hex": "#222222",
+     "share": 0.636
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.015
+    },
+    {
+     "hex": "#ccccdd",
+     "share": 0.015
+    },
+    {
+     "hex": "#999999",
+     "share": 0.014
+    },
+    {
+     "hex": "#444444",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 795,
+   "imageShare": 0.294,
+   "whitespace": 0.636
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 5,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.113,
+  0.188,
+  0.583,
+  0.5,
+  1,
+  0,
+  0.25,
+  0.625,
+  0.5,
+  0,
+  0.08,
+  0.07,
+  0.012,
+  0.5,
+  0.266,
+  0.868,
+  0.05,
+  0.153
+ ],
+ "warnings": []
+}

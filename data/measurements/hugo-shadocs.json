@@ -1,0 +1,301 @@
+{
+ "id": "hugo-shadocs",
+ "source": "hugo",
+ "name": "shadocs",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/shadocs/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"shadocs\" Hugo theme (https://github.com/jgazeau/shadocs), MIT",
+ "url": "https://jgazeau.github.io/shadocs/",
+ "measuredAt": "2026-12-10T03:13:00.630Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 52,
+    "hScreens": 0.06,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 51,
+    "buttons": 8,
+    "inputs": 1,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 848,
+    "hScreens": 0.94,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 108,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.94,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 0,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 2
+  },
+  "type": {
+   "body": 16,
+   "max": 26,
+   "ratio": 1.63,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.73
+    },
+    {
+     "px": 26,
+     "share": 0.27
+    }
+   ],
+   "weights": [
+    700,
+    800
+   ],
+   "centerShare": 1,
+   "upperShare": 0.17,
+   "chars": 159
+  },
+  "fonts": [
+   "lato",
+   "permanent-marker"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.741,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.252,
+   "accent": "#003355",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.741
+    },
+    {
+     "hex": "#003355",
+     "share": 0.215
+    },
+    {
+     "hex": "#225566",
+     "share": 0.026
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 159,
+   "imageShare": 0,
+   "whitespace": 0.741
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 22,
+   "menuToggle": false
+  }
+ },
+ "title": "Shadocs theme documentation",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 52,
+    "hScreens": 0.06,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 2,
+    "inputs": 1,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 792,
+    "hScreens": 0.94,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 43,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.94,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 0,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 2
+  },
+  "type": {
+   "body": 26,
+   "max": 26,
+   "ratio": 1,
+   "levels": 1,
+   "scale": [
+    {
+     "px": 26,
+     "share": 1
+    }
+   ],
+   "weights": [
+    700,
+    800
+   ],
+   "centerShare": 1,
+   "upperShare": 0.63,
+   "chars": 43
+  },
+  "fonts": [
+   "permanent-marker"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.757,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.225,
+   "accent": "#003355",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.757
+    },
+    {
+     "hex": "#003355",
+     "share": 0.153
+    },
+    {
+     "hex": "#335577",
+     "share": 0.041
+    },
+    {
+     "hex": "#006699",
+     "share": 0.014
+    },
+    {
+     "hex": "#223333",
+     "share": 0.014
+    },
+    {
+     "hex": "#00bbff",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 6
+  },
+  "density": {
+   "charsPerScreen": 43,
+   "imageShare": 0,
+   "whitespace": 0.757
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 22,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.5,
+  0.333,
+  0.783,
+  0,
+  0.272,
+  0.25,
+  0.5,
+  1,
+  0.17,
+  1,
+  1,
+  0.375,
+  0,
+  0.064,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

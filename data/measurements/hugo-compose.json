@@ -1,0 +1,284 @@
+{
+ "id": "hugo-compose",
+ "source": "hugo",
+ "name": "compose",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/compose/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"compose\" Hugo theme (https://github.com/onweru/compose), MIT",
+ "url": "https://composedocs.netlify.app/",
+ "measuredAt": "2026-12-10T03:11:47.004Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 252,
+    "hScreens": 0.28,
+    "columns": 1,
+    "imgShare": 0.13,
+    "imgs": 1,
+    "imgPos": "left",
+    "chars": 80,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "ul",
+    "h": 231,
+    "hScreens": 0.26,
+    "columns": 1,
+    "imgShare": 0.14,
+    "imgs": 1,
+    "imgPos": "left",
+    "chars": 99,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 19,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "text"
+  ],
+  "hero": {
+   "hScreens": 0.28,
+   "imgPos": "left",
+   "align": "start",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.934
+    },
+    {
+     "px": 32,
+     "share": 0.033
+    },
+    {
+     "px": 19,
+     "share": 0.033
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 212
+  },
+  "fonts": [
+   "Times New Roman"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.924,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.069,
+   "accentShare": 0,
+   "accent": "#3333ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.924
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 212,
+   "imageShare": 0.069,
+   "whitespace": 0.924
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 1,
+   "menuToggle": false
+  }
+ },
+ "title": "Compose | Compose",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 270,
+    "hScreens": 0.32,
+    "columns": 1,
+    "imgShare": 0.45,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 80,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "ul",
+    "h": 249,
+    "hScreens": 0.3,
+    "columns": 1,
+    "imgShare": 0.48,
+    "imgs": 1,
+    "imgPos": "top",
+    "chars": 99,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 19,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "text"
+  ],
+  "hero": {
+   "hScreens": 0.32,
+   "imgPos": "top",
+   "align": "start",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.934
+    },
+    {
+     "px": 32,
+     "share": 0.033
+    },
+    {
+     "px": 19,
+     "share": 0.033
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 212
+  },
+  "fonts": [
+   "Times New Roman"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.701,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.273,
+   "accentShare": 0.001,
+   "accent": "#3333ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.701
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 212,
+   "imageShare": 0.273,
+   "whitespace": 0.701
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 1,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.25,
+  0.167,
+  0.233,
+  0.25,
+  0.333,
+  0.375,
+  0.25,
+  0,
+  0,
+  1,
+  0,
+  0.125,
+  0.069,
+  0.085,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

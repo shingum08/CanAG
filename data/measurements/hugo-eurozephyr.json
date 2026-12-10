@@ -1,0 +1,359 @@
+{
+ "id": "hugo-eurozephyr",
+ "source": "hugo",
+ "name": "eurozephyr",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/eurozephyr/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"eurozephyr\" Hugo theme (https://codeberg.org/gbilder/eurozephyr), MIT",
+ "url": "https://gbilder.codeberg.page/eurozephyr/",
+ "measuredAt": "2026-12-10T03:16:32.055Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 2379,
+    "hScreens": 2.64,
+    "columns": 2,
+    "imgShare": 0.02,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 3803,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 24,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 2.64,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 40,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 48,
+   "ratio": 3.43,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.357
+    },
+    {
+     "px": 12,
+     "share": 0.322
+    },
+    {
+     "px": 16,
+     "share": 0.241
+    },
+    {
+     "px": 24,
+     "share": 0.04
+    },
+    {
+     "px": 20,
+     "share": 0.029
+    },
+    {
+     "px": 11,
+     "share": 0.006
+    },
+    {
+     "px": 48,
+     "share": 0.004
+    },
+    {
+     "px": 10,
+     "share": 0.002
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.04,
+   "upperShare": 0,
+   "chars": 3820
+  },
+  "fonts": [
+   "Roboto",
+   "Roboto Slab"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 1.7,
+   "pads": [
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.933,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.012,
+   "accentShare": 0.027,
+   "accent": "#4444ee",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.933
+    },
+    {
+     "hex": "#4444ee",
+     "share": 0.013
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 1410,
+   "imageShare": 0.012,
+   "whitespace": 0.933
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 3,
+   "menuToggle": false
+  }
+ },
+ "title": "Josiah Carberry's CV | A Europass-compliant CV",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "article",
+    "h": 4831,
+    "hScreens": 5.72,
+    "columns": 1,
+    "imgShare": 0.03,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 3704,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 69,
+    "hScreens": 0.08,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 12,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 12,
+    "padBottom": 12,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 73,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 99,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "nav",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 5.72,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 14,
+   "max": 48,
+   "ratio": 3.43,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.356
+    },
+    {
+     "px": 12,
+     "share": 0.323
+    },
+    {
+     "px": 16,
+     "share": 0.241
+    },
+    {
+     "px": 24,
+     "share": 0.04
+    },
+    {
+     "px": 20,
+     "share": 0.029
+    },
+    {
+     "px": 11,
+     "share": 0.006
+    },
+    {
+     "px": 48,
+     "share": 0.004
+    },
+    {
+     "px": 10,
+     "share": 0.002
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.04,
+   "upperShare": 0,
+   "chars": 3815
+  },
+  "fonts": [
+   "Roboto",
+   "Roboto Slab"
+  ],
+  "spacing": {
+   "sectionPadMedian": 12,
+   "padToBody": 0.9,
+   "pads": [
+    12,
+    12
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.891,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.022,
+   "accentShare": 0.04,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.891
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.019
+    },
+    {
+     "hex": "#112233",
+     "share": 0.015
+    },
+    {
+     "hex": "#4444ee",
+     "share": 0.013
+    },
+    {
+     "hex": "#556666",
+     "share": 0.011
+    },
+    {
+     "hex": "#aaaaaa",
+     "share": 0.01
+    }
+   ],
+   "paletteSize": 6
+  },
+  "density": {
+   "charsPerScreen": 635,
+   "imageShare": 0.022,
+   "whitespace": 0.891
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 3,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.18,
+  0.063,
+  0.5,
+  0.333,
+  1,
+  0,
+  0.572,
+  0.625,
+  0.5,
+  0.04,
+  0,
+  1,
+  0.108,
+  0.25,
+  0.012,
+  0.564,
+  0.17,
+  0.2
+ ],
+ "warnings": []
+}

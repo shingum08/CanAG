@@ -1,0 +1,356 @@
+{
+ "id": "freehtml5-magazine",
+ "source": "freehtml5",
+ "name": "magazine",
+ "kind": "home",
+ "page": "https://freehtml5.co/magazine-free-html5-bootstrap-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
+ "url": "https://demos.freehtml5.co/magazine/",
+ "measuredAt": "2026-12-10T03:09:55.334Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 3.8,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 178,
+    "hScreens": 0.2,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 54,
+    "padBottom": 54,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 3174,
+    "hScreens": 3.53,
+    "columns": 1,
+    "imgShare": 0.31,
+    "imgs": 16,
+    "imgPos": "none",
+    "chars": 946,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 56,
+    "fixed": false,
+    "topHeadSize": 34,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 203,
+    "hScreens": 0.23,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 95,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 54,
+    "padBottom": 54,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 3.53,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 34,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 34,
+   "max": 36,
+   "ratio": 1.06,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 34,
+     "share": 0.489
+    },
+    {
+     "px": 16,
+     "share": 0.411
+    },
+    {
+     "px": 15,
+     "share": 0.09
+    },
+    {
+     "px": 36,
+     "share": 0.008
+    },
+    {
+     "px": 20,
+     "share": 0.002
+    }
+   ],
+   "weights": [
+    300,
+    500
+   ],
+   "centerShare": 1,
+   "upperShare": 0.23,
+   "chars": 1051
+  },
+  "fonts": [
+   "Roboto",
+   "Playfair Display"
+  ],
+  "spacing": {
+   "sectionPadMedian": 54,
+   "padToBody": 1.6,
+   "pads": [
+    54,
+    54,
+    54,
+    54
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.694,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.29,
+   "accentShare": 0.001,
+   "accent": "#ffdd99",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.694
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 280,
+   "imageShare": 0.29,
+   "whitespace": 0.694
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": true
+  }
+ },
+ "title": "Magazine — Free Fully Responsive HTML5 Bootstrap Template by FREEHTML5.co",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 14.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 187,
+    "hScreens": 0.22,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 27,
+    "padBottom": 90,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 11676,
+    "hScreens": 13.83,
+    "columns": 1,
+    "imgShare": 0.63,
+    "imgs": 16,
+    "imgPos": "none",
+    "chars": 946,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 56,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 203,
+    "hScreens": 0.24,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 95,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 54,
+    "padBottom": 54,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 13.83,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 24,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 24,
+   "max": 36,
+   "ratio": 1.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 24,
+     "share": 0.489
+    },
+    {
+     "px": 16,
+     "share": 0.411
+    },
+    {
+     "px": 15,
+     "share": 0.09
+    },
+    {
+     "px": 36,
+     "share": 0.008
+    },
+    {
+     "px": 20,
+     "share": 0.002
+    }
+   ],
+   "weights": [
+    300,
+    500
+   ],
+   "centerShare": 1,
+   "upperShare": 0.23,
+   "chars": 1051
+  },
+  "fonts": [
+   "Roboto",
+   "Playfair Display"
+  ],
+  "spacing": {
+   "sectionPadMedian": 54,
+   "padToBody": 2.3,
+   "pads": [
+    27,
+    90,
+    54,
+    54
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.365,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.622,
+   "accentShare": 0.001,
+   "accent": "#ffdd99",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.365
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 75,
+   "imageShare": 0.622,
+   "whitespace": 0.365
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.253,
+  0.188,
+  0.25,
+  0.167,
+  1,
+  0,
+  0.177,
+  0.375,
+  0.5,
+  1,
+  0.23,
+  1,
+  0.004,
+  0.125,
+  0.29,
+  0.112,
+  0.16,
+  0.47
+ ],
+ "warnings": []
+}

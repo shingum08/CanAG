@@ -1,0 +1,373 @@
+{
+ "id": "hugo-ananke",
+ "source": "hugo",
+ "name": "ananke",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/ananke/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"ananke\" Hugo theme (https://github.com/gohugo-ananke/ananke), MIT",
+ "url": "https://ananke-theme.netlify.app/",
+ "measuredAt": "2026-12-10T03:11:08.245Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 475,
+    "hScreens": 0.53,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 162,
+    "buttons": 5,
+    "inputs": 1,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 80,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 1094,
+    "hScreens": 1.22,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 957,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 13,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h2",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 256,
+    "role": "text"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 128,
+    "hScreens": 0.14,
+    "columns": 1,
+    "imgShare": 0.05,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 27,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.53,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 80,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 20,
+   "max": 80,
+   "ratio": 4,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.795
+    },
+    {
+     "px": 16,
+     "share": 0.122
+    },
+    {
+     "px": 30,
+     "share": 0.04
+    },
+    {
+     "px": 14,
+     "share": 0.024
+    },
+    {
+     "px": 80,
+     "share": 0.015
+    },
+    {
+     "px": 11,
+     "share": 0.004
+    }
+   ],
+   "weights": [
+    200,
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.09,
+   "upperShare": 0.05,
+   "chars": 1146
+  },
+  "fonts": [
+   "Inter Variable",
+   "Anton"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 0.8,
+   "pads": [
+    256,
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#000000",
+   "bgShare": 0.686,
+   "bgLightness": 0,
+   "dark": true,
+   "imageShare": 0.284,
+   "accentShare": 0.007,
+   "accent": "#ffcc00",
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.686
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 607,
+   "imageShare": 0.284,
+   "whitespace": 0.686
+  },
+  "nav": {
+   "linksVisible": 8,
+   "linksAll": 32,
+   "menuToggle": true
+  }
+ },
+ "title": "Hugo Theme Ananke | Ananke Documentation",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.4,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 267,
+    "hScreens": 0.32,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "background",
+    "chars": 21,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 1632,
+    "hScreens": 1.93,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 960,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 256,
+    "role": "text"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 128,
+    "hScreens": 0.15,
+    "columns": 1,
+    "imgShare": 0.19,
+    "imgs": 1,
+    "imgPos": "left",
+    "chars": 27,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.32,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 36,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 20,
+   "max": 36,
+   "ratio": 1.8,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.904
+    },
+    {
+     "px": 30,
+     "share": 0.046
+    },
+    {
+     "px": 14,
+     "share": 0.027
+    },
+    {
+     "px": 36,
+     "share": 0.017
+    },
+    {
+     "px": 16,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    200,
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0.07,
+   "chars": 1008
+  },
+  "fonts": [
+   "Inter Variable",
+   "Anton"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 0.8,
+   "pads": [
+    256,
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#000000",
+   "bgShare": 0.771,
+   "bgLightness": 0,
+   "dark": true,
+   "imageShare": 0.144,
+   "accentShare": 0.02,
+   "accent": "#ffcc00",
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.771
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.028
+    },
+    {
+     "hex": "#ffcc00",
+     "share": 0.012
+    },
+    {
+     "hex": "#bbbbbb",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 420,
+   "imageShare": 0.144,
+   "whitespace": 0.771
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 32,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.127,
+  0.188,
+  0.25,
+  0.167,
+  0.442,
+  1,
+  0.667,
+  0.5,
+  0.5,
+  0.09,
+  0.05,
+  0,
+  0.028,
+  0.125,
+  0.284,
+  0.243,
+  0.08,
+  0.08
+ ],
+ "warnings": []
+}

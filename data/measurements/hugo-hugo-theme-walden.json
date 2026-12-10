@@ -1,0 +1,388 @@
+{
+ "id": "hugo-hugo-theme-walden",
+ "source": "hugo",
+ "name": "hugo-theme-walden",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-theme-walden/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-theme-walden\" Hugo theme (https://github.com/Homecat805/hugo-theme-walden), MIT",
+ "url": "https://walden.genway.com.cn/",
+ "measuredAt": "2026-12-10T03:15:35.755Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 24,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1018,
+    "hScreens": 1.13,
+    "columns": 3,
+    "imgShare": 0.43,
+    "imgs": 3,
+    "imgPos": "right",
+    "chars": 420,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 54,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 30,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.13,
+   "imgPos": "right",
+   "align": "start",
+   "headSize": 0,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.568
+    },
+    {
+     "px": 14,
+     "share": 0.274
+    },
+    {
+     "px": 18,
+     "share": 0.11
+    },
+    {
+     "px": 40,
+     "share": 0.036
+    },
+    {
+     "px": 20,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.06,
+   "upperShare": 0,
+   "chars": 474
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.608,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.385,
+   "accentShare": 0.001,
+   "accent": "#dd0000",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.608
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 377,
+   "imageShare": 0.385,
+   "whitespace": 0.608
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 6,
+   "menuToggle": true
+  }
+ },
+ "title": "Walden",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 24,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "aside",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 65,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "main",
+    "h": 1376,
+    "hScreens": 1.63,
+    "columns": 1,
+    "imgShare": 0.7,
+    "imgs": 3,
+    "imgPos": "top",
+    "chars": 322,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 3,
+    "tag": "aside",
+    "h": 322,
+    "hScreens": 0.38,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "footer",
+    "h": 54,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 30,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "image",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.568
+    },
+    {
+     "px": 14,
+     "share": 0.274
+    },
+    {
+     "px": 18,
+     "share": 0.11
+    },
+    {
+     "px": 40,
+     "share": 0.036
+    },
+    {
+     "px": 20,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.06,
+   "upperShare": 0,
+   "chars": 474
+  },
+  "fonts": [
+   "Poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.459,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.529,
+   "accentShare": 0.001,
+   "accent": "#dd0000",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.459
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 221,
+   "imageShare": 0.529,
+   "whitespace": 0.459
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 6,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.087,
+  0.188,
+  0.417,
+  0.5,
+  0.942,
+  0.5,
+  0.417,
+  0.5,
+  0.25,
+  0.06,
+  0,
+  1,
+  0.004,
+  0.125,
+  0.385,
+  0.151,
+  0,
+  0.07
+ ],
+ "warnings": []
+}

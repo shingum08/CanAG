@@ -1,0 +1,372 @@
+{
+ "id": "hugo-hugo-theme-gruvbox",
+ "source": "hugo",
+ "name": "hugo-theme-gruvbox",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-theme-gruvbox/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-theme-gruvbox\" Hugo theme (https://github.com/schnerring/hugo-theme-gruvbox), MIT",
+ "url": "https://hugo-theme-gruvbox.schnerring.net",
+ "measuredAt": "2026-12-10T03:12:03.981Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 4.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 54,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 19,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 12,
+    "padBottom": 12,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 4060,
+    "hScreens": 4.51,
+    "columns": 1,
+    "imgShare": 0.11,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 2223,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 39,
+    "fixed": false,
+    "topHeadSize": 38,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 61,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 16,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 8,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 4.51,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 38,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 38,
+   "ratio": 2.38,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.824
+    },
+    {
+     "px": 32,
+     "share": 0.074
+    },
+    {
+     "px": 14,
+     "share": 0.071
+    },
+    {
+     "px": 18,
+     "share": 0.016
+    },
+    {
+     "px": 38,
+     "share": 0.008
+    },
+    {
+     "px": 13,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.24,
+   "upperShare": 0,
+   "chars": 2258
+  },
+  "fonts": [
+   "Roboto Slab",
+   "Fira Code"
+  ],
+  "spacing": {
+   "sectionPadMedian": 12,
+   "padToBody": 0.8,
+   "pads": [
+    12,
+    12,
+    32,
+    8
+   ]
+  },
+  "color": {
+   "bg": "#ffffcc",
+   "bgShare": 0.876,
+   "bgLightness": 0.99,
+   "dark": false,
+   "imageShare": 0.104,
+   "accentShare": 0.003,
+   "accent": "#006677",
+   "palette": [
+    {
+     "hex": "#ffffcc",
+     "share": 0.876
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 484,
+   "imageShare": 0.104,
+   "whitespace": 0.876
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "title": "hugo-theme-gruvbox — Theme Demo",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 4.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 54,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 12,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 12,
+    "padBottom": 12,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 3970,
+    "hScreens": 4.7,
+    "columns": 1,
+    "imgShare": 0.12,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 1686,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 32,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 61,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 16,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 8,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 4.7,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 30,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.782
+    },
+    {
+     "px": 28,
+     "share": 0.097
+    },
+    {
+     "px": 14,
+     "share": 0.093
+    },
+    {
+     "px": 30,
+     "share": 0.011
+    },
+    {
+     "px": 13,
+     "share": 0.009
+    },
+    {
+     "px": 18,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 1714
+  },
+  "fonts": [
+   "Roboto Slab",
+   "Fira Code"
+  ],
+  "spacing": {
+   "sectionPadMedian": 12,
+   "padToBody": 0.8,
+   "pads": [
+    12,
+    12,
+    32,
+    8
+   ]
+  },
+  "color": {
+   "bg": "#ffffcc",
+   "bgShare": 0.839,
+   "bgLightness": 0.99,
+   "dark": false,
+   "imageShare": 0.105,
+   "accentShare": 0.011,
+   "accent": "#006677",
+   "palette": [
+    {
+     "hex": "#ffffcc",
+     "share": 0.839
+    },
+    {
+     "hex": "#ddccaa",
+     "share": 0.014
+    },
+    {
+     "hex": "#333333",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 352,
+   "imageShare": 0.105,
+   "whitespace": 0.839
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.313,
+  0.188,
+  0.25,
+  0.167,
+  1,
+  0,
+  0.397,
+  0.375,
+  0.5,
+  0.24,
+  0,
+  0.99,
+  0.012,
+  0.125,
+  0.104,
+  0.194,
+  0.08,
+  0.163
+ ],
+ "warnings": []
+}

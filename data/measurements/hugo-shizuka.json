@@ -1,0 +1,454 @@
+{
+ "id": "hugo-shizuka",
+ "source": "hugo",
+ "name": "shizuka",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/shizuka/",
+ "license": "CC-BY-4.0",
+ "attribution": "Layout structure inspired by the \"shizuka\" Hugo theme (https://github.com/carmelolg/shizuka), CC-BY-4.0",
+ "url": "https://carmelolg.github.io/shizuka/",
+ "measuredAt": "2026-12-10T03:14:44.466Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 108,
+    "hScreens": 0.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 28,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 36,
+    "padBottom": 36,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 1012,
+    "hScreens": 1.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 486,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 72,
+    "padBottom": 108,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 113,
+    "hScreens": 0.13,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 155,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 1,
+    "fixed": true,
+    "topHeadSize": 17,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 18,
+    "padBottom": 18,
+    "role": "cta"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 353,
+    "hScreens": 0.39,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 167,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 11,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 72,
+    "padBottom": 36,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "cta",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.12,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 1
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.5
+  },
+  "type": {
+   "body": 17,
+   "max": 24,
+   "ratio": 1.43,
+   "levels": 7,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.296
+    },
+    {
+     "px": 14,
+     "share": 0.226
+    },
+    {
+     "px": 16,
+     "share": 0.162
+    },
+    {
+     "px": 21,
+     "share": 0.109
+    },
+    {
+     "px": 24,
+     "share": 0.087
+    },
+    {
+     "px": 13,
+     "share": 0.055
+    },
+    {
+     "px": 15,
+     "share": 0.036
+    },
+    {
+     "px": 20,
+     "share": 0.014
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0.07,
+   "chars": 851
+  },
+  "fonts": [
+   "Merriweather",
+   "Inter",
+   "IBM Plex Mono",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 36,
+   "padToBody": 2.1,
+   "pads": [
+    36,
+    36,
+    72,
+    108,
+    18,
+    18,
+    72,
+    36
+   ]
+  },
+  "color": {
+   "bg": "#ffffee",
+   "bgShare": 0.976,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.002,
+   "accent": "#884411",
+   "palette": [
+    {
+     "hex": "#ffffee",
+     "share": 0.976
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 520,
+   "imageShare": 0,
+   "whitespace": 0.976
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "title": "Shizuka Demo — A minimal, clean Hugo blog theme inspired by the Japanese aesthetic of shibui.",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 126,
+    "hScreens": 0.15,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 28,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 1107,
+    "hScreens": 1.31,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 486,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 22,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 96,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 170,
+    "hScreens": 0.2,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 155,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 1,
+    "fixed": true,
+    "topHeadSize": 15,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "cta"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 455,
+    "hScreens": 0.54,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 167,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 11,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 64,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "cta",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.31,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 22,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 15,
+   "max": 22,
+   "ratio": 1.44,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 15,
+     "share": 0.296
+    },
+    {
+     "px": 14,
+     "share": 0.18
+    },
+    {
+     "px": 13,
+     "share": 0.146
+    },
+    {
+     "px": 12,
+     "share": 0.142
+    },
+    {
+     "px": 18,
+     "share": 0.123
+    },
+    {
+     "px": 22,
+     "share": 0.087
+    },
+    {
+     "px": 16,
+     "share": 0.014
+    },
+    {
+     "px": 11,
+     "share": 0.012
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0.07,
+   "chars": 851
+  },
+  "fonts": [
+   "Merriweather",
+   "Inter",
+   "IBM Plex Mono",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2.1,
+   "pads": [
+    32,
+    32,
+    64,
+    96,
+    16,
+    16,
+    64,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#ffffee",
+   "bgShare": 0.936,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.012,
+   "accent": "#884411",
+   "palette": [
+    {
+     "hex": "#ffffee",
+     "share": 0.936
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.014
+    },
+    {
+     "hex": "#999999",
+     "share": 0.013
+    },
+    {
+     "hex": "#666666",
+     "share": 0.012
+    },
+    {
+     "hex": "#884411",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 425,
+   "imageShare": 0,
+   "whitespace": 0.936
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.107,
+  0.25,
+  0.375,
+  0.5,
+  0.933,
+  0,
+  0.238,
+  0.875,
+  1,
+  0.01,
+  0.07,
+  1,
+  0.008,
+  0.125,
+  0,
+  0.208,
+  0.21,
+  0.067
+ ],
+ "warnings": []
+}

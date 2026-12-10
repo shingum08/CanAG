@@ -1,0 +1,269 @@
+{
+ "id": "hugo-hugotex",
+ "source": "hugo",
+ "name": "hugotex",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugotex/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugotex\" Hugo theme (https://github.com/hugotex-dev/HugoTeX), MIT",
+ "url": "https://hugotex.pages.dev/",
+ "measuredAt": "2026-12-10T03:12:43.243Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "body",
+    "h": 1029,
+    "hScreens": 1.14,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 664,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 11,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1.14,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.925
+    },
+    {
+     "px": 27,
+     "share": 0.065
+    },
+    {
+     "px": 40,
+     "share": 0.011
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.29,
+   "upperShare": 0,
+   "chars": 664
+  },
+  "fonts": [
+   "latin modern"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2,
+   "pads": [
+    32,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#222222",
+   "bgShare": 0.981,
+   "bgLightness": 0.13,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.004,
+   "accent": "#99ddff",
+   "palette": [
+    {
+     "hex": "#222222",
+     "share": 0.981
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 581,
+   "imageShare": 0,
+   "whitespace": 0.981
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 1,
+   "menuToggle": false
+  }
+ },
+ "title": "HugoTeX",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1.4,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 270,
+    "hScreens": 0.32,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 155,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 662,
+    "hScreens": 0.78,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 480,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 27,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.32,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.925
+    },
+    {
+     "px": 27,
+     "share": 0.065
+    },
+    {
+     "px": 40,
+     "share": 0.011
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.29,
+   "upperShare": 0,
+   "chars": 664
+  },
+  "fonts": [
+   "latin modern"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#222222",
+   "bgShare": 0.942,
+   "bgLightness": 0.13,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.014,
+   "accent": "#99ddff",
+   "palette": [
+    {
+     "hex": "#222222",
+     "share": 0.942
+    },
+    {
+     "hex": "#666666",
+     "share": 0.016
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 478,
+   "imageShare": 0,
+   "whitespace": 0.942
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 1,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.073,
+  0.063,
+  0.25,
+  0.167,
+  0.95,
+  0,
+  0.417,
+  0.25,
+  0.25,
+  0.29,
+  0,
+  0.13,
+  0.016,
+  0.125,
+  0,
+  0.232,
+  0.2,
+  0.047
+ ],
+ "warnings": []
+}

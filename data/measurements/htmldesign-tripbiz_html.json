@@ -1,0 +1,598 @@
+{
+ "id": "htmldesign-tripbiz_html",
+ "source": "htmldesign",
+ "name": "tripbiz_html",
+ "kind": "home",
+ "page": "https://html.design/download/tripbiz-travel-tour-html-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/tripbiz_html/index.html",
+ "measuredAt": "2026-12-10T02:48:15.284Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 9.5,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 77,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 51,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 7,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 388,
+    "hScreens": 0.43,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 38,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1522,
+    "hScreens": 1.69,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 150,
+    "buttons": 2,
+    "inputs": 5,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 120,
+    "padBottom": 120,
+    "role": "form"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 1248,
+    "hScreens": 1.39,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 295,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "split"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 1555,
+    "hScreens": 1.73,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 268,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 120,
+    "padBottom": 120,
+    "role": "image"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 1286,
+    "hScreens": 1.43,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 551,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "gallery"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 1396,
+    "hScreens": 1.55,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 340,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 120,
+    "padBottom": 120,
+    "role": "image"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 832,
+    "hScreens": 0.92,
+    "columns": 3,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 347,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 13,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "grid"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "form",
+   "split",
+   "image",
+   "gallery",
+   "image",
+   "grid"
+  ],
+  "hero": {
+   "hScreens": 0.43,
+   "imgPos": "background",
+   "align": "left",
+   "headSize": 40,
+   "columns": 2
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.5
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.837
+    },
+    {
+     "px": 32,
+     "share": 0.055
+    },
+    {
+     "px": 20,
+     "share": 0.053
+    },
+    {
+     "px": 24,
+     "share": 0.019
+    },
+    {
+     "px": 13,
+     "share": 0.012
+    },
+    {
+     "px": 18,
+     "share": 0.009
+    },
+    {
+     "px": 14,
+     "share": 0.007
+    },
+    {
+     "px": 15,
+     "share": 0.004
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.71,
+   "upperShare": 0.03,
+   "chars": 2040
+  },
+  "fonts": [
+   "poppins",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 120,
+   "padToBody": 7.5,
+   "pads": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 215,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 7,
+   "menuToggle": false
+  }
+ },
+ "title": "TripBiz",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 12.5,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 77,
+    "hScreens": 0.09,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 7,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 498,
+    "hScreens": 0.59,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 38,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "section",
+    "h": 1471,
+    "hScreens": 1.74,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 150,
+    "buttons": 2,
+    "inputs": 5,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 120,
+    "padBottom": 120,
+    "role": "form"
+   },
+   {
+    "i": 3,
+    "tag": "section",
+    "h": 1911,
+    "hScreens": 2.26,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 295,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 4,
+    "tag": "section",
+    "h": 1579,
+    "hScreens": 1.87,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 2,
+    "imgPos": "none",
+    "chars": 268,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 120,
+    "padBottom": 120,
+    "role": "image"
+   },
+   {
+    "i": 5,
+    "tag": "section",
+    "h": 2380,
+    "hScreens": 2.82,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 551,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "gallery"
+   },
+   {
+    "i": 6,
+    "tag": "section",
+    "h": 1331,
+    "hScreens": 1.58,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 340,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 120,
+    "padBottom": 120,
+    "role": "image"
+   },
+   {
+    "i": 7,
+    "tag": "section",
+    "h": 1296,
+    "hScreens": 1.54,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 347,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 13,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "form",
+   "image",
+   "image",
+   "gallery",
+   "image",
+   "image"
+  ],
+  "hero": {
+   "hScreens": 0.59,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.13
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.833
+    },
+    {
+     "px": 32,
+     "share": 0.057
+    },
+    {
+     "px": 20,
+     "share": 0.055
+    },
+    {
+     "px": 24,
+     "share": 0.019
+    },
+    {
+     "px": 13,
+     "share": 0.012
+    },
+    {
+     "px": 18,
+     "share": 0.009
+    },
+    {
+     "px": 14,
+     "share": 0.008
+    },
+    {
+     "px": 15,
+     "share": 0.005
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.82,
+   "upperShare": 0.03,
+   "chars": 1996
+  },
+  "fonts": [
+   "poppins",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 120,
+   "padToBody": 7.5,
+   "pads": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 160,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 7,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.633,
+  0.5,
+  0.375,
+  0.5,
+  0.358,
+  1,
+  0.417,
+  0.375,
+  0.5,
+  0.71,
+  0.03,
+  1,
+  0,
+  0,
+  1,
+  0.086,
+  0.75,
+  0.417
+ ],
+ "warnings": []
+}

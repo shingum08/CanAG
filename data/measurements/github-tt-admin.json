@@ -1,0 +1,280 @@
+{
+ "id": "github-tt-admin",
+ "source": "github",
+ "name": "tt-admin",
+ "kind": "app",
+ "page": "https://github.com/tailwindtoolbox/Admin-Template",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by tailwindtoolbox/Admin-Template (https://github.com/tailwindtoolbox/Admin-Template), MIT",
+ "url": "https://tailwindtoolbox.github.io/Admin-Template/",
+ "measuredAt": "2026-12-10T03:03:33.752Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "section",
+    "h": 1040,
+    "hScreens": 1.16,
+    "columns": 3,
+    "imgShare": 0.18,
+    "imgs": 5,
+    "imgPos": "none",
+    "chars": 321,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1.16,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 3
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.908
+    },
+    {
+     "px": 30,
+     "share": 0.068
+    },
+    {
+     "px": 24,
+     "share": 0.024
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.54,
+   "upperShare": 0.25,
+   "chars": 369
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.447,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.147,
+   "accentShare": 0.279,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.447
+    },
+    {
+     "hex": "#112233",
+     "share": 0.21
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.1
+    },
+    {
+     "hex": "#113366",
+     "share": 0.026
+    },
+    {
+     "hex": "#ffee99",
+     "share": 0.02
+    },
+    {
+     "hex": "#bbffdd",
+     "share": 0.013
+    }
+   ],
+   "paletteSize": 6
+  },
+  "density": {
+   "charsPerScreen": 305,
+   "imageShare": 0.147,
+   "whitespace": 0.447
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 10,
+   "menuToggle": true
+  }
+ },
+ "title": "Tailwind Admin Starter Template : Tailwind Toolbox",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3.5,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "section",
+    "h": 2924,
+    "hScreens": 3.46,
+    "columns": 2,
+    "imgShare": 0.17,
+    "imgs": 5,
+    "imgPos": "none",
+    "chars": 308,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 3.46,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 24,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 2
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.82
+    },
+    {
+     "px": 12,
+     "share": 0.084
+    },
+    {
+     "px": 30,
+     "share": 0.07
+    },
+    {
+     "px": 24,
+     "share": 0.025
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.36,
+   "upperShare": 0.26,
+   "chars": 356
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.536,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.169,
+   "accentShare": 0.135,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.536
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.125
+    },
+    {
+     "hex": "#112233",
+     "share": 0.077
+    },
+    {
+     "hex": "#ffee99",
+     "share": 0.025
+    },
+    {
+     "hex": "#bbffdd",
+     "share": 0.016
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 101,
+   "imageShare": 0.169,
+   "whitespace": 0.536
+  },
+  "nav": {
+   "linksVisible": 7,
+   "linksAll": 10,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.08,
+  0.063,
+  0.75,
+  0.5,
+  0.967,
+  0,
+  0.313,
+  0.375,
+  0.25,
+  0.54,
+  0.25,
+  1,
+  1,
+  0.75,
+  0.147,
+  0.122,
+  0,
+  0.117
+ ],
+ "warnings": []
+}

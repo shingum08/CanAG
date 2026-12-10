@@ -1,0 +1,350 @@
+{
+ "id": "hugo-docura",
+ "source": "hugo",
+ "name": "docura",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/docura/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"docura\" Hugo theme (https://github.com/docura/docura), MIT",
+ "url": "https://docura.github.io",
+ "measuredAt": "2026-12-10T03:13:15.885Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 80,
+    "hScreens": 0.09,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 30,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 740,
+    "hScreens": 0.82,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 64,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 64,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 80,
+    "hScreens": 0.09,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 54,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.82,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 64,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 3
+  },
+  "type": {
+   "body": 16,
+   "max": 64,
+   "ratio": 4,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.48
+    },
+    {
+     "px": 32,
+     "share": 0.392
+    },
+    {
+     "px": 11,
+     "share": 0.047
+    },
+    {
+     "px": 22,
+     "share": 0.041
+    },
+    {
+     "px": 64,
+     "share": 0.041
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.43,
+   "upperShare": 0,
+   "chars": 148
+  },
+  "fonts": [
+   "Inter",
+   "Times"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.987,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.002,
+   "accent": "#ffdd00",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.987
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 148,
+   "imageShare": 0,
+   "whitespace": 0.987
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 4,
+   "menuToggle": false
+  }
+ },
+ "title": "Docura · A modular Hugo theme to build your next documentation site",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 138,
+    "hScreens": 0.16,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 30,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 568,
+    "hScreens": 0.67,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 64,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 64,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 138,
+    "hScreens": 0.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 54,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.67,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 64,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 16,
+   "max": 64,
+   "ratio": 4,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.48
+    },
+    {
+     "px": 32,
+     "share": 0.392
+    },
+    {
+     "px": 11,
+     "share": 0.047
+    },
+    {
+     "px": 22,
+     "share": 0.041
+    },
+    {
+     "px": 64,
+     "share": 0.041
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.43,
+   "upperShare": 0,
+   "chars": 148
+  },
+  "fonts": [
+   "Inter",
+   "Times"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.951,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.006,
+   "accent": "#ffdd00",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.951
+    },
+    {
+     "hex": "#776655",
+     "share": 0.019
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 148,
+   "imageShare": 0,
+   "whitespace": 0.951
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 4,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.75,
+  0.667,
+  0.683,
+  0,
+  0.667,
+  0.625,
+  0.5,
+  0.43,
+  0,
+  1,
+  0.008,
+  0.125,
+  0,
+  0.059,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

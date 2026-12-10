@@ -1,0 +1,336 @@
+{
+ "id": "hugo-hugo-contour",
+ "source": "hugo",
+ "name": "hugo-contour",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-contour/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-contour\" Hugo theme (https://github.com/mobiusone-org/hugo-contour), MIT",
+ "url": "https://mobiusone-org.github.io/hugo-contour/",
+ "measuredAt": "2026-12-10T03:13:03.493Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "canvas",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 56,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 34,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 43,
+    "padBottom": 43,
+    "role": "image"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "image",
+   "image"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 11,
+   "max": 106,
+   "ratio": 9.65,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 11,
+     "share": 0.577
+    },
+    {
+     "px": 59,
+     "share": 0.183
+    },
+    {
+     "px": 16,
+     "share": 0.155
+    },
+    {
+     "px": 106,
+     "share": 0.085
+    }
+   ],
+   "weights": [
+    300,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0.92,
+   "chars": 142
+  },
+  "fonts": [
+   "ibm plex mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 43,
+   "padToBody": 3.9,
+   "pads": [
+    43,
+    43
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 142,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 4,
+   "menuToggle": true
+  }
+ },
+ "title": "CONTOUR — Topographic Theme",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "canvas",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 34,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 4,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 20,
+    "padBottom": 20,
+    "role": "image"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "image",
+   "image"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "background",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 11,
+   "max": 43,
+   "ratio": 3.9,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 11,
+     "share": 0.395
+    },
+    {
+     "px": 30,
+     "share": 0.302
+    },
+    {
+     "px": 16,
+     "share": 0.163
+    },
+    {
+     "px": 43,
+     "share": 0.14
+    }
+   ],
+   "weights": [
+    300,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0.86,
+   "chars": 86
+  },
+  "fonts": [
+   "ibm plex mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 20,
+   "padToBody": 1.8,
+   "pads": [
+    20,
+    20
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 1,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [],
+   "paletteSize": 0
+  },
+  "density": {
+   "charsPerScreen": 86,
+   "imageShare": 1,
+   "whitespace": 0
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 4,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.25,
+  0.167,
+  0.833,
+  1,
+  1,
+  0.5,
+  0.25,
+  0,
+  0.92,
+  1,
+  0,
+  0,
+  1,
+  0.057,
+  0.39,
+  0.033
+ ],
+ "warnings": []
+}

@@ -1,0 +1,403 @@
+{
+ "id": "hugo-nomad-tech",
+ "source": "hugo",
+ "name": "nomad-tech",
+ "kind": "home",
+ "page": "https://themes.gohugo.io/themes/nomad-tech/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"nomad-tech\" Hugo theme (https://github.com/m03315/nomad-tech), MIT",
+ "url": "https://m03315.github.io/nomad-tech",
+ "measuredAt": "2026-12-10T03:15:53.215Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 79,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 31,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 10,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "main",
+    "h": 900,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 141,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 64,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 91,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 62,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "nav",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 21,
+   "max": 64,
+   "ratio": 3.05,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 21,
+     "share": 0.457
+    },
+    {
+     "px": 16,
+     "share": 0.429
+    },
+    {
+     "px": 64,
+     "share": 0.051
+    },
+    {
+     "px": 29,
+     "share": 0.039
+    },
+    {
+     "px": 14,
+     "share": 0.024
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.8,
+   "upperShare": 0,
+   "chars": 254
+  },
+  "fonts": [
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 1.5,
+   "pads": [
+    16,
+    16,
+    32,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#111122",
+   "bgShare": 0.975,
+   "bgLightness": 0.07,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.014,
+   "accent": "#8866cc",
+   "palette": [
+    {
+     "hex": "#111122",
+     "share": 0.975
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 201,
+   "imageShare": 0,
+   "whitespace": 0.975
+  },
+  "nav": {
+   "linksVisible": 10,
+   "linksAll": 10,
+   "menuToggle": false
+  }
+ },
+ "title": "Your Name - Digital Nomad | Tech | Life",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 125,
+    "hScreens": 0.15,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 17,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "main",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 141,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 116,
+    "hScreens": 0.14,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 62,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "nav",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.875
+    },
+    {
+     "px": 40,
+     "share": 0.054
+    },
+    {
+     "px": 29,
+     "share": 0.042
+    },
+    {
+     "px": 14,
+     "share": 0.025
+    },
+    {
+     "px": 24,
+     "share": 0.004
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.85,
+   "upperShare": 0,
+   "chars": 240
+  },
+  "fonts": [
+   "-apple-system",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2,
+   "pads": [
+    16,
+    16,
+    32,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#111122",
+   "bgShare": 0.944,
+   "bgLightness": 0.07,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.038,
+   "accent": "#33aaee",
+   "palette": [
+    {
+     "hex": "#111122",
+     "share": 0.944
+    },
+    {
+     "hex": "#33aaee",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 183,
+   "imageShare": 0,
+   "whitespace": 0.944
+  },
+  "nav": {
+   "linksVisible": 4,
+   "linksAll": 10,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.087,
+  0.25,
+  0.25,
+  0.167,
+  0.833,
+  0,
+  0.508,
+  0.625,
+  0.25,
+  0.8,
+  0,
+  0.07,
+  0.056,
+  0.125,
+  0,
+  0.08,
+  0.15,
+  0.043
+ ],
+ "warnings": []
+}

@@ -33,10 +33,91 @@
       "license_note": "800개 이상 무료, 상업 사용·수정 가능. 출처 표기 필요(많이 고쳤으면 README·소개 페이지 표기로 충분). 원본 그대로 재판매 금지, 로고 사용 금지.",
       "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
       "how": "템플릿 페이지의 미리보기에서 데모 주소(https://download.html.design/demo/<이름>/index.html)를 찾아 연다."
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap 공식 예제",
+      "home": "https://getbootstrap.com/docs/5.3/examples/",
+      "license": "MIT",
+      "license_url": "https://getbootstrap.com/docs/5.3/about/license/",
+      "license_checked": "2026-12-10",
+      "license_note": "Bootstrap은 MIT(코드). 문서 글은 CC BY 3.0. 예제는 저장소 안의 코드라 MIT. 저작권 표시 유지.",
+      "attribution": "Structure inspired by Bootstrap examples (https://getbootstrap.com), MIT License, Copyright the Bootstrap Authors",
+      "how": "공식 예제 페이지를 그대로 연다. 버튼 모음 같은 부품 페이지는 빼고, 히어로·특징·헤더·바닥글 모음만 '부품'으로 남긴다."
+    },
+    {
+      "id": "untree",
+      "name": "Untree.co",
+      "home": "https://untree.co/",
+      "license": "CC BY 3.0",
+      "license_url": "https://untree.co/license/",
+      "license_checked": "2026-12-10",
+      "license_note": "모든 HTML 템플릿 CC BY 3.0 Unported. Untree.co 링크로 출처 표기. 표기를 빼려면 유료.",
+      "attribution": "Template structure based on Untree.co (https://untree.co), CC BY 3.0",
+      "how": "미리보기 페이지의 데모 주소(https://untree.co/demos/<이름>/)를 연다."
+    },
+    {
+      "id": "freehtml5",
+      "name": "FreeHTML5.co (무료판)",
+      "home": "https://freehtml5.co/",
+      "license": "CC BY 3.0",
+      "license_url": "https://freehtml5.co/faq/",
+      "license_checked": "2026-12-10",
+      "license_note": "무료 템플릿은 CC BY 3.0. 출처 표기와 FreeHTML5.co 링크, 수정 사실 표시 필요. 유료(Premium) 템플릿은 받지 않는다(페이지에 'Free Version'이 있는 것만).",
+      "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
+      "how": "미리보기의 데모 주소(https://demos.freehtml5.co/<이름>/)를 연다."
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo 테마 모음",
+      "home": "https://themes.gohugo.io/",
+      "license": "테마마다 다름 (카드에 적음)",
+      "license_url": "각 테마 페이지의 License 칸과 저장소",
+      "license_checked": "2026-12-10",
+      "license_note": "테마마다 라이선스가 달라 하나씩 읽는다. MIT·Apache-2.0·BSD·ISC·CC BY·CC0·Unlicense·MPL-2.0만 받고 GPL·비상업(NC)·모름은 뺀다.",
+      "attribution": "카드마다 따로",
+      "how": "테마 페이지의 Demo 주소를 연다."
+    },
+    {
+      "id": "github",
+      "name": "GitHub의 무료 템플릿(관리자 화면 등)",
+      "home": "https://github.com/",
+      "license": "저장소마다 다름 (카드에 적음)",
+      "license_url": "각 저장소의 LICENSE 파일",
+      "license_checked": "2026-12-10",
+      "license_note": "저장소의 LICENSE 파일을 직접 열어 허용 목록(MIT 등)만 받는다. 목록은 scripts/collect-more.mjs 의 GH.",
+      "attribution": "카드마다 따로",
+      "how": "README·공식 사이트에 적힌 데모 주소를 연다."
     }
   ],
   "확인_필요": [
     "피그마 커뮤니티 파일: 파일마다 라이선스가 다를 수 있음. .fig를 받아 여는 방법 미확인.",
     "Penpot 무료 클라우드 요금제의 MCP 포함 여부."
+  ],
+  "제외": [
+    {
+      "site": "TEMPLATED (templated.co)",
+      "이유": "2026-12-10 확인 시 도메인이 다른 사이트(도박 뉴스)로 바뀌어 원래 템플릿 모음이 없음"
+    },
+    {
+      "site": "Colorlib",
+      "이유": "라이선스 페이지(https://colorlib.com/wp/licence/)가 '상업 제품'으로 바뀜. 무료 공개 조건 불분명"
+    },
+    {
+      "site": "ThemeWagon",
+      "이유": "라이선스가 '비슷한 서비스·생성기(generators)에 쓰는 것'을 금지 (https://themewagon.com/license/)"
+    },
+    {
+      "site": "W3layouts · UIdeck 무료판 · BootstrapMade",
+      "이유": "자체 라이선스(재배포 금지·표기 필수 등). 공개 라이선스가 아니라 보류. BootstrapMade는 라이선스 페이지 접속 거부(403)"
+    },
+    {
+      "site": "Hugo 테마 중 GPL·비상업·라이선스 없음",
+      "이유": "코드 공유 조건이 붙거나 조건이 불분명"
+    },
+    {
+      "site": "Canva",
+      "이유": "약관상 템플릿을 밖으로 빼 모으기 금지. 계정 연결로 캔바 안에서만 사용"
+    }
   ]
 }

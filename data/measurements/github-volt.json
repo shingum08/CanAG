@@ -1,0 +1,251 @@
+{
+ "id": "github-volt",
+ "source": "github",
+ "name": "volt",
+ "kind": "app",
+ "page": "https://github.com/themesberg/volt-bootstrap-5-dashboard",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by themesberg/volt-bootstrap-5-dashboard (https://github.com/themesberg/volt-bootstrap-5-dashboard), MIT",
+ "url": "https://demo.themesberg.com/volt/pages/dashboard/dashboard.html",
+ "measuredAt": "2026-12-10T03:03:25.597Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "footer",
+    "h": 64,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 89,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 24,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 12,
+   "max": 19,
+   "ratio": 1.6,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 12,
+     "share": 0.768
+    },
+    {
+     "px": 19,
+     "share": 0.232
+    }
+   ],
+   "weights": [
+    200,
+    500
+   ],
+   "centerShare": 0.29,
+   "upperShare": 0,
+   "chars": 125
+  },
+  "fonts": [
+   "ui-monospace",
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 2,
+   "pads": [
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.997,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.997
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 125,
+   "imageShare": 0,
+   "whitespace": 0.997
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Vercel Security Checkpoint",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 133,
+    "hScreens": 0.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 36,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "footer",
+    "h": 120,
+    "hScreens": 0.14,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 88,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 12,
+   "max": 19,
+   "ratio": 1.6,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 12,
+     "share": 0.766
+    },
+    {
+     "px": 19,
+     "share": 0.234
+    }
+   ],
+   "weights": [
+    200,
+    500
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 124
+  },
+  "fonts": [
+   "ui-monospace",
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 2,
+   "pads": [
+    16,
+    16,
+    24,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.988,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.988
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 124,
+   "imageShare": 0,
+   "whitespace": 0.988
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  0.25,
+  0.167,
+  0,
+  0,
+  0.267,
+  0.25,
+  0.5,
+  0.29,
+  0,
+  1,
+  0,
+  0.125,
+  0,
+  0.05,
+  0.2,
+  0.033
+ ],
+ "warnings": []
+}

@@ -1,0 +1,664 @@
+{
+ "id": "hugo-hugo-geekblog",
+ "source": "hugo",
+ "name": "hugo-geekblog",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-geekblog/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-geekblog\" Hugo theme (https://github.com/thegeeklab/hugo-geekblog), MIT",
+ "url": "https://hugo-geekblog.geekdocs.de/",
+ "measuredAt": "2026-12-10T03:12:32.316Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 148,
+    "hScreens": 0.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 38,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 58,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 61,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "article",
+    "h": 319,
+    "hScreens": 0.35,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 482,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "hero"
+   },
+   {
+    "i": 3,
+    "tag": "article",
+    "h": 320,
+    "hScreens": 0.36,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 445,
+    "buttons": 6,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "article",
+    "h": 295,
+    "hScreens": 0.33,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 274,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 5,
+    "tag": "article",
+    "h": 270,
+    "hScreens": 0.3,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 353,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 6,
+    "tag": "article",
+    "h": 269,
+    "hScreens": 0.3,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 140,
+    "buttons": 6,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 7,
+    "tag": "nav",
+    "h": 50,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 41,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 8,
+    "tag": "footer",
+    "h": 104,
+    "hScreens": 0.12,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 69,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "nav",
+   "hero",
+   "text",
+   "cta",
+   "cta",
+   "cta",
+   "nav",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.35,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.11
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.942
+    },
+    {
+     "px": 32,
+     "share": 0.037
+    },
+    {
+     "px": 20,
+     "share": 0.016
+    },
+    {
+     "px": 14,
+     "share": 0.005
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 1923
+  },
+  "fonts": [
+   "Liberation Sans",
+   "GeekblogIcons",
+   "Metropolis",
+   "Liberation Mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2,
+   "pads": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.809,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.171,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.809
+    },
+    {
+     "hex": "#112233",
+     "share": 0.09
+    },
+    {
+     "hex": "#225577",
+     "share": 0.079
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 924,
+   "imageShare": 0,
+   "whitespace": 0.809
+  },
+  "nav": {
+   "linksVisible": 19,
+   "linksAll": 19,
+   "menuToggle": true
+  }
+ },
+ "title": "Geekblog",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 174,
+    "hScreens": 0.21,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 38,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 56,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "article",
+    "h": 516,
+    "hScreens": 0.61,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 482,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "hero"
+   },
+   {
+    "i": 3,
+    "tag": "article",
+    "h": 517,
+    "hScreens": 0.61,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 445,
+    "buttons": 6,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "article",
+    "h": 378,
+    "hScreens": 0.45,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 274,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 5,
+    "tag": "article",
+    "h": 404,
+    "hScreens": 0.48,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 353,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 6,
+    "tag": "article",
+    "h": 331,
+    "hScreens": 0.39,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 140,
+    "buttons": 6,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "cta"
+   },
+   {
+    "i": 7,
+    "tag": "nav",
+    "h": 50,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 41,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "nav"
+   },
+   {
+    "i": 8,
+    "tag": "footer",
+    "h": 200,
+    "hScreens": 0.24,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 58,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "nav",
+   "hero",
+   "text",
+   "cta",
+   "cta",
+   "cta",
+   "nav",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.61,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.22
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.94
+    },
+    {
+     "px": 32,
+     "share": 0.039
+    },
+    {
+     "px": 20,
+     "share": 0.016
+    },
+    {
+     "px": 14,
+     "share": 0.005
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 1861
+  },
+  "fonts": [
+   "Liberation Sans",
+   "GeekblogIcons",
+   "Metropolis",
+   "Liberation Mono"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2,
+   "pads": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.774,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.174,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.774
+    },
+    {
+     "hex": "#112233",
+     "share": 0.108
+    },
+    {
+     "hex": "#225577",
+     "share": 0.061
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.015
+    },
+    {
+     "hex": "#666666",
+     "share": 0.013
+    },
+    {
+     "hex": "#bbbbbb",
+     "share": 0.01
+    }
+   ],
+   "paletteSize": 6
+  },
+  "density": {
+   "charsPerScreen": 589,
+   "imageShare": 0,
+   "whitespace": 0.774
+  },
+  "nav": {
+   "linksVisible": 13,
+   "linksAll": 19,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.14,
+  0.563,
+  0.278,
+  0.333,
+  0.292,
+  0,
+  0.333,
+  0.25,
+  1,
+  0,
+  0,
+  1,
+  0.684,
+  0.375,
+  0,
+  0.37,
+  0.2,
+  0.107
+ ],
+ "warnings": []
+}

@@ -1,0 +1,307 @@
+{
+ "id": "github-tailadmin",
+ "source": "github",
+ "name": "tailadmin",
+ "kind": "app",
+ "page": "https://github.com/TailAdmin/tailadmin-free-tailwind-dashboard-template",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by TailAdmin/tailadmin-free-tailwind-dashboard-template (https://github.com/TailAdmin/tailadmin-free-tailwind-dashboard-template), MIT",
+ "url": "https://demo.tailadmin.com/",
+ "measuredAt": "2026-12-10T03:03:06.444Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 77,
+    "hScreens": 0.09,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 4,
+    "inputs": 1,
+    "links": 0,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1542,
+    "hScreens": 1.71,
+    "columns": 2,
+    "imgShare": 0.35,
+    "imgs": 4,
+    "imgPos": "bottom",
+    "chars": 843,
+    "buttons": 9,
+    "inputs": 1,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 18,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1.71,
+   "imgPos": "bottom",
+   "align": "start",
+   "headSize": 18,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 36,
+   "ratio": 2.57,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.552
+    },
+    {
+     "px": 12,
+     "share": 0.286
+    },
+    {
+     "px": 16,
+     "share": 0.081
+    },
+    {
+     "px": 18,
+     "share": 0.076
+    },
+    {
+     "px": 36,
+     "share": 0.005
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.2,
+   "upperShare": 0.04,
+   "chars": 1221
+  },
+  "fonts": [
+   "Outfit"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 1.7,
+   "pads": [
+    24,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.65,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.335,
+   "accentShare": 0.007,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.65
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 1221,
+   "imageShare": 0.335,
+   "whitespace": 0.65
+  },
+  "nav": {
+   "linksVisible": 29,
+   "linksAll": 121,
+   "menuToggle": true
+  }
+ },
+ "title": "eCommerce Dashboard | TailAdmin - Tailwind CSS Admin Dashboard Template",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "aside",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 368,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 31,
+    "fixed": true,
+    "topHeadSize": 16,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 3,
+    "imgShare": 0.22,
+    "imgs": 1,
+    "imgPos": "bottom",
+    "chars": 843,
+    "buttons": 11,
+    "inputs": 1,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 18,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "grid"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "grid"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 16,
+   "columns": 1
+  },
+  "columns": {
+   "max": 3,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 36,
+   "ratio": 2.57,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.596
+    },
+    {
+     "px": 12,
+     "share": 0.301
+    },
+    {
+     "px": 18,
+     "share": 0.067
+    },
+    {
+     "px": 16,
+     "share": 0.031
+    },
+    {
+     "px": 36,
+     "share": 0.005
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.19,
+   "upperShare": 0.04,
+   "chars": 1211
+  },
+  "fonts": [
+   "Outfit"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.764,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.216,
+   "accentShare": 0.009,
+   "accent": "#112233",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.764
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 1211,
+   "imageShare": 0.216,
+   "whitespace": 0.764
+  },
+  "nav": {
+   "linksVisible": 30,
+   "linksAll": 121,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.5,
+  0.333,
+  1,
+  0.7,
+  0.428,
+  0.5,
+  0.25,
+  0.2,
+  0.04,
+  1,
+  0.028,
+  0.125,
+  0.335,
+  0.488,
+  0.17,
+  0.033
+ ],
+ "warnings": []
+}

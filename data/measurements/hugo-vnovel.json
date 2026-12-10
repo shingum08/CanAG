@@ -1,0 +1,358 @@
+{
+ "id": "hugo-vnovel",
+ "source": "hugo",
+ "name": "vnovel",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/vnovel/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"vnovel\" Hugo theme (https://github.com/opera7133/vnovel), MIT",
+ "url": "https://vnovel.pages.dev",
+ "measuredAt": "2026-12-10T03:15:27.982Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 64,
+    "hScreens": 0.07,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 700,
+    "hScreens": 0.78,
+    "columns": 3,
+    "imgShare": 0.07,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 559,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 27,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 136,
+    "hScreens": 0.15,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 42,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 40,
+    "padBottom": 48,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.78,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 36,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 24,
+   "ratio": 1.71,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.535
+    },
+    {
+     "px": 12,
+     "share": 0.197
+    },
+    {
+     "px": 20,
+     "share": 0.153
+    },
+    {
+     "px": 16,
+     "share": 0.091
+    },
+    {
+     "px": 18,
+     "share": 0.014
+    },
+    {
+     "px": 24,
+     "share": 0.009
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 634
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 48,
+   "padToBody": 3.4,
+   "pads": [
+    40,
+    48
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.925,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.054,
+   "accentShare": 0.002,
+   "accent": "#007799",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.925
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 634,
+   "imageShare": 0.054,
+   "whitespace": 0.925
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "title": "VNovel",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 64,
+    "hScreens": 0.08,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 24,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2110,
+    "hScreens": 2.5,
+    "columns": 1,
+    "imgShare": 0.09,
+    "imgs": 6,
+    "imgPos": "none",
+    "chars": 562,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 26,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 136,
+    "hScreens": 0.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 42,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 40,
+    "padBottom": 48,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 2.5,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 36,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 14,
+   "max": 24,
+   "ratio": 1.71,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.54
+    },
+    {
+     "px": 12,
+     "share": 0.199
+    },
+    {
+     "px": 20,
+     "share": 0.154
+    },
+    {
+     "px": 16,
+     "share": 0.097
+    },
+    {
+     "px": 24,
+     "share": 0.01
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 628
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 48,
+   "padToBody": 3.4,
+   "pads": [
+    40,
+    48
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.894,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.079,
+   "accentShare": 0.002,
+   "accent": "#007799",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.894
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 229,
+   "imageShare": 0.079,
+   "whitespace": 0.894
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.5,
+  0.5,
+  0.65,
+  0,
+  0.285,
+  0.5,
+  0.25,
+  0.01,
+  0,
+  1,
+  0.008,
+  0.125,
+  0.054,
+  0.254,
+  0.34,
+  0.09
+ ],
+ "warnings": []
+}

@@ -1,0 +1,366 @@
+{
+ "id": "github-tt-ghostwind",
+ "source": "github",
+ "name": "tt-ghostwind",
+ "kind": "blog",
+ "page": "https://github.com/tailwindtoolbox/Ghostwind",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by tailwindtoolbox/Ghostwind (https://github.com/tailwindtoolbox/Ghostwind), MIT",
+ "url": "https://tailwindtoolbox.github.io/Ghostwind/",
+ "measuredAt": "2026-12-10T03:03:44.650Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 460,
+    "hScreens": 0.51,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 34,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2160,
+    "hScreens": 2.4,
+    "columns": 3,
+    "imgShare": 0.24,
+    "imgs": 4,
+    "imgPos": "none",
+    "chars": 1334,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "grid"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 112,
+    "hScreens": 0.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "image",
+   "grid",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 3,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 16,
+   "max": 48,
+   "ratio": 3,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.575
+    },
+    {
+     "px": 20,
+     "share": 0.211
+    },
+    {
+     "px": 14,
+     "share": 0.164
+    },
+    {
+     "px": 36,
+     "share": 0.019
+    },
+    {
+     "px": 24,
+     "share": 0.013
+    },
+    {
+     "px": 48,
+     "share": 0.011
+    },
+    {
+     "px": 12,
+     "share": 0.006
+    }
+   ],
+   "weights": [
+    400,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.08,
+   "upperShare": 0.01,
+   "chars": 1401
+  },
+  "fonts": [
+   "ui-sans-serif",
+   "ui-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#eeeeee",
+   "bgShare": 0.651,
+   "bgLightness": 0.93,
+   "dark": false,
+   "imageShare": 0.285,
+   "accentShare": 0.005,
+   "accent": "#11bb88",
+   "palette": [
+    {
+     "hex": "#eeeeee",
+     "share": 0.651
+    },
+    {
+     "hex": "#111122",
+     "share": 0.047
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 484,
+   "imageShare": 0.285,
+   "whitespace": 0.651
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "title": "Tailwind Starter Template - Ghostwind CSS : Tailwind Toolbox",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 4.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 460,
+    "hScreens": 0.53,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 34,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 3560,
+    "hScreens": 4.13,
+    "columns": 2,
+    "imgShare": 0.23,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 1334,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 16,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "split"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 136,
+    "hScreens": 0.16,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "image",
+   "split",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.573
+    },
+    {
+     "px": 12,
+     "share": 0.196
+    },
+    {
+     "px": 20,
+     "share": 0.179
+    },
+    {
+     "px": 14,
+     "share": 0.021
+    },
+    {
+     "px": 24,
+     "share": 0.019
+    },
+    {
+     "px": 30,
+     "share": 0.011
+    }
+   ],
+   "weights": [
+    400,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.08,
+   "upperShare": 0.01,
+   "chars": 1401
+  },
+  "fonts": [
+   "ui-sans-serif",
+   "ui-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.596,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.289,
+   "accentShare": 0.011,
+   "accent": "#11bb88",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.596
+    },
+    {
+     "hex": "#111122",
+     "share": 0.043
+    },
+    {
+     "hex": "#ddddee",
+     "share": 0.036
+    },
+    {
+     "hex": "#11bb88",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 300,
+   "imageShare": 0.289,
+   "whitespace": 0.596
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.193,
+  0.188,
+  0.417,
+  0.5,
+  0,
+  0,
+  0.5,
+  0.375,
+  0.5,
+  0.08,
+  0.01,
+  0.93,
+  0.02,
+  0.25,
+  0.285,
+  0.194,
+  0,
+  0.157
+ ],
+ "warnings": []
+}

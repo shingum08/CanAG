@@ -1,0 +1,294 @@
+{
+ "id": "freehtml5-epic",
+ "source": "freehtml5",
+ "name": "epic",
+ "kind": "home",
+ "page": "https://freehtml5.co/epic-free-html5-bootstrap-website-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
+ "url": "https://demos.freehtml5.co/epic/",
+ "measuredAt": "2026-12-10T03:09:42.582Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 3.6,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 113,
+    "hScreens": 0.13,
+    "columns": 1,
+    "imgShare": 0.01,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 63,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 3160,
+    "hScreens": 3.51,
+    "columns": 1,
+    "imgShare": 0.78,
+    "imgs": 8,
+    "imgPos": "none",
+    "chars": 190,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 19,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 63,
+    "padBottom": 126,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 3.51,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 36,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 15,
+   "max": 36,
+   "ratio": 2.4,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 15,
+     "share": 0.411
+    },
+    {
+     "px": 36,
+     "share": 0.295
+    },
+    {
+     "px": 30,
+     "share": 0.253
+    },
+    {
+     "px": 20,
+     "share": 0.042
+    }
+   ],
+   "weights": [
+    300,
+    500
+   ],
+   "centerShare": 0.25,
+   "upperShare": 0,
+   "chars": 190
+  },
+  "fonts": [
+   "Roboto",
+   "Playfair Display"
+  ],
+  "spacing": {
+   "sectionPadMedian": 63,
+   "padToBody": 4.2,
+   "pads": [
+    63,
+    63,
+    126
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.386,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.609,
+   "accentShare": 0,
+   "accent": "#ffaa22",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.386
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 52,
+   "imageShare": 0.609,
+   "whitespace": 0.386
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Epic — Fully Responsive Free HTML5 Bootstrap Website Template by FreeHTML5.co",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 5.5,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 113,
+    "hScreens": 0.13,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 63,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 4528,
+    "hScreens": 5.36,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 8,
+    "imgPos": "bottom",
+    "chars": 190,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 19,
+    "fixed": false,
+    "topHeadSize": 20,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 36,
+    "padBottom": 36,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 5.36,
+   "imgPos": "bottom",
+   "align": "start",
+   "headSize": 20,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 20,
+   "max": 20,
+   "ratio": 1,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 20,
+     "share": 0.589
+    },
+    {
+     "px": 15,
+     "share": 0.411
+    }
+   ],
+   "weights": [
+    300,
+    500
+   ],
+   "centerShare": 0.25,
+   "upperShare": 0,
+   "chars": 190
+  },
+  "fonts": [
+   "Roboto",
+   "Playfair Display"
+  ],
+  "spacing": {
+   "sectionPadMedian": 36,
+   "padToBody": 1.8,
+   "pads": [
+    63,
+    36,
+    36
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.096,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.899,
+   "accentShare": 0.001,
+   "accent": "#ffaa22",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.096
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 35,
+   "imageShare": 0.899,
+   "whitespace": 0.096
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.24,
+  0.125,
+  0.25,
+  0.167,
+  1,
+  0,
+  0.4,
+  0.5,
+  0.5,
+  0.25,
+  0,
+  1,
+  0,
+  0.125,
+  0.609,
+  0.021,
+  0.42,
+  0.183
+ ],
+ "warnings": []
+}

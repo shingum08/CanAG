@@ -1,0 +1,356 @@
+{
+ "id": "hugo-hugo-book",
+ "source": "hugo",
+ "name": "hugo-book",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/hugo-book/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-book\" Hugo theme (https://github.com/alex-shpak/hugo-book), MIT",
+ "url": "https://book.alxs.dev",
+ "measuredAt": "2026-12-10T03:10:51.024Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 58,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 28,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "article",
+    "h": 654,
+    "hScreens": 0.73,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 948,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 46,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.73,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 32,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.886
+    },
+    {
+     "px": 20,
+     "share": 0.076
+    },
+    {
+     "px": 12,
+     "share": 0.022
+    },
+    {
+     "px": 32,
+     "share": 0.009
+    },
+    {
+     "px": 14,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 998
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1,
+   "pads": [
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.969,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.002,
+   "accent": "#77aadd",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.969
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 998,
+   "imageShare": 0,
+   "whitespace": 0.969
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 3,
+   "menuToggle": false
+  }
+ },
+ "title": "Hugo Book • Hugo Book",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 58,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 28,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "article",
+    "h": 1446,
+    "hScreens": 1.71,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 948,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 32,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 46,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.71,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 32,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.886
+    },
+    {
+     "px": 20,
+     "share": 0.076
+    },
+    {
+     "px": 12,
+     "share": 0.022
+    },
+    {
+     "px": 32,
+     "share": 0.009
+    },
+    {
+     "px": 14,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 998
+  },
+  "fonts": [
+   "system-ui"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1,
+   "pads": [
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.938,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.005,
+   "accent": "#0055bb",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.938
+    },
+    {
+     "hex": "#000000",
+     "share": 0.016
+    },
+    {
+     "hex": "#444444",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 527,
+   "imageShare": 0,
+   "whitespace": 0.938
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 3,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.417,
+  0.5,
+  0.608,
+  0,
+  0.333,
+  0.375,
+  0.25,
+  0,
+  0,
+  1,
+  0.008,
+  0.125,
+  0,
+  0.399,
+  0.1,
+  0.063
+ ],
+ "warnings": []
+}

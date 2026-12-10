@@ -1,0 +1,334 @@
+{
+ "id": "htmldesign-yamifood_restaurant",
+ "source": "htmldesign",
+ "name": "yamifood_restaurant",
+ "kind": "home",
+ "page": "https://html.design/download/yami-food-restaurant-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/yamifood_restaurant/index.html",
+ "measuredAt": "2026-12-10T02:59:57.876Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "body",
+    "h": 1115,
+    "hScreens": 1.24,
+    "columns": 1,
+    "imgShare": 0.24,
+    "imgs": 1,
+    "imgPos": "right",
+    "chars": 203,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 26,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 1.24,
+   "imgPos": "right",
+   "align": "center",
+   "headSize": 26,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 64,
+   "ratio": 4,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.773
+    },
+    {
+     "px": 26,
+     "share": 0.217
+    },
+    {
+     "px": 64,
+     "share": 0.01
+    }
+   ],
+   "weights": [
+    400,
+    700,
+    800
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 203
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.741,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.244,
+   "accentShare": 0.008,
+   "accent": "#ff6633",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.741
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 164,
+   "imageShare": 0.244,
+   "whitespace": 0.741
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Yami food - Free Restaurant Website Template - Preview",
+ "placeholder": true,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 78,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 2,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "h1",
+    "h": 67,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 44,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "p",
+    "h": 82,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 129,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "img",
+    "h": 438,
+    "hScreens": 0.52,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "image"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 100,
+    "hScreens": 0.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 28,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "strip",
+   "strip",
+   "image",
+   "strip"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 64,
+   "ratio": 4,
+   "levels": 2,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.773
+    },
+    {
+     "px": 26,
+     "share": 0.217
+    },
+    {
+     "px": 64,
+     "share": 0.01
+    }
+   ],
+   "weights": [
+    400,
+    700,
+    800
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 203
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.508,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.424,
+   "accentShare": 0.034,
+   "accent": "#ff6633",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.508
+    },
+    {
+     "hex": "#ff6633",
+     "share": 0.026
+    },
+    {
+     "hex": "#111122",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 185,
+   "imageShare": 0.424,
+   "whitespace": 0.508
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.08,
+  0.063,
+  0.25,
+  0.167,
+  1,
+  0.5,
+  0.667,
+  0.25,
+  0.25,
+  1,
+  0,
+  1,
+  0.032,
+  0.125,
+  0.244,
+  0.066,
+  0,
+  0.037
+ ],
+ "warnings": [
+  "미리보기 없음 안내 화면"
+ ]
+}

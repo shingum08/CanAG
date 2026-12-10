@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 0.2.0 — 2026-12-10 (오후) 최대한 많이 모으기
+
+- 출처를 8곳으로 늘림. 후보 1,071개 → 측정 1,067개(접속 실패 4) → 쓸 수 있는 것 1,007개 → 중복 묶은 대표 779개.
+  - html.design 560 (전체 목록 36쪽, 포토샵 전용은 제외), Hugo 테마 225, FreeHTML5 무료판 119, HTML5 UP 44, Start Bootstrap 38, Untree 38, GitHub 28, Bootstrap 공식 예제 19
+  - Hugo·GitHub는 테마/저장소마다 라이선스를 열어 허용 목록(MIT·Apache-2.0·BSD·ISC·CC BY·CC0·Unlicense·MPL-2.0)만 받음
+- 뺀 곳과 이유를 `sources/sources.json`의 `제외`에 기록 (TEMPLATED 도메인 변경, Colorlib 유료화, ThemeWagon 생성기 사용 금지, W3layouts·UIdeck·BootstrapMade 자체 약관)
+- `scripts/collect-more.mjs`: bootstrap·untree·freehtml5·hugo·github 수집기
+- `scripts/validate.mjs`, `validate-rules.mjs`: 봇 확인 화면·없는 페이지·서버 오류 페이지를 경고로 표시(경고 붙은 것은 고르기·중복 묶기에서 제외). **봇 확인은 우회하지 않는다** → Untree 데모 32개는 봇 확인 화면이라 제외됨
+- 고르기 화면(온라인): `scripts/thumbs.py`(작은 캡처 480px) → `scripts/gallery.mjs` + `scripts/gallery.html`. 작은 캡처를 40장씩 묶음 파일로 넣어 스크롤할 때 받음. 고른 것은 페이지 밖 저장소(db의 `picks`)에 저장되어 Claude가 읽을 수 있다.
+- `measure-all.mjs`에 `--ids` 추가, 측정할 때 제목으로 경고를 붙임
+
+### 알려진 한계 (추가)
+- 종류: 홈 676, 블로그 69, 앱 19, 문서 16 (대표 기준). 포스터·SNS·발표 자료는 여전히 0.
+- html.design이 대표의 56%.
+- Hugo 테마는 데모가 없는 53개, 라이선스가 GPL이거나 적혀 있지 않은 23개를 뺐다. "Apache"처럼 짧게 적힌 2개도 규칙에 안 맞아 빠졌다(다음에 보정).
+
 ## 0.1.0 — 2026-12-10 (준비 단계, 일정보다 먼저 시작)
 
 **TEAMAG와 따로 돌아가는 독립 저장소로 시작.** TEAMAG에는 나중에 `src/skeleton.mjs`로 붙인다.

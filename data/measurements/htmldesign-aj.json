@@ -1,0 +1,397 @@
+{
+ "id": "htmldesign-aj",
+ "source": "htmldesign",
+ "name": "aj",
+ "kind": "home",
+ "page": "https://html.design/download/aj-jewellery-shop-html-template/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/aj/index.html",
+ "measuredAt": "2026-12-10T02:56:16.671Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 4.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 677,
+    "hScreens": 0.75,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 3,
+    "imgPos": "background",
+    "chars": 95,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 75,
+    "topHeadTag": "h1",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2039,
+    "hScreens": 2.27,
+    "columns": 1,
+    "imgShare": 0.2,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 1147,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 717,
+    "hScreens": 0.8,
+    "columns": 2,
+    "imgShare": 0.28,
+    "imgs": 1,
+    "imgPos": "right",
+    "chars": 223,
+    "buttons": 1,
+    "inputs": 4,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 0,
+    "role": "form"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 662,
+    "hScreens": 0.74,
+    "columns": 1,
+    "imgShare": 0.11,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 360,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 90,
+    "padBottom": 90,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "footer",
+    "h": 331,
+    "hScreens": 0.37,
+    "columns": 2,
+    "imgShare": 0.22,
+    "imgs": 1,
+    "imgPos": "bottom",
+    "chars": 113,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h3",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "text",
+   "form",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.75,
+   "imgPos": "background",
+   "align": "left",
+   "headSize": 75,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.6
+  },
+  "type": {
+   "body": 17,
+   "max": 75,
+   "ratio": 4.41,
+   "levels": 7,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.42
+    },
+    {
+     "px": 16,
+     "share": 0.325
+    },
+    {
+     "px": 15,
+     "share": 0.114
+    },
+    {
+     "px": 20,
+     "share": 0.034
+    },
+    {
+     "px": 40,
+     "share": 0.027
+    },
+    {
+     "px": 18,
+     "share": 0.024
+    },
+    {
+     "px": 25,
+     "share": 0.023
+    },
+    {
+     "px": 30,
+     "share": 0.014
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.41,
+   "upperShare": 0.02,
+   "chars": 1938
+  },
+  "fonts": [
+   "poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 90,
+   "padToBody": 5.3,
+   "pads": [
+    90,
+    90,
+    90,
+    90
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.571,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.324,
+   "accentShare": 0.059,
+   "accent": "#eecc66",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.571
+    },
+    {
+     "hex": "#eecc66",
+     "share": 0.059
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.019
+    },
+    {
+     "hex": "#000000",
+     "share": 0.018
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 394,
+   "imageShare": 0.324,
+   "whitespace": 0.571
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "title": "Aj",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "body",
+    "h": 5924,
+    "hScreens": 2.3,
+    "columns": 1,
+    "imgShare": 0.42,
+    "imgs": 9,
+    "imgPos": "top",
+    "chars": 1938,
+    "buttons": 1,
+    "inputs": 4,
+    "links": 12,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h3",
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 2.3,
+   "imgPos": "top",
+   "align": "left",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 17,
+   "max": 40,
+   "ratio": 2.35,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 17,
+     "share": 0.42
+    },
+    {
+     "px": 16,
+     "share": 0.354
+    },
+    {
+     "px": 15,
+     "share": 0.114
+    },
+    {
+     "px": 18,
+     "share": 0.024
+    },
+    {
+     "px": 19,
+     "share": 0.023
+    },
+    {
+     "px": 32,
+     "share": 0.023
+    },
+    {
+     "px": 30,
+     "share": 0.014
+    },
+    {
+     "px": 31,
+     "share": 0.009
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.41,
+   "upperShare": 0.02,
+   "chars": 1938
+  },
+  "fonts": [
+   "poppins"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.461,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.391,
+   "accentShare": 0.075,
+   "accent": "#eecc66",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.461
+    },
+    {
+     "hex": "#eecc66",
+     "share": 0.075
+    },
+    {
+     "hex": "#000000",
+     "share": 0.045
+    }
+   ],
+   "paletteSize": 3
+  },
+  "density": {
+   "charsPerScreen": 842,
+   "imageShare": 0.391,
+   "whitespace": 0.461
+  },
+  "nav": {
+   "linksVisible": 6,
+   "linksAll": 6,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.327,
+  0.313,
+  0.4,
+  0.333,
+  0.625,
+  1,
+  0.735,
+  0.875,
+  0.25,
+  0.41,
+  0.02,
+  1,
+  0.236,
+  0.5,
+  0.324,
+  0.158,
+  0.53,
+  0.077
+ ],
+ "warnings": []
+}

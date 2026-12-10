@@ -1,0 +1,384 @@
+{
+ "id": "hugo-hugo-theme-linen",
+ "source": "hugo",
+ "name": "hugo-theme-linen",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-theme-linen/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-theme-linen\" Hugo theme (https://github.com/zenpe/hugo-theme-linen), MIT",
+ "url": "https://linen-demo.screensize.net",
+ "measuredAt": "2026-12-10T03:14:38.132Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.5,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 65,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2112,
+    "hScreens": 2.35,
+    "columns": 3,
+    "imgShare": 0.16,
+    "imgs": 7,
+    "imgPos": "none",
+    "chars": 1554,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 36,
+    "fixed": false,
+    "topHeadSize": 20,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 65,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 43,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 2.35,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 20,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 16,
+   "max": 34,
+   "ratio": 2.13,
+   "levels": 7,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.483
+    },
+    {
+     "px": 13,
+     "share": 0.249
+    },
+    {
+     "px": 12,
+     "share": 0.065
+    },
+    {
+     "px": 24,
+     "share": 0.055
+    },
+    {
+     "px": 20,
+     "share": 0.05
+    },
+    {
+     "px": 14,
+     "share": 0.038
+    },
+    {
+     "px": 22,
+     "share": 0.032
+    },
+    {
+     "px": 15,
+     "share": 0.014
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 1645
+  },
+  "fonts": [
+   "SF Pro Text",
+   "source-serif",
+   "source han serif cn"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.821,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.154,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.821
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 660,
+   "imageShare": 0.154,
+   "whitespace": 0.821
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "title": "Hugo Linen",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 65,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2668,
+    "hScreens": 3.16,
+    "columns": 2,
+    "imgShare": 0.3,
+    "imgs": 7,
+    "imgPos": "none",
+    "chars": 1554,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 36,
+    "fixed": false,
+    "topHeadSize": 20,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 89,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 43,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 3.16,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 20,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 14,
+   "max": 29,
+   "ratio": 2.07,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.455
+    },
+    {
+     "px": 12,
+     "share": 0.195
+    },
+    {
+     "px": 13,
+     "share": 0.12
+    },
+    {
+     "px": 16,
+     "share": 0.109
+    },
+    {
+     "px": 20,
+     "share": 0.06
+    },
+    {
+     "px": 22,
+     "share": 0.041
+    },
+    {
+     "px": 15,
+     "share": 0.014
+    },
+    {
+     "px": 29,
+     "share": 0.006
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 1645
+  },
+  "fonts": [
+   "SF Pro Text",
+   "source-serif",
+   "source han serif cn"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.669,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.279,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.669
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.014
+    },
+    {
+     "hex": "#777777",
+     "share": 0.013
+    },
+    {
+     "hex": "#aaaaaa",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 492,
+   "imageShare": 0.279,
+   "whitespace": 0.669
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 5,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.167,
+  0.188,
+  0.417,
+  0.5,
+  1,
+  0,
+  0.355,
+  0.875,
+  0.75,
+  0,
+  0,
+  1,
+  0,
+  0.125,
+  0.154,
+  0.264,
+  0,
+  0.11
+ ],
+ "warnings": []
+}

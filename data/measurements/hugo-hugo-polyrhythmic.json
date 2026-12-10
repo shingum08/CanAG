@@ -1,0 +1,360 @@
+{
+ "id": "hugo-hugo-polyrhythmic",
+ "source": "hugo",
+ "name": "hugo-polyrhythmic",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/hugo-polyrhythmic/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-polyrhythmic\" Hugo theme (https://github.com/wonyoung-jang/hugo-PolyRhythmic), MIT",
+ "url": "https://wonyoungjang.org/exampleSite",
+ "measuredAt": "2026-12-10T03:14:59.682Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 128,
+    "hScreens": 0.14,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 107,
+    "buttons": 6,
+    "inputs": 1,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 772,
+    "hScreens": 0.86,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 968,
+    "hScreens": 1.08,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 268,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 21,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 432,
+    "padBottom": 72,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.86,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 3
+  },
+  "type": {
+   "body": 16,
+   "max": 45,
+   "ratio": 2.83,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.721
+    },
+    {
+     "px": 24,
+     "share": 0.176
+    },
+    {
+     "px": 40,
+     "share": 0.034
+    },
+    {
+     "px": 23,
+     "share": 0.032
+    },
+    {
+     "px": 15,
+     "share": 0.029
+    },
+    {
+     "px": 45,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400,
+    500
+   ],
+   "centerShare": 0.05,
+   "upperShare": 0,
+   "chars": 408
+  },
+  "fonts": [
+   "Rubik",
+   "Material Symbols Sharp",
+   "Raleway"
+  ],
+  "spacing": {
+   "sectionPadMedian": 432,
+   "padToBody": 27,
+   "pads": [
+    432,
+    72
+   ]
+  },
+  "color": {
+   "bg": "#111111",
+   "bgShare": 0.992,
+   "bgLightness": 0.07,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.001,
+   "accent": "#55ccee",
+   "palette": [
+    {
+     "hex": "#111111",
+     "share": 0.992
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 197,
+   "imageShare": 0,
+   "whitespace": 0.992
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 11,
+   "menuToggle": true
+  }
+ },
+ "title": "404 Page not found | Wonyoung Jang",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 112,
+    "hScreens": 0.13,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 46,
+    "buttons": 6,
+    "inputs": 0,
+    "links": 5,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 716,
+    "hScreens": 0.85,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 33,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 856,
+    "hScreens": 1.01,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 268,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 21,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 253,
+    "padBottom": 42,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.85,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 40,
+   "columns": 1
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.67
+  },
+  "type": {
+   "body": 16,
+   "max": 45,
+   "ratio": 2.83,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.847
+    },
+    {
+     "px": 24,
+     "share": 0.069
+    },
+    {
+     "px": 40,
+     "share": 0.04
+    },
+    {
+     "px": 15,
+     "share": 0.035
+    },
+    {
+     "px": 45,
+     "share": 0.009
+    }
+   ],
+   "weights": [
+    400,
+    500
+   ],
+   "centerShare": 0.06,
+   "upperShare": 0,
+   "chars": 347
+  },
+  "fonts": [
+   "Rubik",
+   "Raleway",
+   "Material Symbols Sharp"
+  ],
+  "spacing": {
+   "sectionPadMedian": 253,
+   "padToBody": 15.8,
+   "pads": [
+    253,
+    42
+   ]
+  },
+  "color": {
+   "bg": "#111111",
+   "bgShare": 0.971,
+   "bgLightness": 0.07,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.01,
+   "accent": "#224455",
+   "palette": [
+    {
+     "hex": "#111111",
+     "share": 0.971
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 174,
+   "imageShare": 0,
+   "whitespace": 0.971
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 11,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.14,
+  0.188,
+  0.75,
+  0.667,
+  0.717,
+  0,
+  0.472,
+  0.625,
+  0.75,
+  0.05,
+  0,
+  0.07,
+  0.004,
+  0.125,
+  0,
+  0.079,
+  1,
+  0.067
+ ],
+ "warnings": [
+  "없는 페이지"
+ ]
+}

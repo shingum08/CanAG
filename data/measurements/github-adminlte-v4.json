@@ -1,0 +1,506 @@
+{
+ "id": "github-adminlte-v4",
+ "source": "github",
+ "name": "adminlte-v4",
+ "kind": "app",
+ "page": "https://github.com/ColorlibHQ/AdminLTE",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by ColorlibHQ/AdminLTE (https://github.com/ColorlibHQ/AdminLTE), MIT",
+ "url": "https://adminlte.io/themes/v4/",
+ "measuredAt": "2026-12-10T03:03:00.864Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 57,
+    "hScreens": 0.06,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 44,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 9,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 72,
+    "hScreens": 0.08,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 963,
+    "hScreens": 1.07,
+    "columns": 4,
+    "imgShare": 0.25,
+    "imgs": 2,
+    "imgPos": "left",
+    "chars": 672,
+    "buttons": 7,
+    "inputs": 1,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 35,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 57,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 71,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.08,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 28,
+   "columns": 2
+  },
+  "columns": {
+   "max": 4,
+   "mean": 2.25
+  },
+  "type": {
+   "body": 16,
+   "max": 35,
+   "ratio": 2.2,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.737
+    },
+    {
+     "px": 14,
+     "share": 0.202
+    },
+    {
+     "px": 18,
+     "share": 0.03
+    },
+    {
+     "px": 20,
+     "share": 0.01
+    },
+    {
+     "px": 28,
+     "share": 0.008
+    },
+    {
+     "px": 35,
+     "share": 0.008
+    },
+    {
+     "px": 10,
+     "share": 0.003
+    },
+    {
+     "px": 12,
+     "share": 0.003
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.08,
+   "upperShare": 0,
+   "chars": 1106
+  },
+  "fonts": [
+   "Source Sans 3 Variable"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1,
+   "pads": [
+    8,
+    8,
+    16,
+    16,
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.514,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.17,
+   "accentShare": 0.161,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.514
+    },
+    {
+     "hex": "#333344",
+     "share": 0.131
+    },
+    {
+     "hex": "#0066ff",
+     "share": 0.064
+    },
+    {
+     "hex": "#2288ff",
+     "share": 0.027
+    },
+    {
+     "hex": "#dd3344",
+     "share": 0.022
+    },
+    {
+     "hex": "#118855",
+     "share": 0.022
+    },
+    {
+     "hex": "#ffcc00",
+     "share": 0.022
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 8
+  },
+  "density": {
+   "charsPerScreen": 857,
+   "imageShare": 0.17,
+   "whitespace": 0.514
+  },
+  "nav": {
+   "linksVisible": 33,
+   "linksAll": 114,
+   "menuToggle": true
+  }
+ },
+ "title": "AdminLTE v4 | Dashboard",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 57,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 3,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "aside",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 259,
+    "buttons": 1,
+    "inputs": 1,
+    "links": 24,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 100,
+    "hScreens": 0.12,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 22,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 23,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 1522,
+    "hScreens": 1.8,
+    "columns": 3,
+    "imgShare": 0.28,
+    "imgs": 2,
+    "imgPos": "top",
+    "chars": 672,
+    "buttons": 7,
+    "inputs": 1,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 26,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "grid"
+   },
+   {
+    "i": 4,
+    "tag": "footer",
+    "h": 81,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 54,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "grid",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.4
+  },
+  "type": {
+   "body": 16,
+   "max": 26,
+   "ratio": 1.62,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.671
+    },
+    {
+     "px": 14,
+     "share": 0.213
+    },
+    {
+     "px": 12,
+     "share": 0.054
+    },
+    {
+     "px": 18,
+     "share": 0.031
+    },
+    {
+     "px": 20,
+     "share": 0.01
+    },
+    {
+     "px": 23,
+     "share": 0.009
+    },
+    {
+     "px": 26,
+     "share": 0.009
+    },
+    {
+     "px": 10,
+     "share": 0.003
+    }
+   ],
+   "weights": [
+    300,
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.14,
+   "upperShare": 0,
+   "chars": 1048
+  },
+  "fonts": [
+   "Source Sans 3 Variable"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1,
+   "pads": [
+    8,
+    8,
+    16,
+    16,
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.492,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.236,
+   "accentShare": 0.239,
+   "accent": "#0066ff",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.492
+    },
+    {
+     "hex": "#0066ff",
+     "share": 0.103
+    },
+    {
+     "hex": "#2288ff",
+     "share": 0.046
+    },
+    {
+     "hex": "#dd3344",
+     "share": 0.029
+    },
+    {
+     "hex": "#ffcc00",
+     "share": 0.029
+    },
+    {
+     "hex": "#118855",
+     "share": 0.028
+    },
+    {
+     "hex": "#dddddd",
+     "share": 0.015
+    }
+   ],
+   "paletteSize": 7
+  },
+  "density": {
+   "charsPerScreen": 499,
+   "imageShare": 0.236,
+   "whitespace": 0.492
+  },
+  "nav": {
+   "linksVisible": 32,
+   "linksAll": 114,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.087,
+  0.25,
+  0.563,
+  0.667,
+  0.067,
+  0,
+  0.367,
+  0.375,
+  0.25,
+  0.08,
+  0,
+  1,
+  0.644,
+  1,
+  0.17,
+  0.343,
+  0.1,
+  0.07
+ ],
+ "warnings": []
+}

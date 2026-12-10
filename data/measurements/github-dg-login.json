@@ -1,0 +1,298 @@
+{
+ "id": "github-dg-login",
+ "source": "github",
+ "name": "dg-login",
+ "kind": "app",
+ "page": "https://github.com/davidgrzyb/tailwind-login-template",
+ "license": "Apache-2.0",
+ "attribution": "Layout structure inspired by davidgrzyb/tailwind-login-template (https://github.com/davidgrzyb/tailwind-login-template), Apache-2.0",
+ "url": "https://davidgrzyb.github.io/tailwind-login-template/",
+ "measuredAt": "2026-12-10T03:03:58.373Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "section",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 42,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 19,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 85,
+    "hScreens": 0.09,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 41,
+    "buttons": 1,
+    "inputs": 2,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "form"
+   }
+  ],
+  "sequence": [
+   "text",
+   "form"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.813
+    },
+    {
+     "px": 19,
+     "share": 0.105
+    },
+    {
+     "px": 32,
+     "share": 0.041
+    },
+    {
+     "px": 13,
+     "share": 0.041
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.04,
+   "upperShare": 0,
+   "chars": 171
+  },
+  "fonts": [
+   "Lato",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#8833dd",
+   "bgShare": 0.525,
+   "bgLightness": 0.32,
+   "dark": true,
+   "imageShare": 0,
+   "accentShare": 0.463,
+   "accent": "#5577bb",
+   "palette": [
+    {
+     "hex": "#8833dd",
+     "share": 0.525
+    },
+    {
+     "hex": "#5577bb",
+     "share": 0.461
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 171,
+   "imageShare": 0,
+   "whitespace": 0.525
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 1,
+   "menuToggle": false
+  }
+ },
+ "title": "Tailwind Login Template by David Grzyb",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "section",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 42,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 19,
+    "topHeadTag": "h3",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 1,
+    "tag": "section",
+    "h": 85,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 41,
+    "buttons": 1,
+    "inputs": 2,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "form"
+   }
+  ],
+  "sequence": [
+   "text",
+   "form"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 32,
+   "ratio": 2,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.813
+    },
+    {
+     "px": 19,
+     "share": 0.105
+    },
+    {
+     "px": 32,
+     "share": 0.041
+    },
+    {
+     "px": 13,
+     "share": 0.041
+    }
+   ],
+   "weights": [
+    400,
+    700
+   ],
+   "centerShare": 0.04,
+   "upperShare": 0,
+   "chars": 171
+  },
+  "fonts": [
+   "Lato",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#6666cc",
+   "bgShare": 0.773,
+   "bgLightness": 0.43,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.183,
+   "accent": "#8833dd",
+   "palette": [
+    {
+     "hex": "#6666cc",
+     "share": 0.773
+    },
+    {
+     "hex": "#8833dd",
+     "share": 0.174
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.023
+    },
+    {
+     "hex": "#0000ee",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 171,
+   "imageShare": 0,
+   "whitespace": 0.773
+  },
+  "nav": {
+   "linksVisible": 1,
+   "linksAll": 1,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.25,
+  0.167,
+  0,
+  0,
+  0.333,
+  0.5,
+  0.5,
+  0.04,
+  0,
+  0.32,
+  1,
+  0.25,
+  0,
+  0.068,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

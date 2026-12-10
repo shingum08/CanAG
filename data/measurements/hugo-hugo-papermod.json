@@ -1,0 +1,403 @@
+{
+ "id": "hugo-hugo-papermod",
+ "source": "hugo",
+ "name": "hugo-papermod",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-papermod/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-papermod\" Hugo theme (https://github.com/adityatelange/hugo-PaperMod), MIT",
+ "url": "https://adityatelange.github.io/hugo-PaperMod/",
+ "measuredAt": "2026-12-10T03:10:53.390Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 53,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 2,
+   "mean": 2
+  },
+  "type": {
+   "body": 16,
+   "max": 34,
+   "ratio": 2.13,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.417
+    },
+    {
+     "px": 14,
+     "share": 0.327
+    },
+    {
+     "px": 13,
+     "share": 0.119
+    },
+    {
+     "px": 24,
+     "share": 0.074
+    },
+    {
+     "px": 12,
+     "share": 0.047
+    },
+    {
+     "px": 34,
+     "share": 0.015
+    },
+    {
+     "px": 18,
+     "share": 0.001
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.05,
+   "upperShare": 0,
+   "chars": 992
+  },
+  "fonts": [
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.97,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.97
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 803,
+   "imageShare": 0,
+   "whitespace": 0.97
+  },
+  "nav": {
+   "linksVisible": 9,
+   "linksAll": 9,
+   "menuToggle": true
+  }
+ },
+ "title": "PaperMod",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "header",
+    "h": 120,
+    "hScreens": 0.14,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 53,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "article",
+    "h": 372,
+    "hScreens": 0.44,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 385,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 34,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "article",
+    "h": 143,
+    "hScreens": 0.17,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 133,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 14,
+    "padBottom": 14,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "article",
+    "h": 143,
+    "hScreens": 0.17,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 234,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 14,
+    "padBottom": 14,
+    "role": "text"
+   },
+   {
+    "i": 4,
+    "tag": "article",
+    "h": 143,
+    "hScreens": 0.17,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 130,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 14,
+    "padBottom": 14,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "footer",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 47,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 18,
+    "padBottom": 18,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "text",
+   "text",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.44,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 34,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.17
+  },
+  "type": {
+   "body": 16,
+   "max": 34,
+   "ratio": 2.13,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.417
+    },
+    {
+     "px": 14,
+     "share": 0.327
+    },
+    {
+     "px": 13,
+     "share": 0.119
+    },
+    {
+     "px": 24,
+     "share": 0.074
+    },
+    {
+     "px": 12,
+     "share": 0.047
+    },
+    {
+     "px": 34,
+     "share": 0.015
+    },
+    {
+     "px": 18,
+     "share": 0.001
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.05,
+   "upperShare": 0,
+   "chars": 992
+  },
+  "fonts": [
+   "-apple-system"
+  ],
+  "spacing": {
+   "sectionPadMedian": 14,
+   "padToBody": 0.9,
+   "pads": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    18,
+    18
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.9,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.9
+    },
+    {
+     "hex": "#111111",
+     "share": 0.028
+    },
+    {
+     "hex": "#bbbbbb",
+     "share": 0.024
+    },
+    {
+     "hex": "#666666",
+     "share": 0.021
+    },
+    {
+     "hex": "#888888",
+     "share": 0.016
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 742,
+   "imageShare": 0,
+   "whitespace": 0.9
+  },
+  "nav": {
+   "linksVisible": 9,
+   "linksAll": 9,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.08,
+  0.063,
+  0.5,
+  0.333,
+  0,
+  0,
+  0.355,
+  0.625,
+  0.25,
+  0.05,
+  0,
+  1,
+  0,
+  0.125,
+  0,
+  0.321,
+  0,
+  0.043
+ ],
+ "warnings": []
+}

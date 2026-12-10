@@ -1,0 +1,273 @@
+{
+ "id": "htmldesign-registration-form",
+ "source": "htmldesign",
+ "name": "registration-form",
+ "kind": "home",
+ "page": "https://html.design/download/education-registration-form/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/registration-form/index.html",
+ "measuredAt": "2026-12-10T02:59:45.131Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 811,
+    "hScreens": 0.9,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 76,
+    "buttons": 1,
+    "inputs": 7,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 26,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.9,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 26,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 26,
+   "ratio": 1.63,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.513
+    },
+    {
+     "px": 26,
+     "share": 0.289
+    },
+    {
+     "px": 14,
+     "share": 0.197
+    }
+   ],
+   "weights": [
+    400,
+    600
+   ],
+   "centerShare": 0.59,
+   "upperShare": 0.39,
+   "chars": 76
+  },
+  "fonts": [
+   "-apple-system",
+   "Roboto Slab"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#eeeeee",
+   "bgShare": 0.021,
+   "bgLightness": 0.93,
+   "dark": false,
+   "imageShare": 0.903,
+   "accentShare": 0.035,
+   "accent": "#775533",
+   "palette": [
+    {
+     "hex": "#eeeeee",
+     "share": 0.021
+    },
+    {
+     "hex": "#ddccbb",
+     "share": 0.018
+    },
+    {
+     "hex": "#ccaa88",
+     "share": 0.011
+    },
+    {
+     "hex": "#775533",
+     "share": 0.01
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 76,
+   "imageShare": 0.903,
+   "whitespace": 0.021
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Registration Form - Responsive Template",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "form",
+    "h": 747,
+    "hScreens": 0.89,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 76,
+    "buttons": 1,
+    "inputs": 7,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h2",
+    "align": "center",
+    "padTop": 15,
+    "padBottom": 15,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 0.89,
+   "imgPos": "background",
+   "align": "center",
+   "headSize": 24,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 16,
+   "max": 24,
+   "ratio": 1.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.513
+    },
+    {
+     "px": 24,
+     "share": 0.289
+    },
+    {
+     "px": 14,
+     "share": 0.197
+    }
+   ],
+   "weights": [
+    400,
+    600
+   ],
+   "centerShare": 0.59,
+   "upperShare": 0.39,
+   "chars": 76
+  },
+  "fonts": [
+   "-apple-system",
+   "Roboto Slab"
+  ],
+  "spacing": {
+   "sectionPadMedian": 15,
+   "padToBody": 0.9,
+   "pads": [
+    15,
+    15
+   ]
+  },
+  "color": {
+   "bg": "#eeeeee",
+   "bgShare": 0.04,
+   "bgLightness": 0.93,
+   "dark": false,
+   "imageShare": 0.887,
+   "accentShare": 0.034,
+   "accent": "#222211",
+   "palette": [
+    {
+     "hex": "#eeeeee",
+     "share": 0.04
+    },
+    {
+     "hex": "#222211",
+     "share": 0.015
+    },
+    {
+     "hex": "#000000",
+     "share": 0.015
+    },
+    {
+     "hex": "#666655",
+     "share": 0.012
+    },
+    {
+     "hex": "#554433",
+     "share": 0.011
+    }
+   ],
+   "paletteSize": 5
+  },
+  "density": {
+   "charsPerScreen": 76,
+   "imageShare": 0.887,
+   "whitespace": 0.04
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.063,
+  0.25,
+  0.167,
+  0.75,
+  1,
+  0.272,
+  0.375,
+  0.5,
+  0.59,
+  0.39,
+  0.93,
+  0.14,
+  0.5,
+  0.903,
+  0.03,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

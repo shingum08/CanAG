@@ -1,0 +1,378 @@
+{
+ "id": "hugo-lotusdocs",
+ "source": "hugo",
+ "name": "lotusdocs",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/lotusdocs/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"lotusdocs\" Hugo theme (https://github.com/colinwilson/lotusdocs), MIT",
+ "url": "https://lotusdocs.dev/docs/",
+ "measuredAt": "2026-12-10T03:11:29.242Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.4,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 70,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 1,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 1178,
+    "hScreens": 1.31,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 765,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 40,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 58,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 39,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.31,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 40,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 16,
+   "max": 40,
+   "ratio": 2.5,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.559
+    },
+    {
+     "px": 20,
+     "share": 0.277
+    },
+    {
+     "px": 24,
+     "share": 0.151
+    },
+    {
+     "px": 40,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.1,
+   "upperShare": 0,
+   "chars": 998
+  },
+  "fonts": [
+   "Inter",
+   "material symbols outlined"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1,
+   "pads": [
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.974,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.006,
+   "accent": "#334455",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.974
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 727,
+   "imageShare": 0,
+   "whitespace": 0.974
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 29,
+   "menuToggle": true
+  }
+ },
+ "title": "Documentation | Lotus Docs",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "nav",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 184,
+    "buttons": 8,
+    "inputs": 0,
+    "links": 3,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 70,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 4,
+    "buttons": 4,
+    "inputs": 0,
+    "links": 2,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 2389,
+    "hScreens": 2.83,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 782,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 28,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 3,
+    "tag": "footer",
+    "h": 58,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 39,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 16,
+    "padBottom": 16,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "strip",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "left",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 28,
+   "ratio": 1.99,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.475
+    },
+    {
+     "px": 20,
+     "share": 0.19
+    },
+    {
+     "px": 16,
+     "share": 0.172
+    },
+    {
+     "px": 24,
+     "share": 0.15
+    },
+    {
+     "px": 28,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.15,
+   "upperShare": 0,
+   "chars": 1009
+  },
+  "fonts": [
+   "Inter",
+   "material symbols outlined"
+  ],
+  "spacing": {
+   "sectionPadMedian": 16,
+   "padToBody": 1.1,
+   "pads": [
+    16,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.964,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.008,
+   "accent": "#334455",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.964
+    },
+    {
+     "hex": "#ccdddd",
+     "share": 0.012
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 348,
+   "imageShare": 0,
+   "whitespace": 0.964
+  },
+  "nav": {
+   "linksVisible": 3,
+   "linksAll": 29,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.093,
+  0.188,
+  0.417,
+  0.5,
+  1,
+  0,
+  0.417,
+  0.375,
+  0.5,
+  0.1,
+  0,
+  1,
+  0.024,
+  0.125,
+  0,
+  0.291,
+  0.1,
+  0.097
+ ],
+ "warnings": []
+}

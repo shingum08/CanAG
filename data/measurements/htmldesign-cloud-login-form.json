@@ -1,0 +1,318 @@
+{
+ "id": "htmldesign-cloud-login-form",
+ "source": "htmldesign",
+ "name": "cloud-login-form",
+ "kind": "home",
+ "page": "https://html.design/download/cloud-login-form/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on html.design (https://html.design), CC BY 3.0",
+ "url": "https://download.html.design/demo/cloud-login-form/index.html",
+ "measuredAt": "2026-12-10T02:59:29.105Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 55,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 42,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 549,
+    "hScreens": 0.61,
+    "columns": 2,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 145,
+    "buttons": 3,
+    "inputs": 2,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.06,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 42,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.5
+  },
+  "type": {
+   "body": 14,
+   "max": 42,
+   "ratio": 3,
+   "levels": 7,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.239
+    },
+    {
+     "px": 16,
+     "share": 0.206
+    },
+    {
+     "px": 15,
+     "share": 0.206
+    },
+    {
+     "px": 20,
+     "share": 0.168
+    },
+    {
+     "px": 12,
+     "share": 0.084
+    },
+    {
+     "px": 42,
+     "share": 0.065
+    },
+    {
+     "px": 24,
+     "share": 0.032
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    700
+   ],
+   "centerShare": 0.83,
+   "upperShare": 0,
+   "chars": 155
+  },
+  "fonts": [
+   "Ubuntu"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#00bbff",
+   "bgShare": 0.253,
+   "bgLightness": 0.6,
+   "dark": false,
+   "imageShare": 0.713,
+   "accentShare": 0,
+   "accent": "#44ccff",
+   "palette": [
+    {
+     "hex": "#00bbff",
+     "share": 0.253
+    },
+    {
+     "hex": "#ffffff",
+     "share": 0.032
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 155,
+   "imageShare": 0.713,
+   "whitespace": 0.253
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "title": "Cloud Login Form - Responsive Template",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 55,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 10,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 42,
+    "topHeadTag": "h1",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 596,
+    "hScreens": 0.71,
+    "columns": 1,
+    "imgShare": 1,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 145,
+    "buttons": 3,
+    "inputs": 2,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 24,
+    "topHeadTag": "h3",
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.06,
+   "imgPos": "none",
+   "align": "center",
+   "headSize": 42,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 12,
+   "max": 42,
+   "ratio": 3.5,
+   "levels": 6,
+   "scale": [
+    {
+     "px": 12,
+     "share": 0.29
+    },
+    {
+     "px": 14,
+     "share": 0.239
+    },
+    {
+     "px": 16,
+     "share": 0.206
+    },
+    {
+     "px": 20,
+     "share": 0.168
+    },
+    {
+     "px": 42,
+     "share": 0.065
+    },
+    {
+     "px": 24,
+     "share": 0.032
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    700
+   ],
+   "centerShare": 1,
+   "upperShare": 0,
+   "chars": 155
+  },
+  "fonts": [
+   "Ubuntu"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#00bbff",
+   "bgShare": 0.188,
+   "bgLightness": 0.6,
+   "dark": false,
+   "imageShare": 0.812,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#00bbff",
+     "share": 0.188
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 155,
+   "imageShare": 0.812,
+   "whitespace": 0.188
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": false
+  }
+ },
+ "vector": [
+  0.067,
+  0.125,
+  0.375,
+  0.333,
+  0.05,
+  0,
+  0.5,
+  0.875,
+  0.25,
+  0.83,
+  0,
+  0.6,
+  0,
+  0.25,
+  0.713,
+  0.062,
+  0,
+  0.033
+ ],
+ "warnings": []
+}

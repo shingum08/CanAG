@@ -1,0 +1,485 @@
+{
+ "id": "hugo-hextra",
+ "source": "hugo",
+ "name": "hextra",
+ "kind": "docs",
+ "page": "https://themes.gohugo.io/themes/hextra/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hextra\" Hugo theme (https://github.com/imfing/hextra), MIT",
+ "url": "https://imfing.github.io/hextra/",
+ "measuredAt": "2026-12-10T03:10:59.578Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.7,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 40,
+    "hScreens": 0.04,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 42,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 56,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "nav",
+    "h": 56,
+    "hScreens": 0.06,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 58,
+    "buttons": 3,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 1194,
+    "hScreens": 1.33,
+    "columns": 3,
+    "imgShare": 0.25,
+    "imgs": 3,
+    "imgPos": "none",
+    "chars": 1142,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 48,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 4,
+    "tag": "footer",
+    "h": 201,
+    "hScreens": 0.22,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 52,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "strip",
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1.33,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 48,
+   "columns": 3
+  },
+  "columns": {
+   "max": 3,
+   "mean": 1.4
+  },
+  "type": {
+   "body": 14,
+   "max": 48,
+   "ratio": 3.43,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.709
+    },
+    {
+     "px": 24,
+     "share": 0.141
+    },
+    {
+     "px": 20,
+     "share": 0.057
+    },
+    {
+     "px": 12,
+     "share": 0.04
+    },
+    {
+     "px": 48,
+     "share": 0.034
+    },
+    {
+     "px": 16,
+     "share": 0.013
+    },
+    {
+     "px": 10,
+     "share": 0.005
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.07,
+   "upperShare": 0,
+   "chars": 1294
+  },
+  "fonts": [
+   "ui-sans-serif",
+   "ui-monospace"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.763,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.18,
+   "accentShare": 0.005,
+   "accent": "#0066ee",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.763
+    },
+    {
+     "hex": "#111111",
+     "share": 0.033
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 781,
+   "imageShare": 0.18,
+   "whitespace": 0.763
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 12,
+   "menuToggle": true
+  }
+ },
+ "title": "Hextra",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "aside",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 405,
+    "buttons": 7,
+    "inputs": 0,
+    "links": 41,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 116,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 42,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 1,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 60,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "nav",
+    "h": 56,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 6,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 4,
+    "tag": "main",
+    "h": 2464,
+    "hScreens": 2.92,
+    "columns": 1,
+    "imgShare": 0.37,
+    "imgs": 3,
+    "imgPos": "top",
+    "chars": 1142,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 10,
+    "fixed": false,
+    "topHeadSize": 36,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 32,
+    "padBottom": 32,
+    "role": "text"
+   },
+   {
+    "i": 5,
+    "tag": "footer",
+    "h": 201,
+    "hScreens": 0.24,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 52,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "strip",
+   "strip",
+   "nav",
+   "text",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 36,
+   "ratio": 2.57,
+   "levels": 5,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.771
+    },
+    {
+     "px": 24,
+     "share": 0.111
+    },
+    {
+     "px": 20,
+     "share": 0.045
+    },
+    {
+     "px": 12,
+     "share": 0.036
+    },
+    {
+     "px": 36,
+     "share": 0.027
+    },
+    {
+     "px": 16,
+     "share": 0.01
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700,
+    800
+   ],
+   "centerShare": 0.03,
+   "upperShare": 0,
+   "chars": 1647
+  },
+  "fonts": [
+   "ui-sans-serif"
+  ],
+  "spacing": {
+   "sectionPadMedian": 32,
+   "padToBody": 2.3,
+   "pads": [
+    116,
+    32,
+    32
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.625,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.307,
+   "accentShare": 0.008,
+   "accent": "#0066ee",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.625
+    },
+    {
+     "hex": "#111111",
+     "share": 0.03
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 500,
+   "imageShare": 0.307,
+   "whitespace": 0.625
+  },
+  "nav": {
+   "linksVisible": 2,
+   "linksAll": 12,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.113,
+  0.313,
+  0.35,
+  0.5,
+  1,
+  0,
+  0.572,
+  0.625,
+  0.5,
+  0.07,
+  0,
+  1,
+  0.02,
+  0.25,
+  0.18,
+  0.312,
+  0,
+  0.11
+ ],
+ "warnings": []
+}

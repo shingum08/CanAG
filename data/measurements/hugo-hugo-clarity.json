@@ -1,0 +1,382 @@
+{
+ "id": "hugo-hugo-clarity",
+ "source": "hugo",
+ "name": "hugo-clarity",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-clarity/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-clarity\" Hugo theme (https://github.com/chipzoller/hugo-clarity), MIT",
+ "url": "https://neonmirrors.net/",
+ "measuredAt": "2026-12-10T03:11:35.141Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 4.9,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 4262,
+    "hScreens": 4.74,
+    "columns": 2,
+    "imgShare": 0.09,
+    "imgs": 20,
+    "imgPos": "none",
+    "chars": 4927,
+    "buttons": 64,
+    "inputs": 1,
+    "links": 80,
+    "fixed": false,
+    "topHeadSize": 31,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "header",
+    "h": 62,
+    "hScreens": 0.07,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 64,
+    "buttons": 0,
+    "inputs": 1,
+    "links": 11,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 95,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 107,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "nav",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 4.74,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 31,
+   "columns": 2
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.67
+  },
+  "type": {
+   "body": 18,
+   "max": 31,
+   "ratio": 1.71,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 18,
+     "share": 0.823
+    },
+    {
+     "px": 26,
+     "share": 0.081
+    },
+    {
+     "px": 14,
+     "share": 0.042
+    },
+    {
+     "px": 13,
+     "share": 0.039
+    },
+    {
+     "px": 31,
+     "share": 0.01
+    },
+    {
+     "px": 11,
+     "share": 0.004
+    }
+   ],
+   "weights": [
+    300,
+    400
+   ],
+   "centerShare": 0,
+   "upperShare": 0.06,
+   "chars": 5098
+  },
+  "fonts": [
+   "Metropolis"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 1.3,
+   "pads": [
+    24,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.888,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.048,
+   "accentShare": 0.013,
+   "accent": "#0077bb",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.888
+    },
+    {
+     "hex": "#002233",
+     "share": 0.014
+    },
+    {
+     "hex": "#0077bb",
+     "share": 0.011
+    },
+    {
+     "hex": "#555555",
+     "share": 0.01
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 1045,
+   "imageShare": 0.048,
+   "whitespace": 0.888
+  },
+  "nav": {
+   "linksVisible": 27,
+   "linksAll": 55,
+   "menuToggle": true
+  }
+ },
+ "title": "Neon Mirrors",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 10.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "main",
+    "h": 8334,
+    "hScreens": 9.87,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 4927,
+    "buttons": 64,
+    "inputs": 1,
+    "links": 80,
+    "fixed": false,
+    "topHeadSize": 31,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "header",
+    "h": 52,
+    "hScreens": 0.06,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 64,
+    "buttons": 0,
+    "inputs": 1,
+    "links": 11,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "footer",
+    "h": 160,
+    "hScreens": 0.19,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 107,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 24,
+    "padBottom": 24,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "nav",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 9.87,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 31,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 18,
+   "max": 31,
+   "ratio": 1.71,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 18,
+     "share": 0.823
+    },
+    {
+     "px": 26,
+     "share": 0.081
+    },
+    {
+     "px": 14,
+     "share": 0.042
+    },
+    {
+     "px": 13,
+     "share": 0.039
+    },
+    {
+     "px": 31,
+     "share": 0.01
+    },
+    {
+     "px": 11,
+     "share": 0.004
+    }
+   ],
+   "weights": [
+    300,
+    400
+   ],
+   "centerShare": 0,
+   "upperShare": 0.06,
+   "chars": 5098
+  },
+  "fonts": [
+   "Metropolis"
+  ],
+  "spacing": {
+   "sectionPadMedian": 24,
+   "padToBody": 1.3,
+   "pads": [
+    24,
+    24
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.899,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0.024,
+   "accent": "#0077bb",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.899
+    },
+    {
+     "hex": "#0077bb",
+     "share": 0.021
+    },
+    {
+     "hex": "#555555",
+     "share": 0.02
+    },
+    {
+     "hex": "#cceeee",
+     "share": 0.019
+    }
+   ],
+   "paletteSize": 4
+  },
+  "density": {
+   "charsPerScreen": 505,
+   "imageShare": 0,
+   "whitespace": 0.899
+  },
+  "nav": {
+   "linksVisible": 27,
+   "linksAll": 55,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.327,
+  0.188,
+  0.417,
+  0.333,
+  1,
+  0,
+  0.285,
+  0.5,
+  0.25,
+  0,
+  0.06,
+  1,
+  0.052,
+  0.5,
+  0.048,
+  0.418,
+  0.13,
+  0.337
+ ],
+ "warnings": []
+}

@@ -1,0 +1,354 @@
+{
+ "id": "hugo-hugo-fraktur-theme",
+ "source": "hugo",
+ "name": "hugo-fraktur-theme",
+ "kind": "blog",
+ "page": "https://themes.gohugo.io/themes/hugo-fraktur-theme/",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by the \"hugo-fraktur-theme\" Hugo theme (https://github.com/nthnbch/hugo-fraktur-theme), MIT",
+ "url": "https://nathan.swiss",
+ "measuredAt": "2026-12-10T03:14:53.785Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 71,
+    "hScreens": 0.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 20,
+    "buttons": 1,
+    "inputs": 0,
+    "links": 4,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 21,
+    "padBottom": 21,
+    "role": "nav"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 300,
+    "hScreens": 0.33,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 232,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 165,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 99,
+    "hScreens": 0.11,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 78,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 34,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "nav",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.33,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 165,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 18,
+   "max": 165,
+   "ratio": 9.17,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 18,
+     "share": 0.661
+    },
+    {
+     "px": 14,
+     "share": 0.206
+    },
+    {
+     "px": 13,
+     "share": 0.091
+    },
+    {
+     "px": 165,
+     "share": 0.042
+    }
+   ],
+   "weights": [
+    400,
+    600
+   ],
+   "centerShare": 0,
+   "upperShare": 0,
+   "chars": 330
+  },
+  "fonts": [
+   "Inter",
+   "UnifrakturCook"
+  ],
+  "spacing": {
+   "sectionPadMedian": 21,
+   "padToBody": 1.2,
+   "pads": [
+    21,
+    21,
+    34
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.956,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.956
+    },
+    {
+     "hex": "#000000",
+     "share": 0.031
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 330,
+   "imageShare": 0,
+   "whitespace": 0.956
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "title": "Nathan Buache — Senior Test Manager & QA Specialist in Lausanne, Switzerland",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 57,
+    "hScreens": 0.07,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 4,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 13,
+    "padBottom": 13,
+    "role": "strip"
+   },
+   {
+    "i": 1,
+    "tag": "main",
+    "h": 239,
+    "hScreens": 0.28,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 232,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 3,
+    "fixed": false,
+    "topHeadSize": 66,
+    "topHeadTag": "h1",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 122,
+    "hScreens": 0.14,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 78,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 6,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 21,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "strip",
+   "hero",
+   "footer"
+  ],
+  "hero": {
+   "hScreens": 0.28,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 66,
+   "columns": 1
+  },
+  "columns": {
+   "max": 1,
+   "mean": 1
+  },
+  "type": {
+   "body": 14,
+   "max": 66,
+   "ratio": 4.74,
+   "levels": 3,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.847
+    },
+    {
+     "px": 13,
+     "share": 0.096
+    },
+    {
+     "px": 66,
+     "share": 0.045
+    },
+    {
+     "px": 0,
+     "share": 0.013
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0,
+   "chars": 314
+  },
+  "fonts": [
+   "Inter",
+   "UnifrakturCook",
+   "Arial"
+  ],
+  "spacing": {
+   "sectionPadMedian": 13,
+   "padToBody": 0.9,
+   "pads": [
+    13,
+    13,
+    21
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.955,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.955
+    },
+    {
+     "hex": "#000000",
+     "share": 0.018
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 314,
+   "imageShare": 0,
+   "whitespace": 0.955
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.067,
+  0.188,
+  0.25,
+  0.167,
+  0.275,
+  0,
+  1,
+  0.5,
+  0.5,
+  0,
+  0,
+  1,
+  0,
+  0.25,
+  0,
+  0.132,
+  0.12,
+  0.033
+ ],
+ "warnings": []
+}

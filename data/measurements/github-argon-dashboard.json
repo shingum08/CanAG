@@ -1,0 +1,586 @@
+{
+ "id": "github-argon-dashboard",
+ "source": "github",
+ "name": "argon-dashboard",
+ "kind": "app",
+ "page": "https://github.com/creativetimofficial/argon-dashboard",
+ "license": "MIT",
+ "attribution": "Layout structure inspired by creativetimofficial/argon-dashboard (https://github.com/creativetimofficial/argon-dashboard), MIT",
+ "url": "https://demos.creative-tim.com/argon-dashboard/pages/dashboard.html",
+ "measuredAt": "2026-12-10T03:03:16.999Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 1.2,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 300,
+    "hScreens": 0.33,
+    "columns": 1,
+    "imgShare": 0.04,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 75,
+    "hScreens": 0.08,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 129,
+    "buttons": 0,
+    "inputs": 1,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 141,
+    "hScreens": 0.16,
+    "columns": 4,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 144,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 403,
+    "hScreens": 0.45,
+    "columns": 2,
+    "imgShare": 0.79,
+    "imgs": 2,
+    "imgPos": "left",
+    "chars": 130,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "split"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 322,
+    "hScreens": 0.36,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 346,
+    "buttons": 5,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "cta"
+   },
+   {
+    "i": 5,
+    "tag": "footer",
+    "h": 42,
+    "hScreens": 0.05,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 81,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "left",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "text",
+   "nav",
+   "strip",
+   "split",
+   "cta",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 4,
+   "mean": 2
+  },
+  "type": {
+   "body": 14,
+   "max": 20,
+   "ratio": 1.43,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.47
+    },
+    {
+     "px": 16,
+     "share": 0.254
+    },
+    {
+     "px": 12,
+     "share": 0.22
+    },
+    {
+     "px": 20,
+     "share": 0.056
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.24,
+   "upperShare": 0.05,
+   "chars": 1181
+  },
+  "fonts": [
+   "Open Sans"
+  ],
+  "spacing": {
+   "sectionPadMedian": 8,
+   "padToBody": 0.6,
+   "pads": [
+    8,
+    8,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.613,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.245,
+   "accentShare": 0.125,
+   "accent": "#334466",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.613
+    },
+    {
+     "hex": "#334466",
+     "share": 0.116
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 985,
+   "imageShare": 0.245,
+   "whitespace": 0.613
+  },
+  "nav": {
+   "linksVisible": 5,
+   "linksAll": 8,
+   "menuToggle": false
+  }
+ },
+ "title": "Argon Dashboard 3 by Creative Tim",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 2.3,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 300,
+    "hScreens": 0.36,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 1,
+    "tag": "nav",
+    "h": 123,
+    "hScreens": 0.15,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 23,
+    "buttons": 0,
+    "inputs": 1,
+    "links": 2,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 8,
+    "padBottom": 8,
+    "role": "nav"
+   },
+   {
+    "i": 2,
+    "tag": "aside",
+    "h": 812,
+    "hScreens": 0.96,
+    "columns": 1,
+    "imgShare": 0.04,
+    "imgs": 1,
+    "imgPos": "none",
+    "chars": 144,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 11,
+    "fixed": true,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   },
+   {
+    "i": 3,
+    "tag": "div",
+    "h": 115,
+    "hScreens": 0.14,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 39,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 4,
+    "tag": "div",
+    "h": 115,
+    "hScreens": 0.14,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 36,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 5,
+    "tag": "div",
+    "h": 115,
+    "hScreens": 0.14,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 38,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 6,
+    "tag": "div",
+    "h": 115,
+    "hScreens": 0.14,
+    "columns": 2,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 31,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "strip"
+   },
+   {
+    "i": 7,
+    "tag": "div",
+    "h": 427,
+    "hScreens": 0.51,
+    "columns": 1,
+    "imgShare": 0.6,
+    "imgs": 1,
+    "imgPos": "background",
+    "chars": 28,
+    "buttons": 2,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "cta"
+   },
+   {
+    "i": 8,
+    "tag": "div",
+    "h": 309,
+    "hScreens": 0.37,
+    "columns": 3,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 235,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "grid"
+   },
+   {
+    "i": 9,
+    "tag": "div",
+    "h": 322,
+    "hScreens": 0.38,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 111,
+    "buttons": 5,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "cta"
+   },
+   {
+    "i": 10,
+    "tag": "footer",
+    "h": 87,
+    "hScreens": 0.1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 81,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 5,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "center",
+    "padTop": 16,
+    "padBottom": 0,
+    "role": "footer"
+   }
+  ],
+  "sequence": [
+   "text",
+   "nav",
+   "text",
+   "strip",
+   "strip",
+   "strip",
+   "strip",
+   "cta",
+   "grid",
+   "cta",
+   "footer"
+  ],
+  "hero": null,
+  "columns": {
+   "max": 3,
+   "mean": 1.55
+  },
+  "type": {
+   "body": 14,
+   "max": 20,
+   "ratio": 1.43,
+   "levels": 4,
+   "scale": [
+    {
+     "px": 14,
+     "share": 0.514
+    },
+    {
+     "px": 12,
+     "share": 0.229
+    },
+    {
+     "px": 16,
+     "share": 0.214
+    },
+    {
+     "px": 20,
+     "share": 0.043
+    }
+   ],
+   "weights": [
+    400,
+    500,
+    600,
+    700
+   ],
+   "centerShare": 0.32,
+   "upperShare": 0.05,
+   "chars": 1026
+  },
+  "fonts": [
+   "Open Sans"
+  ],
+  "spacing": {
+   "sectionPadMedian": 8,
+   "padToBody": 0.6,
+   "pads": [
+    8,
+    8,
+    16
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.74,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.133,
+   "accentShare": 0.103,
+   "accent": "#334466",
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.74
+    },
+    {
+     "hex": "#334466",
+     "share": 0.092
+    }
+   ],
+   "paletteSize": 2
+  },
+  "density": {
+   "charsPerScreen": 451,
+   "imageShare": 0.133,
+   "whitespace": 0.74
+  },
+  "nav": {
+   "linksVisible": 2,
+   "linksAll": 8,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.08,
+  0.375,
+  0.5,
+  0.667,
+  0,
+  0,
+  0.238,
+  0.5,
+  0.25,
+  0.24,
+  0.05,
+  1,
+  0.5,
+  0.25,
+  0.245,
+  0.394,
+  0.06,
+  0.077
+ ],
+ "warnings": []
+}

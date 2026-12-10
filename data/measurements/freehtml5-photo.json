@@ -1,0 +1,284 @@
+{
+ "id": "freehtml5-photo",
+ "source": "freehtml5",
+ "name": "photo",
+ "kind": "home",
+ "page": "https://freehtml5.co/photo-free-website-template-using-bootstrap-for-photographer/",
+ "license": "CC BY 3.0",
+ "attribution": "Template structure based on FreeHTML5.co (https://freehtml5.co), CC BY 3.0, modified",
+ "url": "https://demos.freehtml5.co/photo/",
+ "measuredAt": "2026-12-10T03:08:04.249Z",
+ "pc": {
+  "viewport": "pc",
+  "lengthScreens": 2.8,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 2492,
+    "hScreens": 2.77,
+    "columns": 4,
+    "imgShare": 1,
+    "imgs": 30,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 30,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   }
+  ],
+  "sequence": [
+   "hero"
+  ],
+  "hero": {
+   "hScreens": 2.77,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 4
+  },
+  "columns": {
+   "max": 4,
+   "mean": 4
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 1,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.981
+    },
+    {
+     "px": 30,
+     "share": 0.012
+    },
+    {
+     "px": 13,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0.01,
+   "chars": 672
+  },
+  "fonts": [
+   "Varela Round"
+  ],
+  "spacing": {
+   "sectionPadMedian": 0,
+   "padToBody": 0,
+   "pads": []
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.035,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.965,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.035
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 240,
+   "imageShare": 0.965,
+   "whitespace": 0.035
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "title": "Photo — Free Website Template, Free HTML5 Template by gettemplates.co",
+ "placeholder": false,
+ "mobile": {
+  "viewport": "mobile",
+  "lengthScreens": 3.1,
+  "overflowX": false,
+  "sections": [
+   {
+    "i": 0,
+    "tag": "div",
+    "h": 844,
+    "hScreens": 1,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "hero"
+   },
+   {
+    "i": 1,
+    "tag": "div",
+    "h": 2607,
+    "hScreens": 3.09,
+    "columns": 2,
+    "imgShare": 0.9,
+    "imgs": 30,
+    "imgPos": "none",
+    "chars": 0,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 30,
+    "fixed": false,
+    "topHeadSize": 0,
+    "topHeadTag": null,
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 15,
+    "role": "gallery"
+   },
+   {
+    "i": 2,
+    "tag": "div",
+    "h": 912,
+    "hScreens": 1.08,
+    "columns": 1,
+    "imgShare": 0,
+    "imgs": 0,
+    "imgPos": "none",
+    "chars": 667,
+    "buttons": 0,
+    "inputs": 0,
+    "links": 8,
+    "fixed": false,
+    "topHeadSize": 30,
+    "topHeadTag": "h2",
+    "align": "start",
+    "padTop": 0,
+    "padBottom": 0,
+    "role": "text"
+   }
+  ],
+  "sequence": [
+   "hero",
+   "gallery",
+   "text"
+  ],
+  "hero": {
+   "hScreens": 1,
+   "imgPos": "none",
+   "align": "start",
+   "headSize": 0,
+   "columns": 1
+  },
+  "columns": {
+   "max": 2,
+   "mean": 1.33
+  },
+  "type": {
+   "body": 16,
+   "max": 30,
+   "ratio": 1.88,
+   "levels": 1,
+   "scale": [
+    {
+     "px": 16,
+     "share": 0.981
+    },
+    {
+     "px": 30,
+     "share": 0.012
+    },
+    {
+     "px": 13,
+     "share": 0.007
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "centerShare": 0.01,
+   "upperShare": 0.01,
+   "chars": 672
+  },
+  "fonts": [
+   "Varela Round"
+  ],
+  "spacing": {
+   "sectionPadMedian": 15,
+   "padToBody": 0.9,
+   "pads": [
+    15
+   ]
+  },
+  "color": {
+   "bg": "#ffffff",
+   "bgShare": 0.107,
+   "bgLightness": 1,
+   "dark": false,
+   "imageShare": 0.893,
+   "accentShare": 0,
+   "accent": null,
+   "palette": [
+    {
+     "hex": "#ffffff",
+     "share": 0.107
+    }
+   ],
+   "paletteSize": 1
+  },
+  "density": {
+   "charsPerScreen": 216,
+   "imageShare": 0.893,
+   "whitespace": 0.107
+  },
+  "nav": {
+   "linksVisible": 0,
+   "linksAll": 0,
+   "menuToggle": true
+  }
+ },
+ "vector": [
+  0.187,
+  0.063,
+  1,
+  0.667,
+  1,
+  0,
+  0.313,
+  0.125,
+  0.25,
+  0.01,
+  0.01,
+  1,
+  0,
+  0.125,
+  0.965,
+  0.096,
+  0,
+  0.103
+ ],
+ "warnings": []
+}
