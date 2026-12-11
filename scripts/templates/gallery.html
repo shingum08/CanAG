@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CanAG 새 템플릿 고르기</title>
+<meta name="claude:search" content="자동으로 만든 포스터·인스타그램 템플릿 시안 200장을 격자로 보여 주고, 새 레퍼런스로 넣을 만한 것을 좋음·별로로 고르게 하는 고르기 화면. 주제·구성·분위기로 거를 수 있음. 무드보드, 레퍼런스 고르기와 비슷합니다.">
+<style>
+/* VOICE: 작업대 위에 펼친 시안 더미. 시안이 주인공, 틀은 물러남.
+   IDEA: 고른 것에 초록 핀, 뺀 것은 흐리게.
+   COLOUR/TYPE: 밝은 회색 작업대, 먹색, 초록 = 좋음. 시스템 고딕. */
+:root{color-scheme:light dark;--bg:light-dark(#efeeea,#141414);--card:light-dark(#fff,#1d1d1d);--ink:light-dark(#151515,#ebeae6);--mute:light-dark(#6a6862,#9a988f);--line:light-dark(#d9d7cf,#2f2f2f);--good:#1a7f37;--no:#9a988f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--ink);padding:12px max(2.5vw,12px)}
+.top h1{margin:0;font-size:clamp(20px,2.6vw,28px);line-height:1.15}
+.top p{margin:4px 0 0;color:var(--mute);font-size:13.5px;max-width:90ch}
+.bar{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:13.5px}
+.bar b{font-variant-numeric:tabular-nums}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:3px 11px;font-size:13px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select{font:inherit;font-size:13px;padding:3px 6px;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:6px}
+.save{color:var(--mute)}
+main{padding:14px max(2.5vw,12px) 80px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:3px solid transparent;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.card.good{border-color:var(--good)}.card.no{opacity:.38}
+.shot{border:0;padding:0;background:none;display:block}
+.shot img{display:block;width:100%;aspect-ratio:1080/1440;object-fit:cover;object-position:top;border-radius:4px;background:var(--line)}
+.meta{font-size:12px;color:var(--mute);line-height:1.35}
+.meta b{color:var(--ink);font-weight:600}
+.ctl{display:flex;gap:6px}
+.ctl button{flex:1;border:1.5px solid var(--line);background:transparent;border-radius:6px;padding:5px 0;font-size:13px}
+.ctl .g[aria-pressed=true]{background:var(--good);border-color:var(--good);color:#fff}
+.ctl .n[aria-pressed=true]{background:var(--no);border-color:var(--no);color:#fff}
+#view{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;gap:24px;z-index:9;padding:20px}
+#view[hidden]{display:none}#view img{max-width:min(70vw,720px);max-height:92vh}
+#view .side{color:#eee;max-width:300px;font-size:14px;line-height:1.6}
+#view .side button{margin:6px 6px 0 0;border:1.5px solid #888;background:transparent;color:#fff;border-radius:6px;padding:6px 12px}
+#view .side .g[aria-pressed=true]{background:var(--good);border-color:var(--good)}
+#close{position:absolute;top:12px;right:16px;background:#fff;color:#111;border:0;border-radius:6px;padding:8px 14px}
+@media (max-width:720px){#view{flex-direction:column}#view img{max-width:92vw;max-height:70vh}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>새 템플릿 200장 — 레퍼런스로 넣을 것 고르기</h1>
+  <p>창고의 구성 카드 16종 × 분위기 카드 × 그림을 생성기로 조합해 만들고, 자동 검수(글자 잘림·겹침·대비)를 통과한 것만 모았습니다. 문구는 모두 지어낸 예시입니다. 새 레퍼런스로 넣을 만하면 <b style="color:var(--good)">좋음</b>, 아니면 <b>별로</b>. 누르면 크게 보입니다.</p>
+  <div class="bar">
+    <span>좋음 <b id="nGood">0</b> · 별로 <b id="nNo">0</b> · 남음 <b id="nLeft">0</b></span>
+    <div class="chips" role="group" aria-label="보기">
+      <button class="chip" data-show="all" aria-pressed="true">전체</button><button class="chip" data-show="left" aria-pressed="false">아직 안 본 것</button><button class="chip" data-show="good" aria-pressed="false">좋음만</button>
+    </div>
+    <label>주제 <select id="fTheme"><option value="">전체</option></select></label>
+    <label>구성 <select id="fComp"><option value="">전체</option></select></label>
+    <label>분위기 <select id="fCat"><option value="">전체</option></select></label>
+    <span class="save" id="save">저장 연결 중…</span>
+  </div>
+</header>
+<main><div class="grid" id="grid" aria-live="polite">불러오는 중…</div></main>
+<div id="view" hidden role="dialog" aria-label="크게 보기"><button id="close">닫기</button><img id="big" alt=""><div class="side" id="side"></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks';
+let picks={};try{picks=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(picks))}catch(e){}};
+const CAT={classic:'클래식·빈티지',neon:'네온',cyberpunk:'사이버펑크',hiphop:'힙합·스트릿',graffiti:'그래피티',y2k:'Y2K',brutal:'브루탈리즘',acid:'애시드',vapor:'베이퍼웨이브',pixel:'레트로 게임'};
+function fill(sel,vals,label){sel.innerHTML='<option value="">전체</option>'+vals.map(v=>`<option value="${esc(v)}">${esc(label?label(v):v)}</option>`).join('')}
+function visible(){const ft=$('#fTheme').value,fc=$('#fComp').value,fk=$('#fCat').value;
+  return data.items.filter(it=>(!ft||it.themeName===ft)&&(!fc||it.compName===fc)&&(!fk||it.category===fk)&&(show==='all'||(show==='left'&&!picks[it.id]?.pick)||(show==='good'&&picks[it.id]?.pick==='good')))}
+function render(){
+  const list=visible();
+  $('#grid').innerHTML=list.length?list.map(it=>`<article class="card" data-id="${esc(it.id)}">
+   <button class="shot" data-act="view" aria-label="${esc(it.id)} 크게 보기"><img loading="lazy" src="img/${esc(it.id)}.jpg" alt="${esc(it.themeName)} 템플릿, ${esc(it.compName)}"></button>
+   <div class="meta"><b>${esc(it.themeName)}</b> · ${esc(it.compName)}<br>${esc(CAT[it.category]||it.category)} · ${esc(it.size==='poster'?'포스터':'인스타')}</div>
+   <div class="ctl"><button class="g" data-act="good" aria-pressed="false">좋음</button><button class="n" data-act="no" aria-pressed="false">별로</button></div></article>`).join(''):'<p>조건에 맞는 시안이 없습니다.</p>';
+  paint();
+}
+function paint(){
+  let g=0,n=0;for(const it of data.items){const p=picks[it.id]?.pick;if(p==='good')g++;else if(p==='no')n++}
+  $('#nGood').textContent=g;$('#nNo').textContent=n;$('#nLeft').textContent=data.items.length-g-n;
+  document.querySelectorAll('.card').forEach(c=>{const p=picks[c.dataset.id]?.pick;c.classList.toggle('good',p==='good');c.classList.toggle('no',p==='no');
+    c.querySelector('.g').setAttribute('aria-pressed',p==='good');c.querySelector('.n').setAttribute('aria-pressed',p==='no')});
+  if(cur)side(cur);
+}
+function side(id){const it=data.items.find(x=>x.id===id);const p=picks[id]?.pick;
+  $('#side').innerHTML=`<b>${esc(it.themeName)}</b><br>구성: ${esc(it.compName)}<br>분위기: ${esc(it.moodName)}<br>글꼴: ${esc(it.fonts)}<br>${esc(it.size==='poster'?'포스터 1080×1528':'인스타 1080×1350')}<br><button class="g" data-vact="good" aria-pressed="${p==='good'}">좋음</button><button data-vact="no" aria-pressed="${p==='no'}">별로</button><button data-vact="next">다음 →</button>`}
+function open(id){cur=id;$('#big').src=`img/${id}.jpg`;$('#big').alt='템플릿 '+id;$('#view').hidden=false;side(id);$('#close').focus()}
+async function store(id){saveLocal();if(!db)return;$('#save').textContent='저장 중…';
+  try{await db.doc('picks/'+id).set({...picks[id],id,at:new Date().toISOString()});$('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음'}catch(e){$('#save').textContent='저장 실패 — 이 브라우저에만 남음'}}
+function set(id,v){const p=picks[id]||(picks[id]={pick:null});p.pick=p.pick===v?null:v;paint();store(id)}
+document.addEventListener('click',e=>{const s=e.target.closest('[data-show]');if(s){show=s.dataset.show;document.querySelectorAll('[data-show]').forEach(x=>x.setAttribute('aria-pressed',x===s));render();return}
+  const v=e.target.closest('[data-vact]');if(v){const a=v.dataset.vact;if(a==='next'){const l=visible();const i=l.findIndex(x=>x.id===cur);if(l[i+1])open(l[i+1].id);else $('#view').hidden=true}else set(cur,a);return}
+  const b=e.target.closest('[data-act]');if(!b)return;const id=b.closest('.card').dataset.id;
+  if(b.dataset.act==='view')open(id);else set(id,b.dataset.act)});
+['#fTheme','#fComp','#fCat'].forEach(s=>$(s).addEventListener('change',render));
+$('#close').onclick=()=>{$('#view').hidden=true;cur=null};$('#view').addEventListener('click',e=>{if(e.target.id==='view'){$('#view').hidden=true;cur=null}});
+document.addEventListener('keydown',e=>{if($('#view').hidden)return;if(e.key==='Escape'){$('#view').hidden=true;cur=null}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const l=visible();const i=l.findIndex(x=>x.id===cur);const j=e.key==='ArrowRight'?i+1:i-1;if(l[j])open(l[j].id)}else if(e.key==='1')set(cur,'good');else if(e.key==='2')set(cur,'no')});
+fetch('data.json').then(r=>r.json()).then(d=>{data=d;
+  fill($('#fTheme'),[...new Set(d.items.map(i=>i.themeName))]);fill($('#fComp'),[...new Set(d.items.map(i=>i.compName))].sort());fill($('#fCat'),[...new Set(d.items.map(i=>i.category))],v=>CAT[v]||v);render()})
+ .catch(()=>{$('#grid').textContent='불러오지 못했습니다. 새로 고침해 주세요.'});
+const timer=setTimeout(()=>{if(!db)$('#save').textContent='이 브라우저에만 저장됨'},10000);
+(async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}
+  if(!db){clearTimeout(timer);$('#save').textContent='이 브라우저에만 저장됨';return}
+  db.collection('picks').onSnapshot(snap=>{clearTimeout(timer);if(snap.metadata?.fromCache&&!snap.docs.length)return;
+    for(const s of snap.docs){const v=s.data();if(v&&v.id)picks[v.id]={pick:v.pick||null}}saveLocal();if(data)paint();$('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음'},
+    ()=>{clearTimeout(timer);$('#save').textContent='저장 연결 실패 — 이 브라우저에만 남음'})})();
+}
+</script>
+</body>
+</html>
