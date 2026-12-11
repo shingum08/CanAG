@@ -26,7 +26,10 @@ fs.writeFileSync(path.join(site, 'data.json'), JSON.stringify({ at: man.at, item
 const arg = (k) => process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : null;
 let html = fs.readFileSync(path.join(ROOT, 'scripts/templates/gallery.html'), 'utf8');
 const round = arg('round');
-if (round === '4') {
+if (round === '5') {
+  html = html.replace('고르기 2차</title>', '고르기 5차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 5차 ${items.length}장 — 레퍼런스 44장에서 배운 것 반영</h1>`)
+    .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>보내 주신 레퍼런스 44장을 재 보니 35장이 <b>한글 제목이 주인공</b>이었고, 한글 굵은 제목은 자간을 -0.075em 정도로 바짝 좁혔습니다. 그래서 <b>한글 주인공 레시피 5벌</b>(검은고딕, 검은고딕 기울임, 본고딕 900, 본명조 900, 붓글씨)을 더하고, 위 머리 선·아래 선 틀을 넣었습니다. 제목이 작게 줄어든 시안은 자동으로 뺐습니다. 4차는 건너뛰고 이것만 평가하셔도 됩니다. 세 가지로 평가해 주세요: <b>디자인</b> 좋음·별로 / <b>분위기</b> 어울림·어색함 / <b>폰트</b> 좋음·별로. 큰 화면에서는 키보드 1·2(디자인) 3·4(분위기) 5·6(폰트) →(다음).</p>');
+} else if (round === '4') {
   html = html.replace('고르기 2차</title>', '고르기 4차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 4차 ${items.length}장 — 타이포 레시피 적용</h1>`)
     .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>견본으로 보신 <b>타이포 레시피 15벌</b>(글꼴·대소문자·자간·줄 간격·효과를 한 벌로 맞춘 것)을 주제에 맞게 골라 썼습니다. 색은 사진에서 뽑고, 사진 자리·모양은 매번 새로 조합했습니다. 아래 "구성" 고르기에서 레시피별로 볼 수 있습니다. 문구는 지어낸 예시입니다. 세 가지로 평가해 주세요: <b>디자인</b> 좋음·별로 / <b>분위기</b> 어울림·어색함 / <b>폰트</b> 좋음·별로. 애매하면 비워 두셔도 됩니다. 큰 화면에서는 키보드 1·2(디자인) 3·4(분위기) 5·6(폰트) →(다음).</p>');
 } else if (round === '3') {
