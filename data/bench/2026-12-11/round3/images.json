@@ -1,0 +1,15 @@
+{
+ "_설명": "3차 CanvaAG 시안에 쓴 그림. 모두 학교 PC에서 FLUX.1 schnell(Apache-2.0)로 생성(data/images/manifest.json) 후 scripts/images/treat.py로 처리. 그림 파일은 workspace/bench3/img/ (git 제외).",
+ "p1-mic.jpg": ["hiphop2/mic-hand-photo-flux-s2.png", "--crop 700x900@0.5,0.45 --duotone #1c1b22,#e2c047 --contrast 1.15 --grain 0.06"],
+ "p1-turn.jpg": ["hiphop2/turntable-photo-flux-s2.png", "--crop 720x560@0.5,0.55 --mono --contrast 1.35 --grain 0.06"],
+ "p1-crowd.jpg": ["hiphop/crowd-silhouette-flux-s3.png", "--crop 760x520@0.5,0.45 --halftone 8,#1c1b22,#fafaf8"],
+ "p2-cap.png / p2-shoes.png": ["hiphop2/props-cartoon-flux-s1.png", "--ai-cutout, 위아래로 나눔"],
+ "p3-crowd.jpg": ["hiphop/crowd-silhouette-flux-s3.png", "--crop 1400x900 --mono --contrast 1.35 --grain 0.08"],
+ "p3-mic.jpg": ["hiphop2/mic-hand-photo-flux-s1.png", "--crop 560x760@0.5,0.4 --mono --contrast 1.2 --grain 0.06"],
+ "s1-bread.jpg": ["saltbread2/bread2-photo-flux-s1.png", "--crop 900x900@0.6,0.55 --contrast 1.05"],
+ "s2-bread.jpg": ["saltbread2/bread2-photo-flux-s2.png", "--crop 520x900@0.55,0.55 --tint #eabda8,0.12"],
+ "s3-bread.png": ["saltbread2/bread2-watercolor-flux-s1.png", "--ai-cutout"],
+ "w1-room.jpg": ["gallery/light-room-flux-s3.png", "--crop 820x810@0.5,0.55 --mono --contrast 1.1 --grain 0.03"],
+ "w2-stairs.jpg": ["gallery/light-stairs-flux-s3.png", "--crop 1440x810 --mono --contrast 1.1 --grain 0.04"],
+ "w3-curtain.jpg": ["gallery/light-curtain-flux-s1.png", "--crop 640x800@0.45,0.5 --mono --grain 0.03"]
+}

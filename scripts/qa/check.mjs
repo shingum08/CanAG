@@ -55,6 +55,7 @@ function inPage() {
     const el = n.parentElement; if (!els.has(el)) els.set(el, []); els.get(el).push(n);
   }
   let id = 0;
+  const elOf = [];
   for (const [el, nodes] of els) {
     const cs = getComputedStyle(el);
     if (cs.visibility === 'hidden' || cs.display === 'none') continue;
@@ -75,6 +76,7 @@ function inPage() {
     }
     const offscreen = box[0] < -1 || box[1] < -1 || box[2] > W + 1 || box[3] > H + 1;
     const strokeW = parseFloat(cs.webkitTextStrokeWidth || '0');
+    elOf.push(el);
     out.texts.push({
       id: id++, text: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 60), full: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 400),
       lines, box, clipped, offscreen, fontSize: parseFloat(cs.fontSize), fontWeight: cs.fontWeight,
@@ -82,6 +84,8 @@ function inPage() {
       clipText: /text/.test(cs.webkitBackgroundClip || cs.backgroundClip || ''), opacity: op,
     });
   }
+  // 한 덩어리(조상·자손) 관계: 같은 줄 안의 작은 단위 글자("3,800" + "원")는 겹침 검사에서 뺀다
+  for (const t of out.texts) t.kin = out.texts.filter(u => u !== t && (elOf[t.id].contains(elOf[u.id]) || elOf[u.id].contains(elOf[t.id]))).map(u => u.id);
   for (const el of document.querySelectorAll('body *')) {
     const cs = getComputedStyle(el); const r = el.getBoundingClientRect();
     if (r.width * r.height < W * H * 0.01) continue;
@@ -138,13 +142,15 @@ export async function checkFile(browser, file, { size, must = [], outDir } = {})
 
   // 1) 잘림·화면 밖
   for (const t of m.texts) {
-    const lv = ticker(t) ? 'warn' : 'error', note = lv === 'warn' ? ' (흐르는 띠 장식이면 괜찮음)' : '';
+    const giant = t.fontSize >= short * 0.4; // 화면을 넘치게 쓴 장식용 큰 숫자·글자
+    const lv = ticker(t) || giant ? 'warn' : 'error', note = ticker(t) ? ' (흐르는 띠 장식이면 괜찮음)' : giant ? ' (가장자리 넘치게 자른 장식 글자면 괜찮음)' : '';
     if (t.clipped) add(lv, '글자 잘림', `"${t.text}" 글자가 ${t.clipped} 틀 밖으로 나가 잘림${note}`, t.box);
     else if (t.offscreen) add(lv, '화면 밖', `"${t.text}" 글자가 화면 밖으로 나감${note}`, t.box);
   }
   // 2) 글자끼리 겹침
   for (let i = 0; i < m.texts.length; i++) for (let j = i + 1; j < m.texts.length; j++) {
     const a = m.texts[i], b = m.texts[j];
+    if (a.kin.includes(b.id)) continue;
     let ov = 0, small = 0;
     for (const la of a.lines.map(l => ink(l, a.fontSize))) for (const lb of b.lines.map(l => ink(l, b.fontSize))) { const x = inter(la, lb); if (x > ov) { ov = x; small = Math.min(area(la), area(lb)); } }
     if (ov > 0.15 * small) {
