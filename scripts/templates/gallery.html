@@ -48,7 +48,7 @@ main{padding:14px max(2.5vw,12px) 80px}
 </head>
 <body>
 <header class="top">
-  <h1>새 템플릿 200장 — 레퍼런스로 넣을 것 고르기</h1>
+  <h1 id="h1">새 템플릿 200장 — 레퍼런스로 넣을 것 고르기</h1>
   <p>창고의 구성 카드 16종 × 분위기 카드 × 그림을 생성기로 조합해 만들고, 자동 검수(글자 잘림·겹침·대비)를 통과한 것만 모았습니다. 문구는 모두 지어낸 예시입니다. 새 레퍼런스로 넣을 만하면 <b style="color:var(--good)">좋음</b>, 아니면 <b>별로</b>. 누르면 크게 보입니다.</p>
   <div class="bar">
     <span>좋음 <b id="nGood">0</b> · 별로 <b id="nNo">0</b> · 남음 <b id="nLeft">0</b></span>
@@ -70,7 +70,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks';
 let picks={};try{picks=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
 const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(picks))}catch(e){}};
-const CAT={classic:'클래식·빈티지',neon:'네온',cyberpunk:'사이버펑크',hiphop:'힙합·스트릿',graffiti:'그래피티',y2k:'Y2K',brutal:'브루탈리즘',acid:'애시드',vapor:'베이퍼웨이브',pixel:'레트로 게임'};
+const CAT={classic:'클래식·빈티지',neon:'네온',cyberpunk:'사이버펑크',hiphop:'힙합·스트릿',graffiti:'그래피티',y2k:'Y2K',brutal:'브루탈리즘',acid:'애시드',vapor:'베이퍼웨이브',pixel:'레트로 게임',image:'사진에서 뽑은 색'};
 function fill(sel,vals,label){sel.innerHTML='<option value="">전체</option>'+vals.map(v=>`<option value="${esc(v)}">${esc(label?label(v):v)}</option>`).join('')}
 function visible(){const ft=$('#fTheme').value,fc=$('#fComp').value,fk=$('#fCat').value;
   return data.items.filter(it=>(!ft||it.themeName===ft)&&(!fc||it.compName===fc)&&(!fk||it.category===fk)&&(show==='all'||(show==='left'&&!picks[it.id]?.pick)||(show==='good'&&picks[it.id]?.pick==='good')))}

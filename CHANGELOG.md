@@ -7,6 +7,7 @@
 - 그림 처리 `scripts/images/treat.py`: 비율 맞춰 자르기, 누끼(단색 배경 계산 / 배경 지우기 모델 rembg·u2net, 내 컴퓨터에서), 듀오톤, 색 덮기, 흑백, 대비, 망점(하프톤), 필름 결, 색 단계 줄이기, 가장자리 어둡게, 누끼 그림자. 라이선스 `sources.json`의 `tools`.
 - 3차 실험(캔바와 짝 비교 9쌍 + 반복 3쌍): CanvaAG 이김 1·비슷함 3·캔바 이김 5 → 이기거나 비김 44%(기준 40% 넘음, 비김을 반으로 치면 캔바의 56%). 반복 짝 3/3 같은 판단. `docs/실험-캔바비교-3차.md`, `data/bench/2026-12-11/round3/`.
 - 템플릿 생성기 `scripts/templates/`(AI 0): 구성 카드 16종을 코드 레이아웃으로 옮기고, 분위기 카드(색·글꼴·효과·사진 처리) × 주제 14개(`data/templates/themes.json`) × 그림(생성 그림 + Pixabay)을 조합 → 그리기 → 자동 검수 → 고르게 추리기. 430개 후보 중 검수 통과 261, 흐린 누끼 뺀 뒤 200개(`data/templates/generated-2026-12-11.json`). 고르기 화면 `scripts/templates/gallery.html`. `docs/템플릿-생성.md`.
+- 운영자 고르기(좋음 57·별로 40) 결과와 피드백을 원칙으로: `docs/디자인-원칙.md`, `data/templates/picks-2026-12-11.json`. 생성기 2차 `scripts/templates/generate2.mjs`·`layouts2.mjs`: 글꼴 목소리(`data/templates/fonts.json`, 읽기 쉬운 글꼴만), 주제별 색 모드(사진에서 색 뽑기)·색상 범위, 주제별 허용 그림 처리(꽃·음식·바다는 처리 없음, 망점 없음), 기운(동적·중간·정적)별 구성, 새 구성 12종(총 25종) + 변형. 음식 그림 뺌.
 
 ## 2026-12-11 방향 결정
 
