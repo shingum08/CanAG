@@ -202,6 +202,16 @@ export const AFFINITY = {
   book: ['jazz-italic', 'ko-mincho', 'soft-serif', 'highlighter', 'didone', 'tight-grotesk', 'ko-serif-900', 'ko-sans-900'],
   'photo-exhibit': ['didone', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'jazz-italic', 'ko-serif-900', 'ko-sans-900'],
   architecture: ['light-humanist', 'didone', 'tight-grotesk', 'ko-mincho', 'ko-sans-900', 'ko-serif-900'],
+  wine: ['jazz-italic', 'didone', 'soft-serif', 'ko-serif-900', 'ko-mincho', 'retro-wonk'],
+  yoga: ['light-humanist', 'soft-serif', 'ko-sans-900', 'ko-mincho', 'tight-grotesk'],
+  camping: ['retro-wonk', 'slab-print', 'ko-black', 'tight-grotesk', 'ko-brush', 'wide-pop'],
+  pets: ['wide-pop', 'highlighter', 'retro-wonk', 'ko-black', 'tight-grotesk', 'ko-sans-900'],
+  flea: ['retro-wonk', 'slab-print', 'highlighter', 'ko-brush', 'ko-black', 'didone'],
+  christmas: ['retro-wonk', 'jazz-italic', 'slab-print', 'ko-serif-900', 'didone', 'neon'],
+  blossom: ['soft-serif', 'light-humanist', 'jazz-italic', 'ko-serif-900', 'ko-brush', 'wide-pop'],
+  beer: ['poster-condensed', 'slab-print', 'wide-pop', 'ko-black-skew', 'ko-black', 'stacked-outline'],
+  ski: ['poster-condensed', 'stacked-outline', 'ko-black-skew', 'tight-grotesk', 'chrome', 'ko-sans-900'],
+  classical: ['didone', 'jazz-italic', 'ko-mincho', 'ko-serif-900', 'light-humanist'],
   fashion: ['didone', 'jazz-italic', 'tight-grotesk', 'chrome', 'wide-pop', 'light-humanist', 'ko-black', 'ko-serif-900'],
 };
 export const fits = (rc, energy, dark) => rc.energy.includes(energy) && (rc.tone === 'any' || (rc.tone === 'dark') === dark);

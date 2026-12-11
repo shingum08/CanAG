@@ -6,7 +6,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const pick = (r, arr) => arr[Math.floor(r() * arr.length)];
 const between = (r, a, b) => a + r() * (b - a);
 const R = Math.round;
-import { headline, koLine, headPx, finishPal } from './typeset.mjs';
+import { headline, koLine, headPx, finishPal, mix } from './typeset.mjs';
 
 // ---------- 사진 모양 ----------
 function shapeCss(shape, w, h) {
@@ -67,7 +67,8 @@ export function freeLayout(ctx) {
   const { W, H, pal, f, t, r } = ctx; const energy = ctx.energy;
   const P = R(W * between(r, .05, .075));
   // 1) 사진 배치
-  let arrs = energy === 'dynamic' ? ['full', 'full', 'half', 'block-bleed', 'band', 'tiles', 'block', 'card'] : energy === 'static' ? ['block', 'half', 'block', 'tiles', 'band', 'full', 'card', 'card'] : ['full', 'half', 'block', 'block-bleed', 'tiles', 'band', 'card'];
+  let arrs = energy === 'dynamic' ? ['full', 'full', 'half', 'block-bleed', 'band', 'tiles', 'block', 'card', 'polaroid', 'bignum'] : energy === 'static' ? ['block', 'half', 'block', 'tiles', 'band', 'full', 'card', 'card', 'polaroid', 'bignum'] : ['full', 'half', 'block', 'block-bleed', 'tiles', 'band', 'card', 'polaroid', 'bignum'];
+  if (!t.num || String(t.num).length > 3) arrs = arrs.filter((x) => x !== 'bignum');
   if (ctx.rc?.tone === 'light') arrs = arrs.filter((x) => x !== 'full');
   if (ctx.rc?.tone === 'dark' && !ctx.palDark) arrs = ['full'];
   const arr = pick(r, arrs);
@@ -83,6 +84,22 @@ export function freeLayout(ctx) {
     if (side === 'bottom') { imgs.push({ x: 0, y: H - R(H * k), w: W, h: R(H * k), shape: shape === 'diag' ? 'diag2' : shape }); free = { x: P, y: P, w: W - 2 * P, h: H - R(H * k) - R(P * 1.6) }; }
     if (side === 'left') { imgs.push({ x: 0, y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: R(W * k) + R(P * .7), y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
     if (side === 'right') { imgs.push({ x: W - R(W * k), y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: P, y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
+  } else if (arr === 'polaroid') {
+    // 레퍼런스 R32·R34: 흰 테두리 사진 2~3장을 기울여 흩뿌림
+    const n = Math.min(ctx.imgs.length, pick(r, [2, 3, 3])); const top = r() < .6;
+    const zone = top ? { x: P, y: P, w: W - 2 * P, h: R(H * .5) } : { x: P, y: R(H * .46), w: W - 2 * P, h: R(H * .5) - P };
+    const pw = R(W * between(r, .4, .48)); const ph = R(pw * between(r, .95, 1.15));
+    for (let i = 0; i < n; i++) {
+      const fx = n === 2 ? [0.02, 0.5][i] : [0, .3, .56][i]; const fy = n === 2 ? [0.04, 0.28][i] : [.02, .3, .06][i];
+      imgs.push({ x: R(zone.x + fx * zone.w), y: R(zone.y + fy * (zone.h - ph * .7)), w: pw, h: ph, shape: 'rect', rot: R(between(r, -9, 9)), polaroid: true, src: ctx.imgs[i % ctx.imgs.length] });
+    }
+    free = top ? { x: P, y: R(H * .6), w: W - 2 * P, h: R(H * .4) - P } : { x: P, y: P, w: W - 2 * P, h: R(H * .4) };
+  } else if (arr === 'bignum') {
+    // 레퍼런스 R31·R15: 숫자 하나가 주인공 + 작은 사진
+    const bw = R(W * between(r, .36, .46)); const shape = pick(r, ['circle', 'arch', 'rounded']); const bh = shape === 'circle' ? bw : R(bw * 1.2);
+    const right = r() < .65; imgs.push({ x: right ? W - P - bw : P, y: P + R(H * .04), w: bw, h: bh, shape, shadow: true });
+    ctx.bignum = { right, y: P, h: R(H * .5) };
+    free = { x: P, y: R(H * .56), w: W - 2 * P, h: R(H * .44) - P };
   } else if (arr === 'card') {
     const bw = R(W * between(r, .44, .54)), bh = R(H * between(r, .36, .44)); const side = pick(r, ['r', 'r', 'l']);
     imgs.push({ x: side === 'r' ? W - P - bw : P, y: H - P - bh, w: bw, h: bh, shape: 'rounded', shadow: true });
@@ -113,7 +130,7 @@ export function freeLayout(ctx) {
   if (!free || free.w < W * .3 || free.h < H * .16) { free = { x: P, y: R(H * .55), w: W - 2 * P, h: R(H * .45) - P }; over = true; overSide = 'bottom'; imgs = [{ x: 0, y: 0, w: W, h: H, shape: 'rect' }]; }
 
   // 2) 사진 그리기
-  const imgHtml = imgs.map((m, i) => `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}${m.shadow ? 'box-shadow:0 30px 60px rgba(0,0,0,.28);' : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
+  const imgHtml = imgs.map((m, i) => m.polaroid ? `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;background:#fbfaf6;padding:${R(m.w * .045)}px ${R(m.w * .045)}px ${R(m.w * .16)}px;box-shadow:6px 12px 24px rgba(0,0,0,.28);transform:rotate(${m.rot}deg)"><img src="${m.src || ctx.img}" style="width:100%;height:100%;object-fit:cover"></div>` : `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}${m.shadow ? 'box-shadow:0 30px 60px rgba(0,0,0,.28);' : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
   // 사진 위 글자면 읽히게 어둡게
   const shade = over ? `<div style="position:absolute;inset:0;background:linear-gradient(${overSide === 'bottom' ? '0deg' : overSide === 'top' ? '180deg' : '90deg'},rgba(0,0,0,.86) 0%,rgba(0,0,0,.72) ${overSide === 'left' ? 60 : 50}%,rgba(0,0,0,0) ${overSide === 'left' ? 92 : 80}%)"></div>` : '';
   const ink = over ? '#fafaf8' : pal.ink, acc = over ? pal.accentOnDark : pal.accent;
@@ -163,10 +180,32 @@ function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P })
   // 카드 구성에서 사진이 아래 한쪽을 차지하면 날짜는 사진 반대쪽 아래에
   const card = arr === 'card' ? imgs[0] : null;
   const infoHtml = `<div style="font:700 ${infoS}px/1.25 ${f.koRead};letter-spacing:-.02em;color:${p.ink}">${esc(t.date)}</div><div style="font:500 ${R(infoS * .64)}px/1.5 ${f.small};color:${p.muted};margin-top:6px">${esc(t.place)} · ${esc(t.extra)}</div>`;
-  const info = card ? '' : `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px;${mast ? `align-self:stretch;border-top:2px solid ${p.ink};text-align:left;` : ''}">${infoHtml}</div>`;
+  const ticket = !card && !over && !mast && r() < .35;
+  const info = card ? '' : ticket
+    ? `<div style="flex:none;margin-top:auto;align-self:stretch;text-align:left;border-top:3px dashed ${p.ink};background:${mix(p.bg, p.ink, .06)};padding:${R(W / 40)}px ${R(W / 34)}px">${infoHtml}</div>`
+    : `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px;${mast ? `align-self:stretch;border-top:2px solid ${p.ink};text-align:left;` : ''}">${infoHtml}</div>`;
   const cardInfo = card ? `<div style="position:absolute;${card.x + card.w / 2 > W / 2 ? `left:${P}px` : `right:${P}px;text-align:right`};bottom:${P}px;width:${R(W - card.w - P * 2.6)}px">${infoHtml}</div>` : '';
   const textBlock = `<div style="position:absolute;left:${R(free.x)}px;top:${R(free.y)}px;width:${R(free.w)}px;height:${R(free.h)}px;display:flex;flex-direction:column;text-align:${align};align-items:${items}">${sub}${head}${info}</div>`;
   const glow = !over ? `<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 22%,${p.glow},transparent 70%),radial-gradient(50% 40% at 10% 90%,${p.glow},transparent 70%)"></div>` : '';
-  return { css: '', html: glow + giant + imgHtml + shade + speedLines + textBlock + cardInfo, spec: { arr, shapes: imgs.map((m) => m.shape), align, recipe: rc.id, over } };
+  // ---- 꾸밈(레퍼런스에서): 큰 숫자, 스티커, 안쪽 테두리선 ----
+  const deco = [];
+  let bignum = '';
+  if (ctx.bignum) {
+    const b = ctx.bignum; const outline = r() < .4;
+    bignum = `<div aria-hidden="true" style="position:absolute;${b.right ? `left:${P}px` : `right:${P}px;text-align:right`};top:${b.y}px;height:${b.h}px;width:${R(W * .62)}px;display:flex;align-items:center;${b.right ? '' : 'justify-content:flex-end;'}font:${rc.disp.w} ${R(Math.min(b.h * .78, W * .62 / (String(t.num).length * .62)))}px/0.8 ${rc.disp.f},'Anton',sans-serif;letter-spacing:-0.04em;white-space:nowrap;${outline ? `color:transparent;-webkit-text-stroke:${R(W / 160)}px ${p.accent}` : `color:${p.accent}`}">${esc(t.num)}</div>`;
+    deco.push('bignum');
+  }
+  let sticker = '';
+  const m0 = imgs[0];
+  if (t.num && !ctx.bignum && !over && m0 && m0.w < W * .9 && r() < .3) {
+    const d = R(W * .17); const sx = Math.min(W - d - R(P * .4), Math.max(R(P * .4), R(m0.x + m0.w - d * .7))); const sy = Math.min(H - d - P, Math.max(R(P * .4), R(m0.y - d * .3)));
+    const [rr, gg, bb] = [1, 3, 5].map((i) => parseInt(p.accent.slice(i, i + 2), 16)); const on = (rr * 299 + gg * 587 + bb * 114) / 1000 > 140 ? '#141414' : '#fafaf8';
+    const star = r() < .5 ? 'clip-path:polygon(50% 0,62% 30%,91% 12%,81% 43%,100% 50%,80% 62%,90% 90%,61% 80%,50% 100%,39% 78%,9% 90%,21% 62%,0 50%,21% 39%,9% 10%,39% 24%);' : 'border-radius:50%;';
+    sticker = `<div style="position:absolute;left:${sx}px;top:${sy}px;width:${d}px;height:${d}px;${star}background:${p.accent};color:${on};display:grid;place-items:center;transform:rotate(${R(between(r, -14, 14))}deg);font:${rc.disp.w} ${R(d * (String(t.num).length > 2 ? .26 : .36))}px/1 ${rc.disp.f},sans-serif;z-index:3">${esc(t.num)}</div>`;
+    deco.push('sticker');
+  }
+  const frameLine = !over && r() < .2 ? `<div aria-hidden="true" style="position:absolute;inset:${R(P * .42)}px;border:2px solid ${p.ink};opacity:.55;pointer-events:none"></div>` : '';
+  if (frameLine) deco.push('frame');
+  return { css: '', html: glow + bignum + giant + imgHtml + shade + speedLines + frameLine + textBlock + cardInfo + sticker, spec: { arr, shapes: imgs.map((m) => m.shape), align, recipe: rc.id, over, deco } };
 }
 const alpha2 = (h) => h + '22';
