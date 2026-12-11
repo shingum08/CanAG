@@ -233,5 +233,32 @@
    "used_in": "scripts/photos/search.mjs (2026-12-11 돌려 봄)",
    "needs": "API 열쇠(keys.json의 pixabay 또는 PIXABAY_KEY). 운영자 계정."
   }
+ ],
+ "tools": [
+  {
+   "id": "rembg",
+   "name": "rembg (배경 지우기)",
+   "license": "MIT",
+   "license_url": "https://github.com/danielgatis/rembg/blob/main/LICENSE.txt",
+   "license_checked": "2026-12-11",
+   "used_in": "scripts/images/treat.py --ai-cutout"
+  },
+  {
+   "id": "u2net",
+   "name": "U-2-Net 가중치 (rembg 'u2net')",
+   "license": "Apache-2.0 (저장소 LICENSE)",
+   "license_url": "https://github.com/xuebinqin/U-2-Net/blob/master/LICENSE",
+   "license_checked": "2026-12-11",
+   "license_note": "저장소 전체가 Apache-2.0. 가중치를 따로 언급한 문구는 없음(확인 필요). 기본값으로 씀.",
+   "used_in": "scripts/images/treat.py --ai-cutout"
+  },
+  {
+   "id": "isnet-general-use",
+   "name": "DIS IS-Net 가중치 (rembg 'isnet-general-use')",
+   "license": "코드 Apache-2.0, 학습 데이터 DIS5K는 별도 이용 약관",
+   "license_url": "https://github.com/xuebinqin/DIS",
+   "license_checked": "2026-12-11",
+   "license_note": "README: 코드·평가 지표는 Apache-2.0, DIS5K 데이터셋은 별도 약관(PDF). 가중치 상업 사용 여부 확인 필요 → 기본으로 쓰지 않음."
+  }
  ]
 }
