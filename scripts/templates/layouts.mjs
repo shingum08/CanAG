@@ -186,9 +186,9 @@ ${hero}
   },
   'comp-cutout-hero'(ctx) {
     const { W, H, pal, f, t } = ctx; const P = Math.round(W * .065);
-    const hero = ctx.cut ? `<img src="${ctx.cut}" style="position:absolute;left:${Math.round(W * .08)}px;top:${Math.round(H * .22)}px;width:${Math.round(W * .84)}px;height:${Math.round(H * .52)}px;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))">` : `<div style="position:absolute;left:${Math.round(W * .15)}px;top:${Math.round(H * .24)}px;width:${Math.round(W * .7)}px;height:${Math.round(H * .48)}px;overflow:hidden;border-radius:${Math.round(W * .35)}px;${imgCss(ctx)}"><img src="${ctx.img}" style="width:100%;height:100%;object-fit:cover"></div>`;
+    const hero = ctx.cut ? `<img src="${ctx.cut}" style="position:absolute;left:${Math.round(W * .1)}px;top:${Math.round(H * .36)}px;width:${Math.round(W * .8)}px;height:${Math.round(H * .38)}px;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))">` : `<div style="position:absolute;left:${Math.round(W * .15)}px;top:${Math.round(H * .24)}px;width:${Math.round(W * .7)}px;height:${Math.round(H * .48)}px;overflow:hidden;border-radius:${Math.round(W * .35)}px;${imgCss(ctx)}"><img src="${ctx.img}" style="width:100%;height:100%;object-fit:cover"></div>`;
     return { css: '', html: `
-<div class="fit" style="position:absolute;left:${P}px;width:${W - 2 * P}px;top:${Math.round(H * .12)}px;height:${Math.round(H * .3)}px;font:${f.dispW} ${Math.round(W / 3)}px/0.9 ${f.disp};text-align:center;${titleFx(ctx, 'accent')}">${esc(t.en).replace(/ /g, '<br>')}</div>
+<div class="fit" style="position:absolute;left:${P}px;width:${W - 2 * P}px;top:${Math.round(H * .07)}px;height:${Math.round(H * .27)}px;font:${f.dispW} ${Math.round(W / 3)}px/0.9 ${f.disp};text-align:center;${titleFx(ctx, 'accent')}">${esc(t.en).replace(/ /g, '<br>')}</div>
 ${hero}
 <div style="position:absolute;left:0;right:0;top:${Math.round(H * .76)}px;text-align:center;font:400 ${Math.round(W / 14)}px ${f.ko};color:${pal.ink}">${esc(t.ko)}</div>
 <div style="position:absolute;left:0;right:0;bottom:${Math.round(H * .04)}px">${info(ctx, { align: 'center', size: .75 })}</div>` };

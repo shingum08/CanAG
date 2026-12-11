@@ -129,7 +129,8 @@ for (let i = 0; cands.length < COUNT && i < COUNT * 8; i++) {
   const combo = `${t.id}|${lay}|${vName}|${main.file}`;
   if (used.has(combo)) continue; used.add(combo);
   let cut = null;
-  if (['comp-cutout-hero', 'comp-big-number'].includes(lay)) { const ok = order.filter((it) => { const fr = cutFrac[hashOf(it.file)]; return fr > .06 && fr < .7; }); if (ok.length) cut = ok[0]; else if (lay === 'comp-cutout-hero') continue; }
+  const CUT_OK = ['bakery', 'coffee', 'flower', 'film', 'fashion', 'hiphop', 'rock-fest']; // 사물이 주인공인 주제만 누끼
+  if (['comp-cutout-hero', 'comp-big-number'].includes(lay) && CUT_OK.includes(t.id)) { const ok = order.filter((it) => { const fr = cutFrac[hashOf(it.file)]; return fr > .06 && fr < .7; }); if (ok.length) cut = ok[0]; else if (lay === 'comp-cutout-hero') continue; }
   const mode = t.color === 'mixed' ? (r() < .5 ? 'image' : 'mood') : t.color;
   const mood = pick(moodPools[t.id]);
   const wantDark = t.hue || t.vivid ? r() < .15 : t.energy === 'dynamic' ? r() < .6 : r() < .35; // 바다·꽃은 밝게
@@ -165,10 +166,15 @@ img{display:block}.grain{position:absolute;inset:0;z-index:45;pointer-events:non
   Object.assign(c, { pal, fo: { voice: fo.voice, display: fo.display, korean: fo.korean }, treat: tk, fxList: [...fx] });
 }
 
-// ---- 3) 그리기 + 검수 ----
+// ---- 3) 그리기 + 검수 (--reselect 면 이미 있는 검수 결과로 고르기만 다시) ----
+const RER = a.rerender ? String(a.rerender).split(',') : null;
+if (a.reselect || RER) {
+  for (const c of cands.filter((c) => !RER || !RER.includes(c.lay))) { const q = JSON.parse(fs.readFileSync(path.join(OUT, 'qa', c.id + '.qa.json'), 'utf8')); c.qa = { pass: q.pass, errors: q.errors, warns: q.warns, kinds: [...new Set(q.issues.map((i) => i.kind))] }; }
+}
+if (!a.reselect) {
 const b = await openBrowser();
 let done = 0;
-for (const c of cands) {
+for (const c of cands.filter((c) => !RER || RER.includes(c.lay))) {
   const file = path.join(OUT, 'html', c.id + '.html');
   try {
     const page = await b.newPage({ viewport: { width: c.size.W, height: c.size.H } });
@@ -184,13 +190,24 @@ for (const c of cands) {
 }
 await b.close();
 
+}
 // ---- 4) 고르기: 오류 0, 구성·주제 고르게 ----
 const passed = cands.filter((c) => c.qa.pass).sort((x, y) => x.qa.warns - y.qa.warns);
 const nLay = new Set(passed.map((c) => c.lay)).size;
-const capLay = Math.ceil(KEEP / Math.max(1, nLay)) + 2, capTheme = Math.ceil(KEEP / themes.length) + 2;
-const cnt = { lay: {}, theme: {} }; const kept = [];
-for (const c of passed) { if (kept.length >= KEEP) break; if ((cnt.lay[c.lay] || 0) >= capLay || (cnt.theme[c.theme.id] || 0) >= capTheme) continue; kept.push(c); cnt.lay[c.lay] = (cnt.lay[c.lay] || 0) + 1; cnt.theme[c.theme.id] = (cnt.theme[c.theme.id] || 0) + 1; }
-for (const c of passed) if (kept.length < KEEP && !kept.includes(c)) kept.push(c);
+// 구성마다 돌아가며 하나씩(주의 적은 순) — 구성이 고르게, 주제도 상한
+const byLay = {}; for (const c of passed) (byLay[c.lay] ||= []).push(c);
+const capTheme = Math.ceil(KEEP / themes.length) + 3; const cnt = { lay: {}, theme: {} }; const kept = [];
+while (kept.length < KEEP) {
+  let added = 0;
+  for (const lay of Object.keys(byLay)) {
+    const q = byLay[lay]; const i = q.findIndex((c) => (cnt.theme[c.theme.id] || 0) < capTheme);
+    if (i < 0 || kept.length >= KEEP) continue;
+    const [c] = q.splice(i, 1); kept.push(c); added++;
+    cnt.lay[lay] = (cnt.lay[lay] || 0) + 1; cnt.theme[c.theme.id] = (cnt.theme[c.theme.id] || 0) + 1;
+  }
+  if (!added) break;
+}
+fs.writeFileSync(path.join(OUT, 'all.json'), JSON.stringify(cands.map((c) => ({ id: c.id, theme: c.theme.id, lay: c.lay, qa: c.qa })), null, 0));
 const manifest = {
   at: new Date().toISOString(), version: 2, seed: SEED, candidates: cands.length, passed: passed.length, kept: kept.length, counts: cnt,
   failKinds: cands.filter((c) => !c.qa.pass).flatMap((c) => c.qa.kinds).reduce((m, k) => (m[k] = (m[k] || 0) + 1, m), {}),

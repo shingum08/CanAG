@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CanAG 새 템플릿 고르기</title>
+<title>CanAG 새 템플릿 고르기 2차</title>
 <meta name="claude:search" content="자동으로 만든 포스터·인스타그램 템플릿 시안 200장을 격자로 보여 주고, 새 레퍼런스로 넣을 만한 것을 좋음·별로로 고르게 하는 고르기 화면. 주제·구성·분위기로 거를 수 있음. 무드보드, 레퍼런스 고르기와 비슷합니다.">
 <style>
 /* VOICE: 작업대 위에 펼친 시안 더미. 시안이 주인공, 틀은 물러남.
@@ -48,8 +48,8 @@ main{padding:14px max(2.5vw,12px) 80px}
 </head>
 <body>
 <header class="top">
-  <h1 id="h1">새 템플릿 200장 — 레퍼런스로 넣을 것 고르기</h1>
-  <p>창고의 구성 카드 16종 × 분위기 카드 × 그림을 생성기로 조합해 만들고, 자동 검수(글자 잘림·겹침·대비)를 통과한 것만 모았습니다. 문구는 모두 지어낸 예시입니다. 새 레퍼런스로 넣을 만하면 <b style="color:var(--good)">좋음</b>, 아니면 <b>별로</b>. 누르면 크게 보입니다.</p>
+  <h1 id="h1">새 템플릿 2차 200장 — 레퍼런스로 넣을 것 고르기</h1>
+  <p>1차 고르기 때 주신 원칙(글꼴 먼저·콘텐츠에 맞는 색·동적/정적 구분·음식은 사진·구조 다양화)을 반영해 구성 25종으로 다시 만들고, 자동 검수(글자 잘림·겹침·대비)를 통과한 것만 모았습니다. 문구는 모두 지어낸 예시입니다. 새 레퍼런스로 넣을 만하면 <b style="color:var(--good)">좋음</b>, 아니면 <b>별로</b>. 누르면 크게 보입니다.</p>
   <div class="bar">
     <span>좋음 <b id="nGood">0</b> · 별로 <b id="nNo">0</b> · 남음 <b id="nLeft">0</b></span>
     <div class="chips" role="group" aria-label="보기">
@@ -67,7 +67,7 @@ main{padding:14px max(2.5vw,12px) 80px}
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks';
+let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks-'+(document.title.includes('2차')?'v2':'v1');
 let picks={};try{picks=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
 const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(picks))}catch(e){}};
 const CAT={classic:'클래식·빈티지',neon:'네온',cyberpunk:'사이버펑크',hiphop:'힙합·스트릿',graffiti:'그래피티',y2k:'Y2K',brutal:'브루탈리즘',acid:'애시드',vapor:'베이퍼웨이브',pixel:'레트로 게임',image:'사진에서 뽑은 색'};

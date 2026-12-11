@@ -104,7 +104,7 @@ export const LAYOUTS2 = {
     const L = pickV(v[0], [false, true]);
     return { css: '', html: `
 <div style="position:absolute;${L ? 'right' : 'left'}:${P}px;top:${P}px;width:${W - 2 * P - col}px;height:${Math.round(H * .78)}px;overflow:hidden">${imgTag(ctx.img)}</div>
-<div style="position:absolute;${L ? 'left' : 'right'}:${P}px;top:${P}px;width:${col - Math.round(W * .04)}px;height:${Math.round(H * .66)}px;writing-mode:vertical-rl;font:400 ${Math.round(col * .5)}px/1.15 ${f.ko};color:${pal.ink};letter-spacing:.06em">${esc(t.ko)}</div>
+${(() => { const words = t.ko.split(' '); const cw = col - Math.round(W * .04), ch = Math.round(H * .74); const longest = Math.max(...words.map((w) => w.length)); const fs = Math.floor(Math.min(cw / (words.length * 1.2), ch / (longest * 1.12))); return `<div style="position:absolute;${L ? 'left' : 'right'}:${P}px;top:${P}px;width:${cw}px;height:${ch}px;writing-mode:vertical-rl;font:400 ${fs}px/1.2 ${f.ko};color:${pal.ink};white-space:nowrap">${words.map(esc).join('<br>')}</div>`; })()}
 <div style="position:absolute;left:${P}px;right:${P}px;top:${Math.round(P + H * .8)}px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px">
  <div style="font:${f.dispW} ${Math.round(W / 12)}px/1 ${f.disp};${titleFx(ctx, 'accent')}">${esc(t.en)}</div>
  <div style="text-align:right;font:500 ${Math.round(W / 38)}px/1.5 ${f.small};color:${pal.ink}">${esc(t.date)}<br>${esc(t.place)}</div></div>` };
