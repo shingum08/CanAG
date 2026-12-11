@@ -142,7 +142,11 @@ function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P })
   const align = rc.disp.case === 'stack' || rc.koHero ? 'left' : energy === 'static' ? pick(r, ['left', 'center', 'left']) : pick(r, ['left', 'left', 'right']);
   const items = align === 'center' ? 'center' : align === 'right' ? 'flex-end' : 'flex-start';
   const titleH = R(free.h * between(r, .48, .62));
-  const sub = `<div style="flex:none;font:500 ${R(W / 42)}px ${f.small};letter-spacing:.16em;color:${p.muted};margin-bottom:${R(free.h * .035)}px">${esc(t.sub)}</div>`;
+  // 머리 선(레퍼런스 44장 대부분: 위에 두 꼬리표 + 선, 아래에 선 + 정보). 사진 위가 아니면 60%
+  const mast = !over && r() < .6;
+  const sub = mast
+    ? `<div style="flex:none;align-self:stretch;display:flex;justify-content:space-between;gap:16px;font:700 ${R(W / 44)}px ${f.small};letter-spacing:.04em;color:${p.ink};border-bottom:2px solid ${p.ink};padding-bottom:${R(W / 70)}px;margin-bottom:${R(free.h * .05)}px;white-space:nowrap"><span>${esc(t.sub)}</span><span style="color:${p.muted};font-weight:500">${esc(t.place)}</span></div>`
+    : `<div style="flex:none;font:500 ${R(W / 42)}px ${f.small};letter-spacing:.16em;color:${p.muted};margin-bottom:${R(free.h * .035)}px">${esc(t.sub)}</div>`;
   const box = (inner, px) => `<div class="tbox" style="position:relative;width:100%;flex:1 1 ${titleH}px;min-height:${R(titleH * .5)}px"><div class="fit" style="position:absolute;inset:0;font-size:${px}px;display:flex;flex-direction:column;justify-content:flex-end;text-align:${align}"><span style="display:block">${inner}</span></div></div>`;
   const grow = energy === 'dynamic' ? between(r, 1.05, 1.3) : between(r, .95, 1.12);
   let head;
@@ -159,7 +163,7 @@ function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P })
   // 카드 구성에서 사진이 아래 한쪽을 차지하면 날짜는 사진 반대쪽 아래에
   const card = arr === 'card' ? imgs[0] : null;
   const infoHtml = `<div style="font:700 ${infoS}px/1.25 ${f.koRead};letter-spacing:-.02em;color:${p.ink}">${esc(t.date)}</div><div style="font:500 ${R(infoS * .64)}px/1.5 ${f.small};color:${p.muted};margin-top:6px">${esc(t.place)} · ${esc(t.extra)}</div>`;
-  const info = card ? '' : `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px">${infoHtml}</div>`;
+  const info = card ? '' : `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px;${mast ? `align-self:stretch;border-top:2px solid ${p.ink};text-align:left;` : ''}">${infoHtml}</div>`;
   const cardInfo = card ? `<div style="position:absolute;${card.x + card.w / 2 > W / 2 ? `left:${P}px` : `right:${P}px;text-align:right`};bottom:${P}px;width:${R(W - card.w - P * 2.6)}px">${infoHtml}</div>` : '';
   const textBlock = `<div style="position:absolute;left:${R(free.x)}px;top:${R(free.y)}px;width:${R(free.w)}px;height:${R(free.h)}px;display:flex;flex-direction:column;text-align:${align};align-items:${items}">${sub}${head}${info}</div>`;
   const glow = !over ? `<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 22%,${p.glow},transparent 70%),radial-gradient(50% 40% at 10% 90%,${p.glow},transparent 70%)"></div>` : '';

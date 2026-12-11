@@ -260,5 +260,30 @@
    "license_checked": "2026-12-11",
    "license_note": "README: 코드·평가 지표는 Apache-2.0, DIS5K 데이터셋은 별도 약관(PDF). 가중치 상업 사용 여부 확인 필요 → 기본으로 쓰지 않음."
   }
+ ],
+ "references": [
+  {
+   "name": "Genspark 생성 레퍼런스 템플릿 44장(R1–R35)",
+   "made": "2026-12-12",
+   "by": "운영자가 Genspark에 요청서(docs/레퍼런스-요청서.md)로 의뢰",
+   "terms": "https://www.genspark.ai/terms",
+   "checkedAt": "2026-12-12",
+   "termsNote": "약관(2026-04-02 개정): 서비스로 만든 콘텐츠를 다시 게시할 때는 Genspark로 만들었음을 분명히 밝혀야 함. 생성물의 권리 귀속은 확인 필요.",
+   "use": "원본은 workspace/에만 보관. 저장소에는 수치(data/refs/genspark-2026-12-12.json)와 거기서 만든 레시피만. 레시피·뼈대 카드에 출처 표기 \"Genspark로 만든 레퍼런스에서 수치 추출\"."
+  }
+ ],
+ "fonts_extra": [
+  {
+   "family": "Noto Sans KR",
+   "license": "OFL-1.1",
+   "url": "https://github.com/google/fonts/blob/main/ofl/notosanskr/OFL.txt",
+   "checkedAt": "2026-12-12"
+  },
+  {
+   "family": "Noto Serif KR",
+   "license": "OFL-1.1",
+   "url": "https://github.com/google/fonts/blob/main/ofl/notoserifkr/OFL.txt",
+   "checkedAt": "2026-12-12"
+  }
  ]
 }

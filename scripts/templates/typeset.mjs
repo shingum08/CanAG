@@ -136,7 +136,51 @@ export const RECIPES = [
     ko: { f: "'Dela Gothic One'", w: 400, tr: '-0.04em', size: .15, lh: 1.08, style: (p) => `color:${p.ink}` },
     small: "'Archivo'", koSmall: "'Gothic A1'",
   },
+  // ---- 12/12: 레퍼런스 44장(Genspark, 운영자 의뢰)에서 뽑은 수치로 만든 '한글이 주인공' 레시피 ----
+  // 레퍼런스 44장 중 35장이 한글 제목이 주인공, 한글 굵은 제목의 자간 중앙값 -0.075em(-0.12~-0.05), 줄 간격 중앙값 1.04,
+  // 제목 글꼴은 검은고딕 13·Noto Sans KR 900 12·Noto Serif KR 900 9장. 숫자·라벨은 Barlow Condensed·Space Mono.
+  {
+    id: 'ko-black', name: '검은고딕 꽉 찬 한글', energy: ['dynamic', 'mid'], tone: 'any', koHero: true,
+    fonts: ['Black+Han+Sans', 'Barlow+Condensed:ital,wght@1,800', 'Noto+Sans+KR:wght@500;700;900'],
+    sample: { bg: '#f1e9d7', ink: '#1c3280', accent: '#b43d26' },
+    disp: { f: "'Barlow Condensed'", w: 800, it: true, size: .046, lh: 1.0, tr: '0.02em', case: 'upper', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '-0.07em', size: .2, lh: .92, split: true, style: (p) => `color:${p.ink}`, last: (p) => `color:${p.accent}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'ko-black-skew', name: '검은고딕 기울임 + 찍힌 그림자', energy: ['dynamic'], tone: 'any', koHero: true,
+    fonts: ['Black+Han+Sans', 'Barlow+Condensed:ital,wght@1,800', 'Noto+Sans+KR:wght@500;700;900'],
+    sample: { bg: '#173bbc', ink: '#fffde9', accent: '#e7fb71' },
+    disp: { f: "'Barlow Condensed'", w: 800, it: true, size: .046, lh: 1.0, tr: '0.02em', case: 'upper', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '-0.08em', size: .2, lh: .88, split: true, skew: -8, style: (p) => `color:${p.ink};text-shadow:.03em .035em 0 ${mix(p.bg, '#000000', .45)}`, last: (p) => `color:${p.accent}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'ko-sans-900', name: '본고딕 900 좁은 자간', energy: ['mid', 'static', 'dynamic'], tone: 'any', koHero: true,
+    fonts: ['Noto+Sans+KR:wght@500;700;900', 'Space+Mono:wght@700'],
+    sample: { bg: '#eef7ef', ink: '#183b32', accent: '#2f8f5b' },
+    disp: { f: "'Space Mono'", w: 700, size: .03, lh: 1.2, tr: '0.1em', case: 'upper', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Noto Sans KR'", w: 900, tr: '-0.1em', size: .14, lh: 1.08, split: true, style: (p) => `color:${p.ink}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'ko-serif-900', name: '본명조 900 좁은 자간', energy: ['static', 'mid'], tone: 'any', koHero: true,
+    fonts: ['Noto+Serif+KR:wght@700;900', 'Space+Mono:wght@700', 'Noto+Sans+KR:wght@500;700'],
+    sample: { bg: '#f5c9a5', ink: '#272d69', accent: '#8c4a3a' },
+    disp: { f: "'Space Mono'", w: 700, size: .028, lh: 1.2, tr: '0.08em', case: 'upper', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Noto Serif KR'", w: 900, tr: '-0.075em', size: .145, lh: 1.1, split: true, style: (p) => `color:${p.ink}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'ko-brush', name: '읽히는 붓글씨', energy: ['static', 'mid'], tone: 'light', koHero: true,
+    fonts: ['Nanum+Brush+Script', 'Noto+Sans+KR:wght@500;700;900'],
+    sample: { bg: '#f5e7c5', ink: '#234629', accent: '#83412f' },
+    disp: { f: "'Noto Sans KR'", w: 700, size: .03, lh: 1.2, tr: '0.12em', case: 'upper', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Nanum Brush Script'", w: 400, tr: '-0.03em', size: .3, lh: .8, split: true, brush: true, style: (p) => `color:${p.ink}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
 ];
+
 
 // 팔레트 보강: 견본 색이든 생성기 색이든 같은 모양으로
 export function finishPal(p) {
@@ -145,20 +189,20 @@ export function finishPal(p) {
 }
 // 주제별로 어울리는 레시피(운영자 원칙: 글꼴은 사진·주제와 맞아야 한다). 없으면 기운(energy)으로 고른다.
 export const AFFINITY = {
-  hiphop: ['poster-condensed', 'stacked-outline', 'slab-print', 'chrome', 'neon', 'ko-gothic', 'tight-grotesk'],
-  'rock-fest': ['poster-condensed', 'stacked-outline', 'slab-print', 'retro-wonk', 'tight-grotesk', 'wide-pop'],
-  running: ['poster-condensed', 'stacked-outline', 'ko-gothic', 'tight-grotesk', 'slab-print', 'chrome'],
-  club: ['neon', 'chrome', 'stacked-outline', 'poster-condensed', 'tight-grotesk'],
-  tech: ['tight-grotesk', 'light-humanist', 'chrome', 'highlighter', 'ko-gothic'],
-  travel: ['wide-pop', 'highlighter', 'retro-wonk', 'tight-grotesk', 'light-humanist', 'ko-gothic', 'poster-condensed'],
-  film: ['jazz-italic', 'didone', 'ko-mincho', 'neon', 'light-humanist', 'poster-condensed', 'retro-wonk'],
-  bakery: ['soft-serif', 'jazz-italic', 'retro-wonk', 'ko-mincho', 'didone', 'highlighter'],
-  coffee: ['soft-serif', 'jazz-italic', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'retro-wonk'],
-  flower: ['soft-serif', 'jazz-italic', 'didone', 'light-humanist', 'ko-mincho', 'wide-pop'],
-  book: ['jazz-italic', 'ko-mincho', 'soft-serif', 'highlighter', 'didone', 'tight-grotesk'],
-  'photo-exhibit': ['didone', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'jazz-italic'],
-  architecture: ['light-humanist', 'didone', 'tight-grotesk', 'ko-mincho'],
-  fashion: ['didone', 'jazz-italic', 'tight-grotesk', 'chrome', 'wide-pop', 'light-humanist'],
+  hiphop: ['poster-condensed', 'stacked-outline', 'slab-print', 'chrome', 'neon', 'ko-gothic', 'tight-grotesk', 'ko-black-skew', 'ko-black', 'ko-sans-900'],
+  'rock-fest': ['poster-condensed', 'stacked-outline', 'slab-print', 'retro-wonk', 'tight-grotesk', 'wide-pop', 'ko-black-skew', 'ko-black'],
+  running: ['poster-condensed', 'stacked-outline', 'ko-gothic', 'tight-grotesk', 'slab-print', 'chrome', 'ko-black-skew', 'ko-sans-900'],
+  club: ['neon', 'chrome', 'stacked-outline', 'poster-condensed', 'tight-grotesk', 'ko-black', 'ko-sans-900'],
+  tech: ['tight-grotesk', 'light-humanist', 'chrome', 'highlighter', 'ko-gothic', 'ko-sans-900'],
+  travel: ['wide-pop', 'highlighter', 'retro-wonk', 'tight-grotesk', 'light-humanist', 'ko-gothic', 'poster-condensed', 'ko-black-skew', 'ko-black'],
+  film: ['jazz-italic', 'didone', 'ko-mincho', 'neon', 'light-humanist', 'poster-condensed', 'retro-wonk', 'ko-serif-900', 'ko-black'],
+  bakery: ['soft-serif', 'jazz-italic', 'retro-wonk', 'ko-mincho', 'didone', 'highlighter', 'ko-brush', 'ko-serif-900'],
+  coffee: ['soft-serif', 'jazz-italic', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'retro-wonk', 'ko-brush', 'ko-serif-900', 'ko-sans-900'],
+  flower: ['soft-serif', 'jazz-italic', 'didone', 'light-humanist', 'ko-mincho', 'wide-pop', 'ko-serif-900', 'ko-brush'],
+  book: ['jazz-italic', 'ko-mincho', 'soft-serif', 'highlighter', 'didone', 'tight-grotesk', 'ko-serif-900', 'ko-sans-900'],
+  'photo-exhibit': ['didone', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'jazz-italic', 'ko-serif-900', 'ko-sans-900'],
+  architecture: ['light-humanist', 'didone', 'tight-grotesk', 'ko-mincho', 'ko-sans-900', 'ko-serif-900'],
+  fashion: ['didone', 'jazz-italic', 'tight-grotesk', 'chrome', 'wide-pop', 'light-humanist', 'ko-black', 'ko-serif-900'],
 };
 export const fits = (rc, energy, dark) => rc.energy.includes(energy) && (rc.tone === 'any' || (rc.tone === 'dark') === dark);
 
@@ -195,6 +239,16 @@ export function headline(rc, en, p) {
 export function koLine(rc, ko, p, sizeCss) {
   const k = rc.ko;
   const fill = k.grad ? `background:${k.grad(p)};-webkit-background-clip:text;background-clip:text;color:transparent;` : k.style(p);
-  const inner = k.mark ? `<span style="background:linear-gradient(transparent 55%,${k.mark(p)} 55%,${k.mark(p)} 92%,transparent 92%);padding:0 .08em">${esc(ko)}</span>` : esc(ko);
-  return `<div class="ko" style="font-family:${k.f},'IBM Plex Sans KR',sans-serif;font-weight:${k.w};${sizeCss};line-height:${k.lh || 1.2};letter-spacing:${k.tr};white-space:nowrap;${fill}">${inner}</div>`;
+  const words = String(ko).split(' ');
+  // 한글 주인공 제목은 두 줄로(레퍼런스: "저녁빛/채집하기"). 낱말 수를 반씩
+  const lines = k.split && words.length > 1 ? [words.slice(0, Math.ceil(words.length / 2)).join(' '), words.slice(Math.ceil(words.length / 2)).join(' ')] : [String(ko)];
+  const inner = lines.map((ln, i) => {
+    let st = 'display:block;white-space:nowrap;';
+    if (k.brush) st += `transform:rotate(${i ? -9 : -6}deg);transform-origin:left center;${i ? 'margin-left:.3em;' : ''}`;
+    if (i === lines.length - 1 && lines.length > 1 && k.last) st += k.last(p);
+    const body = k.mark ? `<span style="background:linear-gradient(transparent 55%,${k.mark(p)} 55%,${k.mark(p)} 92%,transparent 92%);padding:0 .08em">${esc(ln)}</span>` : esc(ln);
+    return lines.length > 1 || k.brush ? `<span style="${st}">${body}</span>` : body;
+  }).join('');
+  const skew = k.skew ? `display:inline-block;transform:skewX(${k.skew}deg);transform-origin:left bottom;padding-right:.18em;` : '';
+  return `<div class="ko" style="font-family:${k.f},'IBM Plex Sans KR',sans-serif;font-weight:${k.w};${sizeCss};line-height:${k.lh || 1.2};letter-spacing:${k.tr};white-space:nowrap;${skew}${fill}">${inner}</div>`;
 }

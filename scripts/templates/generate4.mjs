@@ -201,9 +201,13 @@ for (const c of cands.filter((c) => !RER || RER.includes(c.lay))) {
     await page.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 15000 }).catch(() => {});
     await page.waitForTimeout(150);
     await page.screenshot({ path: path.join(OUT, 'png', c.id + '.png') });
+    // 제목이 상자에 맞추느라 너무 작아졌으면 떨어뜨린다(4차 운영자 화면: 제목이 작게 줄어든 시안)
+    const fitMin = await page.evaluate(() => Math.min(...[...document.querySelectorAll('.fit')].map((e) => parseFloat(e.style.fontSize || getComputedStyle(e).fontSize)), 9999));
     await page.close();
+    c.fitMin = fitMin;
     const q = await checkFile(b, file, { size: [c.size.W, c.size.H], must: [c.theme.ko, c.theme.date], outDir: path.join(OUT, 'qa') });
     c.qa = { pass: q.pass, errors: q.errors, warns: q.warns, kinds: [...new Set(q.issues.map((i) => i.kind))] };
+    if (c.fitMin < c.size.W * .055) { c.qa.pass = false; c.qa.errors++; c.qa.kinds.push('제목이 너무 작게 줄어듦'); }
   } catch (e) { c.qa = { pass: false, errors: 99, warns: 0, kinds: ['그리기 실패: ' + e.message.slice(0, 80)] }; }
   if (++done % 25 === 0) console.log('검수', done, '/', cands.length, '통과', cands.filter((x) => x.qa?.pass).length);
 }
