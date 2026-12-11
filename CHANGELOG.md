@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-11 방향 결정
+
+- TEAMAG 연결은 당분간 보류(운영자). CanvaAG는 운영자가 Claude로 작업할 때 쓰는 독립 도구로 계속 디벨롭.
+- Pexels는 새 API 열쇠 발급이 멈춰 있음(pexels.com/api, 12/11 확인) → 대안 Pixabay(로그인하면 api/docs에 열쇠 표시, 60초에 100회, 이미지 URL 영구 직접 연결 금지·내려받아 쓰기).
+
 ## 0.8.0 (진행 중) — 2026-12-10 그림 공급
 
 - 그림 생성(학교 PC): `scripts/images/generate.py`(FLUX.1 schnell, 대안 SDXL; 아직 GPU에서 안 돌려 봄), 주문 목록 `data/images/prompts.json`(벤치 의뢰 3묶음 × 4주문), 안내서 `docs/그림-생성.md`. 모델 라이선스 원문 확인해 `sources.json`의 `images`에 기록.

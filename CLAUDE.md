@@ -4,6 +4,7 @@ CanAG = Team AG 디자이너가 쓸 **자유 라이선스 템플릿 "뼈대" 창
 기획 전체: `docs/기획서.md` · 지난 대화에서 넘겨받은 글: `docs/전달.md` · 진행 기록: `CHANGELOG.md`
 
 ## 1. 독립 프로젝트
+- **운영자 결정(12/11): TEAMAG 연결은 당분간 보류.** CanvaAG는 운영자가 Claude로 여러 작업(디자인·발표 자료 등)을 할 때 쓰는 독립 도구로 계속 디벨롭한다.
 - 이 저장소는 **TEAMAG 없이 혼자 돌아가야 한다.** TEAMAG 코드를 불러오거나(import) 경로를 가정하지 않는다.
 - 나중에 TEAMAG가 붙을 곳은 `src/starter.mjs`(`starterPrompt` — 한 번에 쓰는 입구), 그 안에서 쓰는 `src/skeleton.mjs`(`pickSkeletons`, `skeletonToPrompt`), `src/mood.mjs`(`pickMoods`, `moodToPrompt`), `src/credits.mjs`(`creditLines`)이다. 연결 안내는 `docs/TEAMAG-연결.md`. 함수 모양을 바꾸면 CHANGELOG에 적는다.
 - 쓰는 법: 뼈대 카드 3장(구조) × 분위기 카드 3장(색·글꼴·사진 처리·효과)을 짝지어 컨셉 카드 3장을 만든다. 분위기는 의뢰 글로 카테고리를 고를 수 있다(`pickMoods({brief})`). 클래식·빈티지는 10개 카테고리 중 하나일 뿐이다(운영자 결정 12/10).
