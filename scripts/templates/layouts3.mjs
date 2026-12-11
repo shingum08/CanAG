@@ -1,0 +1,128 @@
+// 레이아웃 3차 — "자유 배치"(12/11 운영자: 사진 위치·모양이 다 거기서 거기) + "글자 연출"(폰트가 획일적)
+// 고정 틀 대신 매번 사진 자리·크기·모양·기울기, 글 자리·정렬, 제목 연출을 새로 조합한다. 자동 검수가 걸러 낸다.
+// ctx: layouts.mjs와 같음 (W,H,pal,f,fx,t,img,imgs,r,v, energy)
+
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pick = (r, arr) => arr[Math.floor(r() * arr.length)];
+const between = (r, a, b) => a + r() * (b - a);
+const R = Math.round;
+
+// ---------- 사진 모양 ----------
+function shapeCss(shape, w, h) {
+  switch (shape) {
+    case 'rounded': return `border-radius:${R(Math.min(w, h) * .06)}px`;
+    case 'circle': return 'border-radius:50%';
+    case 'arch': return `border-radius:${R(w / 2)}px ${R(w / 2)}px 0 0`;
+    case 'pill': return `border-radius:${R(Math.min(w, h) / 2)}px`;
+    case 'diag': return 'clip-path:polygon(0 0,100% 0,100% 82%,0 100%)';
+    case 'diag2': return 'clip-path:polygon(0 12%,100% 0,100% 100%,0 100%)';
+    case 'para': return 'clip-path:polygon(14% 0,100% 0,86% 100%,0 100%)';
+    case 'corner': return 'clip-path:polygon(0 0,100% 0,100% 100%,18% 100%,0 82%)';
+    default: return '';
+  }
+}
+
+// ---------- 제목 연출 ----------
+// 동적: skew(기울임), stretch(세로로 늘림), echo(외곽선 잔상), speed(속도 잔상), mixed(채움+외곽선), giant(화면 밖 거대 글자 배경)
+// 정적: track(넓은 자간), italic(이탤릭 섞기), thin(가는 선 위아래)
+export function pickTreatments(r, energy) {
+  if (energy === 'static') return [pick(r, ['track', 'italic', 'thin', 'none', 'track'])];
+  const pool = energy === 'dynamic' ? ['skew', 'stretch', 'echo', 'speed', 'mixed', 'giant', 'skew', 'echo'] : ['skew', 'mixed', 'stretch', 'track', 'giant', 'none'];
+  const a = pick(r, pool); const b = r() < .45 ? pick(r, pool.filter((x) => x !== a && !(a === 'echo' && x === 'speed') && !(a === 'speed' && x === 'echo'))) : null;
+  return [a, b].filter(Boolean);
+}
+
+function titleHtml(ctx, text, { w, h, color, align, treat, size }) {
+  const { f, pal } = ctx; const T = new Set(treat);
+  const lines = text.split(' ');
+  const twoLine = lines.length > 1 && (h / w > .32);
+  const words = twoLine ? [lines.slice(0, Math.ceil(lines.length / 2)).join(' '), lines.slice(Math.ceil(lines.length / 2)).join(' ')] : [text];
+  const tr = [];
+  if (T.has('skew')) tr.push('skewX(-11deg)');
+  if (T.has('stretch')) tr.push('scaleY(1.28)');
+  const outline = (c, wpx) => `color:transparent;-webkit-text-stroke:${wpx}px ${c}`;
+  const sw = Math.max(2, R(ctx.W / 330));
+  let shadow = '';
+  if (T.has('speed')) shadow = `text-shadow:${[1, 2, 3, 4].map((i) => `${-i * R(ctx.W / 60)}px 0 0 ${color}${['55', '33', '22', '11'][i - 1]}`).join(',')};`;
+  const inner = words.map((wd, i) => {
+    let st = `display:block;white-space:nowrap;color:${color}`;
+    if (T.has('mixed') && i === words.length - 1 && words.length > 1) st = `display:block;white-space:nowrap;${outline(color, sw)}`;
+    if (T.has('italic') && i === words.length - 1) st += ';font-style:italic';
+    return `<span style="${st}">${esc(wd)}</span>`;
+  }).join('');
+  // 늘림은 위로 28% 커지고, 기울임은 오른쪽으로 밀리므로 그만큼 상자를 줄여 둔다
+  const top = T.has('stretch') ? '22%' : '0'; const right = T.has('skew') || T.has('speed') ? '12%' : '0'; const left = T.has('speed') ? '8%' : '0';
+  const box = `position:absolute;top:${top};right:${right};bottom:0;left:${left}`;
+  const tf = `transform:${tr.join(' ') || 'none'};transform-origin:${align === 'right' ? 'right' : 'left'} bottom`;
+  const echo = T.has('echo') ? [2, 1].map((k) => `<div aria-hidden="true" class="echo" style="${box};translate:${k * R(ctx.W / 90)}px ${k * R(ctx.W / 90)}px;text-align:${align};font:${f.dispW} ${size}px/0.95 ${f.disp};${outline(pal.accent, sw)};${tf};opacity:${k === 2 ? .45 : .8};display:flex;flex-direction:column;justify-content:flex-end"><span style="display:block">${words.map((wd) => `<span style="display:block;white-space:nowrap">${esc(wd)}</span>`).join('')}</span></div>`).join('') : '';
+  const track = T.has('track') ? 'letter-spacing:.14em;' : '';
+  const thin = T.has('thin') ? `border-top:2px solid ${color};border-bottom:2px solid ${color};padding:${R(h * .04)}px 0;` : '';
+  return `<div class="tbox" style="position:relative;width:100%;flex:1 1 ${h}px;min-height:${R(h * .45)}px">${echo}<div class="fit" style="${box};text-align:${align};font:${f.dispW} ${size}px/0.95 ${f.disp};${track}${thin}${shadow}${tf};display:flex;flex-direction:column;justify-content:flex-end"><span style="display:block">${inner}</span></div></div>
+<script>(()=>{const s=document.currentScript.previousElementSibling;document.fonts.ready.then(()=>requestAnimationFrame(()=>{const fit=s.querySelector('.fit');for(const e of s.querySelectorAll('.echo'))e.style.fontSize=fit.style.fontSize||getComputedStyle(fit).fontSize}))})()</script>`;
+}
+
+// ---------- 자유 배치 ----------
+export function freeLayout(ctx) {
+  const { W, H, pal, f, t, r } = ctx; const energy = ctx.energy;
+  const P = R(W * between(r, .05, .075));
+  // 1) 사진 배치
+  const arrs = energy === 'dynamic' ? ['full', 'full', 'half', 'block-bleed', 'band', 'tiles', 'block'] : energy === 'static' ? ['block', 'half', 'block', 'tiles', 'band', 'full'] : ['full', 'half', 'block', 'block-bleed', 'tiles', 'band'];
+  const arr = pick(r, arrs);
+  const shapesFor = energy === 'dynamic' ? ['rect', 'diag', 'diag2', 'para', 'corner', 'rect'] : energy === 'static' ? ['rect', 'rounded', 'arch', 'circle', 'pill', 'rect'] : ['rect', 'rounded', 'arch', 'diag', 'pill', 'para'];
+  let imgs = []; let free; let over = false; let overSide = 'bottom';
+  if (arr === 'full') {
+    imgs.push({ x: 0, y: 0, w: W, h: H, shape: 'rect' }); over = true; overSide = pick(r, ['bottom', 'top', 'left']);
+    free = overSide === 'bottom' ? { x: P, y: R(H * .5), w: W - 2 * P, h: R(H * .5) - P } : overSide === 'top' ? { x: P, y: P, w: W - 2 * P, h: R(H * .48) } : { x: P, y: P, w: R(W * .62), h: H - 2 * P };
+  } else if (arr === 'half') {
+    const side = pick(r, ['top', 'bottom', 'left', 'right']); const k = between(r, .45, .62);
+    const shape = pick(r, shapesFor.filter((s) => s !== 'circle'));
+    if (side === 'top') { imgs.push({ x: 0, y: 0, w: W, h: R(H * k), shape: shape === 'diag2' ? 'diag' : shape }); free = { x: P, y: R(H * k) + R(P * .6), w: W - 2 * P, h: H - R(H * k) - R(P * 1.6) }; }
+    if (side === 'bottom') { imgs.push({ x: 0, y: H - R(H * k), w: W, h: R(H * k), shape: shape === 'diag' ? 'diag2' : shape }); free = { x: P, y: P, w: W - 2 * P, h: H - R(H * k) - R(P * 1.6) }; }
+    if (side === 'left') { imgs.push({ x: 0, y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: R(W * k) + R(P * .7), y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
+    if (side === 'right') { imgs.push({ x: W - R(W * k), y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: P, y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
+  } else if (arr === 'block' || arr === 'block-bleed') {
+    const bw = R(W * between(r, .5, .78)), shape = pick(r, shapesFor); const bh = shape === 'circle' ? bw : R(bw * between(r, .8, 1.35));
+    const ax = pick(r, ['l', 'c', 'r']), ay = pick(r, ['t', 'm', 'b']);
+    let x = ax === 'l' ? P : ax === 'r' ? W - P - bw : R((W - bw) / 2); let y = ay === 't' ? P : ay === 'b' ? H - P - bh : R((H - bh) / 2);
+    if (arr === 'block-bleed') { if (ax === 'l') x = -R(bw * .12); if (ax === 'r') x = W - bw + R(bw * .12); if (ay === 't') y = -R(bh * .1); if (ay === 'b') y = H - bh + R(bh * .1); }
+    const rot = energy !== 'static' && r() < .45 ? R(between(r, -6, 6)) : 0;
+    imgs.push({ x, y, w: bw, h: bh, shape, rot, frame: energy === 'dynamic' && r() < .3 });
+    // 남은 큰 빈 곳: 위·아래 중 큰 쪽, 아니면 옆
+    const cand = [{ x: P, y: P, w: W - 2 * P, h: y - P * 1.6 }, { x: P, y: y + bh + P * .6, w: W - 2 * P, h: H - (y + bh) - P * 1.6 }, { x: P, y: P, w: x - P * 1.6, h: H - 2 * P }, { x: x + bw + P * .6, y: P, w: W - (x + bw) - P * 1.6, h: H - 2 * P }].filter((c) => c.w > W * .3 && c.h > H * .18);
+    free = cand.sort((p, q) => q.w * q.h - p.w * p.h)[0];
+    if (!free) { over = true; overSide = 'bottom'; free = { x: P, y: R(H * .55), w: W - 2 * P, h: R(H * .45) - P }; imgs[0] = { x: 0, y: 0, w: W, h: H, shape: 'rect' }; }
+  } else if (arr === 'band') {
+    const bh = R(H * between(r, .3, .42)); const y = R(between(r, .12, .5) * (H - bh));
+    imgs.push({ x: 0, y, w: W, h: bh, shape: energy === 'static' ? 'rect' : pick(r, ['rect', 'diag', 'diag2']) });
+    const above = y - P, below = H - (y + bh) - P;
+    free = above > below ? { x: P, y: P, w: W - 2 * P, h: above - P * .6 } : { x: P, y: y + bh + P * .6, w: W - 2 * P, h: below - P * .6 };
+  } else { // tiles
+    const n = Math.min(ctx.imgs.length, pick(r, [2, 3, 3, 4])); const stripH = R(H * between(r, .4, .55)); const y = r() < .5 ? P : H - P - stripH;
+    const gap = R(W * .02); const tw = R((W - 2 * P - gap * (n - 1)) / n);
+    const stagger = energy !== 'static' && r() < .6;
+    for (let i = 0; i < n; i++) imgs.push({ x: P + i * (tw + gap), y: y + (stagger ? R((i % 2) * stripH * .12) : 0), w: tw, h: stagger ? R(stripH * .88) : stripH, shape: energy === 'static' ? pick(r, ['rect', 'rounded', 'arch']) : 'rect', src: ctx.imgs[i % ctx.imgs.length] });
+    free = y === P ? { x: P, y: y + stripH + P * .6, w: W - 2 * P, h: H - (y + stripH) - P * 1.6 } : { x: P, y: P, w: W - 2 * P, h: y - P * 1.6 };
+  }
+  if (!free || free.w < W * .3 || free.h < H * .16) { free = { x: P, y: R(H * .55), w: W - 2 * P, h: R(H * .45) - P }; over = true; overSide = 'bottom'; imgs = [{ x: 0, y: 0, w: W, h: H, shape: 'rect' }]; }
+
+  // 2) 사진 그리기
+  const imgHtml = imgs.map((m, i) => `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
+  // 사진 위 글자면 읽히게 어둡게
+  const shade = over ? `<div style="position:absolute;inset:0;background:linear-gradient(${overSide === 'bottom' ? '0deg' : overSide === 'top' ? '180deg' : '90deg'},rgba(0,0,0,.86) 0%,rgba(0,0,0,.72) ${overSide === 'left' ? 60 : 50}%,rgba(0,0,0,0) ${overSide === 'left' ? 92 : 80}%)"></div>` : '';
+  const ink = over ? '#fafaf8' : pal.ink, acc = over ? pal.accentOnDark : pal.accent;
+
+  // 3) 글 배치
+  const align = energy === 'static' ? pick(r, ['left', 'center', 'left']) : pick(r, ['left', 'left', 'right', 'center']);
+  const treat = pickTreatments(r, energy);
+  const titleH = R(free.h * between(r, .42, .58)); const size = R(Math.min(titleH * (treat.includes('stretch') ? .5 : .62), W / 3));
+  const giant = treat.includes('giant') ? `<div aria-hidden="true" style="position:absolute;left:${-R(W * .05)}px;top:${R(between(r, .05, .6) * H)}px;font:${f.dispW} ${R(H * .42)}px/0.8 ${f.disp};white-space:nowrap;color:${over ? '#ffffff' : pal.accent};opacity:.13;pointer-events:none">${esc(t.en.split(' ')[0])}</div>` : '';
+  const speedLines = energy === 'dynamic' && ctx.t.id === 'running' ? `<div aria-hidden="true" style="position:absolute;inset:0;background:repeating-linear-gradient(-24deg,transparent 0 ${R(W / 18)}px,${acc}22 ${R(W / 18)}px ${R(W / 18) + 6}px);pointer-events:none"></div>` : '';
+  const sub = `<div style="flex:none;font:600 ${R(W / 40)}px ${f.small};letter-spacing:.2em;color:${acc};margin-bottom:${R(free.h * .03)}px">${esc(t.sub)}</div>`;
+  const title = titleHtml(ctx, t.en, { w: R(free.w), h: titleH, color: ink, align, treat, size });
+  const koS = R(Math.min(W / 13, free.w / Math.max(5, t.ko.length * 1.05)));
+  const ko = `<div style="flex:none;font:400 ${koS}px/1.15 ${f.ko};color:${acc};margin-top:${R(free.h * .04)}px;white-space:nowrap">${esc(t.ko)}</div>`;
+  const infoS = R(W / 30);
+  const info = `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px;color:${ink}"><div style="font:400 ${infoS}px/1.25 ${f.koRead}">${esc(t.date)}</div><div style="font:500 ${R(infoS * .62)}px/1.5 ${f.small};opacity:.92;margin-top:4px">${esc(t.place)} · ${esc(t.extra)}</div></div>`;
+  const textBlock = `<div style="position:absolute;left:${R(free.x)}px;top:${R(free.y)}px;width:${R(free.w)}px;height:${R(free.h)}px;display:flex;flex-direction:column;text-align:${align};align-items:${align === 'center' ? 'center' : align === 'right' ? 'flex-end' : 'flex-start'}">${sub}${title}${ko}${info}</div>`;
+  return { css: '', html: giant + imgHtml + shade + speedLines + textBlock, spec: { arr, shapes: imgs.map((m) => m.shape), align, treat, over } };
+}

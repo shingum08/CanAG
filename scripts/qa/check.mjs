@@ -59,6 +59,7 @@ function inPage() {
   for (const [el, nodes] of els) {
     const cs = getComputedStyle(el);
     if (cs.visibility === 'hidden' || cs.display === 'none') continue;
+    if (el.closest('[aria-hidden="true"]')) continue; // 장식(잔상·배경 큰 글자): 읽는 글자가 아님 — 같은 글이 따로 있다
     let op = 1; for (let e = el; e; e = e.parentElement) op *= +getComputedStyle(e).opacity;
     if (op < 0.05) continue;
     const lines = [];

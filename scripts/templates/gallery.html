@@ -67,7 +67,7 @@ main{padding:14px max(2.5vw,12px) 80px}
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks3-'+(document.title.includes('2차')?'v2':'v1');
+let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks3-v'+((document.title.match(/(\d)차/)||[0,1])[1]);
 const AX=[['design','디자인','좋음','별로'],['mood','분위기','어울림','어색함'],['font','폰트','좋음','별로']];
 const any=p=>p&&(p.design||p.mood||p.font);
 let picks={};try{picks=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
