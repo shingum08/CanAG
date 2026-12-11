@@ -1,167 +1,200 @@
 // 타이포 레시피 (12/11 운영자: "그림판으로 글자만 띡 적은 느낌, 폰트를 디자인한 느낌이 없다")
 // 글꼴 이름만 고르는 게 아니라, 사람이 한 번 손으로 맞춘 "글자 한 벌"을 통째로 쓴다:
 //   글꼴·굵기·기울기 / 대소문자 / 자간 / 줄 간격 / 크기 / 효과(빛·그림자·형광펜·외곽선·그라데이션)
-//   + 짝이 되는 한글 글꼴과 자간 + 작은 글자 글꼴 + 그 글자에 맞는 색 한 벌(배경·빛 번짐·글자·강조).
-// 같은 구성이라도 레시피만 바꾸면 느낌이 완전히 달라져야 한다(운영자가 보여 준 레퍼런스).
+//   + 짝이 되는 한글 글꼴과 자간 + 작은 글자 글꼴.
+// 색은 콘텐츠를 따른다(디자인 원칙): 효과 색은 팔레트(p.bg·ink·accent)에서 계산한다. sample은 견본용 색 한 벌.
+// tone: 'dark' = 어두운 바탕(또는 사진 위)에서만, 'light' = 밝은 바탕에서만, 'any'.
+// 크기·그림자는 em 단위 → 감싼 상자(.fit)의 글자 크기만 바꾸면 통째로 줄어든다.
+// 운영자 평가(12/11 견본): 전반적으로 좋음. 2번(이탤릭 세리프)은 세로로 찌부된 느낌 → DM Serif Display 이탤릭으로,
+//   5번(좁은 자간)은 단조로움 → 둘째 줄을 세리프 이탤릭 강조색으로 섞음, 13번(외곽선 쌓기)은 선이 얇아 안 보임 → 두께 2배.
 // 모든 글꼴은 data/moods/fonts.json(라이선스 확인) 또는 data/templates/fonts.json의 _licenses에 있다.
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const hex = (h) => { h = h.replace('#', ''); if (h.length === 3) h = [...h].map((c) => c + c).join(''); return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); };
+export const alpha = (h, a) => { const [r, g, b] = hex(h); return `rgba(${r},${g},${b},${a})`; };
+export const mix = (h1, h2, k) => { const a = hex(h1), b = hex(h2); return '#' + a.map((v, i) => Math.round(v + (b[i] - v) * k).toString(16).padStart(2, '0')).join(''); };
 
-// head(lines, W): 제목 줄들을 받아 HTML. 크기는 W 비율. energy: 어울리는 기운.
 export const RECIPES = [
   {
-    id: 'neon', name: '네온사인', energy: ['dynamic', 'mid'],
+    id: 'neon', name: '네온사인', energy: ['dynamic', 'mid'], tone: 'dark',
     fonts: ['Lexend:wght@300;400;500', 'Gothic+A1:wght@500;700'],
-    pal: { bg: '#15101a', glow: 'rgba(255,61,154,.22)', ink: '#ffe3f1', accent: '#ff4fa3', muted: '#c9a9bb' },
-    disp: { f: "'Lexend'", w: 500, size: .118, lh: 1.02, tr: '-0.01em', case: 'title', css: 'color:#fff0f7;text-shadow:0 0 3px #fff,0 0 10px #ff4fa3,0 0 26px #ff4fa3,0 0 60px rgba(255,79,163,.6)' },
-    ko: { f: "'Gothic A1'", w: 700, tr: '-0.02em', css: 'color:#ff8cc6;text-shadow:0 0 14px rgba(255,79,163,.7)' },
+    sample: { bg: '#15101a', ink: '#ffe3f1', accent: '#ff4fa3' },
+    disp: { f: "'Lexend'", w: 500, size: .118, lh: 1.02, tr: '-0.01em', case: 'title', style: (p) => `color:${mix(p.accent, '#ffffff', .82)};text-shadow:0 0 .03em #fff,0 0 .09em ${p.accent},0 0 .22em ${p.accent},0 0 .5em ${alpha(p.accent, .6)}` },
+    ko: { f: "'Gothic A1'", w: 700, tr: '-0.02em', style: (p) => `color:${mix(p.accent, '#ffffff', .4)};text-shadow:0 0 .25em ${alpha(p.accent, .7)}` },
     small: "'Lexend'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'jazz-italic', name: '이탤릭 세리프(금색)', energy: ['static', 'mid'],
-    fonts: ['Instrument+Serif:ital@0;1', 'Newsreader:wght@400;500', 'Song+Myung', 'Nanum+Myeongjo:wght@400;700'],
-    pal: { bg: '#1a1510', glow: 'rgba(201,162,74,.2)', ink: '#f2e6c9', accent: '#d9b45a', muted: '#b9a888' },
-    disp: { f: "'Instrument Serif'", w: 400, it: true, size: .165, lh: .95, tr: '-0.015em', case: 'title', css: 'color:#f1dca6' },
-    ko: { f: "'Song Myung'", w: 400, tr: '0.02em', css: 'color:#d9b45a' },
+    id: 'jazz-italic', name: '이탤릭 세리프', energy: ['static', 'mid'], tone: 'any',
+    fonts: ['DM+Serif+Display:ital@0;1', 'Newsreader:wght@400;500', 'Song+Myung', 'Nanum+Myeongjo:wght@400;700'],
+    sample: { bg: '#1a1510', ink: '#f2e6c9', accent: '#d9b45a' },
+    disp: { f: "'DM Serif Display'", w: 400, it: true, size: .15, lh: 1.02, tr: '-0.01em', case: 'title', style: (p) => `color:${p.dark ? mix(p.accent, '#fff4d6', .45) : p.ink}` },
+    ko: { f: "'Song Myung'", w: 400, tr: '0.02em', style: (p) => `color:${p.accent}` },
     small: "'Newsreader'", koSmall: "'Nanum Myeongjo'",
   },
   {
-    id: 'soft-serif', name: '부드러운 세리프 + 그림자', energy: ['static', 'mid'],
+    id: 'soft-serif', name: '부드러운 세리프 + 그림자', energy: ['static', 'mid'], tone: 'light',
     fonts: ['Fraunces:opsz,wght,SOFT@9..144,400..900,0..100', 'Newsreader:wght@400;500', 'Hahmlet:wght@500;700'],
-    pal: { bg: '#efe4cb', glow: 'rgba(255,255,255,.55)', ink: '#3a2414', accent: '#8a3b12', muted: '#6e5843' },
-    disp: { f: "'Fraunces'", w: 700, size: .14, lh: 1.0, tr: '-0.025em', case: 'title', css: "font-variation-settings:'opsz' 144,'SOFT' 50;color:#3a2414;text-shadow:0 10px 24px rgba(70,40,10,.25)" },
-    ko: { f: "'Hahmlet'", w: 700, tr: '-0.03em', css: 'color:#8a3b12' },
+    sample: { bg: '#efe4cb', ink: '#3a2414', accent: '#8a3b12' },
+    disp: { f: "'Fraunces'", w: 700, size: .14, lh: 1.0, tr: '-0.025em', case: 'title', style: (p) => `font-variation-settings:'opsz' 144,'SOFT' 50;color:${p.ink};text-shadow:0 .07em .17em ${alpha(p.ink, .22)}` },
+    ko: { f: "'Hahmlet'", w: 700, tr: '-0.03em', style: (p) => `color:${p.accent}` },
     small: "'Newsreader'", koSmall: "'Hahmlet'",
   },
   {
-    id: 'wide-pop', name: '넓은 굵은 글자 + 그림자', energy: ['dynamic', 'mid'],
-    fonts: ['Rammetto+One', 'Instrument+Sans:wght@400;600', 'Dela+Gothic+One'],
-    pal: { bg: '#fbeef6', glow: 'rgba(255,154,212,.45)', ink: '#5c0f3d', accent: '#d81b84', muted: '#8a5574' },
-    disp: { f: "'Rammetto One'", w: 400, size: .094, lh: 1.08, tr: '0', case: 'title', css: 'color:#b0137a;text-shadow:5px 5px 0 #f4b8d8' },
-    ko: { f: "'Dela Gothic One'", w: 400, tr: '-0.02em', css: 'color:#d81b84' },
-    small: "'Instrument Sans'", koSmall: "'Gothic A1'", extraFonts: ['Gothic+A1:wght@500'],
+    id: 'wide-pop', name: '넓은 굵은 글자 + 그림자', energy: ['dynamic', 'mid'], tone: 'light',
+    fonts: ['Rammetto+One', 'Instrument+Sans:wght@400;600', 'Dela+Gothic+One', 'Gothic+A1:wght@500'],
+    sample: { bg: '#fbeef6', ink: '#5c0f3d', accent: '#d81b84' },
+    disp: { f: "'Rammetto One'", w: 400, size: .094, lh: 1.08, tr: '0', case: 'title', style: (p) => `color:${mix(p.accent, p.ink, .3)};text-shadow:.05em .05em 0 ${mix(p.accent, p.bg, .72)}` },
+    ko: { f: "'Dela Gothic One'", w: 400, tr: '-0.02em', style: (p) => `color:${p.accent}` },
+    small: "'Instrument Sans'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'tight-grotesk', name: '좁은 자간 그로테스크', energy: ['mid', 'static', 'dynamic'],
-    fonts: ['Schibsted+Grotesk:wght@400;500;800;900', 'Gothic+A1:wght@500;800'],
-    pal: { bg: '#e7e0fb', glow: 'rgba(160,140,255,.45)', ink: '#12163a', accent: '#4b3cff', muted: '#4d527a' },
-    disp: { f: "'Schibsted Grotesk'", w: 800, size: .135, lh: .92, tr: '-0.045em', case: 'sentence', css: 'color:#12163a' },
-    ko: { f: "'Gothic A1'", w: 800, tr: '-0.05em', css: 'color:#4b3cff' },
+    id: 'tight-grotesk', name: '좁은 자간 + 세리프 이탤릭 섞기', energy: ['mid', 'static', 'dynamic'], tone: 'any',
+    fonts: ['Schibsted+Grotesk:wght@400;500;800;900', 'Instrument+Serif:ital@1', 'Gothic+A1:wght@500;800'],
+    sample: { bg: '#e7e0fb', ink: '#12163a', accent: '#4b3cff' },
+    disp: { f: "'Schibsted Grotesk'", w: 800, size: .135, lh: .92, tr: '-0.045em', case: 'sentence', style: (p) => `color:${p.ink}`,
+      last: (p) => `font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:1.18em;letter-spacing:-0.01em;color:${p.accent}` },
+    ko: { f: "'Gothic A1'", w: 800, tr: '-0.05em', style: (p) => `color:${p.accent}` },
     small: "'Schibsted Grotesk'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'poster-condensed', name: '좁고 높은 포스터 글자', energy: ['dynamic'],
+    id: 'poster-condensed', name: '좁고 높은 포스터 글자', energy: ['dynamic'], tone: 'any',
     fonts: ['Anton', 'Archivo:wght@500;700', 'Black+Han+Sans', 'Gothic+A1:wght@500'],
-    pal: { bg: '#111111', glow: 'rgba(255,74,28,.18)', ink: '#f4efe6', accent: '#ff4a1c', muted: '#a8a29a' },
-    disp: { f: "'Anton'", w: 400, size: .215, lh: .88, tr: '0.005em', case: 'upper', css: 'color:#f4efe6', last: 'color:#ff4a1c' },
-    ko: { f: "'Black Han Sans'", w: 400, tr: '0', css: 'color:#ff4a1c' },
+    sample: { bg: '#111111', ink: '#f4efe6', accent: '#ff4a1c' },
+    disp: { f: "'Anton'", w: 400, size: .215, lh: .88, tr: '0.005em', case: 'upper', style: (p) => `color:${p.ink}`, last: (p) => `color:${p.accent}` },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '0', style: (p) => `color:${p.accent}` },
     small: "'Archivo'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'retro-wonk', name: '레트로 둥근 세리프', energy: ['mid', 'dynamic'],
+    id: 'retro-wonk', name: '레트로 둥근 세리프', energy: ['mid', 'dynamic'], tone: 'dark',
     fonts: ['Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,900,100,1', 'Fredoka:wght@400;500', 'Jua'],
-    pal: { bg: '#6b3a1f', glow: 'rgba(240,162,74,.28)', ink: '#fbe7c6', accent: '#ffb347', muted: '#e3c39a' },
-    disp: { f: "'Fraunces'", w: 900, it: true, size: .128, lh: 1.0, tr: '0.005em', case: 'title', css: "font-variation-settings:'opsz' 144,'SOFT' 100,'WONK' 1;color:#fbe7c6;text-shadow:4px 4px 0 #3b1d0c" },
-    ko: { f: "'Jua'", w: 400, tr: '0', css: 'color:#ffb347;text-shadow:3px 3px 0 #3b1d0c' },
+    sample: { bg: '#6b3a1f', ink: '#fbe7c6', accent: '#ffb347' },
+    disp: { f: "'Fraunces'", w: 900, it: true, size: .128, lh: 1.0, tr: '0.005em', case: 'title', style: (p) => `font-variation-settings:'opsz' 144,'SOFT' 100,'WONK' 1;color:${p.ink};text-shadow:.03em .03em 0 ${mix(p.bg, '#000', .5)}` },
+    ko: { f: "'Jua'", w: 400, tr: '0', style: (p) => `color:${p.accent};text-shadow:.05em .05em 0 ${mix(p.bg, '#000', .5)}` },
     small: "'Fredoka'", koSmall: "'Jua'",
   },
   {
-    id: 'light-humanist', name: '가는 글자 크게', energy: ['static', 'mid'],
+    id: 'light-humanist', name: '가는 글자 크게', energy: ['static', 'mid'], tone: 'any',
     fonts: ['Lexend:wght@200;300;400', 'Gothic+A1:wght@300;500'],
-    pal: { bg: '#eaf2fb', glow: 'rgba(130,180,255,.45)', ink: '#10264d', accent: '#2457d6', muted: '#4b5f80' },
-    disp: { f: "'Lexend'", w: 200, size: .15, lh: .98, tr: '-0.035em', case: 'title', css: 'color:#10264d' },
-    ko: { f: "'Gothic A1'", w: 300, tr: '-0.03em', css: 'color:#2457d6' },
+    sample: { bg: '#eaf2fb', ink: '#10264d', accent: '#2457d6' },
+    disp: { f: "'Lexend'", w: 200, size: .15, lh: .98, tr: '-0.035em', case: 'title', style: (p) => `color:${p.ink}` },
+    ko: { f: "'Gothic A1'", w: 300, tr: '-0.03em', style: (p) => `color:${p.accent}` },
     small: "'Lexend'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'didone', name: '디돈(패션 잡지)', energy: ['static', 'mid'],
+    id: 'didone', name: '디돈(패션 잡지)', energy: ['static', 'mid'], tone: 'any',
     fonts: ['Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,700', 'Libre+Caslon+Text', 'Song+Myung', 'Nanum+Myeongjo:wght@400'],
-    pal: { bg: '#f4f1ea', glow: 'rgba(255,255,255,.6)', ink: '#111111', accent: '#c8102e', muted: '#555' },
-    disp: { f: "'Bodoni Moda'", w: 700, size: .19, lh: .88, tr: '-0.02em', case: 'didone', css: "font-variation-settings:'opsz' 96;color:#111" },
-    ko: { f: "'Song Myung'", w: 400, tr: '0.04em', css: 'color:#c8102e' },
+    sample: { bg: '#f4f1ea', ink: '#111111', accent: '#c8102e' },
+    disp: { f: "'Bodoni Moda'", w: 700, size: .19, lh: .88, tr: '-0.02em', case: 'didone', style: (p) => `font-variation-settings:'opsz' 96;color:${p.ink}` },
+    ko: { f: "'Song Myung'", w: 400, tr: '0.04em', style: (p) => `color:${p.accent}` },
     small: "'Libre Caslon Text'", koSmall: "'Nanum Myeongjo'",
   },
   {
-    id: 'chrome', name: '그라데이션 글자', energy: ['dynamic', 'mid'],
+    id: 'chrome', name: '그라데이션 글자', energy: ['dynamic', 'mid'], tone: 'dark',
     fonts: ['Gabarito:wght@400;900', 'Black+Han+Sans', 'Gothic+A1:wght@500'],
-    pal: { bg: '#0b0d1a', glow: 'rgba(91,44,255,.35)', ink: '#e8ecff', accent: '#8f7bff', muted: '#9aa3c7' },
-    disp: { f: "'Gabarito'", w: 900, size: .14, lh: .92, tr: '-0.035em', case: 'title', grad: 'linear-gradient(180deg,#ffffff 0%,#c9d3ff 45%,#7a5cff 100%)' },
-    ko: { f: "'Black Han Sans'", w: 400, tr: '0', grad: 'linear-gradient(90deg,#c9d3ff,#8f7bff)' },
+    sample: { bg: '#0b0d1a', ink: '#e8ecff', accent: '#8f7bff' },
+    disp: { f: "'Gabarito'", w: 900, size: .14, lh: .92, tr: '-0.035em', case: 'title', grad: (p) => `linear-gradient(180deg,#ffffff 0%,${mix(p.accent, '#ffffff', .65)} 45%,${p.accent} 100%)` },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '0', grad: (p) => `linear-gradient(90deg,${mix(p.accent, '#ffffff', .65)},${p.accent})` },
     small: "'Gabarito'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'slab-print', name: '슬랩 + 인쇄 어긋남', energy: ['dynamic', 'mid'],
+    id: 'slab-print', name: '슬랩 + 인쇄 어긋남', energy: ['dynamic', 'mid'], tone: 'any',
     fonts: ['Alfa+Slab+One', 'Archivo:wght@500;700', 'Do+Hyeon', 'Gothic+A1:wght@500'],
-    pal: { bg: '#0f4c5c', glow: 'rgba(242,169,59,.18)', ink: '#f6e7c8', accent: '#f2a93b', muted: '#bcd0c9' },
-    disp: { f: "'Alfa Slab One'", w: 400, size: .135, lh: .95, tr: '0.015em', case: 'upper', css: 'color:#f6e7c8;text-shadow:7px 7px 0 #e4572e' },
-    ko: { f: "'Do Hyeon'", w: 400, tr: '0', css: 'color:#f2a93b' },
+    sample: { bg: '#0f4c5c', ink: '#f6e7c8', accent: '#e4572e' },
+    disp: { f: "'Alfa Slab One'", w: 400, size: .135, lh: .95, tr: '0.015em', case: 'upper', style: (p) => `color:${p.ink};text-shadow:.05em .05em 0 ${p.accent}` },
+    ko: { f: "'Do Hyeon'", w: 400, tr: '0', style: (p) => `color:${p.accent}` },
     small: "'Archivo'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'highlighter', name: '형광펜', energy: ['mid', 'static', 'dynamic'],
+    id: 'highlighter', name: '형광펜', energy: ['mid', 'static', 'dynamic'], tone: 'light',
     fonts: ['Instrument+Sans:wght@400;700', 'IBM+Plex+Sans+KR:wght@400;700'],
-    pal: { bg: '#fffdf6', glow: 'rgba(255,225,77,.25)', ink: '#141414', accent: '#141414', muted: '#555' },
-    disp: { f: "'Instrument Sans'", w: 700, size: .13, lh: 1.08, tr: '-0.035em', case: 'sentence', css: 'color:#141414', mark: '#ffe14d' },
-    ko: { f: "'IBM Plex Sans KR'", w: 700, tr: '-0.04em', css: 'color:#141414', mark: '#bde7ff' },
+    sample: { bg: '#fffdf6', ink: '#141414', accent: '#f2c200' },
+    disp: { f: "'Instrument Sans'", w: 700, size: .13, lh: 1.08, tr: '-0.035em', case: 'sentence', style: (p) => `color:${p.ink}`, mark: (p) => mix(p.accent, '#ffffff', .35) },
+    ko: { f: "'IBM Plex Sans KR'", w: 700, tr: '-0.04em', style: (p) => `color:${p.ink}`, mark: (p) => mix(p.accent, '#ffffff', .65) },
     small: "'Instrument Sans'", koSmall: "'IBM Plex Sans KR'",
   },
   {
-    id: 'stacked-outline', name: '외곽선 쌓기', energy: ['dynamic'],
+    id: 'stacked-outline', name: '외곽선 쌓기', energy: ['dynamic'], tone: 'dark',
     fonts: ['Bebas+Neue', 'Archivo:wght@500', 'Black+Han+Sans', 'Gothic+A1:wght@500'],
-    pal: { bg: '#0e0e10', glow: 'rgba(198,255,61,.14)', ink: '#ffffff', accent: '#c6ff3d', muted: '#a9a9ad' },
-    disp: { f: "'Bebas Neue'", w: 400, size: .23, lh: .82, tr: '0.01em', case: 'stack', css: 'color:#fff' },
-    ko: { f: "'Black Han Sans'", w: 400, tr: '0', css: 'color:#c6ff3d' },
+    sample: { bg: '#0e0e10', ink: '#ffffff', accent: '#c6ff3d' },
+    disp: { f: "'Bebas Neue'", w: 400, size: .23, lh: .82, tr: '0.01em', case: 'stack', style: (p) => `color:${p.ink}`, stroke: .018 },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '0', style: (p) => `color:${p.accent}` },
     small: "'Archivo'", koSmall: "'Gothic A1'",
   },
   {
-    id: 'ko-mincho', name: '한글 명조가 주인공', energy: ['static'], koHero: true,
+    id: 'ko-mincho', name: '한글 명조가 주인공', energy: ['static'], tone: 'any', koHero: true,
     fonts: ['Nanum+Myeongjo:wght@400;800', 'Cormorant+Garamond:ital,wght@1,500'],
-    pal: { bg: '#f3efe6', glow: 'rgba(255,255,255,.6)', ink: '#1d1a16', accent: '#9c2b1e', muted: '#5f584f' },
-    disp: { f: "'Cormorant Garamond'", w: 500, it: true, size: .062, lh: 1.1, tr: '0.01em', case: 'title', css: 'color:#9c2b1e' },
-    ko: { f: "'Nanum Myeongjo'", w: 800, tr: '-0.06em', size: .135, lh: 1.12, css: 'color:#1d1a16' },
+    sample: { bg: '#f3efe6', ink: '#1d1a16', accent: '#9c2b1e' },
+    disp: { f: "'Cormorant Garamond'", w: 500, it: true, size: .062, lh: 1.1, tr: '0.01em', case: 'title', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Nanum Myeongjo'", w: 800, tr: '-0.06em', size: .135, lh: 1.12, style: (p) => `color:${p.ink}` },
     small: "'Cormorant Garamond'", koSmall: "'Nanum Myeongjo'",
   },
   {
-    id: 'ko-gothic', name: '한글 고딕이 주인공', energy: ['dynamic', 'mid'], koHero: true,
+    id: 'ko-gothic', name: '한글 고딕이 주인공', energy: ['dynamic', 'mid'], tone: 'any', koHero: true,
     fonts: ['Dela+Gothic+One', 'Archivo:wght@500;900', 'Gothic+A1:wght@500'],
-    pal: { bg: '#c6ff3d', glow: 'rgba(255,255,255,.4)', ink: '#111111', accent: '#111111', muted: '#2c3a10' },
-    disp: { f: "'Archivo'", w: 900, size: .052, lh: 1.0, tr: '0.18em', case: 'upper', css: 'color:#111' },
-    ko: { f: "'Dela Gothic One'", w: 400, tr: '-0.04em', size: .15, lh: 1.08, css: 'color:#111' },
+    sample: { bg: '#c6ff3d', ink: '#111111', accent: '#111111' },
+    disp: { f: "'Archivo'", w: 900, size: .052, lh: 1.0, tr: '0.18em', case: 'upper', style: (p) => `color:${p.ink}` },
+    ko: { f: "'Dela Gothic One'", w: 400, tr: '-0.04em', size: .15, lh: 1.08, style: (p) => `color:${p.ink}` },
     small: "'Archivo'", koSmall: "'Gothic A1'",
   },
 ];
 
+// 팔레트 보강: 견본 색이든 생성기 색이든 같은 모양으로
+export function finishPal(p) {
+  const [r, g, b] = hex(p.bg); const dark = (r * 299 + g * 587 + b * 114) / 1000 < 128;
+  return { ...p, dark, muted: p.muted || mix(p.ink, p.bg, .25), glow: p.glow || alpha(p.accent, dark ? .2 : .3) };
+}
+// 주제별로 어울리는 레시피(운영자 원칙: 글꼴은 사진·주제와 맞아야 한다). 없으면 기운(energy)으로 고른다.
+export const AFFINITY = {
+  hiphop: ['poster-condensed', 'stacked-outline', 'slab-print', 'chrome', 'neon', 'ko-gothic', 'tight-grotesk'],
+  'rock-fest': ['poster-condensed', 'stacked-outline', 'slab-print', 'retro-wonk', 'tight-grotesk', 'wide-pop'],
+  running: ['poster-condensed', 'stacked-outline', 'ko-gothic', 'tight-grotesk', 'slab-print', 'chrome'],
+  club: ['neon', 'chrome', 'stacked-outline', 'poster-condensed', 'tight-grotesk'],
+  tech: ['tight-grotesk', 'light-humanist', 'chrome', 'highlighter', 'ko-gothic'],
+  travel: ['wide-pop', 'highlighter', 'retro-wonk', 'tight-grotesk', 'light-humanist', 'ko-gothic', 'poster-condensed'],
+  film: ['jazz-italic', 'didone', 'ko-mincho', 'neon', 'light-humanist', 'poster-condensed', 'retro-wonk'],
+  bakery: ['soft-serif', 'jazz-italic', 'retro-wonk', 'ko-mincho', 'didone', 'highlighter'],
+  coffee: ['soft-serif', 'jazz-italic', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'retro-wonk'],
+  flower: ['soft-serif', 'jazz-italic', 'didone', 'light-humanist', 'ko-mincho', 'wide-pop'],
+  book: ['jazz-italic', 'ko-mincho', 'soft-serif', 'highlighter', 'didone', 'tight-grotesk'],
+  'photo-exhibit': ['didone', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'jazz-italic'],
+  architecture: ['light-humanist', 'didone', 'tight-grotesk', 'ko-mincho'],
+  fashion: ['didone', 'jazz-italic', 'tight-grotesk', 'chrome', 'wide-pop', 'light-humanist'],
+};
+export const fits = (rc, energy, dark) => rc.energy.includes(energy) && (rc.tone === 'any' || (rc.tone === 'dark') === dark);
+
 const caseOf = (s, c) => c === 'upper' || c === 'stack' ? s.toUpperCase() : c === 'sentence' ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : s.toLowerCase().replace(/\b\w/g, (m) => m.toUpperCase());
 
-export function fontHref(rc) { return 'https://fonts.googleapis.com/css2?' + [...rc.fonts, ...(rc.extraFonts || [])].map((f) => 'family=' + f).join('&') + '&display=swap'; }
+export function fontHref(rc) { return 'https://fonts.googleapis.com/css2?' + [...rc.fonts, 'IBM+Plex+Sans+KR:wght@400;500;700'].map((f) => 'family=' + f).join('&') + '&display=swap'; }
 
-// 제목 한 벌. en: "NIGHT CINEMA", W: 화면 폭.
-export function headline(rc, en, W) {
-  const d = rc.disp; const px = Math.round(W * d.size);
+// 제목 한 벌(크기는 1em = 감싼 상자의 글자 크기). px: 기본 크기 = W*size
+export const headPx = (rc, W) => Math.round(W * rc.disp.size);
+export function headline(rc, en, p) {
+  const d = rc.disp;
+  const base = `font-family:${d.f},'IBM Plex Sans KR',sans-serif;font-weight:${d.w};${d.it ? 'font-style:italic;' : ''}line-height:${d.lh};letter-spacing:${d.tr};`;
+  const fill = d.grad ? `background:${d.grad(p)};-webkit-background-clip:text;background-clip:text;color:transparent;` : d.style(p);
   const words = en.split(' ');
-  const base = `font-family:${d.f},sans-serif;font-weight:${d.w};${d.it ? 'font-style:italic;' : ''}font-size:${px}px;line-height:${d.lh};letter-spacing:${d.tr};`;
-  const fill = d.grad ? `background:${d.grad};-webkit-background-clip:text;background-clip:text;color:transparent;` : (d.css || '');
   let lines;
   if (d.case === 'didone') {
-    lines = [`<span style="display:block;font-style:normal;font-weight:500;font-size:${Math.round(px * .26)}px;letter-spacing:.32em;line-height:1.6">${esc(words[0].toUpperCase())}</span>`, `<span style="display:block;font-style:italic">${esc(caseOf(words.slice(1).join(' ') || words[0], 'title'))}</span>`];
+    lines = [`<span style="display:block;font-style:normal;font-weight:500;font-size:.26em;letter-spacing:.32em;line-height:1.6">${esc(words[0].toUpperCase())}</span>`, `<span style="display:block;font-style:italic;white-space:nowrap">${esc(caseOf(words.slice(1).join(' ') || words[0], 'title'))}</span>`];
   } else if (d.case === 'stack') {
     const last = caseOf(words.at(-1), 'upper'); const first = caseOf(words.slice(0, -1).join(' '), 'upper');
-    const ol = `color:transparent;-webkit-text-stroke:2px ${rc.pal.ink}`;
-    lines = [first && `<span style="display:block">${esc(first)}</span>`, `<span style="display:block;${ol}" aria-hidden="true">${esc(last)}</span>`, `<span style="display:block;color:${rc.pal.accent}">${esc(last)}</span>`].filter(Boolean);
+    const ol = `color:transparent;-webkit-text-stroke:${d.stroke}em ${p.ink}`;
+    lines = [first && `<span style="display:block;white-space:nowrap">${esc(first)}</span>`, `<span style="display:block;white-space:nowrap;${ol}" aria-hidden="true">${esc(last)}</span>`, `<span style="display:block;white-space:nowrap;color:${p.accent}">${esc(last)}</span>`].filter(Boolean);
   } else {
     const t = caseOf(en, d.case).split(' ');
     const split = t.length > 1 ? [t.slice(0, Math.ceil(t.length / 2)).join(' '), t.slice(Math.ceil(t.length / 2)).join(' ')] : t;
     lines = split.map((s, i) => {
-      const mk = d.mark ? `background:linear-gradient(transparent 58%,${d.mark} 58%,${d.mark} 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em;` : '';
-      return `<span style="display:block;white-space:nowrap"><span style="${mk}${i === split.length - 1 && d.last ? d.last : ''}">${esc(s)}</span></span>`;
+      const mk = d.mark ? `background:linear-gradient(transparent 58%,${d.mark(p)} 58%,${d.mark(p)} 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em;` : '';
+      return `<span style="display:block;white-space:nowrap"><span style="${mk}${i === split.length - 1 && split.length > 1 && d.last ? d.last(p) : ''}">${esc(s)}</span></span>`;
     });
   }
   return `<div class="hl" style="${base}${fill}">${lines.join('')}</div>`;
 }
 
-export function koLine(rc, ko, W, hero = false) {
-  const k = rc.ko; const px = Math.round(W * (hero ? k.size || .13 : .058));
-  const fill = k.grad ? `background:${k.grad};-webkit-background-clip:text;background-clip:text;color:transparent;` : (k.css || '');
-  const inner = k.mark ? `<span style="background:linear-gradient(transparent 55%,${k.mark} 55%,${k.mark} 92%,transparent 92%);padding:0 .08em">${esc(ko)}</span>` : esc(ko);
-  return `<div class="ko" style="font-family:${k.f},sans-serif;font-weight:${k.w};font-size:${px}px;line-height:${hero ? k.lh || 1.1 : 1.2};letter-spacing:${k.tr};white-space:nowrap;${fill}">${inner}</div>`;
+// 한글 줄. hero면 크게(제목 역할). 크기는 em(감싼 상자 기준) 또는 px
+export function koLine(rc, ko, p, sizeCss) {
+  const k = rc.ko;
+  const fill = k.grad ? `background:${k.grad(p)};-webkit-background-clip:text;background-clip:text;color:transparent;` : k.style(p);
+  const inner = k.mark ? `<span style="background:linear-gradient(transparent 55%,${k.mark(p)} 55%,${k.mark(p)} 92%,transparent 92%);padding:0 .08em">${esc(ko)}</span>` : esc(ko);
+  return `<div class="ko" style="font-family:${k.f},'IBM Plex Sans KR',sans-serif;font-weight:${k.w};${sizeCss};line-height:${k.lh || 1.2};letter-spacing:${k.tr};white-space:nowrap;${fill}">${inner}</div>`;
 }

@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { openBrowser } from '../../src/browser.mjs';
-import { RECIPES, fontHref, headline, koLine } from './typeset.mjs';
+import { RECIPES, fontHref, headline, koLine, headPx, finishPal } from './typeset.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const a = Object.fromEntries(process.argv.slice(2).reduce((m, v, i, arr) => (v.startsWith('--') && m.push([v.slice(2), arr[i + 1]]), m), []));
@@ -15,9 +15,10 @@ const desc = a.desc || '밤 9시, 오래된 극장 마당에서 독립영화 세
 const W = 1080, H = 1350, P = 84;
 
 function page(rc) {
-  const p = rc.pal;
+  const p = finishPal(rc.sample);
   const hero = rc.koHero;
-  const head = hero ? `${headline(rc, t.en, W)}<div style="height:18px"></div>${koLine(rc, t.ko, W, true)}` : `${headline(rc, t.en, W)}<div style="height:26px"></div>${koLine(rc, t.ko, W)}`;
+  const hl = `<div class="fitw" style="font-size:${headPx(rc, W)}px">${headline(rc, t.en, p)}</div>`;
+  const head = hero ? `${hl}<div style="height:18px"></div>${koLine(rc, t.ko, p, `font-size:${Math.round(W * rc.ko.size)}px`)}` : `${hl}<div style="height:26px"></div>${koLine(rc, t.ko, p, `font-size:${Math.round(W * .058)}px`)}`;
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="${fontHref(rc)}">
 <style>*{margin:0;box-sizing:border-box}body{width:${W}px;height:${H}px;overflow:hidden;position:relative;background:${p.bg};color:${p.ink};font-family:${rc.small},${rc.koSmall},sans-serif}
 .glow{position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 22%,${p.glow},transparent 70%),radial-gradient(50% 40% at 10% 90%,${p.glow},transparent 70%)}
@@ -34,7 +35,7 @@ function page(rc) {
 <div class="head">${head}<div class="desc">${desc}<br><span class="btn">예매하기</span></div></div>
 <div class="card"><img src="${img}"></div>
 <div class="info"><b>${t.date}</b><span>${t.place} · ${t.extra}</span></div>
-<script>document.fonts.ready.then(()=>{const h=document.querySelector('.head');for(const el of h.querySelectorAll('.hl,.ko')){let s=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>h.clientWidth+1&&s>20){s*=.96;el.style.fontSize=s+'px'}}document.body.dataset.ready=1})</script></body></html>`;
+<script>document.fonts.ready.then(()=>{const h=document.querySelector('.head');for(const el of h.querySelectorAll('.fitw,.ko')){let s=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>h.clientWidth+1&&s>20){s*=.96;el.style.fontSize=s+'px'}}document.body.dataset.ready=1})</script></body></html>`;
 }
 
 const b = await openBrowser();

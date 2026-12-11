@@ -26,7 +26,10 @@ fs.writeFileSync(path.join(site, 'data.json'), JSON.stringify({ at: man.at, item
 const arg = (k) => process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : null;
 let html = fs.readFileSync(path.join(ROOT, 'scripts/templates/gallery.html'), 'utf8');
 const round = arg('round');
-if (round === '3') {
+if (round === '4') {
+  html = html.replace('고르기 2차</title>', '고르기 4차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 4차 ${items.length}장 — 타이포 레시피 적용</h1>`)
+    .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>견본으로 보신 <b>타이포 레시피 15벌</b>(글꼴·대소문자·자간·줄 간격·효과를 한 벌로 맞춘 것)을 주제에 맞게 골라 썼습니다. 색은 사진에서 뽑고, 사진 자리·모양은 매번 새로 조합했습니다. 아래 "구성" 고르기에서 레시피별로 볼 수 있습니다. 문구는 지어낸 예시입니다. 세 가지로 평가해 주세요: <b>디자인</b> 좋음·별로 / <b>분위기</b> 어울림·어색함 / <b>폰트</b> 좋음·별로. 애매하면 비워 두셔도 됩니다. 큰 화면에서는 키보드 1·2(디자인) 3·4(분위기) 5·6(폰트) →(다음).</p>');
+} else if (round === '3') {
   html = html.replace('고르기 2차</title>', '고르기 3차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 3차 ${items.length}장 — 사진 자리·모양과 글자 연출을 바꿨습니다</h1>`)
     .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>2차 평가(폰트가 획일적·씨티런이 맥을 못 잡음·사진 위치가 다 비슷함)를 반영했습니다. 절반가량은 <b>자유 배치</b>(사진 자리·크기·모양·기울기와 글 자리를 매번 새로 조합)이고, 공연·러닝·여행·클럽에는 <b>새 글꼴 묶음</b>과 <b>글자 연출</b>(기울임·늘림·잔상·외곽선 섞기·화면 밖 큰 글자)을 넣었습니다. 러닝 사진은 트랙·출발선·달리는 다리로 바꿨습니다. 문구는 지어낸 예시입니다. 세 가지로 평가해 주세요: <b>디자인</b> 좋음·별로 / <b>분위기</b> 어울림·어색함 / <b>폰트</b> 좋음·별로. 애매하면 비워 두셔도 됩니다. 큰 화면에서는 키보드 1·2(디자인) 3·4(분위기) 5·6(폰트) →(다음).</p>');
 }

@@ -6,6 +6,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const pick = (r, arr) => arr[Math.floor(r() * arr.length)];
 const between = (r, a, b) => a + r() * (b - a);
 const R = Math.round;
+import { headline, koLine, headPx, finishPal } from './typeset.mjs';
 
 // ---------- 사진 모양 ----------
 function shapeCss(shape, w, h) {
@@ -66,7 +67,9 @@ export function freeLayout(ctx) {
   const { W, H, pal, f, t, r } = ctx; const energy = ctx.energy;
   const P = R(W * between(r, .05, .075));
   // 1) 사진 배치
-  const arrs = energy === 'dynamic' ? ['full', 'full', 'half', 'block-bleed', 'band', 'tiles', 'block'] : energy === 'static' ? ['block', 'half', 'block', 'tiles', 'band', 'full'] : ['full', 'half', 'block', 'block-bleed', 'tiles', 'band'];
+  let arrs = energy === 'dynamic' ? ['full', 'full', 'half', 'block-bleed', 'band', 'tiles', 'block', 'card'] : energy === 'static' ? ['block', 'half', 'block', 'tiles', 'band', 'full', 'card', 'card'] : ['full', 'half', 'block', 'block-bleed', 'tiles', 'band', 'card'];
+  if (ctx.rc?.tone === 'light') arrs = arrs.filter((x) => x !== 'full');
+  if (ctx.rc?.tone === 'dark' && !ctx.palDark) arrs = ['full'];
   const arr = pick(r, arrs);
   const shapesFor = energy === 'dynamic' ? ['rect', 'diag', 'diag2', 'para', 'corner', 'rect'] : energy === 'static' ? ['rect', 'rounded', 'arch', 'circle', 'pill', 'rect'] : ['rect', 'rounded', 'arch', 'diag', 'pill', 'para'];
   let imgs = []; let free; let over = false; let overSide = 'bottom';
@@ -80,6 +83,10 @@ export function freeLayout(ctx) {
     if (side === 'bottom') { imgs.push({ x: 0, y: H - R(H * k), w: W, h: R(H * k), shape: shape === 'diag' ? 'diag2' : shape }); free = { x: P, y: P, w: W - 2 * P, h: H - R(H * k) - R(P * 1.6) }; }
     if (side === 'left') { imgs.push({ x: 0, y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: R(W * k) + R(P * .7), y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
     if (side === 'right') { imgs.push({ x: W - R(W * k), y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: P, y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
+  } else if (arr === 'card') {
+    const bw = R(W * between(r, .44, .54)), bh = R(H * between(r, .36, .44)); const side = pick(r, ['r', 'r', 'l']);
+    imgs.push({ x: side === 'r' ? W - P - bw : P, y: H - P - bh, w: bw, h: bh, shape: 'rounded', shadow: true });
+    free = { x: P, y: P, w: W - 2 * P, h: H - P - bh - R(P * 1.4) };
   } else if (arr === 'block' || arr === 'block-bleed') {
     const bw = R(W * between(r, .5, .78)), shape = pick(r, shapesFor); const bh = shape === 'circle' ? bw : R(bw * between(r, .8, 1.35));
     const ax = pick(r, ['l', 'c', 'r']), ay = pick(r, ['t', 'm', 'b']);
@@ -106,12 +113,13 @@ export function freeLayout(ctx) {
   if (!free || free.w < W * .3 || free.h < H * .16) { free = { x: P, y: R(H * .55), w: W - 2 * P, h: R(H * .45) - P }; over = true; overSide = 'bottom'; imgs = [{ x: 0, y: 0, w: W, h: H, shape: 'rect' }]; }
 
   // 2) 사진 그리기
-  const imgHtml = imgs.map((m, i) => `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
+  const imgHtml = imgs.map((m, i) => `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}${m.shadow ? 'box-shadow:0 30px 60px rgba(0,0,0,.28);' : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
   // 사진 위 글자면 읽히게 어둡게
   const shade = over ? `<div style="position:absolute;inset:0;background:linear-gradient(${overSide === 'bottom' ? '0deg' : overSide === 'top' ? '180deg' : '90deg'},rgba(0,0,0,.86) 0%,rgba(0,0,0,.72) ${overSide === 'left' ? 60 : 50}%,rgba(0,0,0,0) ${overSide === 'left' ? 92 : 80}%)"></div>` : '';
   const ink = over ? '#fafaf8' : pal.ink, acc = over ? pal.accentOnDark : pal.accent;
 
   // 3) 글 배치
+  if (ctx.rc) return recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P });
   const align = energy === 'static' ? pick(r, ['left', 'center', 'left']) : pick(r, ['left', 'left', 'right', 'center']);
   const treat = pickTreatments(r, energy);
   const titleH = R(free.h * between(r, .42, .58)); const size = R(Math.min(titleH * (treat.includes('stretch') ? .5 : .62), W / 3));
@@ -126,3 +134,35 @@ export function freeLayout(ctx) {
   const textBlock = `<div style="position:absolute;left:${R(free.x)}px;top:${R(free.y)}px;width:${R(free.w)}px;height:${R(free.h)}px;display:flex;flex-direction:column;text-align:${align};align-items:${align === 'center' ? 'center' : align === 'right' ? 'flex-end' : 'flex-start'}">${sub}${title}${ko}${info}</div>`;
   return { css: '', html: giant + imgHtml + shade + speedLines + textBlock, spec: { arr, shapes: imgs.map((m) => m.shape), align, treat, over } };
 }
+
+// 타이포 레시피로 글 놓기(4차~). 레시피가 글꼴·대소문자·자간·줄 간격·효과를 정하고, 색은 팔레트에서 온다.
+function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P }) {
+  const { W, H, pal, f, t, r, rc } = ctx; const energy = ctx.energy;
+  const p = finishPal({ bg: over ? '#141414' : pal.bg, ink, accent: acc });
+  const align = rc.disp.case === 'stack' || rc.koHero ? 'left' : energy === 'static' ? pick(r, ['left', 'center', 'left']) : pick(r, ['left', 'left', 'right']);
+  const items = align === 'center' ? 'center' : align === 'right' ? 'flex-end' : 'flex-start';
+  const titleH = R(free.h * between(r, .48, .62));
+  const sub = `<div style="flex:none;font:500 ${R(W / 42)}px ${f.small};letter-spacing:.16em;color:${p.muted};margin-bottom:${R(free.h * .035)}px">${esc(t.sub)}</div>`;
+  const box = (inner, px) => `<div class="tbox" style="position:relative;width:100%;flex:1 1 ${titleH}px;min-height:${R(titleH * .5)}px"><div class="fit" style="position:absolute;inset:0;font-size:${px}px;display:flex;flex-direction:column;justify-content:flex-end;text-align:${align}"><span style="display:block">${inner}</span></div></div>`;
+  const grow = energy === 'dynamic' ? between(r, 1.05, 1.3) : between(r, .95, 1.12);
+  let head;
+  if (rc.koHero) {
+    const en = `<div style="flex:none;font-size:${R(headPx(rc, W))}px;margin-bottom:${R(free.h * .02)}px">${headline(rc, t.en, p)}</div>`;
+    head = en + box(koLine(rc, t.ko, p, 'font-size:1em'), R(W * rc.ko.size * grow));
+  } else {
+    const koS = R(Math.min(W * .058, free.w / Math.max(5, t.ko.length * 1.05)));
+    head = box(headline(rc, t.en, p), R(headPx(rc, W) * grow)) + `<div style="flex:none;margin-top:${R(free.h * .045)}px">${koLine(rc, t.ko, p, `font-size:${koS}px`)}</div>`;
+  }
+  const giant = energy === 'dynamic' && !over && r() < .25 ? `<div aria-hidden="true" style="position:absolute;left:${-R(W * .05)}px;top:${R(between(r, .3, .6) * H)}px;font:${rc.disp.w} ${R(H * .42)}px/0.8 ${rc.disp.f},sans-serif;white-space:nowrap;color:${p.accent};opacity:.1;pointer-events:none">${esc(t.en.split(' ')[0])}</div>` : '';
+  const speedLines = energy === 'dynamic' && t.id === 'running' ? `<div aria-hidden="true" style="position:absolute;inset:0;background:repeating-linear-gradient(-24deg,transparent 0 ${R(W / 18)}px,${alpha2(p.accent)} ${R(W / 18)}px ${R(W / 18) + 6}px);pointer-events:none"></div>` : '';
+  const infoS = R(W / 31);
+  // 카드 구성에서 사진이 아래 한쪽을 차지하면 날짜는 사진 반대쪽 아래에
+  const card = arr === 'card' ? imgs[0] : null;
+  const infoHtml = `<div style="font:700 ${infoS}px/1.25 ${f.koRead};letter-spacing:-.02em;color:${p.ink}">${esc(t.date)}</div><div style="font:500 ${R(infoS * .64)}px/1.5 ${f.small};color:${p.muted};margin-top:6px">${esc(t.place)} · ${esc(t.extra)}</div>`;
+  const info = card ? '' : `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px">${infoHtml}</div>`;
+  const cardInfo = card ? `<div style="position:absolute;${card.x + card.w / 2 > W / 2 ? `left:${P}px` : `right:${P}px;text-align:right`};bottom:${P}px;width:${R(W - card.w - P * 2.6)}px">${infoHtml}</div>` : '';
+  const textBlock = `<div style="position:absolute;left:${R(free.x)}px;top:${R(free.y)}px;width:${R(free.w)}px;height:${R(free.h)}px;display:flex;flex-direction:column;text-align:${align};align-items:${items}">${sub}${head}${info}</div>`;
+  const glow = !over ? `<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 22%,${p.glow},transparent 70%),radial-gradient(50% 40% at 10% 90%,${p.glow},transparent 70%)"></div>` : '';
+  return { css: '', html: glow + giant + imgHtml + shade + speedLines + textBlock + cardInfo, spec: { arr, shapes: imgs.map((m) => m.shape), align, recipe: rc.id, over } };
+}
+const alpha2 = (h) => h + '22';
