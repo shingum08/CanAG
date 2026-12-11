@@ -159,7 +159,7 @@ for (const c of cands) {
   const minR = Math.min(...okR.map((x) => recipeUse[useKey(x)] || 0));
   const rc = c.lay === 'free' ? pick(okR.filter((x) => (recipeUse[useKey(x)] || 0) <= minR)) : null;
   if (rc) {
-    recipeUse[useKey(rc)] = (recipeUse[useKey(rc)] || 0) + 1;
+    recipeUse[useKey(rc)] = (recipeUse[useKey(rc)] || 0) + 1; c.rcId = rc.id;
     const fam = (x) => x.replace(/'/g, '');
     fo = { href: fontHref(rc), voice: 'recipe:' + rc.id, display: fam(rc.disp.f), korean: fam(rc.ko.f), f: { disp: `${rc.disp.f},sans-serif`, dispW: rc.disp.w, ko: `${rc.ko.f},'IBM Plex Sans KR',sans-serif`, koW: rc.ko.w, small: `${rc.small},${rc.koSmall},'IBM Plex Sans KR',sans-serif`, koRead: `${rc.koSmall},'IBM Plex Sans KR',sans-serif` } };
   }
@@ -207,7 +207,8 @@ for (const c of cands.filter((c) => !RER || RER.includes(c.lay))) {
     c.fitMin = fitMin;
     const q = await checkFile(b, file, { size: [c.size.W, c.size.H], must: [c.theme.ko, c.theme.date], outDir: path.join(OUT, 'qa') });
     c.qa = { pass: q.pass, errors: q.errors, warns: q.warns, kinds: [...new Set(q.issues.map((i) => i.kind))] };
-    if (c.fitMin < c.size.W * .055) { c.qa.pass = false; c.qa.errors++; c.qa.kinds.push('제목이 너무 작게 줄어듦'); }
+    const vis = (c.rcId && RECIPES.find((x) => x.id === c.rcId)?.koHero && RECIPES.find((x) => x.id === c.rcId).ko.vis) || 1;
+    if (c.fitMin < c.size.W * .055 * vis) { c.qa.pass = false; c.qa.errors++; c.qa.kinds.push('제목이 너무 작게 줄어듦'); }
   } catch (e) { c.qa = { pass: false, errors: 99, warns: 0, kinds: ['그리기 실패: ' + e.message.slice(0, 80)] }; }
   if (++done % 25 === 0) console.log('검수', done, '/', cands.length, '통과', cands.filter((x) => x.qa?.pass).length);
 }

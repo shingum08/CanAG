@@ -12,14 +12,17 @@ const ROOT = path.resolve(import.meta.dirname, '../..');
 const a = Object.fromEntries(process.argv.slice(2).reduce((m, v, i, arr) => (v.startsWith('--') && m.push([v.slice(2), arr[i + 1]]), m), []));
 const SRC = path.resolve(ROOT, a.src); const OUT = path.resolve(ROOT, a.out);
 for (const d of ['one', 'png', 'qa']) fs.mkdirSync(path.join(OUT, d), { recursive: true });
+const PFX = a.prefix ? a.prefix + '-' : '';
+// 미리보기 틀(viewer.css)의 '공통: 템플릿' 부분(사진 칸 기본 모양)만 가져온다. 사진 칸 안내 문구는 숨김
+const vcss = fs.existsSync(path.join(SRC, 'viewer.css')) ? (() => { const v = fs.readFileSync(path.join(SRC, 'viewer.css'), 'utf8'); const i = v.indexOf('공통: 템플릿'); return i < 0 ? '' : v.slice(v.lastIndexOf('/*', i)) + '\n.slot::after{display:none!important}'; })() : '';
 
 const b = await openBrowser();
 const all = [];
 for (const file of fs.readdirSync(SRC).filter((f) => f.endsWith('.html')).sort()) {
   let html = fs.readFileSync(path.join(SRC, file), 'utf8');
   // 만든 곳이 덧붙인 바깥 스크립트(접속 통계·메일 가리기)는 떼어 낸다
-  html = html.replace(/<script[^>]*(cloudflareinsights|cdn-cgi)[^>]*><\/script>/g, '');
-  const head = [...html.matchAll(/<link[^>]+fonts\.googleapis[^>]+>/g)].map((m) => m[0]).join('\n');
+  html = html.replace(/<script[^>]*(cloudflareinsights|cdn-cgi|viewer\.js)[^>]*><\/script>/g, '');
+  const head = [...html.matchAll(/<link[^>]+fonts\.googleapis\.com\/css[^>]+>/g)].map((m) => m[0]).join('\n');
   const css = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('\n');
   const page = await b.newPage({ viewport: { width: 2200, height: 2200 } });
   await page.setContent(html, { waitUntil: 'networkidle' });
@@ -27,9 +30,9 @@ for (const file of fs.readdirSync(SRC).filter((f) => f.endsWith('.html')).sort()
   await page.close();
   for (const s of secs) {
     const [W, H] = s.size.split('x').map(Number);
-    const one = `<!doctype html><html lang="ko"><head><meta charset="utf-8">${head}<style>${css}\nbody{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:#fff}.tpl{transform:none!important}</style></head><body>${s.html}
+    const one = `<!doctype html><html lang="ko"><head><meta charset="utf-8">${head}<style>${vcss}\n${css}\nbody{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:#fff}.tpl{transform:none!important;width:${W}px!important;height:${H}px!important;position:relative!important;left:0!important;top:0!important}</style></head><body>${s.html}
 <script>document.fonts.ready.then(()=>{document.body.dataset.ready=1})</script></body></html>`;
-    const f1 = path.join(OUT, 'one', s.id + '.html'); fs.writeFileSync(f1, one);
+    s.id = PFX + s.id; const f1 = path.join(OUT, 'one', s.id + '.html'); fs.writeFileSync(f1, one);
     const pg = await b.newPage({ viewport: { width: W, height: H } });
     await pg.goto(pathToFileURL(f1).href, { waitUntil: 'networkidle' });
     await pg.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 15000 }).catch(() => {});

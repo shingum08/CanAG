@@ -176,10 +176,69 @@ export const RECIPES = [
     fonts: ['Nanum+Brush+Script', 'Noto+Sans+KR:wght@500;700;900'],
     sample: { bg: '#f5e7c5', ink: '#234629', accent: '#83412f' },
     disp: { f: "'Noto Sans KR'", w: 700, size: .03, lh: 1.2, tr: '0.12em', case: 'upper', style: (p) => `color:${p.accent}` },
-    ko: { f: "'Nanum Brush Script'", w: 400, tr: '-0.03em', size: .3, lh: .8, split: true, brush: true, style: (p) => `color:${p.ink}` },
+    ko: { f: "'Nanum Brush Script'", vis: 1.4, w: 400, tr: '-0.03em', size: .3, lh: .8, split: true, brush: true, style: (p) => `color:${p.ink}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  // ---- 12/12 2차 레퍼런스(B안 21장·C안 12장·핸드오프 44장, Genspark): 손글씨·입체·그라데이션·영문 필기체 ----
+  {
+    id: 'ko-pen', name: '손글씨 펜(노트 느낌)', energy: ['static', 'mid'], tone: 'light', koHero: true, scribble: true,
+    fonts: ['Nanum+Pen+Script', 'Gaegu:wght@400;700', 'Instrument+Serif:ital@1'],
+    sample: { bg: '#f7e7b4', ink: '#2a2118', accent: '#e5462b' },
+    disp: { f: "'Instrument Serif'", w: 400, it: true, size: .06, lh: 1.0, tr: '0', case: 'title', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Nanum Pen Script'", vis: 1.6, w: 400, tr: '-0.02em', size: .27, lh: .9, split: true, style: (p) => `color:${p.ink}`, last: (p) => `color:${p.accent}` },
+    small: "'Gaegu'", koSmall: "'Gaegu'",
+  },
+  {
+    id: 'ko-marker', name: '굵은 마커 손글씨', energy: ['dynamic', 'mid'], tone: 'any', koHero: true, scribble: true,
+    fonts: ['East+Sea+Dokdo', 'Gaegu:wght@400;700', 'IBM+Plex+Mono:wght@500'],
+    sample: { bg: '#141414', ink: '#f6f1e3', accent: '#ffd23f' },
+    disp: { f: "'IBM Plex Mono'", w: 500, size: .03, lh: 1.2, tr: '0.14em', case: 'upper', style: (p) => `color:${p.accent}` },
+    ko: { f: "'East Sea Dokdo'", vis: 1.5, w: 400, tr: '-0.01em', size: .3, lh: .8, split: true, brush: true, style: (p) => `color:${p.ink}`, last: (p) => `color:${p.accent}` },
+    small: "'Gaegu'", koSmall: "'Gaegu'",
+  },
+  {
+    id: 'ko-yeonsung', name: '연성체 레트로', energy: ['mid', 'static'], tone: 'any', koHero: true,
+    fonts: ['Yeon+Sung', 'Instrument+Serif:ital@1', 'Gowun+Dodum'],
+    sample: { bg: '#112a46', ink: '#ffe3a3', accent: '#ff8c5a' },
+    disp: { f: "'Instrument Serif'", w: 400, it: true, size: .055, lh: 1.0, tr: '0', case: 'title', style: (p) => `color:${p.accent}` },
+    ko: { f: "'Yeon Sung'", w: 400, tr: '-0.04em', size: .19, lh: .98, split: true, style: (p) => `color:${p.ink};text-shadow:.03em .03em 0 ${p.accent}` },
+    small: "'Gowun Dodum'", koSmall: "'Gowun Dodum'",
+  },
+  {
+    id: 'ko-extrude', name: '입체로 튀어나온 한글', energy: ['dynamic', 'mid'], tone: 'any', koHero: true,
+    fonts: ['Black+Han+Sans', 'Instrument+Serif:ital@1', 'Noto+Sans+KR:wght@500;700'],
+    sample: { bg: '#2c4a32', ink: '#ffb23e', accent: '#e8542f' },
+    disp: { f: "'Instrument Serif'", w: 400, it: true, size: .055, lh: 1.0, tr: '0', case: 'title', style: (p) => `color:${p.ink}` },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '-0.06em', size: .2, lh: .95, split: true,
+      style: (p) => { const d = mix(p.accent, '#000000', .35); return `color:${p.ink};text-shadow:${[1, 2, 3, 4, 5, 6, 7, 8].map((i) => `${(i * .006).toFixed(3)}em ${(i * .006).toFixed(3)}em 0 ${i < 8 ? p.accent : d}`).join(',')}`; } },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'ko-bagel', name: '빵빵한 둥근 한글', energy: ['mid', 'dynamic'], tone: 'light', koHero: true,
+    fonts: ['Bagel+Fat+One', 'Noto+Sans+KR:wght@500;700', 'Space+Mono:wght@700'],
+    sample: { bg: '#ff8fc8', ink: '#1d1b6b', accent: '#ffe14d' },
+    disp: { f: "'Space Mono'", w: 700, size: .03, lh: 1.2, tr: '0.1em', case: 'upper', style: (p) => `color:${p.ink}` },
+    ko: { f: "'Bagel Fat One'", w: 400, tr: '-0.04em', size: .2, lh: 1.0, split: true, style: (p) => `color:${p.ink};text-shadow:.04em .05em 0 ${p.accent}` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'ko-gradient', name: '큰 한글 + 그라데이션', energy: ['mid', 'static', 'dynamic'], tone: 'any', koHero: true,
+    fonts: ['Noto+Sans+KR:wght@500;700;900', 'IBM+Plex+Mono:wght@500'],
+    sample: { bg: '#e8f6c9', ink: '#2a3a1a', accent: '#ff5d8f' },
+    disp: { f: "'IBM Plex Mono'", w: 500, size: .028, lh: 1.2, tr: '0.12em', case: 'upper', style: (p) => `color:${p.ink}` },
+    ko: { f: "'Noto Sans KR'", w: 900, tr: '-0.09em', size: .24, lh: 1.0, split: true, grad: (p) => `linear-gradient(180deg,${p.accent} 0%,${mix(p.accent, '#ffb36b', .55)} 100%)` },
+    small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
+  },
+  {
+    id: 'script-pop', name: '영문 필기체 + 굵은 한글', energy: ['mid', 'dynamic'], tone: 'any',
+    fonts: ['Yellowtail', 'Black+Han+Sans', 'Noto+Sans+KR:wght@500;700'],
+    sample: { bg: '#fde8e4', ink: '#2c2a6b', accent: '#e84a3a' },
+    disp: { f: "'Yellowtail'", w: 400, size: .15, lh: 1.0, tr: '0', case: 'title', style: (p) => `color:${p.accent}`, rot: -6 },
+    ko: { f: "'Black Han Sans'", w: 400, tr: '-0.04em', style: (p) => `color:${p.ink}` },
     small: "'Noto Sans KR'", koSmall: "'Noto Sans KR'",
   },
 ];
+
 
 
 // 팔레트 보강: 견본 색이든 생성기 색이든 같은 모양으로
@@ -189,30 +248,30 @@ export function finishPal(p) {
 }
 // 주제별로 어울리는 레시피(운영자 원칙: 글꼴은 사진·주제와 맞아야 한다). 없으면 기운(energy)으로 고른다.
 export const AFFINITY = {
-  hiphop: ['poster-condensed', 'stacked-outline', 'slab-print', 'chrome', 'neon', 'ko-gothic', 'tight-grotesk', 'ko-black-skew', 'ko-black', 'ko-sans-900'],
-  'rock-fest': ['poster-condensed', 'stacked-outline', 'slab-print', 'retro-wonk', 'tight-grotesk', 'wide-pop', 'ko-black-skew', 'ko-black'],
-  running: ['poster-condensed', 'stacked-outline', 'ko-gothic', 'tight-grotesk', 'slab-print', 'chrome', 'ko-black-skew', 'ko-sans-900'],
-  club: ['neon', 'chrome', 'stacked-outline', 'poster-condensed', 'tight-grotesk', 'ko-black', 'ko-sans-900'],
-  tech: ['tight-grotesk', 'light-humanist', 'chrome', 'highlighter', 'ko-gothic', 'ko-sans-900'],
-  travel: ['wide-pop', 'highlighter', 'retro-wonk', 'tight-grotesk', 'light-humanist', 'ko-gothic', 'poster-condensed', 'ko-black-skew', 'ko-black'],
-  film: ['jazz-italic', 'didone', 'ko-mincho', 'neon', 'light-humanist', 'poster-condensed', 'retro-wonk', 'ko-serif-900', 'ko-black'],
-  bakery: ['soft-serif', 'jazz-italic', 'retro-wonk', 'ko-mincho', 'didone', 'highlighter', 'ko-brush', 'ko-serif-900'],
-  coffee: ['soft-serif', 'jazz-italic', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'retro-wonk', 'ko-brush', 'ko-serif-900', 'ko-sans-900'],
-  flower: ['soft-serif', 'jazz-italic', 'didone', 'light-humanist', 'ko-mincho', 'wide-pop', 'ko-serif-900', 'ko-brush'],
-  book: ['jazz-italic', 'ko-mincho', 'soft-serif', 'highlighter', 'didone', 'tight-grotesk', 'ko-serif-900', 'ko-sans-900'],
-  'photo-exhibit': ['didone', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'jazz-italic', 'ko-serif-900', 'ko-sans-900'],
-  architecture: ['light-humanist', 'didone', 'tight-grotesk', 'ko-mincho', 'ko-sans-900', 'ko-serif-900'],
-  wine: ['jazz-italic', 'didone', 'soft-serif', 'ko-serif-900', 'ko-mincho', 'retro-wonk'],
-  yoga: ['light-humanist', 'soft-serif', 'ko-sans-900', 'ko-mincho', 'tight-grotesk'],
-  camping: ['retro-wonk', 'slab-print', 'ko-black', 'tight-grotesk', 'ko-brush', 'wide-pop'],
-  pets: ['wide-pop', 'highlighter', 'retro-wonk', 'ko-black', 'tight-grotesk', 'ko-sans-900'],
-  flea: ['retro-wonk', 'slab-print', 'highlighter', 'ko-brush', 'ko-black', 'didone'],
-  christmas: ['retro-wonk', 'jazz-italic', 'slab-print', 'ko-serif-900', 'didone', 'neon'],
-  blossom: ['soft-serif', 'light-humanist', 'jazz-italic', 'ko-serif-900', 'ko-brush', 'wide-pop'],
-  beer: ['poster-condensed', 'slab-print', 'wide-pop', 'ko-black-skew', 'ko-black', 'stacked-outline'],
-  ski: ['poster-condensed', 'stacked-outline', 'ko-black-skew', 'tight-grotesk', 'chrome', 'ko-sans-900'],
-  classical: ['didone', 'jazz-italic', 'ko-mincho', 'ko-serif-900', 'light-humanist'],
-  fashion: ['didone', 'jazz-italic', 'tight-grotesk', 'chrome', 'wide-pop', 'light-humanist', 'ko-black', 'ko-serif-900'],
+  hiphop: ['poster-condensed', 'stacked-outline', 'slab-print', 'chrome', 'neon', 'ko-gothic', 'tight-grotesk', 'ko-black-skew', 'ko-black', 'ko-sans-900', 'ko-marker', 'ko-extrude', 'script-pop'],
+  'rock-fest': ['poster-condensed', 'stacked-outline', 'slab-print', 'retro-wonk', 'tight-grotesk', 'wide-pop', 'ko-black-skew', 'ko-black', 'ko-extrude', 'ko-marker'],
+  running: ['poster-condensed', 'stacked-outline', 'ko-gothic', 'tight-grotesk', 'slab-print', 'chrome', 'ko-black-skew', 'ko-sans-900', 'ko-marker', 'ko-extrude'],
+  club: ['neon', 'chrome', 'stacked-outline', 'poster-condensed', 'tight-grotesk', 'ko-black', 'ko-sans-900', 'ko-gradient', 'script-pop'],
+  tech: ['tight-grotesk', 'light-humanist', 'chrome', 'highlighter', 'ko-gothic', 'ko-sans-900', 'ko-gradient'],
+  travel: ['wide-pop', 'highlighter', 'retro-wonk', 'tight-grotesk', 'light-humanist', 'ko-gothic', 'poster-condensed', 'ko-black-skew', 'ko-black', 'script-pop', 'ko-gradient', 'ko-bagel'],
+  film: ['jazz-italic', 'didone', 'ko-mincho', 'neon', 'light-humanist', 'poster-condensed', 'retro-wonk', 'ko-serif-900', 'ko-black', 'ko-yeonsung', 'ko-gradient'],
+  bakery: ['soft-serif', 'jazz-italic', 'retro-wonk', 'ko-mincho', 'didone', 'highlighter', 'ko-brush', 'ko-serif-900', 'ko-pen', 'ko-bagel', 'ko-yeonsung'],
+  coffee: ['soft-serif', 'jazz-italic', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'retro-wonk', 'ko-brush', 'ko-serif-900', 'ko-sans-900', 'ko-pen', 'ko-yeonsung'],
+  flower: ['soft-serif', 'jazz-italic', 'didone', 'light-humanist', 'ko-mincho', 'wide-pop', 'ko-serif-900', 'ko-brush', 'ko-gradient', 'ko-pen'],
+  book: ['jazz-italic', 'ko-mincho', 'soft-serif', 'highlighter', 'didone', 'tight-grotesk', 'ko-serif-900', 'ko-sans-900', 'ko-pen', 'ko-yeonsung'],
+  'photo-exhibit': ['didone', 'light-humanist', 'ko-mincho', 'tight-grotesk', 'jazz-italic', 'ko-serif-900', 'ko-sans-900', 'ko-gradient'],
+  architecture: ['light-humanist', 'didone', 'tight-grotesk', 'ko-mincho', 'ko-sans-900', 'ko-serif-900', 'ko-gradient'],
+  wine: ['jazz-italic', 'didone', 'soft-serif', 'ko-serif-900', 'ko-mincho', 'retro-wonk', 'ko-yeonsung', 'script-pop'],
+  yoga: ['light-humanist', 'soft-serif', 'ko-sans-900', 'ko-mincho', 'tight-grotesk', 'ko-pen', 'ko-gradient'],
+  camping: ['retro-wonk', 'slab-print', 'ko-black', 'tight-grotesk', 'ko-brush', 'wide-pop', 'ko-extrude', 'ko-marker', 'ko-pen'],
+  pets: ['wide-pop', 'highlighter', 'retro-wonk', 'ko-black', 'tight-grotesk', 'ko-sans-900', 'ko-bagel', 'ko-pen', 'ko-marker'],
+  flea: ['retro-wonk', 'slab-print', 'highlighter', 'ko-brush', 'ko-black', 'didone', 'ko-extrude', 'ko-pen', 'ko-bagel', 'ko-yeonsung'],
+  christmas: ['retro-wonk', 'jazz-italic', 'slab-print', 'ko-serif-900', 'didone', 'neon', 'ko-extrude', 'ko-yeonsung', 'script-pop'],
+  blossom: ['soft-serif', 'light-humanist', 'jazz-italic', 'ko-serif-900', 'ko-brush', 'wide-pop', 'ko-gradient', 'ko-pen', 'script-pop'],
+  beer: ['poster-condensed', 'slab-print', 'wide-pop', 'ko-black-skew', 'ko-black', 'stacked-outline', 'ko-extrude', 'ko-marker', 'script-pop', 'ko-bagel'],
+  ski: ['poster-condensed', 'stacked-outline', 'ko-black-skew', 'tight-grotesk', 'chrome', 'ko-sans-900', 'ko-gradient', 'ko-marker', 'script-pop'],
+  classical: ['didone', 'jazz-italic', 'ko-mincho', 'ko-serif-900', 'light-humanist', 'ko-yeonsung'],
+  fashion: ['didone', 'jazz-italic', 'tight-grotesk', 'chrome', 'wide-pop', 'light-humanist', 'ko-black', 'ko-serif-900', 'script-pop', 'ko-gradient'],
 };
 export const fits = (rc, energy, dark) => rc.energy.includes(energy) && (rc.tone === 'any' || (rc.tone === 'dark') === dark);
 
@@ -242,7 +301,8 @@ export function headline(rc, en, p) {
       return `<span style="display:block;white-space:nowrap"><span style="${mk}${i === split.length - 1 && split.length > 1 && d.last ? d.last(p) : ''}">${esc(s)}</span></span>`;
     });
   }
-  return `<div class="hl" style="${base}${fill}">${lines.join('')}</div>`;
+  const rot = d.rot ? `transform:rotate(${d.rot}deg);transform-origin:left bottom;padding:0 .1em .08em 0;` : '';
+  return `<div class="hl" style="${base}${fill}${rot}">${lines.join('')}</div>`;
 }
 
 // 한글 줄. hero면 크게(제목 역할). 크기는 em(감싼 상자 기준) 또는 px

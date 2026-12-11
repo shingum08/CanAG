@@ -85,13 +85,14 @@ export function freeLayout(ctx) {
     if (side === 'left') { imgs.push({ x: 0, y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: R(W * k) + R(P * .7), y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
     if (side === 'right') { imgs.push({ x: W - R(W * k), y: 0, w: R(W * k), h: H, shape: 'rect' }); free = { x: P, y: P, w: W - R(W * k) - R(P * 1.7), h: H - 2 * P }; }
   } else if (arr === 'polaroid') {
-    // 레퍼런스 R32·R34: 흰 테두리 사진 2~3장을 기울여 흩뿌림
+    // 레퍼런스 R32·R34: 흰 테두리 사진 2~3장을 기울여 흩뿌림(절반은 종이테이프)
+    ctx.tapeOn = r() < .55;
     const n = Math.min(ctx.imgs.length, pick(r, [2, 3, 3])); const top = r() < .6;
     const zone = top ? { x: P, y: P, w: W - 2 * P, h: R(H * .5) } : { x: P, y: R(H * .46), w: W - 2 * P, h: R(H * .5) - P };
     const pw = R(W * between(r, .4, .48)); const ph = R(pw * between(r, .95, 1.15));
     for (let i = 0; i < n; i++) {
       const fx = n === 2 ? [0.02, 0.5][i] : [0, .3, .56][i]; const fy = n === 2 ? [0.04, 0.28][i] : [.02, .3, .06][i];
-      imgs.push({ x: R(zone.x + fx * zone.w), y: R(zone.y + fy * (zone.h - ph * .7)), w: pw, h: ph, shape: 'rect', rot: R(between(r, -9, 9)), polaroid: true, src: ctx.imgs[i % ctx.imgs.length] });
+      imgs.push({ x: R(zone.x + fx * zone.w), y: R(zone.y + fy * (zone.h - ph * .7)), w: pw, h: ph, shape: 'rect', rot: R(between(r, -9, 9)), polaroid: true, tape: ctx.tapeOn, src: ctx.imgs[i % ctx.imgs.length] });
     }
     free = top ? { x: P, y: R(H * .6), w: W - 2 * P, h: R(H * .4) - P } : { x: P, y: P, w: W - 2 * P, h: R(H * .4) };
   } else if (arr === 'bignum') {
@@ -130,7 +131,7 @@ export function freeLayout(ctx) {
   if (!free || free.w < W * .3 || free.h < H * .16) { free = { x: P, y: R(H * .55), w: W - 2 * P, h: R(H * .45) - P }; over = true; overSide = 'bottom'; imgs = [{ x: 0, y: 0, w: W, h: H, shape: 'rect' }]; }
 
   // 2) 사진 그리기
-  const imgHtml = imgs.map((m, i) => m.polaroid ? `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;background:#fbfaf6;padding:${R(m.w * .045)}px ${R(m.w * .045)}px ${R(m.w * .16)}px;box-shadow:6px 12px 24px rgba(0,0,0,.28);transform:rotate(${m.rot}deg)"><img src="${m.src || ctx.img}" style="width:100%;height:100%;object-fit:cover"></div>` : `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}${m.shadow ? 'box-shadow:0 30px 60px rgba(0,0,0,.28);' : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
+  const imgHtml = imgs.map((m, i) => m.polaroid ? `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;background:#fbfaf6;padding:${R(m.w * .045)}px ${R(m.w * .045)}px ${R(m.w * .16)}px;box-shadow:6px 12px 24px rgba(0,0,0,.28);transform:rotate(${m.rot}deg)"><img src="${m.src || ctx.img}" style="width:100%;height:100%;object-fit:cover">${m.tape ? `<i style="position:absolute;left:50%;top:${-R(m.w * .05)}px;width:${R(m.w * .34)}px;height:${R(m.w * .1)}px;margin-left:${-R(m.w * .17)}px;background:rgba(246,232,196,.82);transform:rotate(${(i % 2 ? 4 : -5)}deg);box-shadow:0 1px 2px rgba(0,0,0,.15)"></i>` : ''}</div>` : `<div style="position:absolute;left:${R(m.x)}px;top:${R(m.y)}px;width:${R(m.w)}px;height:${R(m.h)}px;overflow:hidden;${shapeCss(m.shape, m.w, m.h)};${m.rot ? `transform:rotate(${m.rot}deg);` : ''}${m.frame ? `border:${R(W / 70)}px solid #fafaf8;box-shadow:10px 14px 0 rgba(0,0,0,.3);` : ''}${m.shadow ? 'box-shadow:0 30px 60px rgba(0,0,0,.28);' : ''}"><img src="${m.src || (i === 0 ? ctx.img : ctx.imgs[i % ctx.imgs.length])}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
   // 사진 위 글자면 읽히게 어둡게
   const shade = over ? `<div style="position:absolute;inset:0;background:linear-gradient(${overSide === 'bottom' ? '0deg' : overSide === 'top' ? '180deg' : '90deg'},rgba(0,0,0,.86) 0%,rgba(0,0,0,.72) ${overSide === 'left' ? 60 : 50}%,rgba(0,0,0,0) ${overSide === 'left' ? 92 : 80}%)"></div>` : '';
   const ink = over ? '#fafaf8' : pal.ink, acc = over ? pal.accentOnDark : pal.accent;
@@ -170,6 +171,7 @@ function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P })
   if (rc.koHero) {
     const en = `<div style="flex:none;font-size:${R(headPx(rc, W))}px;margin-bottom:${R(free.h * .02)}px">${headline(rc, t.en, p)}</div>`;
     head = en + box(koLine(rc, t.ko, p, 'font-size:1em'), R(W * rc.ko.size * grow));
+    if (rc.scribble) head += `<svg aria-hidden="true" viewBox="0 0 400 40" preserveAspectRatio="none" style="flex:none;width:${R(free.w * between(r, .4, .65))}px;height:${R(W * .03)}px;margin-top:${R(W * .01)}px"><path d="M4 26 C60 6 110 34 170 18 S280 6 396 22" fill="none" stroke="${p.accent}" stroke-width="7" stroke-linecap="round"/></svg>`;
   } else {
     const koS = R(Math.min(W * .058, free.w / Math.max(5, t.ko.length * 1.05)));
     head = box(headline(rc, t.en, p), R(headPx(rc, W) * grow)) + `<div style="flex:none;margin-top:${R(free.h * .045)}px">${koLine(rc, t.ko, p, `font-size:${koS}px`)}</div>`;
@@ -186,7 +188,16 @@ function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P })
     : `<div style="flex:none;margin-top:auto;padding-top:${R(free.h * .04)}px;${mast ? `align-self:stretch;border-top:2px solid ${p.ink};text-align:left;` : ''}">${infoHtml}</div>`;
   const cardInfo = card ? `<div style="position:absolute;${card.x + card.w / 2 > W / 2 ? `left:${P}px` : `right:${P}px;text-align:right`};bottom:${P}px;width:${R(W - card.w - P * 2.6)}px">${infoHtml}</div>` : '';
   const textBlock = `<div style="position:absolute;left:${R(free.x)}px;top:${R(free.y)}px;width:${R(free.w)}px;height:${R(free.h)}px;display:flex;flex-direction:column;text-align:${align};align-items:${items}">${sub}${head}${info}</div>`;
-  const glow = !over ? `<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 22%,${p.glow},transparent 70%),radial-gradient(50% 40% at 10% 90%,${p.glow},transparent 70%)"></div>` : '';
+  let glow = !over ? `<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 22%,${p.glow},transparent 70%),radial-gradient(50% 40% at 10% 90%,${p.glow},transparent 70%)"></div>` : '';
+  // 2차 레퍼런스: 종이 무늬(모눈·줄·점), 햇살 무늬
+  const deco0 = [];
+  if (!over && !p.dark && r() < .28) {
+    const k = pick(r, ['grid', 'lined', 'dots']); const c = alphaHex(p.ink, .09); const g = R(W / 22);
+    const bg = k === 'grid' ? `repeating-linear-gradient(0deg,${c} 0 1px,transparent 1px ${g}px),repeating-linear-gradient(90deg,${c} 0 1px,transparent 1px ${g}px)` : k === 'lined' ? `repeating-linear-gradient(0deg,${c} 0 2px,transparent 2px ${R(g * 1.3)}px)` : `radial-gradient(${alphaHex(p.ink, .16)} 1.6px,transparent 2px) 0 0/${R(g * .7)}px ${R(g * .7)}px`;
+    glow += `<div aria-hidden="true" style="position:absolute;inset:0;background:${bg}"></div>`; deco0.push(k);
+  } else if (!over && energy !== 'static' && r() < .14) {
+    glow += `<div aria-hidden="true" style="position:absolute;left:50%;top:40%;width:${R(H * 2)}px;height:${R(H * 2)}px;margin:${-R(H)}px 0 0 ${-R(H)}px;background:repeating-conic-gradient(${alphaHex(p.accent, .11)} 0 7deg,transparent 7deg 18deg);pointer-events:none"></div>`; deco0.push('sunburst');
+  }
   // ---- 꾸밈(레퍼런스에서): 큰 숫자, 스티커, 안쪽 테두리선 ----
   const deco = [];
   let bignum = '';
@@ -206,6 +217,7 @@ function recipeText(ctx, { free, over, imgHtml, shade, ink, acc, arr, imgs, P })
   }
   const frameLine = !over && r() < .2 ? `<div aria-hidden="true" style="position:absolute;inset:${R(P * .42)}px;border:2px solid ${p.ink};opacity:.55;pointer-events:none"></div>` : '';
   if (frameLine) deco.push('frame');
-  return { css: '', html: glow + bignum + giant + imgHtml + shade + speedLines + frameLine + textBlock + cardInfo + sticker, spec: { arr, shapes: imgs.map((m) => m.shape), align, recipe: rc.id, over, deco } };
+  return { css: '', html: glow + bignum + giant + imgHtml + shade + speedLines + frameLine + textBlock + cardInfo + sticker, spec: { arr, shapes: imgs.map((m) => m.shape), align, recipe: rc.id, over, deco: [...deco0, ...deco] } };
 }
 const alpha2 = (h) => h + '22';
+const alphaHex = (h, a) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); return `rgba(${r},${g},${b},${a})`; };
