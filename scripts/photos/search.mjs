@@ -1,14 +1,16 @@
 // 무료 사진 찾기 — 여러 출처를 한 번에 찾고, 주제 정확도·라이선스로 거른다 (AI 0).
 //
 //   node scripts/photos/search.mjs --name saltbread --q "salt bread,shio pan,소금빵" --must "bread,pan,빵" --n 40
-//   옵션: --orient portrait|landscape|square  --min 1000(짧은 변 최소 px)  --sources openverse,commons,pexels
+//   옵션: --orient portrait|landscape|square  --min 1000(짧은 변 최소 px)  --sources openverse,commons,pixabay,pexels
 //         --download 12 (점수 위 12장을 workspace/photos/<name>/ 에 받음)
 //
 // 출처
 //   openverse : 열쇠 없음. CC0·PDM·CC BY만 요청.
 //   commons   : 위키미디어 공용. 열쇠 없음. 한국어 파일명도 찾힘. 요청 사이 간격을 둔다(속도 제한).
-//   pexels    : 열쇠 필요(PEXELS_KEY 환경변수 또는 keys.json {"pexels": "..."}). Pexels 라이선스.
-// 라이선스 허용: CC0, 퍼블릭 도메인, CC BY(모든 버전), Pexels.
+//   pixabay   : 열쇠 필요(PIXABAY_KEY 또는 keys.json {"pixabay": "..."}). Pixabay Content License. 한국어 검색어는 lang=ko로.
+//               60초에 100회. 이미지 주소를 계속 직접 띄우지 말고 내려받아 쓴다(--download). 큰 그림은 긴 변 1280px까지.
+//   pexels    : 열쇠 필요(PEXELS_KEY 환경변수 또는 keys.json {"pexels": "..."}). Pexels 라이선스. (2026-12 현재 새 열쇠 발급 중단)
+// 라이선스 허용: CC0, 퍼블릭 도메인, CC BY(모든 버전), Pixabay, Pexels.
 //   빼는 것: NC(비상업), ND(변경 금지), SA(동일 조건 — 디자인 전체에 같은 라이선스가 따라붙을 수 있어 보수적으로 제외).
 // 결과: workspace/photos/<name>/candidates.json (git 제외). 출처 표기 문구(credit)를 100% 붙인다.
 
@@ -28,6 +30,7 @@ function keys() {
   const k = {};
   try { Object.assign(k, JSON.parse(fs.readFileSync(path.join(ROOT, 'keys.json'), 'utf8'))); } catch {}
   if (process.env.PEXELS_KEY) k.pexels = process.env.PEXELS_KEY;
+  if (process.env.PIXABAY_KEY) k.pixabay = process.env.PIXABAY_KEY;
   return k;
 }
 async function getJSON(url, headers = {}, tries = 4) {
@@ -53,6 +56,7 @@ function normLicense(raw) {
   if (/\bsa\b|by-sa|share ?alike/.test(s)) return { code: 'CC BY-SA ' + (s.match(/\d(\.\d)?/)?.[0] || ''), ok: ALLOW_SA, why: '동일 조건(SA)', attribution: true, sa: true };
   if (/^(cc[ -])?by(\b|-)/.test(s) || /^cc by/.test(s)) return { code: 'CC BY ' + (s.match(/\d(\.\d)?/)?.[0] || ''), ok: true, attribution: true };
   if (s === 'pexels') return { code: 'Pexels', ok: true };
+  if (s === 'pixabay') return { code: 'Pixabay', ok: true };
   return { code: s || '알 수 없음', ok: false, why: '확인 안 된 라이선스' };
 }
 
@@ -95,6 +99,25 @@ async function commons(q, o) {
   }).filter(x => /jpeg|png|webp/.test(x.mime || ''));
 }
 
+let lastPixabay = 0;
+async function pixabay(q, o, key) {
+  const wait = 700 - (Date.now() - lastPixabay); if (wait > 0) await sleep(wait); // 60초 100회 안쪽
+  lastPixabay = Date.now();
+  const p = new URLSearchParams({ key, q: q.slice(0, 100), image_type: 'photo', per_page: '40', safesearch: 'true' });
+  if (/[\uac00-\ud7a3]/.test(q)) p.set('lang', 'ko');
+  if (o.orient === 'portrait') p.set('orientation', 'vertical');
+  if (o.orient === 'landscape') p.set('orientation', 'horizontal');
+  const d = await getJSON('https://pixabay.com/api/?' + p);
+  return (d.hits || []).map(r => {
+    const sc = Math.min(1, 1280 / Math.max(r.imageWidth, r.imageHeight)); // largeImageURL 크기
+    return {
+      source: 'pixabay', id: 'pb:' + r.id, title: r.tags, text: [r.tags, r.pageURL.split('/').filter(Boolean).pop()].join(' | '),
+      page: r.pageURL, image: r.largeImageURL, thumb: r.webformatURL, w: Math.round(r.imageWidth * sc), h: Math.round(r.imageHeight * sc),
+      creator: r.user, provider: 'pixabay', licenseRaw: 'pixabay', license_url: 'https://pixabay.com/service/license-summary/',
+    };
+  });
+}
+
 async function pexels(q, o, key) {
   const p = new URLSearchParams({ query: q, per_page: '30' });
   if (o.orient) p.set('orientation', o.orient);
@@ -131,6 +154,7 @@ function orientOk(it, o) {
 }
 function credit(it, lic) {
   if (lic.code === 'Pexels') return `Photo: ${it.creator} / Pexels (${it.page})`;
+  if (lic.code === 'Pixabay') return `Image by ${it.creator} from Pixabay (${it.page})`;
   const who = it.creator ? `${it.creator}` : '작가 미상';
   if (lic.code === 'CC0' || lic.code === 'PD') return `"${it.title}" — ${who}, ${lic.code === 'CC0' ? 'CC0' : 'Public Domain'} (${it.page})`;
   return it.attributionText || `"${it.title}" by ${who}, ${lic.code} (${it.license_url || ''}) — ${it.page}`;
@@ -143,16 +167,18 @@ async function main() {
   const must = (a.must || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
   const min = +(a.min || 640); const o = { orient: a.orient };
   const k = keys();
-  const srcs = (a.sources || 'openverse,commons,pexels').split(',');
+  const srcs = (a.sources || 'openverse,commons,pixabay,pexels').split(',');
   const notes = [];
   let all = [];
   for (const q of terms) for (const src of srcs) {
     try {
       if (src === 'openverse') all.push(...await openverse(q, o));
       else if (src === 'commons') all.push(...await commons(q, o));
+      else if (src === 'pixabay') { if (!k.pixabay) { if (!notes.includes('pixabay')) notes.push('pixabay'); continue; } all.push(...await pixabay(q, o, k.pixabay)); }
       else if (src === 'pexels') { if (!k.pexels) { if (!notes.includes('pexels')) notes.push('pexels'); continue; } all.push(...await pexels(q, o, k.pexels)); }
     } catch (e) { console.warn(`  [${src}] "${q}" 실패: ${e.message}`); }
   }
+  if (notes.includes('pixabay')) console.warn('  Pixabay 열쇠 없음 → 건너뜀 (keys.json 또는 PIXABAY_KEY)');
   if (notes.includes('pexels')) console.warn('  Pexels 열쇠 없음 → 건너뜀 (keys.json 또는 PEXELS_KEY)');
   const seen = new Set(); const out = []; const dropped = {};
   const normT = t => String(t || '').toLowerCase().replace(/\(\d{6,}\)|\.[a-z]{3,4}$/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();

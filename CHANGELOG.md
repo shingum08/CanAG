@@ -3,6 +3,7 @@
 ## 2026-12-11 방향 결정
 
 - TEAMAG 연결은 당분간 보류(운영자). CanvaAG는 운영자가 Claude로 작업할 때 쓰는 독립 도구로 계속 디벨롭.
+- 무료 사진 찾기에 Pixabay 추가(`--sources pixabay`, 한국어 검색어는 lang=ko). 의뢰 3개 시험 결과 `docs/무료사진.md`.
 - Pexels는 새 API 열쇠 발급이 멈춰 있음(pexels.com/api, 12/11 확인) → 대안 Pixabay(로그인하면 api/docs에 열쇠 표시, 60초에 100회, 이미지 URL 영구 직접 연결 금지·내려받아 쓰기).
 
 ## 0.8.0 (진행 중) — 2026-12-10 그림 공급
