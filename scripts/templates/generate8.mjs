@@ -78,6 +78,10 @@ function conceptRecolor(html, cc) {
     return c.hex ? '#' + hex2(R) + hex2(G) + hex2(B) + (c.a || '') : c.a != null ? `rgba(${R},${G},${B},${c.a})` : `rgb(${R},${G},${B})`;
   });
 }
+function refSegs(html) {
+  const body = html.replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/g, '').replace(/<head[\s\S]*?<\/head>/, '');
+  return [...new Set(body.split(/<[^>]+>/).map((x) => x.replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()).filter((x) => /[가-힣]{2,}|[A-Za-z]{4,}/.test(x)))];
+}
 function photoHue(theme, files) {
   let best = null;
   for (const f of files) { const it = (pool[theme.id] || []).find((x) => x.file === f); for (const c of it?.colors || []) if (c.s > .3 && c.l > .2 && c.l < .8 && c.share > .06 && (!best || c.s * c.share > best.w)) best = { h: c.h, w: c.s * c.share }; }
@@ -264,11 +268,12 @@ for (let n = 0; n < COUNT; n++) {
 }
 
 // ---- 그리기·검수 ----
-const b = await openBrowser();
+let b = await openBrowser(); // 메모리가 새지 않도록 60장마다 브라우저를 새로 연다
 let done = 0;
 for (const c of cands) {
+  if (done && done % 60 === 0 || !b.isConnected()) { await b.close().catch(() => {}); b = await openBrowser(); }
   const { ref, theme: t } = c;
-  let html = fs.readFileSync(ref.file, 'utf8');
+  let html = fs.readFileSync(ref.file, 'utf8'); const html0 = html;
   const css = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('\n');
   const rh = refAccentHue(css); const ph = photoHue(t, c.photos.slice(0, 3));
   c.delta = 0; c.concept = CONCEPTS[t.id]?.key || null;
@@ -286,6 +291,16 @@ for (const c of cands) {
     await page.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 20000 });
     await page.waitForTimeout(300);
     c.log = await page.evaluate(() => window.__log || []);
+    // 원래 레퍼런스 문구가 큰 글자로 남아 있으면(예: 책 주제에 'HANGANG HALF MARATHON') 버린다
+    c.left = await page.evaluate(([segs, keep, W]) => {
+      const S = new Set(segs), K = new Set(keep); const out = [];
+      for (const el of document.body.querySelectorAll('*')) {
+        const own = [...el.childNodes].filter((x) => x.nodeType === 3).map((x) => x.textContent).join('').replace(/\s+/g, ' ').trim();
+        if (!own || !S.has(own) || K.has(own) || /^[A-Za-z]{1,6}[!.]?$/.test(own)) continue; /* TOTAL·SALE 같은 한 단어는 괜찮다 */ const cs = getComputedStyle(el); const r = el.getBoundingClientRect();
+        if (parseFloat(cs.fontSize) >= W * .025 && r.width > 2 && cs.visibility !== 'hidden' && !el.closest('[aria-hidden="true"]')) out.push(own);
+      }
+      return out;
+    }, [refSegs(html0), [t.ko, t.en, t.sub, t.extra, t.place, t.date, t.price, t.desc, ...(t.items || [])].filter(Boolean).map((x) => String(x).replace(/\s+/g, ' ').trim()), ref.W]);
     // 바뀐 글자 그대로 굳혀서 검수(다시 바꾸지 않도록)
     const frozen = await page.evaluate(() => { document.querySelector('script:last-of-type')?.remove(); return '<!doctype html>' + document.documentElement.outerHTML; });
     await page.screenshot({ path: path.join(OUT, 'png', c.id + '.png') });
@@ -341,10 +356,11 @@ for (const c of cands) {
     // 제목을 못 찾았거나 거의 안 바뀐 틀은 떨어뜨린다
     if (!c.log.some((x) => x.startsWith('제목') || x.startsWith('영문'))) { c.qa.pass = false; c.qa.kinds.push('제목 못 찾음'); }
     if (c.log.some((x) => /^(제목|영문):.*줄임(4|5)\d%/.test(x)) && !c.X.letter) { c.qa.pass = false; c.qa.kinds.push('제목이 너무 줄어듦'); }
+    if (c.left?.length) { c.qa.pass = false; c.qa.kinds.push('원래 문구 남음'); c.log.push('남은 문구:' + c.left.slice(0, 3).join(' / ')); }
     // 변형이 하나도 안 먹은 것(그대로 복사)은 버린다(운영자 12/13: 복사 붙여넣기 금지)
     if (!c.log.some((x) => /^(도형|레터링|장식|뒤집기)/.test(x))) { c.qa.pass = false; c.qa.kinds.push('변형 없음'); }
     const lp = c.log.find((x) => x.startsWith('레터링:')); if (lp && +lp.match(/\((\d+)px\)/)[1] < ref.W * (/cells|bigfirst/.test(lp) ? .09 : .07)) { c.qa.pass = false; c.qa.kinds.push('레터링이 너무 작음'); }
-  } catch (e) { c.qa = { pass: false, errors: 1, warns: 0, kinds: ['그리기 실패: ' + String(e).slice(0, 60)] }; }
+  } catch (e) { c.qa = { pass: false, errors: 1, warns: 0, kinds: ['그리기 실패: ' + String(e).slice(0, 60)] }; for (const ctx of b.contexts()) await ctx.close().catch(() => {}); }
   if (++done % 25 === 0) console.log('검수', done, '/', cands.length, '통과', cands.filter((x) => x.qa?.pass).length);
 }
 await b.close();
