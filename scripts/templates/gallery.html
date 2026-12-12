@@ -30,13 +30,19 @@ main{padding:14px max(2.5vw,12px) 80px}
 .card{background:var(--card);border:3px solid transparent;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
 .card.good{border-color:var(--good)}.card.no{opacity:.38}
 .shot{border:0;padding:0;background:none;display:block}
-.shot img{display:block;width:100%;aspect-ratio:1080/1440;object-fit:cover;object-position:top;border-radius:4px;background:var(--line)}
+.shot img{display:block;width:100%;aspect-ratio:1080/1350;object-fit:contain;background:var(--line);border-radius:4px;background:var(--line)}
 .meta{font-size:12px;color:var(--mute);line-height:1.35}
 .meta b{color:var(--ink);font-weight:600}
-.ax{display:grid;grid-template-columns:3.2em 1fr 1fr;gap:4px;align-items:center;font-size:12px;color:var(--mute)}
-.ax button{border:1.5px solid var(--line);background:transparent;border-radius:6px;padding:4px 0;font-size:12.5px}
-.ax .p[aria-pressed=true]{background:var(--good);border-color:var(--good);color:#fff}
-.ax .m[aria-pressed=true]{background:var(--no);border-color:var(--no);color:#fff}
+.rows{display:flex;flex-direction:column;gap:4px}
+.ax{display:grid;grid-template-columns:3.3em 1fr 1fr 1fr;gap:3px;align-items:center;font-size:12px;color:var(--mute)}
+.ax button{border:1.5px solid var(--line);background:transparent;border-radius:6px;padding:4px 0;font-size:12px}
+.ax .g[aria-pressed=true]{background:var(--good);border-color:var(--good);color:#fff}
+.ax .n[aria-pressed=true]{background:#b7791f;border-color:#b7791f;color:#fff}
+.ax .b[aria-pressed=true]{background:#8a8780;border-color:#8a8780;color:#fff}
+.ax span{white-space:nowrap}.why{display:flex;flex-wrap:wrap;gap:3px;padding-left:3.5em}
+.why button{border:1px dashed var(--line);background:transparent;border-radius:999px;padding:1px 8px;font-size:11.5px;color:var(--mute)}
+.why button[aria-pressed=true]{border-style:solid;border-color:var(--ink);color:var(--ink);font-weight:600}
+#view .side .rows.big{margin-top:10px;gap:8px}#view .side .ax{grid-template-columns:3em auto auto auto;color:#bbb;font-size:13px}#view .side .ax button{margin:0;padding:5px 8px}#view .side .why{padding-left:3.2em}#view .side .ax .g[aria-pressed=true]{background:var(--good);border-color:var(--good)}#view .side .ax .n[aria-pressed=true]{background:#b7791f;border-color:#b7791f}#view .side .ax .b[aria-pressed=true]{background:#8a8780;border-color:#8a8780}#view .side .why button{margin:0;color:#ccc;border-color:#777}#view .side .why button[aria-pressed=true]{color:#fff;border-color:#fff}
 #view{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;gap:24px;z-index:9;padding:20px}
 #view[hidden]{display:none}#view img{max-width:min(70vw,720px);max-height:92vh}
 #view .side{color:#eee;max-width:300px;font-size:14px;line-height:1.6}
@@ -53,11 +59,11 @@ main{padding:14px max(2.5vw,12px) 80px}
   <div class="bar">
     <span>평가함 <b id="nDone">0</b> · 남음 <b id="nLeft">0</b> · 디자인 좋음 <b id="nGood">0</b></span>
     <div class="chips" role="group" aria-label="보기">
-      <button class="chip" data-show="all" aria-pressed="true">전체</button><button class="chip" data-show="left" aria-pressed="false">아직 안 본 것</button><button class="chip" data-show="good" aria-pressed="false">디자인 좋음만</button>
+      <button class="chip" data-show="all" aria-pressed="true">전체</button><button class="chip" data-show="left" aria-pressed="false">아직 안 본 것</button><button class="chip" data-show="good" aria-pressed="false">디자인 좋음만</button><button class="chip" data-show="off" aria-pressed="false">디자인 좋은데 주제 벗어남</button>
     </div>
     <label>주제 <select id="fTheme"><option value="">전체</option></select></label>
     <label>구성 <select id="fComp"><option value="">전체</option></select></label>
-    <label>분위기 <select id="fCat"><option value="">전체</option></select></label>
+    <label>묶음 <select id="fCat"><option value="">전체</option></select></label>
     <span class="save" id="save">저장 연결 중…</span>
   </div>
 </header>
@@ -67,43 +73,55 @@ main{padding:14px max(2.5vw,12px) 80px}
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks3-v'+((document.title.match(/(\d)차/)||[0,1])[1]);
-const AX=[['design','디자인','좋음','별로'],['mood','분위기','어울림','어색함'],['font','폰트','좋음','별로']];
-const any=p=>p&&(p.design||p.mood||p.font);
+let data=null,db=null,show='all',cur=null;const LS='canag-tpl-picks4-v'+((document.title.match(/(\d+)차/)||[0,1])[1]);
+// 평가 틀(12/12 운영자): 세 항목 × 3단계, 애매·별로이면 이유를 여러 개 고를 수 있음
+const AX=[
+  ['design','디자인',[['g','좋음'],['n','애매'],['b','별로']],null],
+  ['topic','주제',[['g','어울림'],['n','애매'],['b','벗어남']],['topicWhy',[['color','색'],['line','선·장식'],['layout','구도'],['font','폰트'],['photo','사진']]]],
+  ['font','폰트',[['g','좋음'],['n','애매'],['b','별로']],['fontWhy',[['small','작아서 안 읽힘'],['place','위치·구석'],['style','디자인과 안 어울림'],['topic','주제와 안 어울림'],['hard','읽기 어려운 글꼴']]]],
+];
+const KEYS={'1':'design:g','2':'design:n','3':'design:b','4':'topic:g','5':'topic:n','6':'topic:b','7':'font:g','8':'font:n','9':'font:b'};
+const any=p=>p&&(p.design||p.topic||p.font);
 let picks={};try{picks=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
 const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(picks))}catch(e){}};
 const CAT={classic:'클래식·빈티지',neon:'네온',cyberpunk:'사이버펑크',hiphop:'힙합·스트릿',graffiti:'그래피티',y2k:'Y2K',brutal:'브루탈리즘',acid:'애시드',vapor:'베이퍼웨이브',pixel:'레트로 게임',image:'사진에서 뽑은 색'};
 function fill(sel,vals,label){sel.innerHTML='<option value="">전체</option>'+vals.map(v=>`<option value="${esc(v)}">${esc(label?label(v):v)}</option>`).join('')}
 function visible(){const ft=$('#fTheme').value,fc=$('#fComp').value,fk=$('#fCat').value;
-  return data.items.filter(it=>(!ft||it.themeName===ft)&&(!fc||it.compName===fc)&&(!fk||it.category===fk)&&(show==='all'||(show==='left'&&!any(picks[it.id]))||(show==='good'&&picks[it.id]?.design==='p')))}
+  return data.items.filter(it=>{const p=picks[it.id]||{};return(!ft||it.themeName===ft)&&(!fc||it.compName===fc)&&(!fk||it.category===fk)&&(show==='all'||(show==='left'&&!any(p))||(show==='good'&&p.design==='g')||(show==='off'&&p.design==='g'&&p.topic==='b'))})}
+function rows(id,big){const p=picks[id]||{};return AX.map(([k,lab,opts,why],ai)=>{
+  let h=`<div class="ax"><span>${lab}</span>${opts.map(([v,t],i)=>`<button class="${v}" data-act="${k}:${v}" aria-pressed="${p[k]===v}">${t}${big?` (${ai*3+i+1})`:''}</button>`).join('')}</div>`;
+  if(why&&(p[k]==='n'||p[k]==='b')){const sel=p[why[0]]||[];h+=`<div class="why" role="group" aria-label="${lab} 이유">${why[1].map(([v,t])=>`<button data-act="${why[0]}~${v}" aria-pressed="${sel.includes(v)}">${t}</button>`).join('')}</div>`}
+  return h}).join('')}
 function render(){
   const list=visible();
   $('#grid').innerHTML=list.length?list.map(it=>`<article class="card" data-id="${esc(it.id)}">
    <button class="shot" data-act="view" aria-label="${esc(it.id)} 크게 보기"><img loading="lazy" src="img/${esc(it.id)}.jpg" alt="${esc(it.themeName)} 템플릿, ${esc(it.compName)}"></button>
-   <div class="meta"><b>${esc(it.themeName)}</b> · ${esc(it.compName)}<br>${esc(CAT[it.category]||it.category)} · ${esc(it.size==='poster'?'포스터':'인스타')}</div>
-   ${AX.map(([k,lab,pl,mi])=>`<div class="ax"><span>${lab}</span><button class="p" data-act="${k}:p" aria-pressed="false">${pl}</button><button class="m" data-act="${k}:m" aria-pressed="false">${mi}</button></div>`).join('')}</article>`).join(''):'<p>조건에 맞는 시안이 없습니다.</p>';
+   <div class="meta"><b>${esc(it.themeName)}</b> · ${esc(it.compName)}<br>${esc(CAT[it.category]||it.category||'')}</div>
+   <div class="rows">${rows(it.id,false)}</div></article>`).join(''):'<p>조건에 맞는 시안이 없습니다.</p>';
   paint();
 }
 function paint(){
-  let d=0,g=0;for(const it of data.items){const p=picks[it.id];if(any(p))d++;if(p?.design==='p')g++}
+  let d=0,g=0;for(const it of data.items){const p=picks[it.id];if(any(p))d++;if(p?.design==='g')g++}
   $('#nDone').textContent=d;$('#nGood').textContent=g;$('#nLeft').textContent=data.items.length-d;
-  document.querySelectorAll('.card').forEach(c=>{const p=picks[c.dataset.id]||{};c.classList.toggle('good',p.design==='p');c.classList.toggle('no',p.design==='m');
-    for(const [k] of AX){c.querySelector(`[data-act="${k}:p"]`).setAttribute('aria-pressed',p[k]==='p');c.querySelector(`[data-act="${k}:m"]`).setAttribute('aria-pressed',p[k]==='m')}});
+  document.querySelectorAll('.card').forEach(c=>{const p=picks[c.dataset.id]||{};c.classList.toggle('good',p.design==='g');c.classList.toggle('no',p.design==='b');c.querySelector('.rows').innerHTML=rows(c.dataset.id,false)});
   if(cur)side(cur);
 }
-function side(id){const it=data.items.find(x=>x.id===id);const p=picks[id]||{};
-  $('#side').innerHTML=`<b>${esc(it.themeName)}</b><br>구성: ${esc(it.compName)}<br>글꼴: ${esc(it.fonts)}<br>${esc(it.size==='poster'?'포스터 1080×1528':'인스타 1080×1350')}`+AX.map(([k,lab,pl,mi],i)=>`<div class="row"><span>${lab}</span><button class="p" data-vact="${k}:p" aria-pressed="${p[k]==='p'}">${pl} (${i*2+1})</button><button class="m" data-vact="${k}:m" aria-pressed="${p[k]==='m'}">${mi} (${i*2+2})</button></div>`).join('')+`<div class="row"><button data-vact="next">다음 →</button></div>`}
+function side(id){const it=data.items.find(x=>x.id===id);
+  $('#side').innerHTML=`<b>${esc(it.themeName)}</b><br>구성: ${esc(it.compName)}<br>글꼴: ${esc(it.fonts)}<div class="rows big">${rows(id,true)}</div><div class="row"><button data-vact="next">다음 → (방향키)</button></div>`}
 function open(id){cur=id;$('#big').src=`img/${id}.jpg`;$('#big').alt='템플릿 '+id;$('#view').hidden=false;side(id);$('#close').focus()}
 async function store(id){saveLocal();if(!db)return;$('#save').textContent='저장 중…';
-  try{const p=picks[id]||{};await db.doc('picks/'+id).set({id,design:p.design||null,mood:p.mood||null,font:p.font||null,at:new Date().toISOString()});$('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음'}catch(e){$('#save').textContent='저장 실패 — 이 브라우저에만 남음'}}
-function set(id,v){const [k,val]=v.split(':');const p=picks[id]||(picks[id]={});p[k]=p[k]===val?null:val;paint();store(id)}
+  try{const p=picks[id]||{};await db.doc('picks/'+id).set({id,design:p.design||null,topic:p.topic||null,font:p.font||null,topicWhy:p.topicWhy||[],fontWhy:p.fontWhy||[],at:new Date().toISOString()});$('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음'}catch(e){$('#save').textContent='저장 실패 — 이 브라우저에만 남음'}}
+function set(id,v){const p=picks[id]||(picks[id]={});
+  if(v.includes('~')){const[k,val]=v.split('~');const a=new Set(p[k]||[]);a.has(val)?a.delete(val):a.add(val);p[k]=[...a]}
+  else{const[k,val]=v.split(':');p[k]=p[k]===val?null:val;const w=AX.find(x=>x[0]===k)?.[3];if(w&&p[k]!=='n'&&p[k]!=='b')p[w[0]]=[]}
+  paint();store(id)}
 document.addEventListener('click',e=>{const s=e.target.closest('[data-show]');if(s){show=s.dataset.show;document.querySelectorAll('[data-show]').forEach(x=>x.setAttribute('aria-pressed',x===s));render();return}
-  const v=e.target.closest('[data-vact]');if(v){const a=v.dataset.vact;if(a==='next'){const l=visible();const i=l.findIndex(x=>x.id===cur);if(l[i+1])open(l[i+1].id);else $('#view').hidden=true}else set(cur,a);return}
-  const b=e.target.closest('[data-act]');if(!b)return;const id=b.closest('.card').dataset.id;
+  const v=e.target.closest('[data-vact]');if(v){const l=visible();const i=l.findIndex(x=>x.id===cur);if(l[i+1])open(l[i+1].id);else $('#view').hidden=true;return}
+  const b=e.target.closest('[data-act]');if(!b)return;const id=b.closest('.card')?.dataset.id||cur;
   if(b.dataset.act==='view')open(id);else set(id,b.dataset.act)});
 ['#fTheme','#fComp','#fCat'].forEach(s=>$(s).addEventListener('change',render));
 $('#close').onclick=()=>{$('#view').hidden=true;cur=null};$('#view').addEventListener('click',e=>{if(e.target.id==='view'){$('#view').hidden=true;cur=null}});
-document.addEventListener('keydown',e=>{if($('#view').hidden)return;if(e.key==='Escape'){$('#view').hidden=true;cur=null}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const l=visible();const i=l.findIndex(x=>x.id===cur);const j=e.key==='ArrowRight'?i+1:i-1;if(l[j])open(l[j].id)}else{const m={'1':'design:p','2':'design:m','3':'mood:p','4':'mood:m','5':'font:p','6':'font:m'}[e.key];if(m)set(cur,m)}});
+document.addEventListener('keydown',e=>{if($('#view').hidden)return;if(e.key==='Escape'){$('#view').hidden=true;cur=null}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const l=visible();const i=l.findIndex(x=>x.id===cur);const j=e.key==='ArrowRight'?i+1:i-1;if(l[j])open(l[j].id)}else if(KEYS[e.key])set(cur,KEYS[e.key])});
 fetch('data.json').then(r=>r.json()).then(d=>{data=d;
   fill($('#fTheme'),[...new Set(d.items.map(i=>i.themeName))]);fill($('#fComp'),[...new Set(d.items.map(i=>i.compName))].sort());fill($('#fCat'),[...new Set(d.items.map(i=>i.category))],v=>CAT[v]||v);render()})
  .catch(()=>{$('#grid').textContent='불러오지 못했습니다. 새로 고침해 주세요.'});
@@ -111,7 +129,7 @@ const timer=setTimeout(()=>{if(!db)$('#save').textContent='이 브라우저에�
 (async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}
   if(!db){clearTimeout(timer);$('#save').textContent='이 브라우저에만 저장됨';return}
   db.collection('picks').onSnapshot(snap=>{clearTimeout(timer);if(snap.metadata?.fromCache&&!snap.docs.length)return;
-    for(const s of snap.docs){const v=s.data();if(v&&v.id)picks[v.id]={design:v.design||null,mood:v.mood||null,font:v.font||null}}saveLocal();if(data)paint();$('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음'},
+    for(const s of snap.docs){const v=s.data();if(v&&v.id)picks[v.id]={design:v.design||null,topic:v.topic||null,font:v.font||null,topicWhy:v.topicWhy||[],fontWhy:v.fontWhy||[]}}saveLocal();if(data)paint();$('#save').textContent='저장됨 · Claude가 바로 읽을 수 있음'},
     ()=>{clearTimeout(timer);$('#save').textContent='저장 연결 실패 — 이 브라우저에만 남음'})})();
 }
 </script>
