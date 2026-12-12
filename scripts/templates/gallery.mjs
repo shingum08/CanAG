@@ -19,14 +19,17 @@ const args = man.items.flatMap((it) => [path.join(OUT, 'png', it.id + '.png'), p
 const res = spawnSync('python3', ['-c', py, ...args], { encoding: 'utf8' });
 if (res.status) throw new Error(res.stderr);
 const items = man.items.map((it) => ({
-  id: it.id, size: it.size, theme: it.theme, themeName: themes[it.theme]?.brief.split(',')[0] || it.theme, comp: it.comp, compName: it.compName,
+  id: it.id, size: it.size, theme: it.theme, themeName: themes[it.theme]?.brief.split(',')[0] || it.theme, comp: it.comp, compName: it.transforms ? `${it.compName} · ${[...new Set(it.transforms.map((x) => x.split(':')[0]))].join('·')}${it.concept ? ' · 핵심어 ' + it.concept : ''}` : it.compName,
   mood: it.mood, moodName: it.moodName, category: it.category, fonts: `${it.fonts.display.family} / ${it.fonts.korean.family}`,
 }));
 fs.writeFileSync(path.join(site, 'data.json'), JSON.stringify({ at: man.at, items }));
 const arg = (k) => process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : null;
 let html = fs.readFileSync(path.join(ROOT, 'scripts/templates/gallery.html'), 'utf8');
 const round = arg('round');
-if (round === '7') {
+if (round === '8') {
+  html = html.replace('고르기 2차</title>', '고르기 8차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 8차 ${items.length}장 — 주제 먼저, 복사 대신 변형</h1>`)
+    .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>말씀하신 대로 <b>"무엇을 표현할 것인가"</b>부터 정했습니다. 24개 주제마다 핵심어(캠핑=불, 봄꽃=알록달록, 클럽=밤·네온, 빵=구운 색 등)와 그 핵심어에서 떠오르는 색·모양을 적어 두고, 레퍼런스의 원래 색은 버리고 <b>주제 색으로 새로 칠했습니다</b>(불에 파랑, 빵에 보라 같은 색은 기계가 걸러 냄). 레퍼런스를 그대로 쓰지 않고 한 장마다 <b>변형</b>을 하나 이상 넣었습니다: 사진 칸 <b>모양 바꾸기</b>(세모·육각·별·물결·잎 등 30가지, 아치는 줄임), 제목 <b>레터링</b>(통통 튀기·계단·칸 글자·세로로 늘리기·속 비우기·끝 글자 강조·첫 글자 크게), <b>좌우 뒤집기</b>, 주제 모양 <b>장식</b>. 아래 카드의 "구성"에 어떤 변형을 넣었는지와 핵심어가 적혀 있습니다. 주제가 비슷한 틀끼리만 짝지었고(러닝 틀 ↔ 스키·요가), 안 읽히는 글꼴(흑자체·대문자 필기체)과 글자 가림은 기계가 먼저 걸렀습니다. 평가는 7차와 같습니다: <b>디자인</b>(좋음·애매·별로) · <b>주제</b>(어울림·애매·벗어남) · <b>폰트</b>(좋음·애매·별로). 문구는 지어낸 예시입니다. 큰 화면 단축키: 1·2·3 디자인, 4·5·6 주제, 7·8·9 폰트, →다음.</p>');
+} else if (round === '7') {
   html = html.replace('고르기 2차</title>', '고르기 7차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 7차 ${items.length}장 — 레퍼런스를 틀로 써서 만든 새 템플릿</h1>`)
     .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>받으신 레퍼런스 121장을 <b>그대로 틀</b>로 써서, 글자는 24개 주제 문구로, 사진 칸은 주제 사진으로, 색은 사진 쪽으로 바꿨습니다(열에 셋은 원래 색). 평가는 세 항목 × 세 단계입니다. <b>디자인</b>(좋음·애매·별로)은 주제와 상관없이 틀 자체가 좋은지, <b>주제</b>(어울림·애매·벗어남)는 색·선·구도·폰트가 이 주제와 맞는지, <b>폰트</b>(좋음·애매·별로)는 글자 자체입니다. 애매·별로·벗어남을 누르면 이유를 여러 개 고를 수 있습니다. <b>디자인은 좋은데 주제에서 벗어난 시안은 "디자인 좋음 + 주제 벗어남"</b>으로 주세요. 그러면 틀은 창고에 남기고, 그 주제와는 다시 짝짓지 않습니다. 문구는 지어낸 예시입니다. 큰 화면 단축키: 1·2·3 디자인, 4·5·6 주제, 7·8·9 폰트, →다음.</p>');
 } else if (round === '6') {

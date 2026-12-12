@@ -4,7 +4,7 @@
 //   크기를 안 주면 파일 이름 앞부분으로 정한다: poster 1080x1620, sns 1080x1080, web 1440x810.
 //
 // 잡는 것
-//   오류(error): 글자 잘림(틀·화면 밖), 글자끼리 겹침, 글자 대비 부족, 의뢰 문구 빠짐·오타, 그림 안 불러와짐
+//   오류(error): 글자 잘림(틀·화면 밖), 글자끼리 겹침, 그림·도형이 글자를 덮음, 글자 대비 부족, 의뢰 문구 빠짐·오타, 그림 안 불러와짐
 //   주의(warn) : 너무 작은 글자, 가장자리에 붙은 글자, 글자 크기 단계가 너무 많음, 색이 너무 많음,
 //               글꼴이 안 불러와져 다른 글꼴로 보임, 같은 글자 겹침(장식일 수 있음), 사진 위 글자 일부 대비 낮음
 // 결과: <out>/<이름>.qa.json, <out>/<이름>.qa.png(문제 위치에 빨강·주황 상자)
@@ -77,8 +77,21 @@ function inPage() {
     }
     const offscreen = box[0] < -1 || box[1] < -1 || box[2] > W + 1 || box[3] > H + 1;
     const strokeW = parseFloat(cs.webkitTextStrokeWidth || '0');
+    // 가림: 글자 줄 위 여러 점에서 맨 위에 있는 요소가 이 글자(또는 그 안·밖 한 덩어리)가 아니면 가려진 것
+    let pts = 0, hid = 0, coverBy = null;
+    for (const l of lines) for (const fx of [.08, .22, .36, .5, .64, .78, .92]) {
+      const vert = (l[3] - l[1]) > (l[2] - l[0]) * 1.5; const x = vert ? (l[0] + l[2]) / 2 : l[0] + (l[2] - l[0]) * fx, y = vert ? l[1] + (l[3] - l[1]) * fx : (l[1] + l[3]) / 2; if (x < 0 || y < 0 || x > W || y > H) continue; pts++;
+      let hit = document.elementFromPoint(x, y);
+      // 투명한 svg 틀·반투명·겹침 모드 도형은 가림으로 치지 않는다(12/13 레퍼런스 121장으로 맞춤)
+      // 아무것도 그리지 않는 투명한 상자(글자를 묶는 틀 등)도 가림이 아니다
+      const paints = (q) => { if (/^(img|video|canvas|picture|path|rect|circle|ellipse|polygon|line|image|use)$/i.test(q.tagName)) return true; for (const ps of [null, '::before', '::after']) { const cs = getComputedStyle(q, ps); if (ps && (cs.content === 'none' || cs.content === 'normal')) continue; if (!/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor) || cs.backgroundImage !== 'none' || cs.maskImage && cs.maskImage !== 'none' && !ps) return true; } return false; };
+      if (hit && !paints(hit) && ![...hit.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) hit = null;
+      if (hit && (hit.tagName.toLowerCase() === 'svg' || +getComputedStyle(hit).opacity < .55 || getComputedStyle(hit).mixBlendMode !== 'normal')) hit = null;
+      if (hit && hit !== el && !el.contains(hit) && !hit.contains(el) && (![...hit.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) || [hit, hit.parentElement].some((q) => q && (/rgba?\((?![^)]*,\s*0(\.0+)?\))/.test(getComputedStyle(q).backgroundColor) && !/rgba\(0, 0, 0, 0\)/.test(getComputedStyle(q).backgroundColor)) && !q.contains(el))) && !hit.closest('[aria-hidden="true"]')) { hid++; coverBy = coverBy || (hit.tagName.toLowerCase() + (hit.className && typeof hit.className === 'string' ? '.' + hit.className.split(' ')[0] : '')); }
+    }
+    const covered = pts && hid / pts > 0.12 ? coverBy : null; // 한 글자만 가려져도 읽기가 깨진다
     elOf.push(el);
-    out.texts.push({
+    out.texts.push({ covered,
       id: id++, text: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 60), full: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 400),
       lines, box, clipped, offscreen, fontSize: parseFloat(cs.fontSize), fontWeight: cs.fontWeight,
       family: cs.fontFamily, color: cs.color, stroke: strokeW > 0 ? cs.webkitTextStrokeColor : null,
@@ -148,6 +161,8 @@ export async function checkFile(browser, file, { size, must = [], outDir } = {})
     if (t.clipped) add(lv, '글자 잘림', `"${t.text}" 글자가 ${t.clipped} 틀 밖으로 나가 잘림${note}`, t.box);
     else if (t.offscreen) add(lv, '화면 밖', `"${t.text}" 글자가 화면 밖으로 나감${note}`, t.box);
   }
+  // 1-2) 그림·도형·사진 칸이 글자를 덮음(12/13: 네모칸이 "사중주"를 가림)
+  for (const t of m.texts) if (t.covered) { const big = t.fontSize >= short * 0.25; add(big ? 'warn' : 'error', '글자 가림', `"${t.text}" 글자를 ${t.covered} 이(가) 덮음${big ? ' (사진 뒤로 일부러 숨긴 큰 장식 글자면 괜찮음)' : ''}`, t.box); }
   // 2) 글자끼리 겹침
   for (let i = 0; i < m.texts.length; i++) for (let j = i + 1; j < m.texts.length; j++) {
     const a = m.texts[i], b = m.texts[j];
@@ -177,7 +192,8 @@ export async function checkFile(browser, file, { size, must = [], outDir } = {})
     const large = t.fontSize >= short * 0.045 || (t.fontSize >= short * 0.035 && +t.fontWeight >= 700);
     const need = large ? 3 : 4.5;
     t.contrast = +med.toFixed(2);
-    if (med < need * 0.67) add('error', '대비 부족', `"${t.text}" 글자 대비 ${med.toFixed(1)}:1 (최소 ${(need * 0.67).toFixed(1)}:1, 권장 ${need}:1)`, t.box);
+    if (med < need * 0.67 && t.fontSize >= short * 0.25) add('warn', '배경 글자', `"${t.text}" 대비 ${med.toFixed(1)}:1 — 아주 큰 글자라 바탕 무늬로 쓴 것일 수 있음(눈으로 확인)`, t.box);
+    else if (med < need * 0.67) add('error', '대비 부족', `"${t.text}" 글자 대비 ${med.toFixed(1)}:1 (최소 ${(need * 0.67).toFixed(1)}:1, 권장 ${need}:1)`, t.box);
     else if (med < need) add('warn', '대비 낮음', `"${t.text}" 글자 대비 ${med.toFixed(1)}:1 (권장 ${need}:1)`, t.box);
     else if (low < need * 0.75) add('warn', '부분 대비 낮음', `"${t.text}" 일부 배경에서 대비 ${low.toFixed(1)}:1 (사진 위 글자?)`, t.box);
   }
