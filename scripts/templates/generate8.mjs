@@ -153,7 +153,8 @@ const TRANSFORM = `(X)=>{
   const lum=(c)=>{const m=c.match(/\\d+(\\.\\d+)?/g);if(!m)return 1;const [r,g,b]=m.map(Number);return (r*299+g*587+b*114)/255000};
   const sat=(c)=>{const m=c.match(/\\d+(\\.\\d+)?/g);if(!m)return 0;const [r,g,b]=m.slice(0,3).map(Number);const mx=Math.max(r,g,b),mn=Math.min(r,g,b);return mx?(mx-mn)/mx:0};
   // 색 고르기: 바탕·글자·강조(가장 채도 높은 글자색·면색)
-  const bg=getComputedStyle(sec).backgroundColor;
+  // 바탕색: 틀이 안쪽 상자에 바탕을 칠한 경우(컨셉 60종)도 있어 투명이면 안쪽으로 내려가며 찾는다
+  let bg=getComputedStyle(sec).backgroundColor;for(let q=sec.firstElementChild;q&&/rgba\(0, 0, 0, 0\)|transparent/.test(bg);q=q.firstElementChild)bg=getComputedStyle(q).backgroundColor;if(/rgba\(0, 0, 0, 0\)|transparent/.test(bg))bg='rgb(255, 255, 255)';
   const title=sec.querySelector('[data-role="제목"]');
   const ink=title?getComputedStyle(title).color:getComputedStyle(sec).color;
   let acc=null,accS=0;for(const el of sec.querySelectorAll('*')){const cs=getComputedStyle(el);for(const c of [cs.color,cs.backgroundColor]){if(!c||/, 0\\)$/.test(c))continue;const sv=sat(c);if(sv>accS&&Math.abs(lum(c)-lum(bg))>.15){accS=sv;acc=c}}}

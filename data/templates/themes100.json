@@ -1,0 +1,3125 @@
+{
+ "_설명": "9차 시험용 주제 100가지. 문구·가게·가격은 지어낸 예시.",
+ "themes": [
+  {
+   "id": "hiphop",
+   "brief": "힙합 공연 포스터, 젊고 강렬하게",
+   "en": "NIGHT SHIFT",
+   "ko": "나이트 시프트",
+   "sub": "HIP-HOP LIVE VOL.3",
+   "num": "23",
+   "date": "1월 23일 토요일",
+   "place": "홍대 롤링홀",
+   "extra": "KAI · MOON9 · LUCID",
+   "local": [
+    "hiphop2/mic-hand-photo-flux-s1.png",
+    "hiphop2/mic-hand-photo-flux-s2.png",
+    "hiphop2/turntable-photo-flux-s1.png",
+    "hiphop2/turntable-photo-flux-s2.png",
+    "hiphop/crowd-silhouette-flux-s2.png",
+    "hiphop/crowd-silhouette-flux-s3.png",
+    "hiphop2/props-cartoon-flux-s1.png",
+    "hiphop2/props-screenprint-flux-s2.png",
+    "hiphop2/wall-night-photo-flux-s1.png"
+   ],
+   "energy": "dynamic",
+   "voices": [
+    "grotesk-loud",
+    "poster-condensed"
+   ],
+   "color": "mood",
+   "moodCats": [
+    "hiphop",
+    "graffiti",
+    "neon"
+   ],
+   "treat": [
+    "none",
+    "gray",
+    "duotone",
+    "tint"
+   ],
+   "pixabay2": [
+    "dj turntable",
+    "microphone stage",
+    "street graffiti wall"
+   ],
+   "items": [
+    "오프닝 DJ",
+    "사이퍼 배틀",
+    "라이브 세트",
+    "브레이킹 쇼",
+    "그라피티 존",
+    "애프터 파티"
+   ],
+   "desc": "밤새 비트가 끊기지 않는 언더그라운드 무대.",
+   "price": "35,000원",
+   "fam": "music"
+  },
+  {
+   "id": "photo-exhibit",
+   "brief": "사진전 포스터, 차분하고 세련되게",
+   "en": "THE WEIGHT OF LIGHT",
+   "ko": "빛의 무게",
+   "sub": "사진전",
+   "num": "12",
+   "date": "1.10 — 2.28",
+   "place": "서촌 소小 갤러리",
+   "extra": "화–일 11–19시 · 무료",
+   "local": [
+    "gallery/light-room-flux-s1.png",
+    "gallery/light-room-flux-s3.png",
+    "gallery/light-stairs-flux-s1.png",
+    "gallery/light-stairs-flux-s3.png",
+    "gallery/light-curtain-flux-s1.png",
+    "gallery/light-frame-flux-s1.png"
+   ],
+   "energy": "static",
+   "voices": [
+    "editorial-serif",
+    "clean-sans"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "gray",
+    "tint"
+   ],
+   "items": [
+    "흑백 연작",
+    "빛의 기록",
+    "도시 풍경",
+    "작가 토크",
+    "도록 판매",
+    "야간 개장"
+   ],
+   "desc": "빛이 머문 자리를 기록한 사진 40점.",
+   "price": "8,000원",
+   "fam": "culture"
+  },
+  {
+   "id": "bakery",
+   "brief": "빵집 신메뉴 게시물, 따뜻하고 정감 있게",
+   "en": "NEW BAKE",
+   "ko": "흑임자 크림 소금빵",
+   "sub": "보리밭 베이커리 신메뉴",
+   "num": "3,800",
+   "date": "12월 20일 출시",
+   "place": "보리밭 베이커리",
+   "extra": "하루 50개 한정",
+   "local": [
+    "saltbread2/bread2-photo-flux-s1.png",
+    "saltbread2/bread2-photo-flux-s2.png",
+    "styles/bread-photo-flux-s1.png"
+   ],
+   "energy": "mid",
+   "voices": [
+    "warm",
+    "editorial-serif"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none"
+   ],
+   "food": true,
+   "pixabay2": [
+    "bakery bread",
+    "croissant",
+    "bread loaf"
+   ],
+   "items": [
+    "흑임자 크림빵",
+    "소금빵",
+    "무화과 깜빠뉴",
+    "버터 크루아상",
+    "밤 식빵",
+    "쑥 스콘"
+   ],
+   "desc": "아침 8시, 첫 오븐에서 나온 빵을 나눕니다.",
+   "price": "3,800원",
+   "fam": "food"
+  },
+  {
+   "id": "rock-fest",
+   "brief": "록 음악 축제 포스터, 강렬하고 뜨겁게",
+   "en": "LOUD SUMMER",
+   "ko": "라우드 서머",
+   "sub": "ROCK FESTIVAL 2027",
+   "num": "07",
+   "date": "7.18 — 7.20",
+   "place": "난지 한강공원",
+   "extra": "3일 · 24팀",
+   "pixabay": [
+    "rock concert guitar",
+    "electric guitar stage",
+    "music festival crowd"
+   ],
+   "energy": "dynamic",
+   "voices": [
+    "poster-condensed",
+    "grotesk-loud"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic",
+    "brutal",
+    "hiphop"
+   ],
+   "treat": [
+    "none",
+    "gray",
+    "tint"
+   ],
+   "items": [
+    "메인 스테이지",
+    "서브 스테이지",
+    "캠핑존",
+    "푸드트럭",
+    "굿즈 부스",
+    "불꽃놀이"
+   ],
+   "desc": "여름 한가운데, 가장 큰 소리로 노는 사흘.",
+   "price": "99,000원",
+   "fam": "music"
+  },
+  {
+   "id": "film",
+   "brief": "독립영화 상영회 포스터, 차분하고 진지하게",
+   "en": "NIGHT CINEMA",
+   "ko": "한밤의 상영회",
+   "sub": "독립영화 특별전",
+   "num": "35",
+   "date": "3월 14일 금요일 밤 9시",
+   "place": "아트하우스 모모",
+   "extra": "상영 후 감독과의 대화",
+   "pixabay": [
+    "film projector",
+    "cinema seats",
+    "film reel"
+   ],
+   "energy": "static",
+   "voices": [
+    "editorial-serif",
+    "poster-condensed"
+   ],
+   "color": "mood",
+   "moodCats": [
+    "classic",
+    "vapor"
+   ],
+   "treat": [
+    "none",
+    "gray",
+    "tint",
+    "grain"
+   ],
+   "items": [
+    "개막작 상영",
+    "감독과의 대화",
+    "단편 6편",
+    "심야 상영",
+    "필름 사진전",
+    "폐막 파티"
+   ],
+   "desc": "오래된 극장에서 독립영화를 밤새 이어 봅니다.",
+   "price": "9,000원",
+   "fam": "culture"
+  },
+  {
+   "id": "coffee",
+   "brief": "커피 팝업 게시물, 따뜻하고 세련되게",
+   "en": "SLOW BREW",
+   "ko": "슬로우 브루",
+   "sub": "핸드드립 팝업",
+   "num": "04",
+   "date": "4월 5일 — 4월 13일",
+   "place": "성수 연무장길",
+   "extra": "원두 3종 시음",
+   "pixabay": [
+    "pour over coffee",
+    "coffee beans",
+    "latte art"
+   ],
+   "energy": "static",
+   "voices": [
+    "warm",
+    "editorial-serif",
+    "clean-sans"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "tint"
+   ],
+   "food": true,
+   "items": [
+    "핸드드립",
+    "플랫화이트",
+    "콜드브루",
+    "시나몬 라테",
+    "원두 시음",
+    "라테아트 클래스"
+   ],
+   "desc": "천천히 내린 한 잔으로 하루를 시작하세요.",
+   "price": "5,500원",
+   "fam": "food"
+  },
+  {
+   "id": "flower",
+   "brief": "플라워 마켓 포스터, 밝고 산뜻하게",
+   "en": "FLOWER MARKET",
+   "ko": "봄 꽃 시장",
+   "sub": "주말 플라워 마켓",
+   "num": "05",
+   "date": "5월 3일 — 5월 4일",
+   "place": "서울숲 가족마당",
+   "extra": "꽃 20여 종 · 꽃다발 만들기",
+   "pixabay": [
+    "tulips bouquet",
+    "flower market",
+    "peony flowers"
+   ],
+   "energy": "mid",
+   "voices": [
+    "editorial-serif",
+    "warm"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none"
+   ],
+   "vivid": true,
+   "items": [
+    "작약",
+    "라넌큘러스",
+    "튤립",
+    "수국",
+    "프리지어",
+    "유칼립투스"
+   ],
+   "desc": "계절 꽃을 한 아름씩 골라 담는 주말 시장.",
+   "price": "10,000원",
+   "fam": "life"
+  },
+  {
+   "id": "running",
+   "brief": "러닝 대회 포스터, 역동적이고 강렬하게",
+   "en": "CITY RUN",
+   "ko": "시티 런",
+   "sub": "10K · 5K",
+   "num": "10K",
+   "date": "10월 12일 일요일 오전 8시",
+   "place": "여의도 공원 출발",
+   "extra": "참가 접수 9월 30일까지",
+   "pixabay": [
+    "running shoes",
+    "marathon runners",
+    "runner city"
+   ],
+   "energy": "dynamic",
+   "voices": [
+    "poster-condensed",
+    "grotesk-loud"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic",
+    "brutal"
+   ],
+   "treat": [
+    "none",
+    "tint"
+   ],
+   "pixabay2": [
+    "running track",
+    "runner sunrise",
+    "running shoes road"
+   ],
+   "items": [
+    "5K 펀런",
+    "10K 기록",
+    "하프 코스",
+    "출발 6시",
+    "완주 메달",
+    "기록 측정"
+   ],
+   "desc": "새벽 강변을 함께 달리는 도시 러닝.",
+   "price": "30,000원",
+   "fam": "sport"
+  },
+  {
+   "id": "tech",
+   "brief": "테크 컨퍼런스 포스터, 미래적이고 세련되게",
+   "en": "SIGNAL 2027",
+   "ko": "시그널",
+   "sub": "개발자 컨퍼런스",
+   "num": "2027",
+   "date": "11월 6일 — 11월 7일",
+   "place": "코엑스 그랜드볼룸",
+   "extra": "세션 40개 · 무료 등록",
+   "pixabay": [
+    "circuit board",
+    "abstract light lines",
+    "server room"
+   ],
+   "energy": "mid",
+   "voices": [
+    "grotesk-loud",
+    "futuristic",
+    "clean-sans"
+   ],
+   "color": "mood",
+   "moodCats": [
+    "cyberpunk",
+    "neon",
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "tint",
+    "duotone"
+   ],
+   "items": [
+    "키노트",
+    "AI 세션",
+    "데모 부스",
+    "네트워킹",
+    "해커톤 시상",
+    "채용 상담"
+   ],
+   "desc": "만드는 사람들이 모여 다음 기술을 이야기합니다.",
+   "price": "무료 등록",
+   "fam": "tech"
+  },
+  {
+   "id": "travel",
+   "brief": "여름 바다 여행 프로모션 게시물, 밝고 시원하게",
+   "en": "BLUE ESCAPE",
+   "ko": "푸른 여름",
+   "sub": "제주 여름 여행",
+   "num": "30%",
+   "date": "6월 한 달",
+   "place": "제주 애월",
+   "extra": "얼리버드 30% 할인",
+   "pixabay": [
+    "ocean beach aerial",
+    "summer sea",
+    "palm tree beach"
+   ],
+   "energy": "dynamic",
+   "voices": [
+    "fresh-round",
+    "grotesk-loud"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none"
+   ],
+   "hue": [
+    160,
+    235
+   ],
+   "items": [
+    "스노클링",
+    "섬 일주",
+    "선셋 크루즈",
+    "해변 캠핑",
+    "로컬 시장",
+    "카약 투어"
+   ],
+   "desc": "파란 바다로 떠나는 3박 4일 여름 여행.",
+   "price": "389,000원",
+   "fam": "outing"
+  },
+  {
+   "id": "book",
+   "brief": "독립출판 북페어 포스터, 지적이고 차분하게",
+   "en": "PAPER DAYS",
+   "ko": "종이의 날들",
+   "sub": "독립출판 북페어",
+   "num": "120",
+   "date": "9월 20일 — 9월 21일",
+   "place": "문화비축기지",
+   "extra": "제작자 120팀",
+   "pixabay": [
+    "stack of books",
+    "open book",
+    "library books"
+   ],
+   "energy": "static",
+   "voices": [
+    "editorial-serif",
+    "clean-sans"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "tint",
+    "gray"
+   ],
+   "items": [
+    "독립출판 120팀",
+    "작가와의 대화",
+    "진 만들기",
+    "책 교환",
+    "낭독회",
+    "리소 인쇄"
+   ],
+   "desc": "작은 책을 만드는 사람들이 한자리에 모입니다.",
+   "price": "입장 무료",
+   "fam": "culture"
+  },
+  {
+   "id": "fashion",
+   "brief": "패션 시즌 세일 포스터, 세련되고 강렬하게",
+   "en": "SEASON OFF",
+   "ko": "시즌 오프",
+   "sub": "가을·겨울 컬렉션",
+   "num": "50%",
+   "date": "2월 1일 — 2월 9일",
+   "place": "온라인 스토어 · 한남 쇼룸",
+   "extra": "최대 50% 할인",
+   "pixabay": [
+    "clothes rack",
+    "fashion fabric",
+    "sneakers"
+   ],
+   "energy": "mid",
+   "voices": [
+    "editorial-serif",
+    "grotesk-loud",
+    "clean-sans"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic",
+    "y2k",
+    "brutal"
+   ],
+   "treat": [
+    "none",
+    "tint",
+    "gray"
+   ],
+   "pixabay2": [
+    "fashion model back",
+    "fashion clothes rack",
+    "handbag fashion"
+   ],
+   "items": [
+    "린넨 셔츠",
+    "와이드 팬츠",
+    "니트 베스트",
+    "캔버스 백",
+    "데님 재킷",
+    "레더 로퍼"
+   ],
+   "desc": "지난 시즌 옷을 마지막으로 정리하는 사흘.",
+   "price": "최대 70%",
+   "fam": "life"
+  },
+  {
+   "id": "architecture",
+   "brief": "건축 강연 포스터, 차분하고 세련되게",
+   "en": "SPACE & LIGHT",
+   "ko": "공간과 빛",
+   "sub": "건축 강연 시리즈",
+   "num": "03",
+   "date": "4월 17일 목요일 저녁 7시",
+   "place": "국립현대미술관 서울 강당",
+   "extra": "사전 신청 무료",
+   "pixabay": [
+    "concrete architecture",
+    "modern building facade",
+    "staircase architecture"
+   ],
+   "energy": "static",
+   "voices": [
+    "clean-sans",
+    "editorial-serif"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic",
+    "brutal"
+   ],
+   "treat": [
+    "none",
+    "gray",
+    "tint"
+   ],
+   "items": [
+    "공간 투어",
+    "건축가 강연",
+    "모형 전시",
+    "도면 읽기",
+    "워크숍",
+    "답사 프로그램"
+   ],
+   "desc": "빛과 벽이 만드는 공간을 함께 걸어 봅니다.",
+   "price": "12,000원",
+   "fam": "culture"
+  },
+  {
+   "id": "club",
+   "brief": "전자음악 클럽 나이트 포스터, 몽환적이고 강렬하게",
+   "en": "AFTERGLOW",
+   "ko": "애프터글로우",
+   "sub": "ELECTRONIC NIGHT",
+   "num": "02",
+   "date": "2월 22일 토요일 밤 11시",
+   "place": "이태원 클럽 스페이스",
+   "extra": "DJ 4팀 · 새벽 5시까지",
+   "pixabay": [
+    "neon lights",
+    "dj mixer",
+    "laser show"
+   ],
+   "energy": "dynamic",
+   "voices": [
+    "grotesk-loud",
+    "futuristic"
+   ],
+   "color": "mood",
+   "moodCats": [
+    "neon",
+    "cyberpunk",
+    "vapor",
+    "acid"
+   ],
+   "treat": [
+    "none",
+    "duotone",
+    "tint"
+   ],
+   "items": [
+    "웜업 세트",
+    "메인 세트",
+    "클로징 세트",
+    "VJ 라이브",
+    "루프탑 라운지",
+    "물품 보관"
+   ],
+   "desc": "해가 질 때부터 뜰 때까지 이어지는 밤.",
+   "price": "25,000원",
+   "fam": "music"
+  },
+  {
+   "id": "wine",
+   "brief": "와인 테이스팅 모임 포스터, 우아하고 깊게",
+   "en": "WINE NIGHT",
+   "ko": "와인 한 잔의 밤",
+   "sub": "내추럴 와인 시음회",
+   "num": "06",
+   "date": "11월 21일 금요일 저녁 7시",
+   "place": "한남동 지하 셀러",
+   "extra": "6종 시음 · 치즈 페어링",
+   "energy": "static",
+   "voices": [
+    "editorial-serif",
+    "warm"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "tint"
+   ],
+   "food": true,
+   "pixabay": [
+    "red wine glass",
+    "wine bottles cellar",
+    "wine tasting table"
+   ],
+   "items": [
+    "내추럴 화이트",
+    "오렌지 와인",
+    "피노 누아",
+    "스파클링",
+    "치즈 플레이트",
+    "소믈리에 토크"
+   ],
+   "desc": "여섯 가지 와인을 천천히 맛보는 저녁.",
+   "price": "45,000원",
+   "fam": "food"
+  },
+  {
+   "id": "yoga",
+   "brief": "요가 클래스 모집, 차분하고 맑게",
+   "en": "MORNING FLOW",
+   "ko": "아침 요가",
+   "sub": "주말 야외 클래스",
+   "num": "07",
+   "date": "매주 토요일 오전 7시",
+   "place": "서울숲 잔디광장",
+   "extra": "매트 무료 대여",
+   "energy": "static",
+   "voices": [
+    "clean-sans",
+    "warm"
+   ],
+   "color": "image",
+   "moodCats": [
+    "minimal",
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "tint"
+   ],
+   "pixabay": [
+    "yoga mat outdoor",
+    "meditation sunrise",
+    "yoga pose silhouette"
+   ],
+   "items": [
+    "호흡 명상",
+    "하타 요가",
+    "빈야사 플로우",
+    "싱잉볼",
+    "스트레칭",
+    "차 한 잔"
+   ],
+   "desc": "잔디 위에서 몸과 숨을 고르는 아침 한 시간.",
+   "price": "15,000원",
+   "fam": "life"
+  },
+  {
+   "id": "camping",
+   "brief": "캠핑 페스티벌 포스터, 자연스럽고 들뜨게",
+   "en": "CAMP FIRE",
+   "ko": "모닥불 캠핑제",
+   "sub": "1박 2일 캠핑 페스티벌",
+   "num": "2",
+   "date": "9월 27일 — 28일",
+   "place": "가평 자라섬",
+   "extra": "텐트 200동 · 사전 예약",
+   "energy": "mid",
+   "voices": [
+    "fresh-round",
+    "warm"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic",
+    "pop"
+   ],
+   "treat": [
+    "none",
+    "tint"
+   ],
+   "pixabay": [
+    "campfire night",
+    "tent forest camping",
+    "camping lantern"
+   ],
+   "items": [
+    "불멍 타임",
+    "별 관측",
+    "바비큐",
+    "어쿠스틱 공연",
+    "숲 산책",
+    "아침 커피"
+   ],
+   "desc": "모닥불 앞에서 보내는 1박 2일.",
+   "price": "59,000원",
+   "fam": "outing"
+  },
+  {
+   "id": "pets",
+   "brief": "유기견 입양의 날 안내, 따뜻하고 밝게",
+   "en": "FIND A FRIEND",
+   "ko": "가족을 찾아요",
+   "sub": "반려동물 입양의 날",
+   "num": "30",
+   "date": "5월 18일 일요일 오후 1시",
+   "place": "마포 반려동물 지원센터",
+   "extra": "입양 상담 · 산책 체험",
+   "energy": "mid",
+   "voices": [
+    "fresh-round",
+    "warm"
+   ],
+   "color": "image",
+   "moodCats": [
+    "pop",
+    "classic"
+   ],
+   "treat": [
+    "none"
+   ],
+   "vivid": true,
+   "pixabay": [
+    "puppy dog portrait",
+    "cat looking",
+    "dog running grass"
+   ],
+   "items": [
+    "입양 상담",
+    "산책 체험",
+    "건강 검진",
+    "반려 굿즈",
+    "사진 촬영",
+    "봉사 신청"
+   ],
+   "desc": "새 가족을 기다리는 친구들을 만나러 오세요.",
+   "price": "참가 무료",
+   "fam": "life"
+  },
+  {
+   "id": "flea",
+   "brief": "빈티지 플리마켓 포스터, 정감 있고 다채롭게",
+   "en": "FLEA MARKET",
+   "ko": "골목 벼룩시장",
+   "sub": "빈티지 · 핸드메이드",
+   "num": "40",
+   "date": "매월 마지막 일요일",
+   "place": "연남동 경의선숲길",
+   "extra": "셀러 40팀",
+   "energy": "mid",
+   "voices": [
+    "warm",
+    "fresh-round",
+    "editorial-serif"
+   ],
+   "color": "image",
+   "moodCats": [
+    "retro",
+    "classic"
+   ],
+   "treat": [
+    "none",
+    "tint"
+   ],
+   "pixabay": [
+    "vintage market stall",
+    "old cameras vintage",
+    "vintage records shop"
+   ],
+   "items": [
+    "빈티지 의류",
+    "필름 카메라",
+    "LP 레코드",
+    "핸드메이드 소품",
+    "오래된 책",
+    "그릇과 컵"
+   ],
+   "desc": "골목에서 열리는 작은 보물찾기.",
+   "price": "셀러 40팀",
+   "fam": "outing"
+  },
+  {
+   "id": "christmas",
+   "brief": "크리스마스 마켓 포스터, 따뜻하고 반짝이게",
+   "en": "WINTER MARKET",
+   "ko": "크리스마스 마켓",
+   "sub": "연말 야시장",
+   "num": "25",
+   "date": "12월 19일 — 25일",
+   "place": "시청 앞 광장",
+   "extra": "오후 4시 — 밤 10시",
+   "energy": "mid",
+   "voices": [
+    "editorial-serif",
+    "warm",
+    "fresh-round"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic",
+    "retro"
+   ],
+   "treat": [
+    "none"
+   ],
+   "pixabay": [
+    "christmas market lights",
+    "christmas ornaments",
+    "mulled wine christmas"
+   ],
+   "items": [
+    "뱅쇼",
+    "진저브레드",
+    "오너먼트",
+    "캐럴 공연",
+    "트리 점등",
+    "산타 사진"
+   ],
+   "desc": "반짝이는 불빛 아래 연말 야시장.",
+   "price": "입장 무료",
+   "fam": "outing"
+  },
+  {
+   "id": "blossom",
+   "brief": "벚꽃 축제 포스터, 화사하고 설레게",
+   "en": "CHERRY BLOSSOM",
+   "ko": "벚꽃 산책",
+   "sub": "봄밤 벚꽃 축제",
+   "num": "04",
+   "date": "4월 3일 — 4월 12일",
+   "place": "석촌호수 둘레길",
+   "extra": "야간 조명 밤 11시까지",
+   "energy": "mid",
+   "voices": [
+    "editorial-serif",
+    "fresh-round",
+    "warm"
+   ],
+   "color": "image",
+   "moodCats": [
+    "classic",
+    "pop"
+   ],
+   "treat": [
+    "none"
+   ],
+   "vivid": true,
+   "pixabay": [
+    "cherry blossom branch",
+    "cherry blossom tree path",
+    "sakura petals"
+   ],
+   "items": [
+    "벚꽃 터널",
+    "야간 조명",
+    "버스킹",
+    "꽃 사진 명소",
+    "피크닉 존",
+    "벚꽃 라테"
+   ],
+   "desc": "꽃잎이 내리는 호숫길을 천천히 걸어요.",
+   "price": "입장 무료",
+   "fam": "outing"
+  },
+  {
+   "id": "beer",
+   "brief": "수제맥주 페스티벌 포스터, 시원하고 신나게",
+   "en": "CRAFT BEER FEST",
+   "ko": "수제맥주 축제",
+   "sub": "브루어리 30곳",
+   "num": "30",
+   "date": "8월 15일 — 17일",
+   "place": "문래 창작촌 광장",
+   "extra": "입장 무료 · 잔 구매 1만원",
+   "energy": "dynamic",
+   "voices": [
+    "poster-condensed",
+    "grotesk-loud"
+   ],
+   "color": "image",
+   "moodCats": [
+    "pop",
+    "brutal"
+   ],
+   "treat": [
+    "none"
+   ],
+   "food": true,
+   "pixabay": [
+    "beer glasses toast",
+    "craft beer tap",
+    "beer foam glass"
+   ],
+   "items": [
+    "IPA",
+    "라거",
+    "스타우트",
+    "사워 에일",
+    "밀맥주",
+    "푸드 페어링"
+   ],
+   "desc": "브루어리 30곳의 생맥주를 한자리에서.",
+   "price": "10,000원",
+   "fam": "food"
+  },
+  {
+   "id": "ski",
+   "brief": "스키·보드 시즌 오픈 포스터, 시원하고 역동적으로",
+   "en": "SNOW SEASON",
+   "ko": "설원 개장",
+   "sub": "스키 · 보드 시즌 오픈",
+   "num": "12",
+   "date": "12월 6일 개장",
+   "place": "평창 슬로프",
+   "extra": "시즌권 얼리버드 40%",
+   "energy": "dynamic",
+   "voices": [
+    "poster-condensed",
+    "grotesk-loud"
+   ],
+   "color": "image",
+   "moodCats": [
+    "minimal",
+    "brutal"
+   ],
+   "treat": [
+    "none"
+   ],
+   "hue": [
+    180,
+    240
+   ],
+   "pixabay": [
+    "snowboarder jump",
+    "skier powder snow",
+    "ski slope mountains"
+   ],
+   "items": [
+    "얼리버드 시즌권",
+    "야간 스키",
+    "보드 강습",
+    "슬로프 12면",
+    "장비 렌탈",
+    "곤돌라"
+   ],
+   "desc": "첫눈이 쌓인 슬로프가 문을 엽니다.",
+   "price": "40% 할인",
+   "fam": "sport"
+  },
+  {
+   "id": "classical",
+   "brief": "현악 사중주 공연 포스터, 고요하고 품위 있게",
+   "en": "STRING QUARTET",
+   "ko": "현의 대화",
+   "sub": "실내악 시리즈 No.3",
+   "num": "03",
+   "date": "10월 9일 목요일 저녁 7시 30분",
+   "place": "세종 체임버홀",
+   "extra": "전석 3만원",
+   "energy": "static",
+   "voices": [
+    "editorial-serif"
+   ],
+   "color": "mixed",
+   "moodCats": [
+    "classic",
+    "minimal"
+   ],
+   "treat": [
+    "none",
+    "tint",
+    "mono"
+   ],
+   "pixabay": [
+    "violin close up",
+    "cello strings",
+    "concert hall stage empty"
+   ],
+   "items": [
+    "하이든 사중주",
+    "모차르트",
+    "슈베르트",
+    "앙코르",
+    "프로그램 노트",
+    "사인회"
+   ],
+   "desc": "네 대의 현이 나누는 고요한 대화.",
+   "price": "30,000원",
+   "fam": "music"
+  },
+  {
+   "id": "jazz-night",
+   "fam": "music",
+   "energy": "mid",
+   "ko": "골목 재즈의 밤",
+   "en": "JAZZ NIGHT",
+   "sub": "라이브 세션 vol.12",
+   "num": "12",
+   "date": "11월 21일 금 저녁 8시",
+   "place": "을지로 지하 무대",
+   "extra": "스탠딩 80석",
+   "price": "25,000원",
+   "items": [
+    "트리오 연주",
+    "즉흥 잼",
+    "스탠더드 넘버",
+    "색소폰 솔로",
+    "위스키 한 잔",
+    "연주자와 대화"
+   ],
+   "desc": "골목 끝 작은 무대에서 듣는 재즈 한 세트.",
+   "pixabay": [
+    "saxophone jazz",
+    "double bass jazz"
+   ],
+   "brief": "골목 재즈의 밤 — 라이브 세션 vol.12"
+  },
+  {
+   "id": "busking",
+   "fam": "music",
+   "energy": "dynamic",
+   "ko": "한강 버스킹 데이",
+   "en": "STREET LIVE",
+   "sub": "토요일 저녁 거리 공연",
+   "num": "6",
+   "date": "5월 17일 토 오후 6시",
+   "place": "뚝섬 한강공원 무대",
+   "extra": "팀 8개 출연",
+   "price": "무료",
+   "items": [
+    "어쿠스틱 듀오",
+    "포크 밴드",
+    "비트박스",
+    "우쿨렐레",
+    "신청곡 시간",
+    "노을 합창"
+   ],
+   "desc": "노을 지는 강변에서 듣는 거리 음악.",
+   "pixabay": [
+    "street musician guitar",
+    "busking crowd"
+   ],
+   "brief": "한강 버스킹 데이 — 토요일 저녁 거리 공연"
+  },
+  {
+   "id": "choir",
+   "fam": "music",
+   "energy": "static",
+   "ko": "겨울 합창 정기공연",
+   "en": "WINTER CHOIR",
+   "sub": "시민 합창단 제9회 정기공연",
+   "num": "9",
+   "date": "12월 14일 일 오후 4시",
+   "place": "구민회관 대강당",
+   "extra": "전석 자유석",
+   "price": "10,000원",
+   "items": [
+    "성가 모음",
+    "민요 편곡",
+    "영화 음악",
+    "아카펠라",
+    "관객과 함께",
+    "캐럴 앙코르"
+   ],
+   "desc": "마흔 명의 목소리가 한 곡이 되는 시간.",
+   "pixabay": [
+    "choir singing",
+    "sheet music"
+   ],
+   "brief": "겨울 합창 정기공연 — 시민 합창단 제9회 정기공연"
+  },
+  {
+   "id": "gugak",
+   "fam": "music",
+   "energy": "static",
+   "ko": "달빛 국악 한마당",
+   "en": "GUGAK NIGHT",
+   "sub": "가야금과 대금이 만나는 밤",
+   "num": "3",
+   "date": "9월 20일 토 저녁 7시",
+   "place": "한옥마을 마당",
+   "extra": "돗자리 제공",
+   "price": "무료",
+   "items": [
+    "가야금 산조",
+    "대금 독주",
+    "판소리",
+    "사물놀이",
+    "부채춤",
+    "달맞이 강강술래"
+   ],
+   "desc": "한옥 마당에서 듣는 우리 소리.",
+   "pixabay": [
+    "hanok",
+    "hanok roof",
+    "korean palace"
+   ],
+   "brief": "달빛 국악 한마당 — 가야금과 대금이 만나는 밤"
+  },
+  {
+   "id": "musical",
+   "fam": "music",
+   "energy": "dynamic",
+   "ko": "청소년 뮤지컬 오디션",
+   "en": "AUDITION",
+   "sub": "여름 뮤지컬 단원 모집",
+   "num": "20",
+   "date": "6월 7일 — 8일",
+   "place": "시민문화센터 연습실",
+   "extra": "만 14~19세",
+   "price": "참가비 없음",
+   "items": [
+    "노래 심사",
+    "연기 심사",
+    "안무 심사",
+    "합격자 발표",
+    "연습 일정",
+    "여름 공연"
+   ],
+   "desc": "무대에 서 보고 싶은 사람을 찾습니다.",
+   "pixabay": [
+    "musical theater stage",
+    "spotlight stage"
+   ],
+   "brief": "청소년 뮤지컬 오디션 — 여름 뮤지컬 단원 모집"
+  },
+  {
+   "id": "piano-recital",
+   "fam": "music",
+   "energy": "static",
+   "ko": "가을 피아노 독주회",
+   "en": "PIANO RECITAL",
+   "sub": "흑과 백의 88개 건반",
+   "num": "88",
+   "date": "10월 25일 토 오후 3시",
+   "place": "작은 음악홀",
+   "extra": "전석 지정석",
+   "price": "30,000원",
+   "items": [
+    "쇼팽 녹턴",
+    "드뷔시 달빛",
+    "슈만 어린이 정경",
+    "리스트 위로",
+    "앙코르",
+    "사인회"
+   ],
+   "desc": "건반 위의 오후 한 시간.",
+   "pixabay": [
+    "grand piano keys",
+    "piano concert"
+   ],
+   "brief": "가을 피아노 독주회 — 흑과 백의 88개 건반"
+  },
+  {
+   "id": "beach-fest",
+   "fam": "music",
+   "energy": "dynamic",
+   "ko": "파도소리 페스티벌",
+   "en": "WAVE FEST",
+   "sub": "해변 음악 축제",
+   "num": "2027",
+   "date": "8월 9일 — 10일",
+   "place": "강원 양양 해변",
+   "extra": "텐트존 운영",
+   "price": "1일권 49,000원",
+   "items": [
+    "해변 무대",
+    "서핑 쇼",
+    "선셋 디제잉",
+    "푸드트럭",
+    "불꽃놀이",
+    "새벽 요가"
+   ],
+   "desc": "파도 소리 위로 이틀 동안 음악이 흐릅니다.",
+   "pixabay": [
+    "beach festival sunset",
+    "surf beach crowd"
+   ],
+   "brief": "파도소리 페스티벌 — 해변 음악 축제"
+  },
+  {
+   "id": "record-fair",
+   "fam": "music",
+   "energy": "mid",
+   "ko": "레코드 페어",
+   "en": "RECORD FAIR",
+   "sub": "중고 LP 장터",
+   "num": "33",
+   "date": "4월 12일 — 13일",
+   "place": "성수 창고 갤러리",
+   "extra": "판매자 40팀",
+   "price": "입장 5,000원",
+   "items": [
+    "중고 LP",
+    "턴테이블 수리",
+    "희귀반 경매",
+    "디제잉",
+    "재킷 전시",
+    "음악 퀴즈"
+   ],
+   "desc": "바늘을 올리면 시작되는 이틀.",
+   "pixabay": [
+    "vinyl record",
+    "turntable"
+   ],
+   "brief": "레코드 페어 — 중고 LP 장터"
+  },
+  {
+   "id": "podcast",
+   "fam": "music",
+   "energy": "static",
+   "ko": "퇴근 후 한 시간",
+   "en": "AFTER WORK",
+   "sub": "팟캐스트 EP.24",
+   "num": "24",
+   "date": "매주 목요일 업로드",
+   "place": "오디오 앱 어디서나",
+   "extra": "42분",
+   "price": "무료",
+   "items": [
+    "오늘의 게스트",
+    "저녁 루틴",
+    "취미 이야기",
+    "청취자 사연",
+    "추천 노래",
+    "다음 회 예고"
+   ],
+   "desc": "퇴근 후 무엇을 할지 함께 이야기합니다.",
+   "pixabay": [
+    "podcast microphone",
+    "headphones studio"
+   ],
+   "brief": "퇴근 후 한 시간 — 팟캐스트 EP.24"
+  },
+  {
+   "id": "cycling",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "한강 자전거 투어",
+   "en": "RIDE TOGETHER",
+   "sub": "40km 주말 라이딩",
+   "num": "40",
+   "date": "10월 5일 일 아침 7시",
+   "place": "여의도 한강공원 집결",
+   "extra": "헬멧 필수",
+   "price": "참가비 10,000원",
+   "items": [
+    "40km 코스",
+    "휴식 지점 2곳",
+    "간식 제공",
+    "정비 부스",
+    "완주 기념품",
+    "단체 사진"
+   ],
+   "desc": "아침 강바람 맞으며 다 함께 달립니다.",
+   "pixabay": [
+    "bicycle",
+    "cycling",
+    "bike road"
+   ],
+   "brief": "한강 자전거 투어 — 40km 주말 라이딩"
+  },
+  {
+   "id": "climbing",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "볼더링 챌린지",
+   "en": "BOULDER UP",
+   "sub": "실내 클라이밍 대회",
+   "num": "12",
+   "date": "3월 22일 토",
+   "place": "성수 클라이밍 짐",
+   "extra": "초급 · 중급 · 상급",
+   "price": "참가비 30,000원",
+   "items": [
+    "예선 12문제",
+    "결선 4문제",
+    "초보 체험존",
+    "베이 코칭",
+    "시상식",
+    "뒤풀이"
+   ],
+   "desc": "손끝으로 오르는 하루.",
+   "pixabay": [
+    "bouldering climbing wall",
+    "climber hold"
+   ],
+   "brief": "볼더링 챌린지 — 실내 클라이밍 대회"
+  },
+  {
+   "id": "swim",
+   "fam": "sport",
+   "energy": "mid",
+   "ko": "여름 수영 교실",
+   "en": "SWIM CLASS",
+   "sub": "초보 성인 수영 8주 과정",
+   "num": "8",
+   "date": "7월 1일 — 8월 26일",
+   "place": "구립 실내 수영장",
+   "extra": "화 · 목 저녁 반",
+   "price": "8주 160,000원",
+   "items": [
+    "물 적응",
+    "발차기",
+    "자유형",
+    "배영",
+    "호흡법",
+    "수료 수영"
+   ],
+   "desc": "물이 무섭지 않게, 8주면 충분합니다.",
+   "pixabay": [
+    "swimming pool lanes",
+    "swimmer water"
+   ],
+   "brief": "여름 수영 교실 — 초보 성인 수영 8주 과정"
+  },
+  {
+   "id": "futsal",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "동네 풋살 리그",
+   "en": "FUTSAL LEAGUE",
+   "sub": "주말 5인제 리그 참가팀 모집",
+   "num": "5",
+   "date": "4월 — 6월 매주 일요일",
+   "place": "구민 체육공원 풋살장",
+   "extra": "16팀 선착순",
+   "price": "팀당 150,000원",
+   "items": [
+    "조별 리그",
+    "토너먼트",
+    "득점왕",
+    "베스트 골",
+    "치킨 뒤풀이",
+    "우승 트로피"
+   ],
+   "desc": "동네 사람끼리 공 차는 일요일.",
+   "pixabay": [
+    "futsal",
+    "soccer ball",
+    "football field"
+   ],
+   "brief": "동네 풋살 리그 — 주말 5인제 리그 참가팀 모집"
+  },
+  {
+   "id": "basketball",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "3대3 길거리 농구",
+   "en": "3ON3",
+   "sub": "여름 야외 농구 대회",
+   "num": "3",
+   "date": "7월 19일 토",
+   "place": "한강 야외 코트",
+   "extra": "팀 32개",
+   "price": "팀당 60,000원",
+   "items": [
+    "예선 리그",
+    "3점 슛 대회",
+    "덩크 쇼",
+    "결승전",
+    "MVP 시상",
+    "DJ 공연"
+   ],
+   "desc": "뜨거운 코트에서 3대3으로.",
+   "pixabay": [
+    "street basketball hoop",
+    "basketball court"
+   ],
+   "brief": "3대3 길거리 농구 — 여름 야외 농구 대회"
+  },
+  {
+   "id": "surfing",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "서핑 입문 캠프",
+   "en": "SURF CAMP",
+   "sub": "이틀이면 보드 위에 섭니다",
+   "num": "2",
+   "date": "7월 26일 — 27일",
+   "place": "양양 서핑 해변",
+   "extra": "보드·슈트 대여",
+   "price": "99,000원",
+   "items": [
+    "육상 교육",
+    "패들링",
+    "테이크오프",
+    "파도 타기",
+    "바비큐",
+    "사진 촬영"
+   ],
+   "desc": "처음 서는 파도 위, 강사가 옆에 있습니다.",
+   "pixabay": [
+    "surfing wave",
+    "surfboard beach"
+   ],
+   "brief": "서핑 입문 캠프 — 이틀이면 보드 위에 섭니다"
+  },
+  {
+   "id": "hiking",
+   "fam": "sport",
+   "energy": "mid",
+   "ko": "가을 등산 모임",
+   "en": "TRAIL CLUB",
+   "sub": "북한산 둘레길 걷기",
+   "num": "13",
+   "date": "10월 18일 토 아침 8시",
+   "place": "북한산 우이역 집결",
+   "extra": "초보 환영",
+   "price": "참가비 5,000원",
+   "items": [
+    "둘레길 13km",
+    "숲 해설",
+    "점심 도시락",
+    "정상 사진",
+    "하산 막걸리",
+    "다음 산 정하기"
+   ],
+   "desc": "함께 걸으면 산이 덜 높습니다.",
+   "pixabay": [
+    "mountain hiking trail",
+    "hiker forest"
+   ],
+   "brief": "가을 등산 모임 — 북한산 둘레길 걷기"
+  },
+  {
+   "id": "homefit",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "30일 홈트 챌린지",
+   "en": "30 DAYS",
+   "sub": "하루 15분 홈트레이닝",
+   "num": "30",
+   "date": "1월 6일부터 매일",
+   "place": "집에서 앱으로 인증",
+   "extra": "완주 시 기념품",
+   "price": "무료",
+   "items": [
+    "스쿼트",
+    "플랭크",
+    "런지",
+    "버피",
+    "스트레칭",
+    "완주 인증"
+   ],
+   "desc": "하루 15분, 30일이면 몸이 기억합니다.",
+   "pixabay": [
+    "home workout",
+    "exercise mat dumbbell"
+   ],
+   "brief": "30일 홈트 챌린지 — 하루 15분 홈트레이닝"
+  },
+  {
+   "id": "brunch",
+   "fam": "food",
+   "energy": "static",
+   "ko": "올데이 브런치",
+   "en": "ALL DAY BRUNCH",
+   "sub": "주말 브런치 메뉴",
+   "num": "8",
+   "date": "매일 오전 9시 — 오후 4시",
+   "place": "동네 작은 카페",
+   "extra": "브런치 주문 3시까지",
+   "price": "13,500원",
+   "items": [
+    "에그 베네딕트",
+    "프렌치 토스트",
+    "아보카도 토스트",
+    "리코타 샐러드",
+    "브렉퍼스트 플레이트",
+    "착즙 오렌지 주스"
+   ],
+   "desc": "늦은 아침, 천천히 먹는 한 접시.",
+   "food": true,
+   "pixabay": [
+    "brunch eggs benedict",
+    "french toast breakfast"
+   ],
+   "brief": "올데이 브런치 — 주말 브런치 메뉴"
+  },
+  {
+   "id": "izakaya",
+   "fam": "food",
+   "energy": "mid",
+   "ko": "골목 이자카야",
+   "en": "IZAKAYA",
+   "sub": "오늘의 안주와 술",
+   "num": "5",
+   "date": "매일 저녁 6시 — 새벽 1시",
+   "place": "을지로 골목 2층",
+   "extra": "라스트 오더 12시 반",
+   "price": "모둠 꼬치 25,000원",
+   "items": [
+    "닭다리살 꼬치",
+    "가라아게",
+    "명란 구이",
+    "오뎅탕",
+    "야키소바",
+    "하이볼"
+   ],
+   "desc": "퇴근길에 들르는 작은 술집.",
+   "food": true,
+   "pixabay": [
+    "yakitori",
+    "izakaya",
+    "sake"
+   ],
+   "brief": "골목 이자카야 — 오늘의 안주와 술"
+  },
+  {
+   "id": "burger",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "수제버거 신메뉴",
+   "en": "HANDMADE BURGER",
+   "sub": "더블 베이컨 버거 출시",
+   "num": "2",
+   "date": "3월 1일 출시",
+   "place": "성수 버거 하우스",
+   "extra": "세트 변경 +3,000",
+   "price": "12,900원",
+   "items": [
+    "클래식 치즈",
+    "더블 베이컨",
+    "머쉬룸 스위스",
+    "스파이시 치킨",
+    "감자튀김",
+    "밀크셰이크"
+   ],
+   "desc": "두 장의 패티, 한 입 가득.",
+   "food": true,
+   "pixabay": [
+    "cheeseburger",
+    "burger fries"
+   ],
+   "brief": "수제버거 신메뉴 — 더블 베이컨 버거 출시"
+  },
+  {
+   "id": "teahouse",
+   "fam": "food",
+   "energy": "static",
+   "ko": "차 한 잔의 느린 시간",
+   "en": "TEA HOUSE",
+   "sub": "한옥 찻집 계절 메뉴",
+   "num": "4",
+   "date": "매일 오전 11시 — 저녁 8시",
+   "place": "북촌 한옥 찻집",
+   "extra": "다관에 우려 드립니다",
+   "price": "우전 녹차 8,000원",
+   "items": [
+    "우전 녹차",
+    "발효 홍차",
+    "국화차",
+    "대추 생강차",
+    "양갱",
+    "인절미 구이"
+   ],
+   "desc": "천천히 우리는 차 한 잔.",
+   "food": true,
+   "pixabay": [
+    "green tea",
+    "tea cup",
+    "teapot"
+   ],
+   "brief": "차 한 잔의 느린 시간 — 한옥 찻집 계절 메뉴"
+  },
+  {
+   "id": "gelato",
+   "fam": "food",
+   "energy": "mid",
+   "ko": "매일 만드는 젤라또",
+   "en": "GELATO",
+   "sub": "오늘의 맛 12가지",
+   "num": "12",
+   "date": "매일 정오 — 밤 10시",
+   "place": "해방촌 젤라또 가게",
+   "extra": "맛보기 스푼 무료",
+   "price": "한 가지 맛 4,500원",
+   "items": [
+    "피스타치오",
+    "딸기",
+    "레몬 소르베",
+    "솔티 캐러멜",
+    "다크 초콜릿",
+    "흑임자"
+   ],
+   "desc": "매일 아침 직접 만드는 차가운 한 스쿠프.",
+   "food": true,
+   "pixabay": [
+    "gelato scoops",
+    "ice cream cone"
+   ],
+   "brief": "매일 만드는 젤라또 — 오늘의 맛 12가지"
+  },
+  {
+   "id": "onepan",
+   "fam": "food",
+   "energy": "mid",
+   "ko": "10분 원팬 파스타",
+   "en": "ONE PAN",
+   "sub": "자취 요리 EP.07",
+   "num": "10",
+   "date": "매주 수요일 영상 공개",
+   "place": "자취방 부엌",
+   "extra": "설거지는 팬 하나",
+   "price": "재료비 6,000원",
+   "items": [
+    "마늘",
+    "올리브유",
+    "방울토마토",
+    "스파게티 면",
+    "바질",
+    "파르메산"
+   ],
+   "desc": "팬 하나로 끝나는 저녁.",
+   "food": true,
+   "pixabay": [
+    "pasta pan cooking",
+    "spaghetti tomato"
+   ],
+   "brief": "10분 원팬 파스타 — 자취 요리 EP.07"
+  },
+  {
+   "id": "ramen",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "진한 돈코츠 라멘",
+   "en": "RAMEN",
+   "sub": "12시간 끓인 국물",
+   "num": "12",
+   "date": "매일 오전 11시 반 — 밤 9시",
+   "place": "합정 라멘집",
+   "extra": "면 추가 무료",
+   "price": "10,000원",
+   "items": [
+    "돈코츠 라멘",
+    "매운 라멘",
+    "차슈 덮밥",
+    "교자",
+    "반숙 달걀",
+    "하이볼"
+   ],
+   "desc": "12시간 끓인 국물 한 그릇.",
+   "food": true,
+   "pixabay": [
+    "ramen bowl",
+    "japanese noodle soup"
+   ],
+   "brief": "진한 돈코츠 라멘 — 12시간 끓인 국물"
+  },
+  {
+   "id": "bunsik",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "학교 앞 분식집",
+   "en": "BUNSIK",
+   "sub": "떡볶이 · 순대 · 튀김",
+   "num": "1",
+   "date": "매일 오전 10시 — 저녁 9시",
+   "place": "학교 앞 분식집",
+   "extra": "포장 가능",
+   "price": "떡볶이 4,500원",
+   "items": [
+    "떡볶이",
+    "순대",
+    "김말이",
+    "오뎅",
+    "쫄면",
+    "김밥"
+   ],
+   "desc": "추억의 빨간 떡볶이.",
+   "food": true,
+   "pixabay": [
+    "tteokbokki",
+    "gimbap",
+    "korean street food"
+   ],
+   "brief": "학교 앞 분식집 — 떡볶이 · 순대 · 튀김"
+  },
+  {
+   "id": "bbq",
+   "fam": "food",
+   "energy": "mid",
+   "ko": "숯불 고기집",
+   "en": "BBQ HOUSE",
+   "sub": "참숯에 굽는 한우",
+   "num": "1",
+   "date": "매일 저녁 5시 — 밤 11시",
+   "place": "마포 고기 골목",
+   "extra": "단체 예약 가능",
+   "price": "모둠 한 판 59,000원",
+   "items": [
+    "한우 등심",
+    "양념 갈비",
+    "삼겹살",
+    "된장찌개",
+    "냉면",
+    "볶음밥"
+   ],
+   "desc": "참숯 위에서 익어 가는 저녁.",
+   "food": true,
+   "pixabay": [
+    "barbecue grill",
+    "korean barbecue",
+    "grilled meat"
+   ],
+   "brief": "숯불 고기집 — 참숯에 굽는 한우"
+  },
+  {
+   "id": "pizza",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "화덕 피자 오픈",
+   "en": "WOOD FIRE PIZZA",
+   "sub": "나폴리식 화덕 피자",
+   "num": "90",
+   "date": "4월 4일 오픈",
+   "place": "연남동 피자집",
+   "extra": "오픈 기념 음료 무료",
+   "price": "마르게리타 16,000원",
+   "items": [
+    "마르게리타",
+    "콰트로 포르마지",
+    "디아볼라",
+    "루꼴라 피자",
+    "티라미수",
+    "레모네이드"
+   ],
+   "desc": "90초 만에 구워 내는 화덕 피자.",
+   "food": true,
+   "pixabay": [
+    "wood fired pizza",
+    "margherita pizza"
+   ],
+   "brief": "화덕 피자 오픈 — 나폴리식 화덕 피자"
+  },
+  {
+   "id": "taco",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "타코 피에스타",
+   "en": "TACO FIESTA",
+   "sub": "멕시칸 타코 주간",
+   "num": "3",
+   "date": "5월 5일 — 11일",
+   "place": "이태원 타코집",
+   "extra": "3개 주문 시 음료 무료",
+   "price": "타코 3개 12,000원",
+   "items": [
+    "비리아 타코",
+    "카르니타스",
+    "새우 타코",
+    "과카몰리",
+    "나초",
+    "라임 에이드"
+   ],
+   "desc": "라임 한 조각 짜서 한 입.",
+   "food": true,
+   "pixabay": [
+    "tacos",
+    "mexican street food"
+   ],
+   "brief": "타코 피에스타 — 멕시칸 타코 주간"
+  },
+  {
+   "id": "hansik",
+   "fam": "food",
+   "energy": "static",
+   "ko": "계절 한정식",
+   "en": "SEASON TABLE",
+   "sub": "제철 재료 열두 찬",
+   "num": "12",
+   "date": "점심 11시 반 · 저녁 5시 반",
+   "place": "인사동 한식당",
+   "extra": "예약제",
+   "price": "1인 38,000원",
+   "items": [
+    "구절판",
+    "신선로",
+    "갈비찜",
+    "생선구이",
+    "나물 세 가지",
+    "식혜"
+   ],
+   "desc": "제철 재료로 차린 한 상.",
+   "food": true,
+   "pixabay": [
+    "korean table food",
+    "hansik banchan"
+   ],
+   "brief": "계절 한정식 — 제철 재료 열두 찬"
+  },
+  {
+   "id": "donut",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "도넛 팝업",
+   "en": "DONUT POP-UP",
+   "sub": "하루 300개 한정",
+   "num": "300",
+   "date": "6월 13일 — 15일",
+   "place": "성수 팝업 스토어",
+   "extra": "오전 10시 오픈",
+   "price": "2,800원",
+   "items": [
+    "글레이즈드",
+    "초코 스프링클",
+    "딸기 크림",
+    "말차",
+    "시나몬 슈가",
+    "커스터드"
+   ],
+   "desc": "동그란 행복, 하루 300개만.",
+   "food": true,
+   "pixabay": [
+    "donuts colorful",
+    "glazed donut"
+   ],
+   "brief": "도넛 팝업 — 하루 300개 한정"
+  },
+  {
+   "id": "cake",
+   "fam": "food",
+   "energy": "static",
+   "ko": "크리스마스 케이크 예약",
+   "en": "CAKE ORDER",
+   "sub": "홀케이크 사전 예약",
+   "num": "12",
+   "date": "12월 1일 — 20일 예약",
+   "place": "동네 케이크 가게",
+   "extra": "예약 고객 쿠키 증정",
+   "price": "2호 42,000원",
+   "items": [
+    "딸기 생크림",
+    "초코 가나슈",
+    "얼그레이",
+    "치즈 케이크",
+    "밤 몽블랑",
+    "당근 케이크"
+   ],
+   "desc": "한 해를 마무리하는 케이크 한 판.",
+   "food": true,
+   "pixabay": [
+    "strawberry cake",
+    "christmas cake"
+   ],
+   "brief": "크리스마스 케이크 예약 — 홀케이크 사전 예약"
+  },
+  {
+   "id": "chimac",
+   "fam": "food",
+   "energy": "dynamic",
+   "ko": "한강 치맥 페스티벌",
+   "en": "CHIMAC FEST",
+   "sub": "치킨과 맥주의 여름 밤",
+   "num": "30",
+   "date": "7월 25일 — 27일",
+   "place": "여의도 한강공원",
+   "extra": "치킨 브랜드 30곳",
+   "price": "입장 무료",
+   "items": [
+    "후라이드",
+    "양념 치킨",
+    "간장 치킨",
+    "생맥주",
+    "야외 공연",
+    "불꽃놀이"
+   ],
+   "desc": "여름 밤, 강바람과 치킨 한 조각.",
+   "food": true,
+   "pixabay": [
+    "fried chicken beer",
+    "chicken beer night"
+   ],
+   "brief": "한강 치맥 페스티벌 — 치킨과 맥주의 여름 밤"
+  },
+  {
+   "id": "bingsu",
+   "fam": "food",
+   "energy": "mid",
+   "ko": "여름 빙수 개시",
+   "en": "BINGSU",
+   "sub": "우유 눈꽃 빙수 시작",
+   "num": "6",
+   "date": "6월 1일부터",
+   "place": "동네 빙수 가게",
+   "extra": "포장 가능",
+   "price": "9,500원",
+   "items": [
+    "우유 팥빙수",
+    "망고 빙수",
+    "인절미 빙수",
+    "딸기 빙수",
+    "말차 빙수",
+    "수박 화채"
+   ],
+   "desc": "소복이 쌓인 우유 눈꽃.",
+   "food": true,
+   "pixabay": [
+    "shaved ice",
+    "bingsu",
+    "ice dessert"
+   ],
+   "brief": "여름 빙수 개시 — 우유 눈꽃 빙수 시작"
+  },
+  {
+   "id": "jeju",
+   "fam": "outing",
+   "energy": "mid",
+   "ko": "제주 3박 4일",
+   "en": "JEJU TRIP",
+   "sub": "총 경비 전부 공개",
+   "num": "4",
+   "date": "VLOG 12화",
+   "place": "제주 동쪽 마을",
+   "extra": "렌터카 · 게스트하우스",
+   "price": "총 경비 62만 원",
+   "items": [
+    "오름 산책",
+    "해녀 식당",
+    "바다 카페",
+    "귤 따기",
+    "올레길",
+    "일출 보기"
+   ],
+   "desc": "제주 동쪽에서 보낸 나흘.",
+   "pixabay": [
+    "jeju island coast",
+    "jeju oreum"
+   ],
+   "brief": "제주 3박 4일 — 총 경비 전부 공개"
+  },
+  {
+   "id": "maple",
+   "fam": "outing",
+   "energy": "mid",
+   "ko": "단풍 여행",
+   "en": "AUTUMN LEAVES",
+   "sub": "가을 단풍 기차 여행",
+   "num": "1",
+   "date": "10월 25일 — 26일",
+   "place": "내장산",
+   "extra": "기차 + 버스 왕복",
+   "price": "89,000원",
+   "items": [
+    "단풍 터널",
+    "케이블카",
+    "사찰 산책",
+    "산채 비빔밥",
+    "온천",
+    "별 보기"
+   ],
+   "desc": "붉게 물든 산으로 떠나는 1박 2일.",
+   "pixabay": [
+    "autumn maple leaves",
+    "fall foliage mountain"
+   ],
+   "brief": "단풍 여행 — 가을 단풍 기차 여행"
+  },
+  {
+   "id": "snow-fest",
+   "fam": "outing",
+   "energy": "mid",
+   "ko": "눈꽃 축제",
+   "en": "SNOW FESTIVAL",
+   "sub": "겨울 얼음 조각과 눈썰매",
+   "num": "1",
+   "date": "1월 10일 — 2월 1일",
+   "place": "대관령 눈마을",
+   "extra": "눈썰매 무료",
+   "price": "입장 8,000원",
+   "items": [
+    "얼음 조각",
+    "눈썰매",
+    "이글루 체험",
+    "군고구마",
+    "빙어 낚시",
+    "불꽃 쇼"
+   ],
+   "desc": "하얀 눈이 쌓인 마을의 겨울 축제.",
+   "pixabay": [
+    "snow festival ice",
+    "snowy village"
+   ],
+   "brief": "눈꽃 축제 — 겨울 얼음 조각과 눈썰매"
+  },
+  {
+   "id": "firefly",
+   "fam": "outing",
+   "energy": "static",
+   "ko": "반딧불이 생태 탐방",
+   "en": "FIREFLY NIGHT",
+   "sub": "여름 밤 숲길 걷기",
+   "num": "6",
+   "date": "6월 14일 — 22일 밤 8시",
+   "place": "무주 반딧불이 숲",
+   "extra": "20명씩 출발",
+   "price": "10,000원",
+   "items": [
+    "숲 해설",
+    "반딧불이 관찰",
+    "별자리 이야기",
+    "곤충 도감",
+    "손전등 끄기",
+    "야간 산책"
+   ],
+   "desc": "불을 끄면 보이는 작은 빛.",
+   "pixabay": [
+    "firefly night forest",
+    "night forest glow"
+   ],
+   "brief": "반딧불이 생태 탐방 — 여름 밤 숲길 걷기"
+  },
+  {
+   "id": "lantern",
+   "fam": "outing",
+   "energy": "static",
+   "ko": "등불 축제",
+   "en": "LANTERN FESTIVAL",
+   "sub": "강 위에 띄우는 소원 등",
+   "num": "1",
+   "date": "5월 3일 — 11일",
+   "place": "진주 남강",
+   "extra": "소원 등 만들기",
+   "price": "무료",
+   "items": [
+    "유등 전시",
+    "소원 등 띄우기",
+    "등 만들기",
+    "야시장",
+    "전통 공연",
+    "불꽃놀이"
+   ],
+   "desc": "강 위에 소원을 하나씩 띄웁니다.",
+   "pixabay": [
+    "lantern festival night",
+    "paper lanterns"
+   ],
+   "brief": "등불 축제 — 강 위에 띄우는 소원 등"
+  },
+  {
+   "id": "fireworks",
+   "fam": "outing",
+   "energy": "dynamic",
+   "ko": "가을 불꽃 축제",
+   "en": "FIREWORKS",
+   "sub": "밤하늘을 수놓는 1시간",
+   "num": "60",
+   "date": "10월 4일 토 저녁 7시",
+   "place": "여의도 한강공원",
+   "extra": "돗자리 지참",
+   "price": "무료",
+   "items": [
+    "개막 공연",
+    "불꽃 쇼 3막",
+    "음악 불꽃",
+    "강 위 드론 쇼",
+    "푸드트럭",
+    "마지막 대형 불꽃"
+   ],
+   "desc": "한 시간 동안 하늘이 꽃밭이 됩니다.",
+   "pixabay": [
+    "fireworks night sky",
+    "firework display"
+   ],
+   "brief": "가을 불꽃 축제 — 밤하늘을 수놓는 1시간"
+  },
+  {
+   "id": "picnic",
+   "fam": "outing",
+   "energy": "mid",
+   "ko": "봄 피크닉 데이",
+   "en": "PICNIC DAY",
+   "sub": "잔디밭 도시락 소풍",
+   "num": "1",
+   "date": "4월 19일 토 낮 12시",
+   "place": "서울숲 잔디광장",
+   "extra": "돗자리 대여",
+   "price": "무료",
+   "items": [
+    "도시락 장터",
+    "보드게임",
+    "연날리기",
+    "버블 쇼",
+    "작은 음악회",
+    "사진 부스"
+   ],
+   "desc": "잔디 위에 돗자리 하나 펴고.",
+   "pixabay": [
+    "picnic blanket basket",
+    "picnic park"
+   ],
+   "brief": "봄 피크닉 데이 — 잔디밭 도시락 소풍"
+  },
+  {
+   "id": "strawberry",
+   "fam": "outing",
+   "energy": "mid",
+   "ko": "딸기 따기 체험",
+   "en": "BERRY PICKING",
+   "sub": "주말 농장 체험",
+   "num": "1",
+   "date": "2월 — 4월 주말",
+   "place": "논산 딸기 농장",
+   "extra": "500g 담아 가기",
+   "price": "15,000원",
+   "items": [
+    "딸기 따기",
+    "딸기 잼 만들기",
+    "딸기 라테",
+    "농장 산책",
+    "사진 존",
+    "선물 포장"
+   ],
+   "desc": "빨갛게 익은 딸기를 직접 땁니다.",
+   "pixabay": [
+    "strawberry picking",
+    "strawberry farm"
+   ],
+   "brief": "딸기 따기 체험 — 주말 농장 체험"
+  },
+  {
+   "id": "halloween",
+   "fam": "outing",
+   "energy": "dynamic",
+   "ko": "할로윈 파티",
+   "en": "HALLOWEEN",
+   "sub": "코스튬 파티와 사탕 사냥",
+   "num": "31",
+   "date": "10월 31일 금 저녁 7시",
+   "place": "이태원 루프톱",
+   "extra": "코스튬 필수",
+   "price": "입장 20,000원",
+   "items": [
+    "코스튬 콘테스트",
+    "사탕 사냥",
+    "호박 조각",
+    "공포 영화",
+    "DJ 파티",
+    "포토 부스"
+   ],
+   "desc": "호박 불빛 아래 하룻밤.",
+   "pixabay": [
+    "halloween pumpkin",
+    "jack o lantern"
+   ],
+   "brief": "할로윈 파티 — 코스튬 파티와 사탕 사냥"
+  },
+  {
+   "id": "sunrise",
+   "fam": "outing",
+   "energy": "static",
+   "ko": "새해 해돋이",
+   "en": "FIRST SUNRISE",
+   "sub": "새해 첫 해 맞이",
+   "num": "2027",
+   "date": "1월 1일 아침 6시",
+   "place": "정동진 해변",
+   "extra": "떡국 나눔",
+   "price": "무료",
+   "items": [
+    "해맞이 카운트다운",
+    "소원 쓰기",
+    "떡국 나눔",
+    "풍물 공연",
+    "새해 사진",
+    "바다 산책"
+   ],
+   "desc": "새해 첫 해를 함께 봅니다.",
+   "pixabay": [
+    "sunrise ocean",
+    "new year sunrise"
+   ],
+   "brief": "새해 해돋이 — 새해 첫 해 맞이"
+  },
+  {
+   "id": "chuseok",
+   "fam": "outing",
+   "energy": "static",
+   "ko": "한가위 선물 세트",
+   "en": "CHUSEOK GIFT",
+   "sub": "추석 명절 선물 예약",
+   "num": "1",
+   "date": "9월 1일 — 20일 예약",
+   "place": "동네 정육점 · 과일가게",
+   "extra": "전국 택배",
+   "price": "39,000원부터",
+   "items": [
+    "한우 세트",
+    "사과 배 세트",
+    "전통 한과",
+    "참기름 세트",
+    "곶감",
+    "송편"
+   ],
+   "desc": "보름달처럼 넉넉한 마음을 보냅니다.",
+   "pixabay": [
+    "songpyeon",
+    "full moon",
+    "korean traditional food"
+   ],
+   "brief": "한가위 선물 세트 — 추석 명절 선물 예약"
+  },
+  {
+   "id": "night-market",
+   "fam": "outing",
+   "energy": "dynamic",
+   "ko": "여름 야시장",
+   "en": "NIGHT MARKET",
+   "sub": "금요일 밤의 장터",
+   "num": "60",
+   "date": "6월 — 8월 매주 금요일",
+   "place": "청계천 광장",
+   "extra": "노점 60곳",
+   "price": "입장 무료",
+   "items": [
+    "길거리 음식",
+    "핸드메이드 소품",
+    "버스킹",
+    "수제 맥주",
+    "빈티지 옷",
+    "야경 산책"
+   ],
+   "desc": "금요일 밤, 불 켜진 장터로.",
+   "pixabay": [
+    "night market food stalls",
+    "night market lights"
+   ],
+   "brief": "여름 야시장 — 금요일 밤의 장터"
+  },
+  {
+   "id": "kids-day",
+   "fam": "outing",
+   "energy": "dynamic",
+   "ko": "어린이날 큰 잔치",
+   "en": "KIDS DAY",
+   "sub": "온 가족 놀이 한마당",
+   "num": "5",
+   "date": "5월 5일 낮 11시",
+   "place": "시민공원 잔디광장",
+   "extra": "선물 1천 개",
+   "price": "무료",
+   "items": [
+    "버블 쇼",
+    "마술 공연",
+    "페이스 페인팅",
+    "풍선 만들기",
+    "보물 찾기",
+    "가족 사진"
+   ],
+   "desc": "아이들이 주인공인 하루.",
+   "pixabay": [
+    "children balloons",
+    "kids playground",
+    "child bubbles"
+   ],
+   "brief": "어린이날 큰 잔치 — 온 가족 놀이 한마당"
+  },
+  {
+   "id": "indie-film",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "작은 영화의 큰 밤",
+   "en": "INDIE FILM FEST",
+   "sub": "독립영화제 장편 · 단편 · 다큐",
+   "num": "9",
+   "date": "11월 6일 — 12일",
+   "place": "구도심 예술영화관",
+   "extra": "상영작 40편",
+   "price": "일반 8,000원",
+   "items": [
+    "개막작",
+    "단편 경쟁",
+    "다큐 특별전",
+    "감독과의 대화",
+    "심야 상영",
+    "폐막작"
+   ],
+   "desc": "작은 영화들이 모이는 일주일.",
+   "pixabay": [
+    "film reel cinema",
+    "cinema seats"
+   ],
+   "brief": "작은 영화의 큰 밤 — 독립영화제 장편 · 단편 · 다큐"
+  },
+  {
+   "id": "ceramics",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "흙이 기억하는 것",
+   "en": "CERAMICS",
+   "sub": "도예 개인전",
+   "num": "24",
+   "date": "5월 2일 — 31일",
+   "place": "북촌 작은 갤러리",
+   "extra": "월요일 휴관",
+   "price": "무료",
+   "items": [
+    "달항아리",
+    "찻사발",
+    "분청 접시",
+    "백자 병",
+    "작가 작업실 사진",
+    "물레 시연"
+   ],
+   "desc": "흙과 불이 남긴 스물네 점.",
+   "pixabay": [
+    "ceramic pottery vase",
+    "pottery wheel clay"
+   ],
+   "brief": "흙이 기억하는 것 — 도예 개인전"
+  },
+  {
+   "id": "calligraphy",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "먹의 숨결",
+   "en": "CALLIGRAPHY",
+   "sub": "서예 · 수묵 전시",
+   "num": "20",
+   "date": "3월 7일 — 30일",
+   "place": "인사동 전시관",
+   "extra": "붓 체험 매주 토요일",
+   "price": "무료",
+   "items": [
+    "한글 서예",
+    "수묵 산수",
+    "문인화",
+    "전각",
+    "붓 체험",
+    "작가 대담"
+   ],
+   "desc": "먹 한 방울이 남긴 선.",
+   "pixabay": [
+    "calligraphy brush ink",
+    "ink painting"
+   ],
+   "brief": "먹의 숨결 — 서예 · 수묵 전시"
+  },
+  {
+   "id": "comic-fest",
+   "fam": "culture",
+   "energy": "dynamic",
+   "ko": "만화 축제",
+   "en": "COMIC FEST",
+   "sub": "웹툰 · 만화 작가 사인회",
+   "num": "2027",
+   "date": "7월 17일 — 19일",
+   "place": "부산 전시장",
+   "extra": "작가 120명",
+   "price": "사전예매 30% 할인",
+   "items": [
+    "작가 사인회",
+    "코스프레",
+    "원화 전시",
+    "드로잉 클래스",
+    "굿즈 마켓",
+    "성우 공연"
+   ],
+   "desc": "좋아하는 작가를 만나는 사흘.",
+   "pixabay": [
+    "speech bubble",
+    "drawing tablet",
+    "sketchbook drawing"
+   ],
+   "brief": "만화 축제 — 웹툰 · 만화 작가 사인회"
+  },
+  {
+   "id": "circus",
+   "fam": "culture",
+   "energy": "dynamic",
+   "ko": "달빛 유랑 서커스",
+   "en": "CIRCUS",
+   "sub": "하룻밤만 열리는 천막 공연",
+   "num": "1",
+   "date": "8월 16일 토 저녁 7시",
+   "place": "한강 둔치 대형 천막",
+   "extra": "가족 관람가",
+   "price": "30,000원",
+   "items": [
+    "공중그네",
+    "저글링",
+    "외줄 타기",
+    "마술",
+    "피에로",
+    "불 쇼"
+   ],
+   "desc": "천막 안의 신기한 하룻밤.",
+   "pixabay": [
+    "circus tent",
+    "circus performer"
+   ],
+   "brief": "달빛 유랑 서커스 — 하룻밤만 열리는 천막 공연"
+  },
+  {
+   "id": "theater",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "소극장 연극",
+   "en": "STAGE PLAY",
+   "sub": "창작 연극 「다락방」",
+   "num": "90",
+   "date": "4월 4일 — 27일",
+   "place": "대학로 소극장",
+   "extra": "러닝타임 90분",
+   "price": "35,000원",
+   "items": [
+    "1막 다락방",
+    "2막 편지",
+    "배우 6명",
+    "관객과의 대화",
+    "커튼콜",
+    "프로그램북"
+   ],
+   "desc": "좁은 다락방에서 펼쳐지는 90분.",
+   "pixabay": [
+    "theater stage curtain",
+    "red curtain stage"
+   ],
+   "brief": "소극장 연극 — 창작 연극 「다락방」"
+  },
+  {
+   "id": "museum-night",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "박물관 야간 개장",
+   "en": "MUSEUM NIGHT",
+   "sub": "밤에 보는 유물 이야기",
+   "num": "9",
+   "date": "매주 수 · 토 밤 9시까지",
+   "place": "국립 박물관",
+   "extra": "야간 해설 무료",
+   "price": "무료",
+   "items": [
+    "금관 전시",
+    "야간 해설",
+    "유물 손전등 투어",
+    "어린이 퀴즈",
+    "뮤지엄 숍",
+    "정원 산책"
+   ],
+   "desc": "불 꺼진 전시실에서 듣는 이야기.",
+   "pixabay": [
+    "museum gallery night",
+    "ancient artifact museum"
+   ],
+   "brief": "박물관 야간 개장 — 밤에 보는 유물 이야기"
+  },
+  {
+   "id": "poetry",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "시 낭독회",
+   "en": "POETRY NIGHT",
+   "sub": "겨울밤 시 읽는 모임",
+   "num": "7",
+   "date": "12월 6일 토 저녁 7시",
+   "place": "동네 책방",
+   "extra": "선착순 30명",
+   "price": "무료",
+   "items": [
+    "시인 낭독",
+    "관객 낭독",
+    "필사 시간",
+    "따뜻한 차",
+    "시집 사인",
+    "다음 모임"
+   ],
+   "desc": "겨울밤, 시 한 편씩 소리 내어 읽습니다.",
+   "pixabay": [
+    "open book",
+    "candle book",
+    "notebook pen"
+   ],
+   "brief": "시 낭독회 — 겨울밤 시 읽는 모임"
+  },
+  {
+   "id": "lecture",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "인문학 강연",
+   "en": "HUMANITIES TALK",
+   "sub": "여섯 번의 질문",
+   "num": "6",
+   "date": "9월 — 10월 매주 목요일 저녁 7시 반",
+   "place": "구립 도서관 강당",
+   "extra": "무료 · 사전 신청",
+   "price": "무료",
+   "items": [
+    "철학",
+    "역사",
+    "심리",
+    "예술",
+    "과학",
+    "토론"
+   ],
+   "desc": "여섯 번의 목요일, 여섯 개의 질문.",
+   "pixabay": [
+    "lecture hall audience",
+    "library books"
+   ],
+   "brief": "인문학 강연 — 여섯 번의 질문"
+  },
+  {
+   "id": "design-expo",
+   "fam": "culture",
+   "energy": "dynamic",
+   "ko": "형태와 기능",
+   "en": "DESIGN EXPO",
+   "sub": "졸업 디자인 전시",
+   "num": "50",
+   "date": "2월 3일 — 14일",
+   "place": "디자인 대학 1층",
+   "extra": "작품 50점",
+   "price": "무료",
+   "items": [
+    "가구",
+    "포스터",
+    "서체",
+    "제품",
+    "공간",
+    "영상"
+   ],
+   "desc": "학생 50명이 만든 형태와 기능.",
+   "pixabay": [
+    "design exhibition",
+    "industrial design object"
+   ],
+   "brief": "형태와 기능 — 졸업 디자인 전시"
+  },
+  {
+   "id": "science-fest",
+   "fam": "culture",
+   "energy": "dynamic",
+   "ko": "어린이 과학 축제",
+   "en": "SCIENCE FAIR",
+   "sub": "실험하고 만드는 이틀",
+   "num": "40",
+   "date": "8월 9일 — 10일",
+   "place": "과학관 야외광장",
+   "extra": "체험 부스 40개",
+   "price": "무료",
+   "items": [
+    "로켓 발사",
+    "슬라임 실험",
+    "로봇 만들기",
+    "별자리 돔",
+    "화학 쇼",
+    "과학 퀴즈"
+   ],
+   "desc": "궁금한 건 직접 해 봅니다.",
+   "pixabay": [
+    "science experiment kids",
+    "science lab colorful"
+   ],
+   "brief": "어린이 과학 축제 — 실험하고 만드는 이틀"
+  },
+  {
+   "id": "stargazing",
+   "fam": "culture",
+   "energy": "static",
+   "ko": "별 보는 밤",
+   "en": "STARGAZING",
+   "sub": "천문대 관측회",
+   "num": "1",
+   "date": "11월 15일 토 밤 8시",
+   "place": "시민 천문대",
+   "extra": "망원경 10대",
+   "price": "5,000원",
+   "items": [
+    "토성 고리",
+    "달 표면",
+    "오리온자리",
+    "별자리 이야기",
+    "핫초코",
+    "야간 사진"
+   ],
+   "desc": "맑은 밤, 망원경 속의 토성.",
+   "pixabay": [
+    "telescope",
+    "starry sky",
+    "milky way"
+   ],
+   "brief": "별 보는 밤 — 천문대 관측회"
+  },
+  {
+   "id": "investor-deck",
+   "fam": "tech",
+   "energy": "static",
+   "ko": "궤도 위의 물류 혁신",
+   "en": "SERIES A",
+   "sub": "소형 위성 화물 운송 투자 제안서",
+   "num": "2026",
+   "date": "2026년 상반기",
+   "place": "투자 설명회",
+   "extra": "발표 20분",
+   "price": "투자 유치 50억 원",
+   "items": [
+    "문제",
+    "해결",
+    "시장 규모",
+    "사업 모델",
+    "팀",
+    "투자 조건"
+   ],
+   "desc": "소형 위성으로 화물을 나르는 회사의 투자 제안.",
+   "pixabay": [
+    "satellite space",
+    "rocket launch"
+   ],
+   "brief": "궤도 위의 물류 혁신 — 소형 위성 화물 운송 투자 제안서"
+  },
+  {
+   "id": "ai-workshop",
+   "fam": "tech",
+   "energy": "mid",
+   "ko": "AI 업무 자동화 워크숍",
+   "en": "AI WORKSHOP",
+   "sub": "직장인 반나절 실습",
+   "num": "4",
+   "date": "3월 15일 토 오후 1시",
+   "place": "공유 오피스 세미나실",
+   "extra": "노트북 지참",
+   "price": "60,000원",
+   "items": [
+    "프롬프트 기초",
+    "문서 요약",
+    "표 정리",
+    "메일 초안",
+    "자동화 흐름",
+    "질의응답"
+   ],
+   "desc": "반나절이면 반복 업무가 줄어듭니다.",
+   "pixabay": [
+    "laptop workshop",
+    "office team computer"
+   ],
+   "brief": "AI 업무 자동화 워크숍 — 직장인 반나절 실습"
+  },
+  {
+   "id": "hackathon",
+   "fam": "tech",
+   "energy": "dynamic",
+   "ko": "48시간 해커톤",
+   "en": "HACKATHON",
+   "sub": "만들고 보여 주는 주말",
+   "num": "48",
+   "date": "11월 8일 — 10일",
+   "place": "대학 창업 센터",
+   "extra": "팀 4인 이하",
+   "price": "참가비 무료",
+   "items": [
+    "아이디어 발표",
+    "팀 빌딩",
+    "밤샘 개발",
+    "멘토링",
+    "데모",
+    "시상"
+   ],
+   "desc": "48시간 동안 하나를 끝까지 만듭니다.",
+   "pixabay": [
+    "programmer",
+    "coding laptop",
+    "developer team"
+   ],
+   "brief": "48시간 해커톤 — 만들고 보여 주는 주말"
+  },
+  {
+   "id": "app-launch",
+   "fam": "tech",
+   "energy": "dynamic",
+   "ko": "가계부 앱 출시",
+   "en": "NEW APP",
+   "sub": "1분 가계부 정식 출시",
+   "num": "1",
+   "date": "4월 1일 출시",
+   "place": "앱 스토어 · 플레이 스토어",
+   "extra": "첫 달 프리미엄 무료",
+   "price": "무료",
+   "items": [
+    "자동 분류",
+    "예산 알림",
+    "영수증 촬영",
+    "월간 리포트",
+    "가족 공유",
+    "다크 모드"
+   ],
+   "desc": "하루 1분이면 돈이 보입니다.",
+   "pixabay": [
+    "smartphone app",
+    "mobile phone hand"
+   ],
+   "brief": "가계부 앱 출시 — 1분 가계부 정식 출시"
+  },
+  {
+   "id": "retro-game",
+   "fam": "tech",
+   "energy": "dynamic",
+   "ko": "레트로 오락실 주말",
+   "en": "LEVEL UP",
+   "sub": "주말 무제한 이벤트",
+   "num": "8",
+   "date": "12월 20일 — 21일",
+   "place": "성수 레트로 오락실",
+   "extra": "1인 1일권",
+   "price": "15,000원",
+   "items": [
+    "격투 게임",
+    "리듬 게임",
+    "핀볼",
+    "인형 뽑기",
+    "점수 대회",
+    "8비트 굿즈"
+   ],
+   "desc": "동전 하나로 하루 종일.",
+   "pixabay": [
+    "arcade",
+    "retro game",
+    "game controller"
+   ],
+   "brief": "레트로 오락실 주말 — 주말 무제한 이벤트"
+  },
+  {
+   "id": "webinar",
+   "fam": "tech",
+   "energy": "static",
+   "ko": "데이터 리포트 웨비나",
+   "en": "DATA WEBINAR",
+   "sub": "2026 소비 트렌드 리포트",
+   "num": "2026",
+   "date": "12월 10일 수 오후 4시",
+   "place": "온라인 생중계",
+   "extra": "사전 등록",
+   "price": "무료",
+   "items": [
+    "핵심 숫자 5개",
+    "세대별 소비",
+    "지역별 변화",
+    "Q&A",
+    "리포트 PDF",
+    "다시 보기"
+   ],
+   "desc": "숫자로 보는 올해의 소비.",
+   "pixabay": [
+    "data dashboard",
+    "analytics chart",
+    "laptop chart"
+   ],
+   "brief": "데이터 리포트 웨비나 — 2026 소비 트렌드 리포트"
+  },
+  {
+   "id": "robot",
+   "fam": "tech",
+   "energy": "dynamic",
+   "ko": "청소년 로봇 대회",
+   "en": "ROBOT CUP",
+   "sub": "라인 트레이싱 · 미로 탈출",
+   "num": "16",
+   "date": "8월 23일 토",
+   "place": "과학고 체육관",
+   "extra": "팀 3인",
+   "price": "팀당 30,000원",
+   "items": [
+    "라인 트레이싱",
+    "미로 탈출",
+    "로봇 축구",
+    "창작 부문",
+    "심사 발표",
+    "시상식"
+   ],
+   "desc": "직접 만든 로봇으로 겨룹니다.",
+   "pixabay": [
+    "robot kids competition",
+    "educational robot"
+   ],
+   "brief": "청소년 로봇 대회 — 라인 트레이싱 · 미로 탈출"
+  },
+  {
+   "id": "plant-sub",
+   "fam": "life",
+   "energy": "static",
+   "ko": "매달, 초록이 도착합니다",
+   "en": "PLANT CLUB",
+   "sub": "반려식물 정기구독",
+   "num": "1",
+   "date": "매달 첫째 주 배송",
+   "place": "전국 택배",
+   "extra": "첫 달 화분 무료",
+   "price": "월 19,000원",
+   "items": [
+    "몬스테라",
+    "스투키",
+    "필레아",
+    "아이비",
+    "관리 카드",
+    "분갈이 흙"
+   ],
+   "desc": "한 달에 한 번, 초록이 찾아옵니다.",
+   "pixabay": [
+    "houseplant monstera",
+    "potted plant"
+   ],
+   "brief": "매달, 초록이 도착합니다 — 반려식물 정기구독"
+  },
+  {
+   "id": "sleep-tips",
+   "fam": "life",
+   "energy": "static",
+   "ko": "오늘 밤부터 바꾸는 숙면 습관",
+   "en": "GOOD NIGHT",
+   "sub": "생활 건강 카드뉴스 01",
+   "num": "5",
+   "date": "카드뉴스 1/6",
+   "place": "건강 계정",
+   "extra": "저장해 두고 보세요",
+   "price": "무료",
+   "items": [
+    "같은 시간에 눕기",
+    "화면 멀리하기",
+    "카페인 줄이기",
+    "침실은 어둡게",
+    "아침 햇빛 쬐기",
+    "낮잠 20분"
+   ],
+   "desc": "잠이 바뀌면 하루가 바뀝니다.",
+   "pixabay": [
+    "sleeping bedroom night",
+    "moon night sky"
+   ],
+   "brief": "오늘 밤부터 바꾸는 숙면 습관 — 생활 건강 카드뉴스 01"
+  },
+  {
+   "id": "humidity",
+   "fam": "life",
+   "energy": "static",
+   "ko": "건조한 겨울, 촉촉하게",
+   "en": "HUMIDITY 40-60%",
+   "sub": "겨울철 생활 팁 카드뉴스",
+   "num": "50",
+   "date": "카드뉴스 1/5",
+   "place": "생활 정보 계정",
+   "extra": "실내 적정 습도 40~60%",
+   "price": "무료",
+   "items": [
+    "가습기 세척",
+    "하루 세 번 환기",
+    "실내 빨래",
+    "습도계",
+    "화분 두기",
+    "물 마시기"
+   ],
+   "desc": "건조한 겨울을 촉촉하게 나는 법.",
+   "pixabay": [
+    "water drop",
+    "humidifier mist"
+   ],
+   "brief": "건조한 겨울, 촉촉하게 — 겨울철 생활 팁 카드뉴스"
+  },
+  {
+   "id": "lease-check",
+   "fam": "life",
+   "energy": "static",
+   "ko": "전세 계약 전 꼭 확인할 4가지",
+   "en": "CHECK LIST",
+   "sub": "부동산 기초 상식 카드뉴스",
+   "num": "4",
+   "date": "카드뉴스 1/5",
+   "place": "생활 법률 계정",
+   "extra": "저장해 두고 계약할 때",
+   "price": "무료",
+   "items": [
+    "등기부등본",
+    "임대인 본인 확인",
+    "전입신고·확정일자",
+    "보증보험",
+    "특약 사항",
+    "잔금일"
+   ],
+   "desc": "계약서에 도장 찍기 전에 확인하세요.",
+   "pixabay": [
+    "house keys contract",
+    "apartment building"
+   ],
+   "brief": "전세 계약 전 꼭 확인할 4가지 — 부동산 기초 상식 카드뉴스"
+  },
+  {
+   "id": "yearend-sale",
+   "fam": "life",
+   "energy": "dynamic",
+   "ko": "올해의 마지막 연말 세일",
+   "en": "YEAR-END SALE",
+   "sub": "전 품목 최대 70%",
+   "num": "70",
+   "date": "12월 20일 — 31일",
+   "place": "온라인 스토어",
+   "extra": "무료 배송",
+   "price": "최대 70% 할인",
+   "items": [
+    "겨울 외투",
+    "니트",
+    "머플러",
+    "부츠",
+    "홈웨어",
+    "선물 포장"
+   ],
+   "desc": "한 해의 마지막 쇼핑.",
+   "pixabay": [
+    "shopping bags sale",
+    "gift boxes"
+   ],
+   "brief": "올해의 마지막 연말 세일 — 전 품목 최대 70%"
+  },
+  {
+   "id": "blood-donation",
+   "fam": "life",
+   "energy": "mid",
+   "ko": "헌혈의 집 이벤트",
+   "en": "GIVE BLOOD",
+   "sub": "한 사람이 세 사람을 살립니다",
+   "num": "3",
+   "date": "11월 한 달",
+   "place": "전국 헌혈의 집",
+   "extra": "헌혈자 영화 예매권",
+   "price": "무료",
+   "items": [
+    "사전 문진",
+    "헌혈 40분",
+    "간식",
+    "기념품",
+    "헌혈증",
+    "다음 헌혈 예약"
+   ],
+   "desc": "당신의 40분이 누군가의 하루가 됩니다.",
+   "pixabay": [
+    "blood donation",
+    "red heart hands"
+   ],
+   "brief": "헌혈의 집 이벤트 — 한 사람이 세 사람을 살립니다"
+  },
+  {
+   "id": "recycling",
+   "fam": "life",
+   "energy": "mid",
+   "ko": "분리배출 이렇게 하세요",
+   "en": "RECYCLE",
+   "sub": "생활 환경 카드뉴스",
+   "num": "4",
+   "date": "카드뉴스 1/6",
+   "place": "구청 생활 계정",
+   "extra": "비우고 · 헹구고 · 분리하고",
+   "price": "무료",
+   "items": [
+    "페트병 라벨 떼기",
+    "캔 찌그러뜨리기",
+    "종이 테이프 떼기",
+    "비닐 따로",
+    "유리병 뚜껑",
+    "음식물 물기 빼기"
+   ],
+   "desc": "비우고, 헹구고, 나누고.",
+   "pixabay": [
+    "recycling bins",
+    "plastic bottles recycle"
+   ],
+   "brief": "분리배출 이렇게 하세요 — 생활 환경 카드뉴스"
+  },
+  {
+   "id": "beach-cleanup",
+   "fam": "life",
+   "energy": "mid",
+   "ko": "해변 정화 봉사",
+   "en": "CLEAN BEACH",
+   "sub": "바다 쓰레기 줍기",
+   "num": "2",
+   "date": "6월 7일 토 오전 9시",
+   "place": "부산 해변",
+   "extra": "장갑 · 집게 제공",
+   "price": "무료",
+   "items": [
+    "해변 쓰레기 줍기",
+    "미세플라스틱 분류",
+    "무게 재기",
+    "단체 사진",
+    "점심 도시락",
+    "봉사 시간 인정"
+   ],
+   "desc": "두 시간 동안 해변을 되찾습니다.",
+   "pixabay": [
+    "beach cleanup volunteers",
+    "ocean plastic"
+   ],
+   "brief": "해변 정화 봉사 — 바다 쓰레기 줍기"
+  },
+  {
+   "id": "knitting",
+   "fam": "life",
+   "energy": "static",
+   "ko": "겨울 뜨개 모임",
+   "en": "KNIT CLUB",
+   "sub": "목도리 하나 완성하기",
+   "num": "4",
+   "date": "12월 매주 화요일 저녁",
+   "place": "동네 공방",
+   "extra": "실 · 바늘 제공",
+   "price": "4회 48,000원",
+   "items": [
+    "코 잡기",
+    "겉뜨기",
+    "안뜨기",
+    "무늬 뜨기",
+    "마무리",
+    "완성 사진"
+   ],
+   "desc": "네 번 만나면 목도리 하나.",
+   "pixabay": [
+    "knitting yarn",
+    "wool scarf"
+   ],
+   "brief": "겨울 뜨개 모임 — 목도리 하나 완성하기"
+  },
+  {
+   "id": "perfume",
+   "fam": "life",
+   "energy": "static",
+   "ko": "나만의 향수 공방",
+   "en": "PERFUME CLASS",
+   "sub": "향 세 가지로 만드는 30ml",
+   "num": "30",
+   "date": "주말 오후 2시 · 4시",
+   "place": "연남동 향수 공방",
+   "extra": "1인 1병",
+   "price": "55,000원",
+   "items": [
+    "향 시향",
+    "탑 노트",
+    "미들 노트",
+    "베이스 노트",
+    "병 꾸미기",
+    "라벨 쓰기"
+   ],
+   "desc": "세 가지 향으로 나만의 한 병.",
+   "pixabay": [
+    "perfume bottle",
+    "fragrance flowers"
+   ],
+   "brief": "나만의 향수 공방 — 향 세 가지로 만드는 30ml"
+  },
+  {
+   "id": "honeybee",
+   "fam": "life",
+   "energy": "mid",
+   "ko": "옥상 꿀벌 프로젝트",
+   "en": "URBAN BEE",
+   "sub": "도시 양봉 연간 보고",
+   "num": "2026",
+   "date": "2026년 연간 성과",
+   "place": "도심 빌딩 옥상 12곳",
+   "extra": "꿀 1.2톤 수확",
+   "price": "보고서 무료 공개",
+   "items": [
+    "벌통 48개",
+    "수확량",
+    "꽃 지도",
+    "시민 교육",
+    "판매 수익",
+    "내년 계획"
+   ],
+   "desc": "도시 옥상에서 꿀벌을 키운 한 해.",
+   "pixabay": [
+    "honeybee honeycomb",
+    "beekeeping"
+   ],
+   "brief": "옥상 꿀벌 프로젝트 — 도시 양봉 연간 보고"
+  }
+ ]
+}

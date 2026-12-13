@@ -1,0 +1,2483 @@
+{
+ "_설명": "주제 100가지의 핵심어·색·금지 색·바탕·모양. 기존 24개는 concepts.json 그대로.",
+ "themes": {
+  "camping": {
+   "key": "불",
+   "why": "모닥불 = 불꽃의 노랑·주황·빨강, 밤의 검정, 장작의 갈색, 밤숲의 짙은 초록",
+   "colors": [
+    "#f26a1b",
+    "#ffc23d",
+    "#c8321e",
+    "#6b3f22",
+    "#2f3b25"
+   ],
+   "dark": "#16110d",
+   "light": "#f4e6cf",
+   "ban": [
+    [
+     170,
+     300
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "triangle",
+    "burst",
+    "circle",
+    "star"
+   ]
+  },
+  "flower": {
+   "key": "꽃",
+   "why": "꽃 = 알록달록. 분홍·다홍·노랑·연보라·빨강에 잎의 초록. 흑백·에메랄드·검정은 장례식처럼 보임",
+   "colors": [
+    "#f06292",
+    "#ff8a65",
+    "#ffd54f",
+    "#b39ddb",
+    "#e53935",
+    "#7cb342"
+   ],
+   "dark": "#3a2433",
+   "light": "#fff7f3",
+   "ban": [
+    [
+     160,
+     205
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "scallop",
+    "blob",
+    "circle",
+    "leaf",
+    "star"
+   ]
+  },
+  "blossom": {
+   "key": "벚꽃",
+   "why": "벚꽃 = 연분홍·흰 꽃잎, 봄 하늘의 연하늘, 새잎의 연두. 어두운 바탕·에메랄드는 봄이 아님",
+   "colors": [
+    "#f48fb1",
+    "#f8bbd0",
+    "#9ccc65",
+    "#81d4fa",
+    "#ec407a"
+   ],
+   "dark": "#4a2a38",
+   "light": "#fff5f8",
+   "ban": [
+    [
+     160,
+     200
+    ],
+    [
+     250,
+     300
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "scallop",
+    "blob",
+    "circle",
+    "leaf"
+   ]
+  },
+  "bakery": {
+   "key": "빵",
+   "why": "갓 구운 빵 = 황금빛 껍질·버터 노랑·밀·크림, 진한 갈색. 보라·파랑·청록은 먹을 것처럼 안 보임",
+   "colors": [
+    "#c8823a",
+    "#f2c14e",
+    "#8a4b23",
+    "#e8a87c",
+    "#b5532f"
+   ],
+   "dark": "#2e1c12",
+   "light": "#fbf1e1",
+   "ban": [
+    [
+     150,
+     320
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "blob",
+    "squircle",
+    "scallop"
+   ]
+  },
+  "coffee": {
+   "key": "커피",
+   "why": "원두·에스프레소의 짙은 갈색, 라떼의 베이지·크림, 캐러멜",
+   "colors": [
+    "#7b4a2b",
+    "#c8946a",
+    "#d9a441",
+    "#a0522d",
+    "#3e2a20"
+   ],
+   "dark": "#1f140e",
+   "light": "#f5ece0",
+   "ban": [
+    [
+     150,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "pill",
+    "blob",
+    "rounded"
+   ]
+  },
+  "wine": {
+   "key": "와인",
+   "why": "레드 와인의 버건디·자줏빛 빨강, 셀러의 어둠, 라벨의 금색, 코르크",
+   "colors": [
+    "#8e1b3a",
+    "#5c1027",
+    "#c9a227",
+    "#b23a48",
+    "#d8c3a5"
+   ],
+   "dark": "#170a0f",
+   "light": "#f6eee6",
+   "ban": [
+    [
+     60,
+     220
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "ellipse",
+    "rounded",
+    "octagon"
+   ]
+  },
+  "beer": {
+   "key": "맥주",
+   "why": "황금빛 호박색 맥주, 흰 거품, 갈색 병·나무 통, 여름 축제의 쨍한 노랑",
+   "colors": [
+    "#f2a81d",
+    "#ffd23f",
+    "#b8691c",
+    "#fff3d6",
+    "#2f5d3a"
+   ],
+   "dark": "#1c1408",
+   "light": "#fff8e7",
+   "ban": [
+    [
+     250,
+     340
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "burst",
+    "star",
+    "pill"
+   ]
+  },
+  "club": {
+   "key": "밤·네온",
+   "why": "나이트 파티 = 어둠 속 네온. 보라·자홍·전기 파랑이 밤과 조명을 말해 줌. 갈색·베이지는 낮의 색",
+   "colors": [
+    "#9b30ff",
+    "#ff2bd6",
+    "#2b6bff",
+    "#00e5ff",
+    "#c6ff3d"
+   ],
+   "dark": "#0b0716",
+   "light": "#ece6ff",
+   "ban": [
+    [
+     20,
+     60
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "star",
+    "burst",
+    "diamond"
+   ]
+  },
+  "hiphop": {
+   "key": "거리·밤",
+   "why": "거리의 콘크리트 검정, 그래피티의 노랑·주황·빨강, 흰 글씨",
+   "colors": [
+    "#ffd400",
+    "#ff5a1f",
+    "#e0201b",
+    "#1ed760",
+    "#f5f5f5"
+   ],
+   "dark": "#0d0d0d",
+   "light": "#f1eee6",
+   "ban": [
+    [
+     290,
+     340
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "star",
+    "burst",
+    "triangle",
+    "slant"
+   ]
+  },
+  "rock-fest": {
+   "key": "여름 열기",
+   "why": "한여름 야외 무대의 뜨거움 = 빨강·주황·노랑, 무대의 검정",
+   "colors": [
+    "#ff3b1f",
+    "#ff8c00",
+    "#ffd60a",
+    "#111111",
+    "#00a8e8"
+   ],
+   "dark": "#120c0a",
+   "light": "#fff3e0",
+   "ban": [
+    [
+     260,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "burst",
+    "star",
+    "triangle",
+    "slant"
+   ]
+  },
+  "classical": {
+   "key": "현악기·무대",
+   "why": "나무 악기의 갈색, 무대의 검정, 벨벳의 버건디, 금빛 장식, 상아색 악보",
+   "colors": [
+    "#7a1f2b",
+    "#c9a227",
+    "#8b5a2b",
+    "#e9dfc9",
+    "#2a2a2a"
+   ],
+   "dark": "#121010",
+   "light": "#f5efe3",
+   "ban": [
+    [
+     90,
+     200
+    ],
+    [
+     280,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "ellipse",
+    "arch",
+    "circle",
+    "rounded"
+   ]
+  },
+  "film": {
+   "key": "극장·필름",
+   "why": "어두운 극장, 벨벳 의자의 빨강, 스크린 빛의 흰색, 필름의 호박색",
+   "colors": [
+    "#b3121b",
+    "#f2c94c",
+    "#e8e2d4",
+    "#6d1f1f",
+    "#d97b29"
+   ],
+   "dark": "#0e0b0b",
+   "light": "#f3ede2",
+   "ban": [
+    [
+     90,
+     200
+    ],
+    [
+     290,
+     340
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "rect",
+    "circle",
+    "rounded",
+    "ticket"
+   ]
+  },
+  "running": {
+   "key": "속도·새벽",
+   "why": "새벽 강변을 달리는 에너지 = 형광 연두·주황(러닝 옷), 새벽 하늘의 남색",
+   "colors": [
+    "#c6ff00",
+    "#ff6b00",
+    "#1f4bff",
+    "#ffffff",
+    "#ff2e63"
+   ],
+   "dark": "#0b1430",
+   "light": "#f2f5f7",
+   "ban": [
+    [
+     20,
+     45
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "slant",
+    "para",
+    "arrow",
+    "triangle"
+   ]
+  },
+  "ski": {
+   "key": "눈·설원",
+   "why": "흰 눈, 얼음 하늘색, 깊은 남색 하늘, 스키복의 쨍한 빨강·주황",
+   "colors": [
+    "#e8f4ff",
+    "#6ec6ff",
+    "#163a7a",
+    "#ff3b30",
+    "#ff9500"
+   ],
+   "dark": "#0d1b33",
+   "light": "#f4f9ff",
+   "ban": [
+    [
+     20,
+     50
+    ],
+    [
+     80,
+     150
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "triangle",
+    "diamond",
+    "star",
+    "slant"
+   ]
+  },
+  "travel": {
+   "key": "푸른 바다",
+   "why": "바다의 청록·하늘색, 모래의 베이지, 한낮 해의 노랑, 흰 파도. 어두운 색·보라·갈색은 여름 바다가 아님",
+   "colors": [
+    "#00a6c8",
+    "#4fc3f7",
+    "#ffd23f",
+    "#f2d7a6",
+    "#ff7a59"
+   ],
+   "dark": "#063a4f",
+   "light": "#f2fbff",
+   "ban": [
+    [
+     260,
+     340
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "wave",
+    "circle",
+    "half-top",
+    "blob"
+   ]
+  },
+  "christmas": {
+   "key": "크리스마스",
+   "why": "빨강·짙은 초록, 금빛 장식, 눈의 흰색, 따뜻한 불빛",
+   "colors": [
+    "#c8102e",
+    "#0f5132",
+    "#d4a017",
+    "#f6efe4",
+    "#8b1a1a"
+   ],
+   "dark": "#0f1a14",
+   "light": "#faf4ea",
+   "ban": [
+    [
+     180,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "star",
+    "circle",
+    "triangle",
+    "scallop"
+   ]
+  },
+  "flea": {
+   "key": "빈티지·골목",
+   "why": "오래된 물건의 겨자·녹·올리브·크림·갈색",
+   "colors": [
+    "#d9a520",
+    "#b5532f",
+    "#6b7d3a",
+    "#f0e3c4",
+    "#5a3a22"
+   ],
+   "dark": "#231a12",
+   "light": "#f6efdd",
+   "ban": [
+    [
+     180,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "ticket",
+    "chamfer",
+    "scallop",
+    "rounded"
+   ]
+  },
+  "pets": {
+   "key": "따뜻함·산책",
+   "why": "강아지·고양이의 따뜻한 털색(노랑·주황·크림), 산책하는 잔디 초록, 맑은 하늘",
+   "colors": [
+    "#ffb703",
+    "#fb8500",
+    "#8ecae6",
+    "#6a994e",
+    "#fff1d6"
+   ],
+   "dark": "#2b2118",
+   "light": "#fffaf0",
+   "ban": [
+    [
+     260,
+     320
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "blob",
+    "scallop",
+    "squircle"
+   ]
+  },
+  "yoga": {
+   "key": "아침·호흡",
+   "why": "아침 햇살의 살구·복숭아, 잔디·식물의 세이지 초록, 맑은 하늘, 모래",
+   "colors": [
+    "#8fb996",
+    "#f4a582",
+    "#a7c7e7",
+    "#e9d8a6",
+    "#c98b6b"
+   ],
+   "dark": "#2f3a32",
+   "light": "#f7f4ec",
+   "ban": [
+    [
+     270,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "blob",
+    "leaf",
+    "ellipse"
+   ]
+  },
+  "fashion": {
+   "key": "시즌 오프·세일",
+   "why": "패션 세일 = 검정·흰색 바탕에 강렬한 빨강 한 점, 또는 카멜·베이지",
+   "colors": [
+    "#e10600",
+    "#111111",
+    "#c19a6b",
+    "#f2f2f2",
+    "#ff4f79"
+   ],
+   "dark": "#0f0f0f",
+   "light": "#f4f1ec",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "rect",
+    "slant",
+    "circle",
+    "pill"
+   ]
+  },
+  "book": {
+   "key": "종이·잉크",
+   "why": "종이의 미색, 먹색 잉크, 리소 인쇄의 빨강·파랑 별색",
+   "colors": [
+    "#e63946",
+    "#1d4e89",
+    "#f2c14e",
+    "#2b2b2b",
+    "#f1e9d8"
+   ],
+   "dark": "#1c1c1c",
+   "light": "#f5efe1",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "rect",
+    "circle",
+    "half-side",
+    "quarter"
+   ]
+  },
+  "photo-exhibit": {
+   "key": "빛·흑백 사진",
+   "why": "사진전 = 흑백과 한 줄기 빛(호박색). 흑백이 허락되는 드문 주제",
+   "colors": [
+    "#e0a43a",
+    "#ffffff",
+    "#7a7a7a",
+    "#111111"
+   ],
+   "dark": "#0e0e0e",
+   "light": "#f2f0ec",
+   "ban": [
+    [
+     90,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "rect",
+    "circle",
+    "ellipse",
+    "quarter"
+   ]
+  },
+  "architecture": {
+   "key": "콘크리트·빛",
+   "why": "콘크리트 회색, 흰 벽, 그림자의 검정, 빛 한 점(주황 또는 파랑)",
+   "colors": [
+    "#ff6a13",
+    "#9aa0a6",
+    "#1f1f1f",
+    "#e7e4de",
+    "#2f6bff"
+   ],
+   "dark": "#161616",
+   "light": "#eeebe5",
+   "ban": [
+    [
+     280,
+     340
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "rect",
+    "quarter",
+    "half-top",
+    "chamfer",
+    "triangle"
+   ]
+  },
+  "tech": {
+   "key": "신호·디지털",
+   "why": "화면·신호의 전기 파랑·청록, 흑백, 형광 연두 점",
+   "colors": [
+    "#2b6bff",
+    "#00d1b2",
+    "#c6ff3d",
+    "#111827",
+    "#e5e7eb"
+   ],
+   "dark": "#0b1020",
+   "light": "#f1f4f8",
+   "ban": [
+    [
+     10,
+     50
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "hexagon",
+    "diamond",
+    "chamfer",
+    "rect",
+    "cross"
+   ]
+  },
+  "jazz-night": {
+   "key": "밤·금관",
+   "colors": [
+    "#e8b33a",
+    "#1d1a2e",
+    "#b2452e",
+    "#f2e6c9",
+    "#3a3355"
+   ],
+   "dark": "#151221",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     90,
+     170
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "half-top",
+    "pill"
+   ]
+  },
+  "busking": {
+   "key": "노을·거리",
+   "colors": [
+    "#ff7a3d",
+    "#ffc857",
+    "#3d2c5e",
+    "#f6efe6",
+    "#e9435e"
+   ],
+   "dark": "#171023",
+   "light": "#f8f3ec",
+   "ban": [
+    [
+     130,
+     200
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "half-top",
+    "slant",
+    "star"
+   ]
+  },
+  "choir": {
+   "key": "목소리·겨울빛",
+   "colors": [
+    "#1f3a68",
+    "#c9a227",
+    "#f4efe4",
+    "#8a2432",
+    "#7fa7c9"
+   ],
+   "dark": "#0e1725",
+   "light": "#f8f4ed",
+   "ban": [
+    [
+     60,
+     150
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "arch",
+    "circle",
+    "ellipse",
+    "rounded"
+   ]
+  },
+  "gugak": {
+   "key": "오방색·한지",
+   "colors": [
+    "#c8102e",
+    "#1f4e9a",
+    "#f2b632",
+    "#0f6b4b",
+    "#f3ead8"
+   ],
+   "dark": "#0e251d",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     260,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "half-top",
+    "scallop",
+    "wave"
+   ]
+  },
+  "musical": {
+   "key": "무대 조명",
+   "colors": [
+    "#ffd23f",
+    "#d7263d",
+    "#1b1b3a",
+    "#ffffff",
+    "#ff8c42"
+   ],
+   "dark": "#101023",
+   "light": "#ffffff",
+   "ban": [
+    [
+     90,
+     170
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "star",
+    "circle",
+    "burst",
+    "ticket"
+   ]
+  },
+  "piano-recital": {
+   "key": "흑백 건반",
+   "colors": [
+    "#111111",
+    "#f4f1ea",
+    "#b08d57",
+    "#6e1e2c",
+    "#d8d2c4"
+   ],
+   "dark": "#111111",
+   "light": "#f6f4ee",
+   "ban": [
+    [
+     60,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "rect",
+    "rounded",
+    "ellipse",
+    "quarter"
+   ]
+  },
+  "beach-fest": {
+   "key": "바다·한낮 해",
+   "colors": [
+    "#ff5a4e",
+    "#ffd23f",
+    "#19b5c1",
+    "#1d3557",
+    "#f7f0e1"
+   ],
+   "dark": "#0e1825",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     270,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "wave",
+    "circle",
+    "half-top",
+    "burst"
+   ]
+  },
+  "record-fair": {
+   "key": "비닐·재킷",
+   "colors": [
+    "#111111",
+    "#e94e1b",
+    "#f2c14e",
+    "#f1e9dc",
+    "#2a6f97"
+   ],
+   "dark": "#111111",
+   "light": "#f8f4ed",
+   "ban": [
+    [
+     90,
+     160
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "quarter",
+    "half-top",
+    "rect"
+   ]
+  },
+  "podcast": {
+   "key": "저녁·소리",
+   "colors": [
+    "#5b3fd1",
+    "#ff6f59",
+    "#ffd166",
+    "#1c1533",
+    "#f4efff"
+   ],
+   "dark": "#140f24",
+   "light": "#f6f3fb",
+   "ban": [
+    [
+     20,
+     50
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "pill",
+    "circle",
+    "rounded",
+    "wave"
+   ]
+  },
+  "cycling": {
+   "key": "바람·속도",
+   "colors": [
+    "#00a6a6",
+    "#ffd400",
+    "#ef3e36",
+    "#13294b",
+    "#f5f7f2"
+   ],
+   "dark": "#0e1725",
+   "light": "#f5f7f2",
+   "ban": [
+    [
+     280,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "slant",
+    "circle",
+    "arrow",
+    "para"
+   ]
+  },
+  "climbing": {
+   "key": "홀드·색 테이프",
+   "colors": [
+    "#ff5d2a",
+    "#ffc107",
+    "#2ec4b6",
+    "#3a3a3a",
+    "#e9e4da"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f5f3ef",
+   "ban": [
+    [
+     260,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "blob",
+    "triangle",
+    "pentagon",
+    "hexagon"
+   ]
+  },
+  "swim": {
+   "key": "물·수영장",
+   "colors": [
+    "#00b4d8",
+    "#0077b6",
+    "#caf0f8",
+    "#ffd166",
+    "#ffffff"
+   ],
+   "dark": "#0e1d25",
+   "light": "#ffffff",
+   "ban": [
+    [
+     10,
+     60
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "wave",
+    "circle",
+    "pill",
+    "blob"
+   ]
+  },
+  "futsal": {
+   "key": "잔디·공",
+   "colors": [
+    "#2e9e44",
+    "#ffffff",
+    "#ffd400",
+    "#101820",
+    "#e63946"
+   ],
+   "dark": "#101820",
+   "light": "#ffffff",
+   "ban": [
+    [
+     270,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "hexagon",
+    "circle",
+    "slant",
+    "pentagon"
+   ]
+  },
+  "basketball": {
+   "key": "코트·주황 공",
+   "colors": [
+    "#ff6b1a",
+    "#1b1b1b",
+    "#f4f1e8",
+    "#1f5ed6",
+    "#ffd23f"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f7f4ee",
+   "ban": [
+    [
+     90,
+     170
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "half-top",
+    "slant",
+    "burst"
+   ]
+  },
+  "surfing": {
+   "key": "파도·햇살",
+   "colors": [
+    "#0096c7",
+    "#48cae4",
+    "#ffb703",
+    "#fb8500",
+    "#f8f1e5"
+   ],
+   "dark": "#0e1f25",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     270,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "wave",
+    "circle",
+    "blob",
+    "half-top"
+   ]
+  },
+  "hiking": {
+   "key": "산·숲",
+   "colors": [
+    "#2d6a4f",
+    "#e76f51",
+    "#f4a261",
+    "#264653",
+    "#f1ebdd"
+   ],
+   "dark": "#101e23",
+   "light": "#f8f4ed",
+   "ban": [
+    [
+     260,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "triangle",
+    "chamfer",
+    "leaf",
+    "slant"
+   ]
+  },
+  "homefit": {
+   "key": "활력·초록 체크",
+   "colors": [
+    "#22c55e",
+    "#0f172a",
+    "#facc15",
+    "#ffffff",
+    "#ef4444"
+   ],
+   "dark": "#0e1525",
+   "light": "#ffffff",
+   "ban": [
+    [
+     260,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "rect",
+    "squircle",
+    "slant",
+    "circle"
+   ]
+  },
+  "brunch": {
+   "key": "아침 식탁",
+   "colors": [
+    "#f2b632",
+    "#e86a33",
+    "#7a9e5a",
+    "#fbf3e4",
+    "#5b3a29"
+   ],
+   "dark": "#231610",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     200,
+     320
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "blob",
+    "scallop",
+    "rounded"
+   ]
+  },
+  "izakaya": {
+   "key": "붉은 등·밤",
+   "colors": [
+    "#c1272d",
+    "#1b1b1b",
+    "#f2e3c6",
+    "#e0a128",
+    "#5a3b2e"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "rect",
+    "half-top",
+    "pill"
+   ]
+  },
+  "burger": {
+   "key": "구운 빵·치즈",
+   "colors": [
+    "#f4a300",
+    "#d62828",
+    "#6b3e26",
+    "#fff3d6",
+    "#2b9348"
+   ],
+   "dark": "#25160e",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     190,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "burst",
+    "rounded",
+    "pill"
+   ]
+  },
+  "teahouse": {
+   "key": "찻잎·한지",
+   "colors": [
+    "#5c7a3a",
+    "#c9b27c",
+    "#3b2f2a",
+    "#f3ecdc",
+    "#a64b2a"
+   ],
+   "dark": "#1e1815",
+   "light": "#f8f5ec",
+   "ban": [
+    [
+     200,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "leaf",
+    "ellipse",
+    "arch"
+   ]
+  },
+  "gelato": {
+   "key": "파스텔·과일",
+   "colors": [
+    "#ff8fab",
+    "#a3d977",
+    "#ffd166",
+    "#8ecae6",
+    "#7b4a2b"
+   ],
+   "dark": "#25170e",
+   "light": "#f9ecef",
+   "ban": [
+    [
+     240,
+     290
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "scallop",
+    "blob",
+    "half-top"
+   ]
+  },
+  "onepan": {
+   "key": "토마토·올리브",
+   "colors": [
+    "#e63946",
+    "#f4a261",
+    "#2a9d8f",
+    "#fff3e0",
+    "#264653"
+   ],
+   "dark": "#101e23",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     250,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "blob",
+    "half-side",
+    "pill"
+   ]
+  },
+  "ramen": {
+   "key": "국물·붉은 그릇",
+   "colors": [
+    "#d62828",
+    "#f77f00",
+    "#fcbf49",
+    "#1b1b1b",
+    "#eae2b7"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f7ec",
+   "ban": [
+    [
+     190,
+     320
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "half-top",
+    "burst",
+    "ellipse"
+   ]
+  },
+  "bunsik": {
+   "key": "고추장 빨강",
+   "colors": [
+    "#e63322",
+    "#ff9f1c",
+    "#ffd23f",
+    "#fff4e0",
+    "#2b2b2b"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     180,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "burst",
+    "pill",
+    "rounded"
+   ]
+  },
+  "bbq": {
+   "key": "숯불·불",
+   "colors": [
+    "#c1121f",
+    "#f77f00",
+    "#1b1b1b",
+    "#fcbf49",
+    "#6a4028"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     170,
+     320
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "burst",
+    "triangle",
+    "rect"
+   ]
+  },
+  "pizza": {
+   "key": "토마토·바질·치즈",
+   "colors": [
+    "#d62828",
+    "#2a9d8f",
+    "#f4d35e",
+    "#fff8e7",
+    "#6b3e26"
+   ],
+   "dark": "#25160e",
+   "light": "#f9f5ed",
+   "ban": [
+    [
+     210,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "quarter",
+    "burst",
+    "triangle"
+   ]
+  },
+  "taco": {
+   "key": "라임·고추·축제",
+   "colors": [
+    "#2ec4b6",
+    "#ff3864",
+    "#ffbe0b",
+    "#fb5607",
+    "#3a0ca3"
+   ],
+   "dark": "#150e25",
+   "light": "#f9ecef",
+   "ban": [],
+   "bg": "any",
+   "motif": [
+    "triangle",
+    "star",
+    "burst",
+    "scallop"
+   ]
+  },
+  "hansik": {
+   "key": "한지·오방",
+   "colors": [
+    "#8a1c1c",
+    "#2f5d3a",
+    "#c9a227",
+    "#f4ecdc",
+    "#2b2b2b"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     240,
+     320
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "rect",
+    "scallop",
+    "ellipse"
+   ]
+  },
+  "donut": {
+   "key": "분홍 아이싱",
+   "colors": [
+    "#ff6fa5",
+    "#ffd166",
+    "#7b4a2b",
+    "#8ecae6",
+    "#fff1e6"
+   ],
+   "dark": "#25170e",
+   "light": "#f9f2ec",
+   "ban": [
+    [
+     90,
+     170
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "scallop",
+    "blob",
+    "burst"
+   ]
+  },
+  "cake": {
+   "key": "딸기·생크림",
+   "colors": [
+    "#e63946",
+    "#ffd6e0",
+    "#f7f1e3",
+    "#4a7c59",
+    "#c9a227"
+   ],
+   "dark": "#132017",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     180,
+     280
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "scallop",
+    "arch",
+    "rounded"
+   ]
+  },
+  "chimac": {
+   "key": "튀김 금빛·맥주",
+   "colors": [
+    "#f4a300",
+    "#d62828",
+    "#ffd23f",
+    "#1b1b1b",
+    "#fff3d6"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     190,
+     320
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "burst",
+    "star",
+    "pill"
+   ]
+  },
+  "bingsu": {
+   "key": "눈꽃·과일",
+   "colors": [
+    "#ffffff",
+    "#ffb3c1",
+    "#ffd166",
+    "#a0d8ef",
+    "#c1121f"
+   ],
+   "dark": "#250e10",
+   "light": "#ffffff",
+   "ban": [
+    [
+     260,
+     300
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "half-top",
+    "scallop",
+    "blob"
+   ]
+  },
+  "jeju": {
+   "key": "바다·오름·귤",
+   "colors": [
+    "#0096c7",
+    "#90be6d",
+    "#f9a03f",
+    "#f8f1e5",
+    "#1d3557"
+   ],
+   "dark": "#0e1825",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     270,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "wave",
+    "circle",
+    "half-top",
+    "blob"
+   ]
+  },
+  "maple": {
+   "key": "단풍·가을",
+   "colors": [
+    "#c1121f",
+    "#f77f00",
+    "#fcbf49",
+    "#6b3e26",
+    "#f6ead2"
+   ],
+   "dark": "#25160e",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     170,
+     300
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "leaf",
+    "circle",
+    "triangle",
+    "scallop"
+   ]
+  },
+  "snow-fest": {
+   "key": "눈·얼음",
+   "colors": [
+    "#e8f4ff",
+    "#4fa3d1",
+    "#1b3a6b",
+    "#ff595e",
+    "#ffffff"
+   ],
+   "dark": "#0e1725",
+   "light": "#ffffff",
+   "ban": [
+    [
+     15,
+     60
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "star",
+    "diamond",
+    "triangle",
+    "circle"
+   ]
+  },
+  "firefly": {
+   "key": "밤 숲·작은 빛",
+   "colors": [
+    "#c6ff3d",
+    "#0b2e1f",
+    "#123c69",
+    "#f5e663",
+    "#1a1a2e"
+   ],
+   "dark": "#0e251b",
+   "light": "#f9f7ec",
+   "ban": [
+    [
+     0,
+     40
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "star",
+    "blob",
+    "leaf"
+   ]
+  },
+  "lantern": {
+   "key": "등불·밤 강",
+   "colors": [
+    "#ff9f1c",
+    "#e71d36",
+    "#ffd166",
+    "#0b132b",
+    "#1c2541"
+   ],
+   "dark": "#0e1425",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     80,
+     160
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "ellipse",
+    "arch",
+    "rounded"
+   ]
+  },
+  "fireworks": {
+   "key": "밤하늘·불꽃",
+   "colors": [
+    "#ffd60a",
+    "#ff006e",
+    "#3a86ff",
+    "#0b0b1e",
+    "#fb5607"
+   ],
+   "dark": "#0b0b1e",
+   "light": "#ecf1f9",
+   "ban": [
+    [
+     90,
+     150
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "burst",
+    "star",
+    "circle",
+    "diamond"
+   ]
+  },
+  "picnic": {
+   "key": "체크무늬·잔디",
+   "colors": [
+    "#e63946",
+    "#ffffff",
+    "#80b918",
+    "#ffd166",
+    "#8ecae6"
+   ],
+   "dark": "#1d250e",
+   "light": "#ffffff",
+   "ban": [
+    [
+     260,
+     320
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "rect",
+    "circle",
+    "scallop",
+    "blob"
+   ]
+  },
+  "strawberry": {
+   "key": "딸기 빨강·잎",
+   "colors": [
+    "#e5383b",
+    "#80b918",
+    "#ffccd5",
+    "#fff8f0",
+    "#38b000"
+   ],
+   "dark": "#15250e",
+   "light": "#fbf8f4",
+   "ban": [
+    [
+     180,
+     300
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "leaf",
+    "scallop",
+    "blob"
+   ]
+  },
+  "halloween": {
+   "key": "호박·밤",
+   "colors": [
+    "#ff7518",
+    "#1b1b1b",
+    "#7b2cbf",
+    "#ffd166",
+    "#3c096c"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f5ec",
+   "ban": [
+    [
+     90,
+     160
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "triangle",
+    "star",
+    "burst"
+   ]
+  },
+  "sunrise": {
+   "key": "첫 해·새벽",
+   "colors": [
+    "#ff7b00",
+    "#ffb700",
+    "#e63946",
+    "#14213d",
+    "#fff1e6"
+   ],
+   "dark": "#0e1525",
+   "light": "#f9f2ec",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "half-top",
+    "circle",
+    "wave",
+    "burst"
+   ]
+  },
+  "chuseok": {
+   "key": "보름달·한복",
+   "colors": [
+    "#f2b632",
+    "#8a1c1c",
+    "#2f5d3a",
+    "#f3ecdc",
+    "#1f3a68"
+   ],
+   "dark": "#0e1725",
+   "light": "#f8f5ec",
+   "ban": [
+    [
+     270,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "circle",
+    "half-top",
+    "scallop",
+    "rounded"
+   ]
+  },
+  "night-market": {
+   "key": "불빛·노점",
+   "colors": [
+    "#ff9f1c",
+    "#e71d36",
+    "#2ec4b6",
+    "#0b132b",
+    "#ffd166"
+   ],
+   "dark": "#0e1425",
+   "light": "#f9f5ec",
+   "ban": [],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "rect",
+    "ticket",
+    "pill"
+   ]
+  },
+  "kids-day": {
+   "key": "크레용·풍선",
+   "colors": [
+    "#ff595e",
+    "#ffca3a",
+    "#8ac926",
+    "#1982c4",
+    "#6a4c93"
+   ],
+   "dark": "#0e1c25",
+   "light": "#f9ecec",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "star",
+    "blob",
+    "burst"
+   ]
+  },
+  "indie-film": {
+   "key": "필름·극장",
+   "colors": [
+    "#b3121b",
+    "#f2c94c",
+    "#111111",
+    "#efe6d6",
+    "#5c1f1f"
+   ],
+   "dark": "#111111",
+   "light": "#f8f4ed",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "rect",
+    "ticket",
+    "circle",
+    "rounded"
+   ]
+  },
+  "ceramics": {
+   "key": "흙·유약",
+   "colors": [
+    "#6b8f71",
+    "#c08552",
+    "#f1ebe0",
+    "#3f3f37",
+    "#d9c7a7"
+   ],
+   "dark": "#1b1b18",
+   "light": "#f7f4ed",
+   "ban": [
+    [
+     260,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "ellipse",
+    "circle",
+    "arch",
+    "blob"
+   ]
+  },
+  "calligraphy": {
+   "key": "먹·한지·붉은 낙관",
+   "colors": [
+    "#111111",
+    "#f3eee3",
+    "#b3261e",
+    "#7a7a72",
+    "#d8cfbf"
+   ],
+   "dark": "#111111",
+   "light": "#f7f4ed",
+   "ban": [
+    [
+     60,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "rect",
+    "half-top",
+    "ellipse"
+   ]
+  },
+  "comic-fest": {
+   "key": "만화 원색·말풍선",
+   "colors": [
+    "#ffd400",
+    "#e10600",
+    "#1f5eff",
+    "#111111",
+    "#ffffff"
+   ],
+   "dark": "#111111",
+   "light": "#ffffff",
+   "ban": [],
+   "bg": "any",
+   "motif": [
+    "burst",
+    "star",
+    "circle",
+    "slant"
+   ]
+  },
+  "circus": {
+   "key": "천막 빨강·금빛",
+   "colors": [
+    "#d62828",
+    "#f4d35e",
+    "#f6efe1",
+    "#1d3557",
+    "#e76f51"
+   ],
+   "dark": "#0e1825",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     90,
+     170
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "triangle",
+    "star",
+    "scallop",
+    "circle"
+   ]
+  },
+  "theater": {
+   "key": "붉은 막·조명",
+   "colors": [
+    "#8d0801",
+    "#f4d58d",
+    "#1b1b1b",
+    "#efe6d8",
+    "#bf0603"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f8f3ed",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "arch",
+    "rect",
+    "circle",
+    "half-top"
+   ]
+  },
+  "museum-night": {
+   "key": "금관·밤",
+   "colors": [
+    "#c9a227",
+    "#0f1c2e",
+    "#8a1c1c",
+    "#efe6d2",
+    "#3b4a5a"
+   ],
+   "dark": "#0e1825",
+   "light": "#f8f5ec",
+   "ban": [
+    [
+     90,
+     170
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "arch",
+    "circle",
+    "octagon",
+    "rect"
+   ]
+  },
+  "poetry": {
+   "key": "종이·촛불",
+   "colors": [
+    "#2b2d42",
+    "#f2e9e4",
+    "#c9ada7",
+    "#9a031e",
+    "#e09f3e"
+   ],
+   "dark": "#14151f",
+   "light": "#f7f1ee",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "rect",
+    "arch",
+    "ellipse"
+   ]
+  },
+  "lecture": {
+   "key": "책·질문",
+   "colors": [
+    "#1d4e89",
+    "#f2c14e",
+    "#f1e9d8",
+    "#e63946",
+    "#2b2b2b"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f8f4ec",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "quarter",
+    "rect",
+    "half-side"
+   ]
+  },
+  "design-expo": {
+   "key": "기본 도형 원색",
+   "colors": [
+    "#e63322",
+    "#1f4fa3",
+    "#f2b90f",
+    "#151515",
+    "#f1ead9"
+   ],
+   "dark": "#151515",
+   "light": "#f8f5ec",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "triangle",
+    "rect",
+    "quarter"
+   ]
+  },
+  "science-fest": {
+   "key": "실험·원자",
+   "colors": [
+    "#00b4d8",
+    "#ffb703",
+    "#8ac926",
+    "#ef476f",
+    "#073b4c"
+   ],
+   "dark": "#0e1f25",
+   "light": "#f9ecef",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "hexagon",
+    "circle",
+    "diamond",
+    "star"
+   ]
+  },
+  "stargazing": {
+   "key": "밤하늘·별",
+   "colors": [
+    "#0b1d51",
+    "#f9c80e",
+    "#e8eef9",
+    "#7b5ea7",
+    "#1b998b"
+   ],
+   "dark": "#0e1425",
+   "light": "#ecf0f9",
+   "ban": [
+    [
+     10,
+     60
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "star",
+    "half-top",
+    "diamond"
+   ]
+  },
+  "investor-deck": {
+   "key": "우주·궤도",
+   "colors": [
+    "#0b1d3a",
+    "#ffb238",
+    "#e8ecf8",
+    "#4361ee",
+    "#ff6b35"
+   ],
+   "dark": "#0e1725",
+   "light": "#eceff9",
+   "ban": [
+    [
+     90,
+     150
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "ellipse",
+    "diamond",
+    "half-top"
+   ]
+  },
+  "ai-workshop": {
+   "key": "신호·파랑",
+   "colors": [
+    "#4f46e5",
+    "#06b6d4",
+    "#f8fafc",
+    "#0f172a",
+    "#a3e635"
+   ],
+   "dark": "#0e1525",
+   "light": "#f8fafc",
+   "ban": [
+    [
+     10,
+     50
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "hexagon",
+    "rounded",
+    "chamfer",
+    "circle"
+   ]
+  },
+  "hackathon": {
+   "key": "코드·밤샘",
+   "colors": [
+    "#00ff9c",
+    "#0d1117",
+    "#ff4d6d",
+    "#58a6ff",
+    "#e6edf3"
+   ],
+   "dark": "#0d1117",
+   "light": "#eef3f7",
+   "ban": [
+    [
+     20,
+     50
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "chamfer",
+    "rect",
+    "diamond",
+    "cross"
+   ]
+  },
+  "app-launch": {
+   "key": "화면·민트",
+   "colors": [
+    "#00c2a8",
+    "#3d5afe",
+    "#ffffff",
+    "#111827",
+    "#ffd166"
+   ],
+   "dark": "#0f1624",
+   "light": "#ffffff",
+   "ban": [
+    [
+     0,
+     40
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "squircle",
+    "rounded",
+    "circle",
+    "pill"
+   ]
+  },
+  "retro-game": {
+   "key": "8비트·네온",
+   "colors": [
+    "#ff2e88",
+    "#ffd500",
+    "#00e5ff",
+    "#1a1446",
+    "#7cff4f"
+   ],
+   "dark": "#110e25",
+   "light": "#eff9ec",
+   "ban": [],
+   "bg": "dark",
+   "motif": [
+    "rect",
+    "chamfer",
+    "star",
+    "diamond"
+   ]
+  },
+  "webinar": {
+   "key": "차트·파랑",
+   "colors": [
+    "#2563eb",
+    "#14b8a6",
+    "#f8fafc",
+    "#0f172a",
+    "#f59e0b"
+   ],
+   "dark": "#0e1525",
+   "light": "#f8fafc",
+   "ban": [
+    [
+     300,
+     340
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "rect",
+    "quarter",
+    "circle",
+    "half-top"
+   ]
+  },
+  "robot": {
+   "key": "기계·노랑 경고",
+   "colors": [
+    "#ffc300",
+    "#1f2937",
+    "#00b4d8",
+    "#f3f4f6",
+    "#ef4444"
+   ],
+   "dark": "#121821",
+   "light": "#f3f4f6",
+   "ban": [
+    [
+     280,
+     330
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "hexagon",
+    "chamfer",
+    "circle",
+    "rect"
+   ]
+  },
+  "plant-sub": {
+   "key": "잎·흙 화분",
+   "colors": [
+    "#2d6a4f",
+    "#95d5b2",
+    "#d08c60",
+    "#f4efe6",
+    "#1b4332"
+   ],
+   "dark": "#0f241b",
+   "light": "#f7f4ed",
+   "ban": [
+    [
+     250,
+     330
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "leaf",
+    "circle",
+    "arch",
+    "blob"
+   ]
+  },
+  "sleep-tips": {
+   "key": "밤·달",
+   "colors": [
+    "#1b1f4b",
+    "#ffd166",
+    "#8e9aaf",
+    "#f1f2f6",
+    "#6c63ff"
+   ],
+   "dark": "#0e1025",
+   "light": "#f1f2f6",
+   "ban": [
+    [
+     0,
+     60
+    ]
+   ],
+   "bg": "dark",
+   "motif": [
+    "circle",
+    "half-top",
+    "star",
+    "ellipse"
+   ]
+  },
+  "humidity": {
+   "key": "물방울·하늘",
+   "colors": [
+    "#3a86ff",
+    "#8ecae6",
+    "#ffffff",
+    "#023047",
+    "#ffb703"
+   ],
+   "dark": "#0e1d25",
+   "light": "#ffffff",
+   "ban": [
+    [
+     0,
+     60
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "blob",
+    "wave",
+    "pill"
+   ]
+  },
+  "lease-check": {
+   "key": "집·확인 표시",
+   "colors": [
+    "#2b59c3",
+    "#f2f5ff",
+    "#ffcc00",
+    "#14213d",
+    "#e63946"
+   ],
+   "dark": "#0e1525",
+   "light": "#f5f7fc",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "rect",
+    "rounded",
+    "squircle",
+    "circle"
+   ]
+  },
+  "yearend-sale": {
+   "key": "세일 형광·검정",
+   "colors": [
+    "#d4ff00",
+    "#111111",
+    "#ff2e63",
+    "#ffffff",
+    "#c1121f"
+   ],
+   "dark": "#111111",
+   "light": "#ffffff",
+   "ban": [],
+   "bg": "any",
+   "motif": [
+    "slant",
+    "burst",
+    "circle",
+    "rect"
+   ]
+  },
+  "blood-donation": {
+   "key": "생명·빨강",
+   "colors": [
+    "#d00000",
+    "#ffffff",
+    "#ffb3b3",
+    "#370617",
+    "#f48c06"
+   ],
+   "dark": "#250e16",
+   "light": "#ffffff",
+   "ban": [
+    [
+     90,
+     200
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "blob",
+    "rounded",
+    "cross"
+   ]
+  },
+  "recycling": {
+   "key": "초록 순환",
+   "colors": [
+    "#2b9348",
+    "#80b918",
+    "#f1faee",
+    "#1d3557",
+    "#ffd166"
+   ],
+   "dark": "#0e1825",
+   "light": "#f1faee",
+   "ban": [
+    [
+     300,
+     340
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "arrow",
+    "rounded",
+    "leaf"
+   ]
+  },
+  "beach-cleanup": {
+   "key": "바다·모래",
+   "colors": [
+    "#0077b6",
+    "#90e0ef",
+    "#f4e3c1",
+    "#06d6a0",
+    "#023e8a"
+   ],
+   "dark": "#0e1825",
+   "light": "#f9f4ec",
+   "ban": [
+    [
+     280,
+     340
+    ]
+   ],
+   "bg": "light",
+   "motif": [
+    "wave",
+    "circle",
+    "blob",
+    "half-top"
+   ]
+  },
+  "knitting": {
+   "key": "털실·온기",
+   "colors": [
+    "#c44536",
+    "#f2cc8f",
+    "#81b29a",
+    "#f4f1de",
+    "#3d405b"
+   ],
+   "dark": "#14151f",
+   "light": "#f9f7ec",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "circle",
+    "scallop",
+    "wave",
+    "rounded"
+   ]
+  },
+  "perfume": {
+   "key": "향·유리병",
+   "colors": [
+    "#c9a9a6",
+    "#e5c07b",
+    "#6d597a",
+    "#f7f3ef",
+    "#355070"
+   ],
+   "dark": "#101923",
+   "light": "#f7f3ef",
+   "ban": [],
+   "bg": "light",
+   "motif": [
+    "ellipse",
+    "arch",
+    "octagon",
+    "circle"
+   ]
+  },
+  "honeybee": {
+   "key": "꿀·벌집",
+   "colors": [
+    "#f4b400",
+    "#1b1b1b",
+    "#ffd166",
+    "#fff8e1",
+    "#8a5a00"
+   ],
+   "dark": "#1a1a1a",
+   "light": "#f9f6ec",
+   "ban": [
+    [
+     180,
+     320
+    ]
+   ],
+   "bg": "any",
+   "motif": [
+    "hexagon",
+    "circle",
+    "burst",
+    "pentagon"
+   ]
+  }
+ }
+}
