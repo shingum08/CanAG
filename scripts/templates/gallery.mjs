@@ -7,7 +7,7 @@ import { spawnSync } from 'node:child_process';
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.resolve(ROOT, process.argv[process.argv.indexOf('--out') + 1] && process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'workspace/tplgen');
 const man = JSON.parse(fs.readFileSync(path.join(OUT, 'manifest.json'), 'utf8'));
-const themes = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/themes.json'), 'utf8')).themes.map((t) => [t.id, t]));
+const themes = Object.fromEntries(['themes.json', 'themes100.json'].flatMap((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates', f), 'utf8')).themes).map((t) => [t.id, t]));
 const site = path.join(OUT, 'site'); fs.mkdirSync(path.join(site, 'img'), { recursive: true });
 const py = `
 import sys

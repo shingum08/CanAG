@@ -84,7 +84,7 @@ function conceptRecolor(html, cc) {
 }
 function refSegs(html) {
   const body = html.replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/g, '').replace(/<head[\s\S]*?<\/head>/, '');
-  return [...new Set(body.split(/<[^>]+>/).map((x) => x.replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()).filter((x) => /[가-힣]{2,}|[A-Za-z]{4,}/.test(x)))];
+  return [...new Set(body.split(/<[^>]+>/).map((x) => x.replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()).filter((x) => /[가-힣]|[A-Za-z]{4,}/.test(x)))];
 }
 function photoHue(theme, files) {
   let best = null;
