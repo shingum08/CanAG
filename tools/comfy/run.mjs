@@ -1,4 +1,4 @@
-// 학교 PC에서 ComfyUI(로컬, 127.0.0.1:8188)에 재질 글자를 한꺼번에 주문한다. 사용량(돈) 드는 API 없음 — 내 그래픽카드로만 돈다.
+// 학교 PC에서 ComfyUI(로컬, 127.0.0.1:8188 또는 8000)에 재질 글자를 한꺼번에 주문한다. 사용량(돈) 드는 API 없음 — 내 그래픽카드로만 돈다.
 //   1) ComfyUI를 켠다  2) node tools/comfy/run.mjs --check   (연결·모델 확인만)
 //   3) node tools/comfy/run.mjs --themes christmas,pets --seeds 2
 // 결과: workspace/comfy/out/<주제>-<재질>-<시드>.png  + made.json (git 제외 폴더)
@@ -10,7 +10,9 @@ import { workflow, MODELS } from './workflow.mjs';
 import { makeMasks } from './masks.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const URL0 = process.env.COMFY_URL || 'http://127.0.0.1:8188';
+// 포터블판은 8188, 데스크톱 앱은 8000을 쓴다. 둘 다 찾아본다.
+let URL0 = process.env.COMFY_URL || 'http://127.0.0.1:8188';
+if (!process.env.COMFY_URL) for (const u of ['http://127.0.0.1:8188', 'http://127.0.0.1:8000']) { try { const r = await fetch(u + '/system_stats', { signal: AbortSignal.timeout(2000) }); if (r.ok) { URL0 = u; break; } } catch {} }
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 const OUT = path.resolve(ROOT, arg('out', 'workspace/comfy'));
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'), 'utf8'));
