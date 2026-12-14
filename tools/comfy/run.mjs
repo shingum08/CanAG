@@ -32,9 +32,15 @@ async function check() {
   if (process.argv.includes('--move') && (!ok1 || !ok2)) {
     const home = process.env.USERPROFILE || process.env.HOME || '';
     // 찾는 곳: 다운로드 폴더, 그리고 앞서 안내한 명령이 만든 문서\ComfyUI\models\... (ComfyUI가 실제로 읽는 곳이 아닐 수 있음)
-    const where = (src, sub, name) => [path.join(home, 'Downloads', src), path.join(home, 'Documents', 'ComfyUI', 'models', sub, name), path.join(home, 'Documents', 'ComfyUI', 'models', sub, src)].find((f) => fs.existsSync(f));
+    // 찾는 곳: 다운로드, 문서\ComfyUI, 데스크톱 앱이 쓰던 폴더들(AppData). 파일 이름으로 몇 단계 아래까지 뒤진다
+    const roots = [path.join(home, 'Downloads'), path.join(home, 'Documents', 'ComfyUI'), path.join(process.env.LOCALAPPDATA || '', 'Comfy-Desktop'), path.join(process.env.LOCALAPPDATA || '', 'Programs'), path.join(process.env.APPDATA || '', 'ComfyUI'), path.join(home, 'Documents')];
+    const find = (names) => { const seen = new Set(); const walk = (dir, depth) => { if (depth < 0 || seen.has(dir)) return null; seen.add(dir); let ents; try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch { return null; }
+        for (const e of ents) if (e.isFile() && names.includes(e.name)) return path.join(dir, e.name);
+        for (const e of ents) if (e.isDirectory() && !/^(node_modules|\.git|python_embeded|site-packages|__pycache__|CanAG)$/i.test(e.name)) { const r = walk(path.join(dir, e.name), depth - 1); if (r) return r; } return null; };
+      for (const r of roots) { const f = walk(r, 7); if (f) return f; } return null; };
+    const where = (src, sub, name) => find([name, src]);
     const mv = (src, sub, dir, name) => { const a = where(src, sub, name), b = dir && path.join(dir, name);
-      if (!b) return console.log('  옮길 폴더를 모름:', name); if (fs.existsSync(b)) return console.log('  이미 있음:', b); if (!a) return console.log('  파일을 찾지 못함:', src, '(다운로드 폴더, 문서\\ComfyUI\\models)');
+      if (!b) return console.log('  옮길 폴더를 모름:', name); if (fs.existsSync(b)) return console.log('  이미 있음:', b); if (!a) return console.log('  파일을 찾지 못함:', src, '(다운로드, 문서, AppData의 ComfyUI 폴더를 찾아봄)');
       if (path.resolve(a) === path.resolve(b)) return console.log('  이미 제자리:', b);
       fs.mkdirSync(dir, { recursive: true }); try { fs.renameSync(a, b); } catch { fs.copyFileSync(a, b); fs.unlinkSync(a); } console.log('  옮김:', a, '→', b); };
     if (!ok1) mv('sd_xl_base_1.0.safetensors', 'checkpoints', dirCk, MODELS.ckpt);
