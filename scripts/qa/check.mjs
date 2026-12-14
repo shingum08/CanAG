@@ -93,7 +93,8 @@ function inPage() {
     // 단어 중간 줄바꿈(운영자 12/14: AFTERGLOW → AFTE/RGL/OW처럼 끊으면 다른 말이 된다): 한 단어 안의 이웃 글자가 다른 줄에 있으면 오류
     let midBreak = null;
     // 한 단어(공백 없는 글자 묶음)의 글자 상자가 두 줄 이상으로 나뉘면 단어 중간 줄바꿈(돌린 글자에도 맞음)
-    for (const n of nodes) { const t = n.textContent; const re = /[^\s]+/g; let mm;
+    for (const n of nodes) { if (n.parentElement && n.parentElement.closest('textPath')) continue; // 곡선 위 글자는 줄이 아니다
+      const t = n.textContent; const re = /[^\s]+/g; let mm;
       while (!midBreak && (mm = re.exec(t))) { if (!/[A-Za-z가-힣0-9].*[A-Za-z가-힣0-9]/.test(mm[0])) continue;
         const r = document.createRange(); r.setStart(n, mm.index); r.setEnd(n, mm.index + mm[0].length);
         const rs = [...r.getClientRects()].filter((q) => q.width > .5 && q.height > .5);
@@ -149,12 +150,13 @@ function drawRect(png, r, color, W, H, t = 4) {
   for (let k = 0; k < t; k++) for (let y = Math.max(0, y0 - k); y <= Math.min(H - 1, y1 + k); y++) for (const x of [x0 - k, x1 + k]) if (x >= 0 && x < W) { const i = (y * W + x) * 4; png.data.set(color, i); }
 }
 
-export async function checkFile(browser, file, { size, must = [], outDir } = {}) {
+export async function checkFile(browser, file, { size, must = [], outDir, url } = {}) {
   const base = path.basename(file, '.html');
   const [W, H] = size || SIZE[base.split('-')[0]] || [1080, 1080];
   const short = Math.min(W, H);
   const page = await browser.newPage({ viewport: { width: W, height: H } });
-  await page.goto(pathToFileURL(path.resolve(file)).href, { waitUntil: 'networkidle' });
+  await page.goto(url || pathToFileURL(path.resolve(file)).href, { waitUntil: 'networkidle' });
+  if (url) await page.waitForFunction(() => document.body.dataset.ready, null, { timeout: 90000 }).catch(() => 0);
   await page.evaluate(() => document.fonts.ready);
   await page.addStyleTag({ content: '*{animation:none!important;transition:none!important}' });
   await page.waitForTimeout(300);

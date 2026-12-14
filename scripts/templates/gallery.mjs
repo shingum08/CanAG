@@ -26,7 +26,10 @@ fs.writeFileSync(path.join(site, 'data.json'), JSON.stringify({ at: man.at, item
 const arg = (k) => process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : null;
 let html = fs.readFileSync(path.join(ROOT, 'scripts/templates/gallery.html'), 'utf8');
 const round = arg('round');
-if (round === 'B1') {
+if (round === 'M1') {
+  html = html.replace('고르기 2차</title>', '고르기 마스터 디자인 1차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">마스터 디자인 1차: 10종 × 주제 3개, ${items.length}장</h1>`)
+    .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>말씀하신 <b>"같은 1장에 글자만 바꾼 색칠놀이"</b>를 벗어나려고, 핀 295장을 묶어 <b>완전히 다른 한 장짜리 디자인 10종</b>을 하나씩 직접 디자인했습니다. 디자인마다 구도, 글자 만드는 법, 색 쓰는 법이 다릅니다. <b>부푼 3D 글자</b>(three.js로 한글을 진짜 입체로), <b>깊이로 빨려 드는 글자</b>, <b>빈티지 필름 간판</b>, <b>찢긴 종이 그런지</b>, <b>인물 뒤로 지나가는 거대 글자</b>(사진에서 사람을 오려 냄), <b>그루비 70년대</b>, <b>빛으로 그린 글자</b>, <b>스위스 반복</b>, <b>자수 패치</b>, <b>팝아트 망점</b>입니다. 디자인마다 어울리는 주제 3개에 넣어 봤습니다. 카드의 "구성"에 디자인 이름이 있습니다. <b>좋은 것만 좋음</b>을 눌러 주시면, 뽑힌 방향으로 40종까지 늘리겠습니다. 문구는 지어낸 예시입니다.</p>');
+} else if (round === 'B1') {
   html = html.replace('고르기 2차</title>', '고르기 채널 B 1차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">채널 B 1차 ${items.length}장 — 레퍼런스 없이 '구성법'으로</h1>`)
     .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>말씀하신 <b>투 채널</b>의 두 번째 채널입니다. 지금까지(채널 A)는 레퍼런스 틀을 변형했고, 채널 B는 <b>틀 없이</b> 핀터레스트 31장에서 뽑은 구성법 8개로 처음부터 만듭니다: <b>mega</b>(제목이 판을 꽉 채움, KASSEL·BORING), <b>mix</b>(글꼴 세 개 같은 폭 쌓기, Font Pairing), <b>corners</b>(네 귀퉁이 단어 + 가운데 사진, THIS MUST BE THE PLACE), <b>vertical</b>(사진 + 세운 제목, RAD HABITS), <b>repeat</b>(제목 세 번, New SERVICE TIMES), <b>interleave</b>(줄 사이 사진, SILLA PALMA), <b>doodle</b>(굵은 제목 위 필기체·낙서, DALSTON·AUTUMN), <b>cutedge</b>(가장자리에서 잘린 거대 단어, fonts). 주제 100가지 × 2장. 카드의 "구성"에 구성법 이름이 있습니다. 좋은 것만 좋음을 눌러 주시면, 구성법별로 좋음 비율을 보고 늘리거나 줄이겠습니다. 문구는 지어낸 예시입니다.</p>');
 } else if (round === '10') {

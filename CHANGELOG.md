@@ -159,3 +159,9 @@
 - 강조색 비율은 사진 영역을 빼고 센다. 사진 위에 색을 덮은 디자인은 강조색 0%로 나온다.
 - html.design이 후보의 73%다. 한 출처에 몰리지 않도록 중복 묶기에서 적은 출처를 먼저 대표로 남긴다.
 - 포스터·SNS·발표 자료 뼈대는 아직 없다 (출처가 모두 웹페이지).
+
+## 2026-12-14 마스터 디자인 1차
+- 운영자: "같은 1장에 글자만 바꾼 색칠놀이" → 판 하나하나를 따로 디자인하는 **마스터 디자인** 시작. `scripts/masters/designs.mjs`에 10종(부푼 3D 글자, 깊이 글자, 빈티지 필름 간판, 찢긴 종이, 인물 뒤 거대 글자, 그루비 70s, 빛 글자, 스위스 반복, 자수 패치, 팝아트 망점), `run.mjs`로 주제 3개씩 그리고 검사.
+- 새 도구: three.js(진짜 입체 한글), opentype.js 2.x(글자를 선으로, `parse`로 읽음), rembg(MIT, 사람 오려내기). 글꼴 TTF는 `scripts/fonts/get.sh`로 받음(assets/fonts, git 제외).
+- Anthropic canvas-design 스킬(Apache-2.0)을 `vendor/anthropic-skills/`에 넣음.
+- check.mjs: `url` 옵션(http로 여는 페이지), 곡선 위 글자(textPath)는 줄바꿈 검사 제외. gallery.mjs: `--round M1`.
