@@ -1,28 +1,259 @@
 {
-  "_설명": "재질 글자(ComfyUI + SDXL + xinsir ControlNet union). 주제의 핵심어에서 재질을 고른다(컨셉 먼저). prompt의 {en}은 주제 영문 이름. 글자 모양은 ControlNet이 잡고, 프롬프트는 재질과 빛만 말한다. 한글은 모델이 못 쓰므로 프롬프트에 글자를 넣지 않는다.",
-  "negative": "text, letters, watermark, logo, signature, blurry, lowres, jpeg artifacts, deformed, extra objects, frame, border, people, hands, cartoon, illustration, flat vector",
-  "materials": {
-    "snow": { "ko": "눈", "type": "depth", "prompt": "3d letters made of fresh fluffy snow, soft powder snow crystals, sparkling frost, sitting on a snowy ground, soft cold blue morning light, winter, product photography, shallow depth of field, highly detailed, photorealistic", "bg": "pale icy blue snowy background" },
-    "ice": { "ko": "얼음", "type": "depth", "prompt": "3d letters carved from clear glacier ice, translucent, refraction, tiny air bubbles, melting droplets, frosty edges, studio lighting, photorealistic, macro", "bg": "cool cyan gradient background" },
-    "fur": { "ko": "털", "type": "depth", "prompt": "3d letters made of soft fluffy faux fur, long fibers, plush and cuddly, warm soft studio light, cute, photorealistic, highly detailed texture", "bg": "warm pastel background" },
-    "velvet": { "ko": "벨벳", "type": "depth", "prompt": "3d letters covered in rich crushed velvet fabric, soft sheen, luxury, dramatic soft spotlight, photorealistic", "bg": "deep dark velvet background" },
-    "knit": { "ko": "뜨개", "type": "depth", "prompt": "3d letters made of chunky hand knitted wool yarn, cable knit stitches, cozy, soft window light, photorealistic, macro texture", "bg": "cozy knitted blanket background" },
-    "balloon": { "ko": "풍선", "type": "depth", "prompt": "3d inflatable balloon letters, glossy latex, shiny highlights, puffy rounded, floating, cheerful, studio photography, photorealistic", "bg": "bright solid color background" },
-    "chrome": { "ko": "크롬", "type": "depth", "prompt": "3d letters made of liquid chrome metal, mirror reflections, iridescent highlights, y2k aesthetic, studio lighting, photorealistic render", "bg": "dark gradient background with neon reflections" },
-    "flower": { "ko": "꽃", "type": "depth", "prompt": "3d letters made entirely of fresh real flowers and petals, colorful spring blossoms, natural daylight, photorealistic, highly detailed", "bg": "soft spring garden background" },
-    "neon-glass": { "ko": "네온 유리관", "type": "canny/lineart/anime_lineart/mlsd", "prompt": "glowing neon glass tube sign letters, bright light, mounted on a dark brick wall at night, light bloom, photorealistic", "bg": "dark brick wall" },
-    "smoke": { "ko": "연기", "type": "depth", "prompt": "letters formed from swirling soft smoke and mist, ethereal, backlit, dark background, photorealistic", "bg": "black background" },
-    "wood": { "ko": "나무", "type": "depth", "prompt": "3d letters carved from warm natural wood, visible grain, soft workshop light, handcrafted, photorealistic", "bg": "wooden workbench background" },
-    "fire": { "ko": "불꽃", "type": "depth", "prompt": "3d letters made of burning fire and embers, glowing flames, sparks, night, photorealistic", "bg": "dark night background" }
+ "_설명": "재질 글자(ComfyUI + SDXL + xinsir ControlNet union). 주제의 핵심어에서 재질을 고른다(컨셉 먼저). prompt의 {en}은 주제 영문 이름. 글자 모양은 ControlNet이 잡고, 프롬프트는 재질과 빛만 말한다. 한글은 모델이 못 쓰므로 프롬프트에 글자를 넣지 않는다.",
+ "negative": "text, letters, watermark, logo, signature, blurry, lowres, jpeg artifacts, deformed, extra objects, frame, border, people, hands, cartoon, illustration, flat vector",
+ "materials": {
+  "snow": {
+   "ko": "눈",
+   "type": "depth",
+   "prompt": "3d letters made of fresh fluffy snow, soft powder snow crystals, sparkling frost, sitting on a snowy ground, soft cold blue morning light, winter, product photography, shallow depth of field, highly detailed, photorealistic",
+   "bg": "pale icy blue snowy background",
+   "defaultColor": "white"
   },
-  "themes": {
-    "christmas": ["snow", "knit"], "ski": ["snow", "ice"], "snow-fest": ["snow", "ice"], "choir": ["snow"], "humidity": ["ice"], "bingsu": ["ice", "snow"], "gelato": ["balloon", "ice"], "swim": ["ice", "balloon"],
-    "pets": ["fur"], "kids-day": ["balloon", "fur"], "circus": ["balloon"], "donut": ["balloon"], "comic-fest": ["balloon"], "strawberry": ["balloon"],
-    "knitting": ["knit"], "coffee": ["knit", "wood"], "sleep-tips": ["velvet", "knit"],
-    "wine": ["velvet"], "perfume": ["velvet", "smoke"], "piano-recital": ["velvet"], "classical": ["velvet"], "theater": ["velvet"],
-    "hiphop": ["chrome", "neon-glass"], "club": ["chrome", "neon-glass"], "tech": ["chrome"], "app-launch": ["chrome"], "retro-game": ["chrome", "neon-glass"], "fashion": ["chrome", "velvet"], "jazz-night": ["neon-glass", "smoke"], "izakaya": ["neon-glass"], "night-market": ["neon-glass"],
-    "flower": ["flower"], "blossom": ["flower"], "picnic": ["flower"], "plant-sub": ["flower"],
-    "camping": ["fire", "wood"], "bbq": ["fire"], "fireworks": ["fire"], "halloween": ["smoke", "fire"],
-    "ceramics": ["wood"], "flea": ["wood"], "book": ["wood"], "honeybee": ["wood"]
+  "ice": {
+   "ko": "얼음",
+   "type": "depth",
+   "prompt": "3d letters carved from clear glacier ice, translucent, refraction, tiny air bubbles, melting droplets, frosty edges, studio lighting, photorealistic, macro",
+   "bg": "cool cyan gradient background",
+   "defaultColor": "clear icy blue"
+  },
+  "fur": {
+   "ko": "털",
+   "type": "depth",
+   "prompt": "3d letters made of soft fluffy faux fur, long fibers, plush and cuddly, warm soft studio light, cute, photorealistic, highly detailed texture",
+   "bg": "warm pastel background",
+   "defaultColor": "soft pastel"
+  },
+  "velvet": {
+   "ko": "벨벳",
+   "type": "depth",
+   "prompt": "3d letters covered in rich {color} crushed velvet fabric, soft plush sheen, luxury, draped velvet cloth around, warm soft spotlight, elegant, photorealistic",
+   "bg": "smooth draped {color} velvet cloth background, softly lit",
+   "defaultColor": "deep burgundy"
+  },
+  "knit": {
+   "ko": "뜨개",
+   "type": "depth",
+   "prompt": "3d letters made of chunky hand knitted wool yarn, cable knit stitches, cozy, soft window light, photorealistic, macro texture",
+   "bg": "cozy knitted blanket background",
+   "defaultColor": "cream"
+  },
+  "balloon": {
+   "ko": "풍선",
+   "type": "depth",
+   "prompt": "3d inflatable balloon letters, glossy latex, shiny highlights, puffy rounded, floating, cheerful, studio photography, photorealistic",
+   "bg": "bright solid color background",
+   "defaultColor": "bright"
+  },
+  "chrome": {
+   "ko": "크롬",
+   "type": "depth",
+   "prompt": "3d letters made of liquid chrome metal, mirror reflections, iridescent highlights, y2k aesthetic, studio lighting, photorealistic render",
+   "bg": "dark gradient background with neon reflections",
+   "defaultColor": "silver"
+  },
+  "flower": {
+   "ko": "꽃",
+   "type": "depth",
+   "prompt": "3d letters made entirely of fresh real flowers and petals, colorful spring blossoms, natural daylight, photorealistic, highly detailed",
+   "bg": "soft spring garden background",
+   "defaultColor": "colorful"
+  },
+  "neon-glass": {
+   "ko": "네온 유리관",
+   "type": "canny/lineart/anime_lineart/mlsd",
+   "prompt": "glowing neon glass tube sign letters, bright light, mounted on a dark brick wall at night, light bloom, photorealistic",
+   "bg": "dark brick wall",
+   "defaultColor": "bright"
+  },
+  "smoke": {
+   "ko": "연기",
+   "type": "depth",
+   "prompt": "letters formed from swirling soft smoke and mist, ethereal, backlit, dark background, photorealistic",
+   "bg": "black background",
+   "defaultColor": "white"
+  },
+  "wood": {
+   "ko": "나무",
+   "type": "depth",
+   "prompt": "3d letters carved from warm natural wood, visible grain, soft workshop light, handcrafted, photorealistic",
+   "bg": "wooden workbench background",
+   "defaultColor": "warm brown"
+  },
+  "fire": {
+   "ko": "불꽃",
+   "type": "depth",
+   "prompt": "3d letters made of burning fire and embers, glowing flames, sparks, night, photorealistic",
+   "bg": "dark night background",
+   "defaultColor": "orange"
   }
+ },
+ "themes": {
+  "christmas": [
+   "snow",
+   "knit"
+  ],
+  "ski": [
+   "snow",
+   "ice"
+  ],
+  "snow-fest": [
+   "snow",
+   "ice"
+  ],
+  "choir": [
+   "snow"
+  ],
+  "humidity": [
+   "ice"
+  ],
+  "bingsu": [
+   "ice",
+   "snow"
+  ],
+  "gelato": [
+   "balloon",
+   "ice"
+  ],
+  "swim": [
+   "ice",
+   "balloon"
+  ],
+  "pets": [
+   "fur"
+  ],
+  "kids-day": [
+   "balloon",
+   "fur"
+  ],
+  "circus": [
+   "balloon"
+  ],
+  "donut": [
+   "balloon"
+  ],
+  "comic-fest": [
+   "balloon"
+  ],
+  "strawberry": [
+   "balloon"
+  ],
+  "knitting": [
+   "knit"
+  ],
+  "coffee": [
+   "knit",
+   "wood"
+  ],
+  "sleep-tips": [
+   "velvet",
+   "knit"
+  ],
+  "wine": [
+   "velvet"
+  ],
+  "perfume": [
+   "velvet",
+   "smoke"
+  ],
+  "piano-recital": [
+   "velvet"
+  ],
+  "classical": [
+   "velvet"
+  ],
+  "theater": [
+   "velvet"
+  ],
+  "hiphop": [
+   "chrome",
+   "neon-glass"
+  ],
+  "club": [
+   "chrome",
+   "neon-glass"
+  ],
+  "tech": [
+   "chrome"
+  ],
+  "app-launch": [
+   "chrome"
+  ],
+  "retro-game": [
+   "chrome",
+   "neon-glass"
+  ],
+  "fashion": [
+   "chrome",
+   "velvet"
+  ],
+  "jazz-night": [
+   "neon-glass",
+   "smoke"
+  ],
+  "izakaya": [
+   "neon-glass"
+  ],
+  "night-market": [
+   "neon-glass"
+  ],
+  "flower": [
+   "flower"
+  ],
+  "blossom": [
+   "flower"
+  ],
+  "picnic": [
+   "flower"
+  ],
+  "plant-sub": [
+   "flower"
+  ],
+  "camping": [
+   "fire",
+   "wood"
+  ],
+  "bbq": [
+   "fire"
+  ],
+  "fireworks": [
+   "fire"
+  ],
+  "halloween": [
+   "smoke",
+   "fire"
+  ],
+  "ceramics": [
+   "wood"
+  ],
+  "flea": [
+   "wood"
+  ],
+  "book": [
+   "wood"
+  ],
+  "honeybee": [
+   "wood"
+  ]
+ },
+ "_색": "prompt·bg의 {color}는 colors[주제] 값(주제 핵심 색, 컨셉 먼저). 없으면 재질 기본색(defaultColor).",
+ "colors": {
+  "christmas": "red and cream",
+  "pets": "soft peach and cream",
+  "wine": "deep burgundy red",
+  "perfume": "dusty rose",
+  "piano-recital": "midnight navy",
+  "classical": "deep emerald green",
+  "theater": "theater red",
+  "sleep-tips": "lavender",
+  "fashion": "black",
+  "kids-day": "rainbow colored",
+  "circus": "red and yellow",
+  "donut": "pink and chocolate",
+  "gelato": "pastel mint and pink",
+  "halloween": "orange and purple",
+  "camping": "warm orange",
+  "bingsu": "milky white and red bean",
+  "coffee": "warm coffee brown",
+  "knitting": "mustard yellow"
+ }
 }

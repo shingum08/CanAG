@@ -52,7 +52,8 @@ async function upload(file) {
 
 async function render(job, seed) {
   const name = await upload(job.file); const mat = M.materials[job.mat];
-  const prompt = `${mat.prompt}, ${mat.bg}, centered composition, poster`;
+  const color = (M.colors || {})[job.theme] || mat.defaultColor || ''; const fill = (x) => x.replaceAll('{color}', color);
+  const prompt = `${fill(mat.prompt)}, ${fill(mat.bg)}, centered composition, poster`;
   const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, prefix: `canag/${job.theme}-${job.mat}-${seed}` });
   const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: wf, client_id: 'canag' }) });
   const t0 = Date.now();

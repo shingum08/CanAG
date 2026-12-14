@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 export const W = 896, H = 1152;
 // 재질마다 어울리는 글꼴: 통통한 재질은 둥근 글꼴, 네온·크롬은 굵은 고딕
-const FONT_FOR = { snow: 'Jua-Regular.ttf', ice: 'BlackHanSans-Regular.ttf', fur: 'Jua-Regular.ttf', velvet: 'SongMyung-Regular.ttf', knit: 'Jua-Regular.ttf', balloon: 'BagelFatOne-Regular.ttf', chrome: 'BlackHanSans-Regular.ttf', flower: 'Jua-Regular.ttf', 'neon-glass': 'Jua-Regular.ttf', smoke: 'SongMyung-Regular.ttf', wood: 'DoHyeon-Regular.ttf', fire: 'BlackHanSans-Regular.ttf' };
+const FONT_FOR = { snow: 'Jua-Regular.ttf', ice: 'BlackHanSans-Regular.ttf', fur: 'Jua-Regular.ttf', velvet: 'Jua-Regular.ttf', knit: 'Jua-Regular.ttf', balloon: 'BagelFatOne-Regular.ttf', chrome: 'BlackHanSans-Regular.ttf', flower: 'Jua-Regular.ttf', 'neon-glass': 'Jua-Regular.ttf', smoke: 'BlackHanSans-Regular.ttf', wood: 'DoHyeon-Regular.ttf', fire: 'BlackHanSans-Regular.ttf' };
 
 const lines = (s) => { const w = s.split(/\s+/).filter(Boolean); if (w.length <= 1 || [...s].length <= 5) return [s]; let best = null; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '); const d = Math.abs(a.length - b.length); if (!best || d < best[0]) best = [d, [a, b]]; } return best[1]; };
 
@@ -22,9 +22,10 @@ export function maskSVG(text, fontFile, soft) {
   const buf = fs.readFileSync(path.join(ROOT, 'assets/fonts', fontFile)); const font = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length));
   const L = lines(text); const boxW = W * .84, boxH = H * .62 / L.length; const gap = H * .04;
   const ps = L.map((l) => { const p = font.getPath(l, 0, 0, 100); const b = p.getBoundingBox(); const s = Math.min(boxW / (b.x2 - b.x1), boxH / (b.y2 - b.y1)); return { l, s, b }; });
-  const s = Math.min(...ps.map((p) => p.s)); // 줄마다 같은 크기
-  const hs = ps.map((p) => (p.b.y2 - p.b.y1) * s); const tot = hs.reduce((a, b) => a + b, 0) + gap * (L.length - 1); let y = (H - tot) / 2;
-  const d = ps.map((p, i) => { const w = (p.b.x2 - p.b.x1) * s; const x = (W - w) / 2 - p.b.x1 * s; const yy = y - p.b.y1 * s; y += hs[i] + gap; return font.getPath(p.l, x, yy, 100 * s).toPathData(2); }).join(' ');
+  const s0 = Math.min(...ps.map((p) => p.s)); // 짧은 줄은 조금 더 크게(최대 1.25배)
+  for (const p of ps) p.s = Math.min(p.s, s0 * 1.25);
+  const hs = ps.map((p) => (p.b.y2 - p.b.y1) * p.s); const tot = hs.reduce((a, b) => a + b, 0) + gap * (L.length - 1); let y = (H - tot) / 2;
+  const d = ps.map((p, i) => { const s = p.s; const w = (p.b.x2 - p.b.x1) * s; const x = (W - w) / 2 - p.b.x1 * s; const yy = y - p.b.y1 * s; y += hs[i] + gap; return font.getPath(p.l, x, yy, 100 * s).toPathData(2); }).join(' ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feMorphology operator="dilate" radius="${soft ? 6 : 0}"/><feGaussianBlur stdDeviation="${soft ? 14 : 0}"/></filter></defs><rect width="100%" height="100%" fill="#000"/><path d="${d}" fill="#fff" ${soft ? 'filter="url(#b)"' : ''}/>${soft ? `<path d="${d}" fill="#fff" opacity=".55"/>` : ''}</svg>`;
 }
 
