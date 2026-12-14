@@ -59,14 +59,15 @@ async function upload(file) {
 async function render(job, seed) {
   const name = await upload(job.file); const mat = M.materials[job.mat];
   const color = (M.colors || {})[job.theme] || mat.defaultColor || ''; const fill = (x) => x.replaceAll('{color}', color);
-  const prompt = `${fill(mat.prompt)}, ${fill(mat.bg)}, centered composition, poster`;
-  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, prefix: `canag/${job.theme}-${job.mat}-${job.layout}-${seed}` });
+  const sc = job.scene && (M.scenes || {})[job.theme];
+  const prompt = sc ? `${sc.prompt}, poster composition, rich detailed scene` : `${fill(mat.prompt)}, ${fill(mat.bg)}, centered composition, poster`;
+  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, ...(sc ? { strength: 0.78, end: 0.7 } : {}), prefix: `canag/${job.theme}-${sc ? 'scene' : job.mat}-${job.layout}-${seed}` });
   const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: wf, client_id: 'canag' }) });
   const t0 = Date.now();
   for (;;) { await new Promise((r) => setTimeout(r, 1500)); const h = await j('/history/' + prompt_id); const it = h[prompt_id];
     if (it?.status?.status_str === 'error') throw new Error(JSON.stringify(it.status.messages).slice(0, 400));
     const im = it && Object.values(it.outputs || {}).flatMap((o) => o.images || [])[0];
-    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${job.mat}-${job.layout}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
+    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${sc ? 'scene' : job.mat}-${job.layout}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
     const el = (Date.now() - t0) / 1000;
     if (!it && Math.round(el) % 30 === 0) { try { const q = await j('/queue'); const run = (q.queue_running || []).some((x) => x[1] === prompt_id); console.log(`  … ${Math.round(el)}초 ${run ? '그리는 중' : '대기 줄에 있음'} (ComfyUI 검은 창에 진행 막대가 보이면 정상)`); } catch {} }
     if (el > 25 * 60) throw new Error('25분 넘게 끝나지 않음 — ComfyUI 검은 창의 마지막 줄을 보내 주세요'); }
@@ -79,10 +80,13 @@ if (!process.argv.includes('--check')) {
   const layouts = arg('layouts', LAYOUTS.join(',')).split(',');
   const all = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, 'masks'), layouts });
   const seeds = +arg('seeds', 1); const done = [];
-  const groups = [...new Set(all.map((j) => j.theme + '|' + j.mat))];
-  console.log('주문', groups.length * seeds, '장 · 구도', layouts.join(', '));
+  // --scene: 글자가 장면 속 물건이 되는 주문(materials.json scenes). 주제마다 정한 재질·구도만 쓴다
+  const scene = process.argv.includes('--scene');
+  const groups = scene ? Object.entries(M.scenes || {}).filter(([t]) => all.some((j) => j.theme === t)).map(([t, v]) => t + '|' + v.mat) : [...new Set(all.map((j) => j.theme + '|' + j.mat))];
+  console.log('주문', groups.length * seeds, '장', scene ? '· 장면 속 글자' : '· 구도 ' + layouts.join(', '));
   for (const gk of groups) for (let s = 1; s <= seeds; s++) {
-    const lay = layouts[(s - 1) % layouts.length]; const job = all.find((j) => j.theme + '|' + j.mat === gk && j.layout === lay);
+    const lays = scene ? M.scenes[gk.split('|')[0]].layouts : layouts;
+    const lay = lays[(s - 1) % lays.length]; const job0 = all.find((j) => j.theme + '|' + j.mat === gk && j.layout === lay); if (!job0) { console.log('✗ 마스크 없음', gk, lay); continue; } const job = { ...job0, scene };
     try { const r = await render(job, 1000 + s); done.push({ ...job, seed: 1000 + s, ...r }); console.log('✓', path.basename(r.file), r.sec + '초'); }
     catch (e) { console.log('✗', job.theme, job.mat, e.message); }
   }

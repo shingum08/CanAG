@@ -270,5 +270,56 @@
    "smoke: 글자 가림 → canny",
    "balloon: 한 색 → 글자마다 다른 색"
   ]
+ },
+ "_장면": "scenes: 글자가 장면 속 물건이 되게(운영자 12/14: 백지에 글자만 놓은 건 디자인이 아님). mat은 마스크 글꼴·재질, layout은 글자 자리(장면이 들어갈 빈 곳을 남김). --scene 으로 돌린다.",
+ "scenes": {
+  "camping": {
+   "mat": "wood",
+   "layouts": [
+    "left",
+    "arc"
+   ],
+   "prompt": "giant 3d letters built from stacked split firewood logs standing on a forest campsite at night, a crackling campfire with flames and sparks rising in front of the letters, canvas tents and tall pine trees behind, starry night sky, warm orange glow on the wood, cinematic low angle photograph, photorealistic, highly detailed"
+  },
+  "kids-day": {
+   "mat": "balloon",
+   "layouts": [
+    "left",
+    "arc"
+   ],
+   "prompt": "giant inflatable foil balloon letters, each letter a different bright color, floating above a green park lawn on a sunny spring day, children's festival, colorful confetti and small round balloons around, bunting flags, blue sky with soft clouds, joyful, wide angle photograph, photorealistic"
+  },
+  "christmas": {
+   "mat": "snow",
+   "layouts": [
+    "left",
+    "arc"
+   ],
+   "prompt": "giant 3d letters covered in thick fresh snow standing in a cozy christmas market square at night, warm golden string lights, decorated christmas tree, wooden market stalls with glowing windows, gently falling snow, bokeh lights, cinematic photograph, photorealistic"
+  },
+  "wine": {
+   "mat": "velvet",
+   "layouts": [
+    "left",
+    "tilt"
+   ],
+   "prompt": "3d letters upholstered in deep burgundy velvet standing on a dark walnut bar counter, two glasses of red wine and a wine bottle beside the letters, flickering candles, warm spotlight on the letters, moody wine cellar with oak barrels in the background, cinematic photograph, photorealistic"
+  },
+  "halloween": {
+   "mat": "fire",
+   "layouts": [
+    "left",
+    "arc"
+   ],
+   "prompt": "3d letters of charred black wood with glowing orange embers inside, standing in a misty spooky forest at night, carved jack-o-lantern pumpkins with glowing faces on the ground around the letters, purple fog, full moon, bats, cinematic photograph, photorealistic"
+  },
+  "pets": {
+   "mat": "fur",
+   "layouts": [
+    "left",
+    "arc"
+   ],
+   "prompt": "3d letters made of soft cream fluffy fur standing on a cozy living room rug, a small puppy and a kitten resting next to the letters, warm afternoon window light, plants and cushions in the background, heartwarming, photograph, photorealistic"
+  }
  }
 }

@@ -16,17 +16,32 @@ const T = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/te
 const OUT = path.join(DIR, 'posters'); fs.mkdirSync(path.join(OUT, 'html'), { recursive: true });
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-function html(t, img) {
+// 정보 자리 디자인 3가지(같은 판이 반복되지 않게): plain 위·아래 작은 글자 / band 아래 짙은 띠 + 큰 날짜 / ticket 아래 표 모양 카드
+const STYLES = ['plain', 'band', 'ticket'];
+const hash = (s) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+function infoBlock(t, style) {
+  const d = String(t.date || ''); const m = d.match(/(\d+)월\s*(\d+)일(.*)/); let big = m ? `${m[1]}.${m[2]}` : ''; let rest = m ? m[3].trim() : d;
+  const r2 = rest.match(/^[—–-]\s*(?:(\d+)월\s*)?(\d+)일\s*(.*)/); if (r2) { big += '–' + (r2[1] ? `${r2[1]}.` : '') + r2[2]; rest = r2[3].trim(); } // 기간: 12.19–25
+  if (style === 'band') return `<div class="ab" style="left:0;right:0;bottom:0;height:250px;background:linear-gradient(180deg,rgba(14,12,10,0),rgba(14,12,10,.92) 34%)"></div>
+    <div class="ab" style="left:70px;bottom:62px;color:#fff;font:400 120px/1 'Anton','Noto Sans KR';letter-spacing:.01em">${esc(big || d)}</div>
+    <div class="ab" style="left:${big ? 360 : 70}px;bottom:${big ? 70 : 150}px;color:#fff;font:700 30px/1.45 'Noto Sans KR';white-space:normal;width:${big ? 640 : 900}px">${esc(rest)}<br>${esc(t.place || '')}${t.price ? ' · ' + esc(t.price) : ''}<br><span style="font-weight:400;opacity:.9">${esc(t.sub || '')}</span></div>`;
+  if (style === 'ticket') return `<div class="ab" style="left:60px;right:60px;bottom:56px;height:170px;background:#f6f1e7;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.35);display:flex;align-items:center;color:#1c1a18">
+    <div style="width:300px;text-align:center;font:400 78px/1 'Anton','Noto Sans KR'">${esc(big || '')}</div>
+    <div style="height:120px;border-left:3px dashed #1c1a18;opacity:.5"></div>
+    <div style="padding-left:40px;font:700 30px/1.5 'Noto Sans KR';white-space:normal">${esc(t.sub || '')}<br><span style="font-weight:400">${esc(rest || d)} · ${esc(t.place || '')}</span></div></div>`;
+  return '';
+}
+function html(t, img, style = 'plain') {
   const info = [t.date, t.place, t.price].filter(Boolean);
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Space+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Space+Mono:wght@700&family=Anton&display=swap">
 <style>html,body{margin:0}section.tpl{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Noto Sans KR',sans-serif;word-break:keep-all}
 .bg{position:absolute;inset:0;background:url('${img}') center/cover}.ab{position:absolute;white-space:nowrap}
 .en{left:0;right:0;top:64px;text-align:center;font:700 30px 'Space Mono';letter-spacing:.32em}
 .info{left:70px;right:70px;bottom:64px;display:flex;justify-content:space-between;font:700 30px 'Noto Sans KR'}
 .sub{left:0;right:0;bottom:132px;text-align:center;font:400 28px 'Noto Sans KR'}</style></head><body><section class="tpl">
-<div class="bg"></div><div class="ab en" data-z="top"><span>${esc(t.en)}</span></div><div class="ab sub" data-z="bot"><span>${esc(t.sub || '')}</span></div>
-<div class="ab info" data-z="bot">${info.slice(0, 2).map((x) => `<span>${esc(x)}</span>`).join('')}</div></section>
+<div class="bg"></div><div class="ab en" data-z="top"><span>${esc(t.en)}</span></div>
+${style === 'plain' ? `<div class="ab sub" data-z="bot"><span>${esc(t.sub || '')}</span></div><div class="ab info" data-z="bot">${info.slice(0, 2).map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : infoBlock(t, style)}</section>
 <script>
 // 위·아래 띠의 밝기를 재서 글자 색을 정한다
 const im=new Image(); im.onload=()=>{ const c=document.createElement('canvas'); c.width=108; c.height=135; const g=c.getContext('2d'); g.drawImage(im,0,0,108,135);
@@ -46,13 +61,13 @@ for (const it of made) {
   const t = T[it.theme]; if (!t || !fs.existsSync(it.file)) continue;
   const id = path.basename(it.file, '.png'); const f = path.join(OUT, 'html', id + '.html');
   const img = 'data:image/png;base64,' + fs.readFileSync(it.file).toString('base64');
-  fs.writeFileSync(f, html(t, img));
+  const style = arg('style') || STYLES[hash(id) % STYLES.length]; fs.writeFileSync(f, html(t, img, style));
   const pg = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   await pg.goto('file:///' + f.replace(/\\/g, '/'), { waitUntil: 'networkidle' }); await pg.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 30000 });
   await pg.evaluate(() => document.fonts.ready); await pg.locator('section.tpl').screenshot({ path: path.join(OUT, id + '.png') }); await pg.close();
   const q = await checkFile(b, f, { size: [1080, 1350] }); const errs = (q.issues || []).filter((i) => i.level === 'error').map((i) => i.kind + ': ' + i.msg);
-  done.push({ id, theme: it.theme, mat: it.mat, seed: it.seed, png: path.join(OUT, id + '.png'), pass: !errs.length, errors: errs });
-  console.log(errs.length ? '✗' : '✓', id, errs.join(' | '));
+  done.push({ id, style, theme: it.theme, mat: it.mat, seed: it.seed, png: path.join(OUT, id + '.png'), pass: !errs.length, errors: errs });
+  console.log(errs.length ? '✗' : '✓', id, style, errs.join(' | '));
 }
 await b.close();
 fs.writeFileSync(path.join(OUT, 'posters.json'), JSON.stringify(done, null, 1)); console.log('포스터', done.length, '장 →', OUT);
