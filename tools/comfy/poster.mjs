@@ -22,9 +22,10 @@ const hash = (s) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7)
 function infoBlock(t, style) {
   const d = String(t.date || ''); const m = d.match(/(\d+)월\s*(\d+)일(.*)/); let big = m ? `${m[1]}.${m[2]}` : ''; let rest = m ? m[3].trim() : d;
   const r2 = rest.match(/^[—–-]\s*(?:(\d+)월\s*)?(\d+)일\s*(.*)/); if (r2) { big += '–' + (r2[1] ? `${r2[1]}.` : '') + r2[2]; rest = r2[3].trim(); } // 기간: 12.19–25
-  if (style === 'band') return `<div class="ab" style="left:0;right:0;bottom:0;height:250px;background:linear-gradient(180deg,rgba(14,12,10,0),rgba(14,12,10,.92) 34%)"></div>
-    <div class="ab" style="left:70px;bottom:62px;color:#fff;font:400 120px/1 'Anton','Noto Sans KR';letter-spacing:.01em">${esc(big || d)}</div>
-    <div class="ab" style="left:${big ? 360 : 70}px;bottom:${big ? 70 : 150}px;color:#fff;font:700 30px/1.45 'Noto Sans KR';white-space:normal;width:${big ? 640 : 900}px">${esc(rest)}<br>${esc(t.place || '')}${t.price ? ' · ' + esc(t.price) : ''}<br><span style="font-weight:400;opacity:.9">${esc(t.sub || '')}</span></div>`;
+  if (style === 'band') return `<div class="ab" style="left:0;right:0;bottom:0;height:270px;background:linear-gradient(180deg,rgba(14,12,10,0),rgba(14,12,10,.92) 36%)"></div>
+    <div class="ab" style="left:70px;right:70px;bottom:62px;display:flex;align-items:flex-end;gap:36px;color:#fff;white-space:normal">
+      ${big ? `<div style="font:400 120px/0.9 'Anton','Noto Sans KR';white-space:nowrap">${esc(big)}</div>` : ''}
+      <div style="font:700 30px/1.45 'Noto Sans KR'">${esc(rest || (big ? '' : d))}${rest || !big ? '<br>' : ''}${esc(t.place || '')}${t.price ? ' · ' + esc(t.price) : ''}<br><span style="font-weight:400;opacity:.9">${esc(t.sub || '')}</span></div></div>`;
   if (style === 'ticket') return `<div class="ab" style="left:60px;right:60px;bottom:56px;height:170px;background:#f6f1e7;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.35);display:flex;align-items:center;color:#1c1a18">
     <div style="width:300px;text-align:center;font:400 78px/1 'Anton','Noto Sans KR'">${esc(big || '')}</div>
     <div style="height:120px;border-left:3px dashed #1c1a18;opacity:.5"></div>

@@ -46,7 +46,7 @@ export function maskSVG(text, fontFile, soft, layout = 'center') {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feMorphology operator="dilate" radius="${soft ? 6 : 0}"/><feGaussianBlur stdDeviation="${soft ? 14 : 0}"/></filter></defs><rect width="100%" height="100%" fill="#000"/><g fill="#fff" ${soft ? 'filter="url(#b)"' : ''}>${g}</g>${soft ? `<g fill="#fff" opacity=".55">${g}</g>` : ''}</svg>`;
 }
 
-export async function makeMasks({ themes, out, layouts = ['center'] }) {
+export async function makeMasks({ themes, out, layouts = ['center'], sharp = false }) {
   await getFonts();
   const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/themes100.json'), 'utf8')).themes;
   const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'), 'utf8'));
@@ -54,7 +54,7 @@ export async function makeMasks({ themes, out, layouts = ['center'] }) {
   for (const t of T) {
     if (themes && !themes.includes(t.id)) continue; const mats = M.themes[t.id]; if (!mats) continue;
     for (const mat of mats) {
-      const type = M.materials[mat].type; const soft = type === 'depth';
+      const type = M.materials[mat].type; const soft = type === 'depth' && !sharp; // sharp: 장면 주문은 획이 뭉개지지 않게 날카로운 마스크
       for (const layout of layouts) { const file = path.join(out, `${t.id}-${mat}-${layout}.png`);
         await pg.setContent(`<body style="margin:0">${maskSVG(t.ko, FONT_FOR[mat] || 'Jua-Regular.ttf', soft, layout)}</body>`); await pg.screenshot({ path: file });
         made.push({ theme: t.id, ko: t.ko, en: t.en, mat, type, layout, file }); }

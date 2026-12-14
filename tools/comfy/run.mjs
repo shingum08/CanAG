@@ -78,7 +78,7 @@ if (!process.argv.includes('--check')) {
   fs.mkdirSync(path.join(OUT, 'out'), { recursive: true });
   // 구도: 시드마다 다른 구도(1번째 center, 2번째 left, 3번째 arc, 4번째 tilt). --layouts로 고를 수 있다
   const layouts = arg('layouts', LAYOUTS.join(',')).split(',');
-  const all = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, 'masks'), layouts });
+  const all = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, process.argv.includes('--scene') ? 'masks-sharp' : 'masks'), layouts, sharp: process.argv.includes('--scene') });
   const seeds = +arg('seeds', 1); const done = [];
   // --scene: 글자가 장면 속 물건이 되는 주문(materials.json scenes). 주제마다 정한 재질·구도만 쓴다
   const scene = process.argv.includes('--scene');
