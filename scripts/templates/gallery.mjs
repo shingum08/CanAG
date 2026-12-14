@@ -20,13 +20,16 @@ const res = spawnSync('python3', ['-c', py, ...args], { encoding: 'utf8' });
 if (res.status) throw new Error(res.stderr);
 const items = man.items.map((it) => ({
   id: it.id, size: it.size, theme: it.theme, themeName: themes[it.theme]?.brief.split(',')[0] || it.theme, comp: it.comp, compName: it.transforms ? `${it.compName} · ${[...new Set(it.transforms.map((x) => x.split(':')[0]))].join('·')}${it.concept ? ' · 핵심어 ' + it.concept : ''}` : it.compName,
-  mood: it.mood, moodName: it.moodName, category: it.category, fonts: `${it.fonts.display.family} / ${it.fonts.korean.family}`,
+  mood: it.mood, moodName: it.moodName, category: it.category, fonts: it.fonts?.display ? `${it.fonts.display.family} / ${it.fonts.korean?.family || ""}` : (it.fontsText || ""),
 }));
 fs.writeFileSync(path.join(site, 'data.json'), JSON.stringify({ at: man.at, items }));
 const arg = (k) => process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : null;
 let html = fs.readFileSync(path.join(ROOT, 'scripts/templates/gallery.html'), 'utf8');
 const round = arg('round');
-if (round === '10') {
+if (round === 'B1') {
+  html = html.replace('고르기 2차</title>', '고르기 채널 B 1차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">채널 B 1차 ${items.length}장 — 레퍼런스 없이 '구성법'으로</h1>`)
+    .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>말씀하신 <b>투 채널</b>의 두 번째 채널입니다. 지금까지(채널 A)는 레퍼런스 틀을 변형했고, 채널 B는 <b>틀 없이</b> 핀터레스트 31장에서 뽑은 구성법 8개로 처음부터 만듭니다: <b>mega</b>(제목이 판을 꽉 채움, KASSEL·BORING), <b>mix</b>(글꼴 세 개 같은 폭 쌓기, Font Pairing), <b>corners</b>(네 귀퉁이 단어 + 가운데 사진, THIS MUST BE THE PLACE), <b>vertical</b>(사진 + 세운 제목, RAD HABITS), <b>repeat</b>(제목 세 번, New SERVICE TIMES), <b>interleave</b>(줄 사이 사진, SILLA PALMA), <b>doodle</b>(굵은 제목 위 필기체·낙서, DALSTON·AUTUMN), <b>cutedge</b>(가장자리에서 잘린 거대 단어, fonts). 주제 100가지 × 2장. 카드의 "구성"에 구성법 이름이 있습니다. 좋은 것만 좋음을 눌러 주시면, 구성법별로 좋음 비율을 보고 늘리거나 줄이겠습니다. 문구는 지어낸 예시입니다.</p>');
+} else if (round === '10') {
   html = html.replace('고르기 2차</title>', '고르기 10차</title>').replace(/<h1 id="h1">[^<]*<\/h1>/, `<h1 id="h1">새 템플릿 10차 ${items.length}장 — 네온·필기체, 9차 투표 반영</h1>`)
     .replace(/<p>1차 고르기 때[\s\S]*?<\/p>/, '<p>9차와 같은 <b>주제 100가지 × 2장</b>입니다. 9차 투표(74장 좋음)를 반영해 한 번도 안 뽑힌 틀 19종은 빼고, 뽑힌 틀을 먼저 썼습니다. 새로 넣은 것: 어두운 바탕 주제의 <b>네온 레터링</b>(빛 번짐, 간판 테두리), 짧은 영문 제목의 <b>영문 필기체</b>(Great Vibes·Allura·Dancing Script 등, 첫 글자만 대문자), <b>한글 손글씨·붓글씨</b>(나눔손글씨 펜·붓, 개구, 감자꽃, 동해독도 — 전통·정적인 주제), 글자를 호로 휘는 레터링. 지키는 것: <b>단어 중간에서 줄 바꾸지 않기</b>(AFTE/RGL/OW 금지), <b>어두운·빨강·파랑 바탕 위 검정 글자 금지</b>, <b>일장기처럼 보이는 빨간 동그라미 금지</b>. 카드의 "구성"에 넣은 변형(레터링·필기체·장식 등)이 적혀 있습니다. 좋은 것만 좋음을 눌러 주세요. 문구는 지어낸 예시입니다.</p>');
 } else if (round === '9') {

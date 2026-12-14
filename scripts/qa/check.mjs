@@ -92,11 +92,12 @@ function inPage() {
     const covered = pts && hid / pts > 0.12 ? coverBy : null; // 한 글자만 가려져도 읽기가 깨진다
     // 단어 중간 줄바꿈(운영자 12/14: AFTERGLOW → AFTE/RGL/OW처럼 끊으면 다른 말이 된다): 한 단어 안의 이웃 글자가 다른 줄에 있으면 오류
     let midBreak = null;
-    if (!cs.writingMode.startsWith('vertical')) for (const n of nodes) { const t = n.textContent; let prevTop = null, prevCh = '';
-      for (let i = 0; i < t.length && !midBreak; i++) { const ch = t[i]; if (/\s/.test(ch)) { prevTop = null; prevCh = ''; continue; }
-        const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + 1); const q = r.getClientRects()[0]; if (!q || q.width < .5) continue;
-        if (prevTop != null && /[A-Za-z가-힣0-9]/.test(ch) && /[A-Za-z가-힣0-9]/.test(prevCh) && Math.abs(q.top - prevTop) > parseFloat(cs.fontSize) * .5) midBreak = prevCh + '/' + ch;
-        prevTop = q.top; prevCh = ch; } }
+    // 한 단어(공백 없는 글자 묶음)의 글자 상자가 두 줄 이상으로 나뉘면 단어 중간 줄바꿈(돌린 글자에도 맞음)
+    for (const n of nodes) { const t = n.textContent; const re = /[^\s]+/g; let mm;
+      while (!midBreak && (mm = re.exec(t))) { if (!/[A-Za-z가-힣0-9].*[A-Za-z가-힣0-9]/.test(mm[0])) continue;
+        const r = document.createRange(); r.setStart(n, mm.index); r.setEnd(n, mm.index + mm[0].length);
+        const rs = [...r.getClientRects()].filter((q) => q.width > .5 && q.height > .5);
+        if (rs.length > 1) { const a0 = rs[0], a1 = rs[rs.length - 1]; const sameLine = Math.abs(a0.top - a1.top) < 2 || Math.abs(a0.left - a1.left) < 2 && Math.abs(a0.right - a1.right) < 2 ? false : true; if (sameLine) midBreak = mm[0]; } } }
     elOf.push(el);
     out.texts.push({ covered, midBreak,
       id: id++, text: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 60), full: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 400),
@@ -175,7 +176,7 @@ export async function checkFile(browser, file, { size, must = [], outDir } = {})
     else if (t.offscreen) add(lv, '화면 밖', `"${t.text}" 글자가 화면 밖으로 나감${note}`, t.box);
   }
   // 1-2) 그림·도형·사진 칸이 글자를 덮음(12/13: 네모칸이 "사중주"를 가림)
-  for (const t of m.texts) if (t.midBreak) add('error', '단어 중간 줄바꿈', `"${t.text}" 단어가 중간(${t.midBreak})에서 다음 줄로 넘어감`, t.box);
+  for (const t of m.texts) if (t.midBreak) add('error', '단어 중간 줄바꿈', `"${t.text}" 단어 '${t.midBreak}'가 두 줄로 나뉨`, t.box);
   for (const t of m.texts) if (t.covered) { const big = t.fontSize >= short * 0.25; add(big ? 'warn' : 'error', '글자 가림', `"${t.text}" 글자를 ${t.covered} 이(가) 덮음${big ? ' (사진 뒤로 일부러 숨긴 큰 장식 글자면 괜찮음)' : ''}`, t.box); }
   // 2) 글자끼리 겹침
   for (let i = 0; i < m.texts.length; i++) for (let j = i + 1; j < m.texts.length; j++) {
