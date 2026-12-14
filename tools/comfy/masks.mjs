@@ -56,7 +56,7 @@ export async function makeMasks({ themes, out, layouts = ['center'], sharp = fal
     for (const mat of mats) {
       const type = M.materials[mat].type; const soft = type === 'depth' && !sharp; // sharp: 장면 주문은 획이 뭉개지지 않게 날카로운 마스크
       for (const layout of layouts) { const file = path.join(out, `${t.id}-${mat}-${layout}.png`);
-        await pg.setContent(`<body style="margin:0">${maskSVG(t.ko, FONT_FOR[mat] || 'Jua-Regular.ttf', soft, layout)}</body>`); await pg.screenshot({ path: file });
+        await pg.setContent(`<body style="margin:0">${maskSVG(t.ko, (sharp && M.scenes?.[t.id]?.font) || FONT_FOR[mat] || 'Jua-Regular.ttf', soft, layout)}</body>`); await pg.screenshot({ path: file });
         made.push({ theme: t.id, ko: t.ko, en: t.en, mat, type, layout, file }); }
     }
   }
