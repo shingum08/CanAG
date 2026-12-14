@@ -19,7 +19,7 @@ const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'
 const j = async (p, o) => { const r = await fetch(URL0 + p, o); if (!r.ok) throw new Error(`${p} ${r.status} ${(await r.text()).slice(0, 400)}`); return r.json(); };
 
 async function check() {
-  try { await j('/system_stats'); } catch (e) { throw new Error(`ComfyUI에 연결하지 못했습니다(${URL0}). ComfyUI를 켜고, 주소가 다르면 COMFY_URL을 지정해 주세요. (${e.message})`); }
+  try { await j('/system_stats'); } catch (e) { throw new Error(`ComfyUI에 연결하지 못했습니다(8188·8000 둘 다 응답 없음). ComfyUI가 켜져 있는지 확인해 주세요. 다른 번호를 쓰면  $env:COMFY_URL="http://127.0.0.1:번호"  로 알려 주세요.`); }
   const s = await j('/system_stats'); const dev = s.devices?.[0]; console.log('ComfyUI 연결됨 ·', dev ? `${dev.name} · VRAM ${(dev.vram_total / 2 ** 30).toFixed(1)}GB` : '');
   const ck = (await j('/object_info/CheckpointLoaderSimple')).CheckpointLoaderSimple.input.required.ckpt_name[0];
   const cn = (await j('/object_info/ControlNetLoader')).ControlNetLoader.input.required.control_net_name[0];
@@ -48,7 +48,7 @@ async function render(job, seed) {
     if (Date.now() - t0 > 10 * 60e3) throw new Error('10분 넘게 끝나지 않음'); }
 }
 
-await check();
+try { await check(); } catch (e) { console.log('\n✗ ' + e.message.replace(/ \(fetch failed\)/, '') + '\n'); process.exit(1); }
 if (!process.argv.includes('--check')) {
   fs.mkdirSync(path.join(OUT, 'out'), { recursive: true });
   const jobs = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, 'masks') });
