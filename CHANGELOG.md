@@ -165,3 +165,9 @@
 - 새 도구: three.js(진짜 입체 한글), opentype.js 2.x(글자를 선으로, `parse`로 읽음), rembg(MIT, 사람 오려내기). 글꼴 TTF는 `scripts/fonts/get.sh`로 받음(assets/fonts, git 제외).
 - Anthropic canvas-design 스킬(Apache-2.0)을 `vendor/anthropic-skills/`에 넣음.
 - check.mjs: `url` 옵션(http로 여는 페이지), 곡선 위 글자(textPath)는 줄바꿈 검사 제외. gallery.mjs: `--round M1`.
+
+## 2026-12-14 ComfyUI 재질 글자 도구(학교 PC)
+- `tools/comfy/`: masks.mjs(한글 제목 → 흑백 마스크, 단어 단위로만 줄바꿈), workflow.mjs(SDXL + xinsir ControlNet union promax, API 형식), run.mjs(로컬 ComfyUI에 주문·받기, `--check`로 연결·모델 확인). 설명은 `docs/ComfyUI-재질글자.md`.
+- `data/comfy/materials.json`: 재질 12가지 프롬프트 + 주제별 재질(컨셉 먼저).
+- `scripts/fonts/get.sh` → `get.mjs`(Windows에서도 돔).
+- sources.json tools에 SDXL·xinsir·ComfyUI·three·opentype·rembg 라이선스 기록(rembg 사람 오려내기 가중치는 확인 필요).

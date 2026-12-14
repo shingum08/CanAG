@@ -1,0 +1,61 @@
+// 학교 PC에서 ComfyUI(로컬, 127.0.0.1:8188)에 재질 글자를 한꺼번에 주문한다. 사용량(돈) 드는 API 없음 — 내 그래픽카드로만 돈다.
+//   1) ComfyUI를 켠다  2) node tools/comfy/run.mjs --check   (연결·모델 확인만)
+//   3) node tools/comfy/run.mjs --themes christmas,pets --seeds 2
+// 결과: workspace/comfy/out/<주제>-<재질>-<시드>.png  + made.json (git 제외 폴더)
+// 모델 파일 이름이 다르면 COMFY_CKPT, COMFY_CN 환경 변수로 알려 준다. 주소가 다르면 COMFY_URL.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { workflow, MODELS } from './workflow.mjs';
+import { makeMasks } from './masks.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const URL0 = process.env.COMFY_URL || 'http://127.0.0.1:8188';
+const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
+const OUT = path.resolve(ROOT, arg('out', 'workspace/comfy'));
+const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'), 'utf8'));
+const j = async (p, o) => { const r = await fetch(URL0 + p, o); if (!r.ok) throw new Error(`${p} ${r.status} ${(await r.text()).slice(0, 400)}`); return r.json(); };
+
+async function check() {
+  try { await j('/system_stats'); } catch (e) { throw new Error(`ComfyUI에 연결하지 못했습니다(${URL0}). ComfyUI를 켜고, 주소가 다르면 COMFY_URL을 지정해 주세요. (${e.message})`); }
+  const s = await j('/system_stats'); const dev = s.devices?.[0]; console.log('ComfyUI 연결됨 ·', dev ? `${dev.name} · VRAM ${(dev.vram_total / 2 ** 30).toFixed(1)}GB` : '');
+  const ck = (await j('/object_info/CheckpointLoaderSimple')).CheckpointLoaderSimple.input.required.ckpt_name[0];
+  const cn = (await j('/object_info/ControlNetLoader')).ControlNetLoader.input.required.control_net_name[0];
+  const ok1 = ck.includes(MODELS.ckpt), ok2 = cn.includes(MODELS.controlnet);
+  console.log(ok1 ? '✓' : '✗', 'SDXL 모델', MODELS.ckpt, ok1 ? '' : `\n   models/checkpoints 에 있는 것: ${ck.join(', ') || '(없음)'}`);
+  console.log(ok2 ? '✓' : '✗', 'ControlNet', MODELS.controlnet, ok2 ? '' : `\n   models/controlnet 에 있는 것: ${cn.join(', ') || '(없음)'}`);
+  if (!('SetUnionControlNetType' in (await j('/object_info')))) throw new Error('ComfyUI가 오래된 판입니다(SetUnionControlNetType 노드 없음). 업데이트해 주세요.');
+  if (!ok1 || !ok2) throw new Error('모델 파일 위치나 이름을 확인해 주세요(위 목록). 이름이 다르면 COMFY_CKPT / COMFY_CN 환경 변수로 알려 줄 수 있습니다.');
+}
+
+async function upload(file) {
+  const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(file)], { type: 'image/png' }), 'canag-' + path.basename(file)); fd.append('overwrite', 'true');
+  return (await j('/upload/image', { method: 'POST', body: fd })).name;
+}
+
+async function render(job, seed) {
+  const name = await upload(job.file); const mat = M.materials[job.mat];
+  const prompt = `${mat.prompt}, ${mat.bg}, centered composition, poster`;
+  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, prefix: `canag/${job.theme}-${job.mat}-${seed}` });
+  const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: wf, client_id: 'canag' }) });
+  const t0 = Date.now();
+  for (;;) { await new Promise((r) => setTimeout(r, 1500)); const h = await j('/history/' + prompt_id); const it = h[prompt_id];
+    if (it?.status?.status_str === 'error') throw new Error(JSON.stringify(it.status.messages).slice(0, 400));
+    const im = it && Object.values(it.outputs || {}).flatMap((o) => o.images || [])[0];
+    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${job.mat}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
+    if (Date.now() - t0 > 10 * 60e3) throw new Error('10분 넘게 끝나지 않음'); }
+}
+
+await check();
+if (!process.argv.includes('--check')) {
+  fs.mkdirSync(path.join(OUT, 'out'), { recursive: true });
+  const jobs = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, 'masks') });
+  const seeds = +arg('seeds', 1); const done = [];
+  console.log('주문', jobs.length * seeds, '장');
+  for (const job of jobs) for (let s = 1; s <= seeds; s++) {
+    try { const r = await render(job, 1000 + s); done.push({ ...job, seed: 1000 + s, ...r }); console.log('✓', path.basename(r.file), r.sec + '초'); }
+    catch (e) { console.log('✗', job.theme, job.mat, e.message); }
+  }
+  fs.writeFileSync(path.join(OUT, 'made.json'), JSON.stringify({ at: new Date().toISOString(), models: MODELS, items: done }, null, 1));
+  console.log('끝', done.length, '장 →', path.join(OUT, 'out'));
+}
