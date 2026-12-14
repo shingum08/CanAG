@@ -67,7 +67,9 @@ async function render(job, seed) {
     if (it?.status?.status_str === 'error') throw new Error(JSON.stringify(it.status.messages).slice(0, 400));
     const im = it && Object.values(it.outputs || {}).flatMap((o) => o.images || [])[0];
     if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${job.mat}-${job.layout}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
-    if (Date.now() - t0 > 10 * 60e3) throw new Error('10분 넘게 끝나지 않음'); }
+    const el = (Date.now() - t0) / 1000;
+    if (!it && Math.round(el) % 30 === 0) { try { const q = await j('/queue'); const run = (q.queue_running || []).some((x) => x[1] === prompt_id); console.log(`  … ${Math.round(el)}초 ${run ? '그리는 중' : '대기 줄에 있음'} (ComfyUI 검은 창에 진행 막대가 보이면 정상)`); } catch {} }
+    if (el > 25 * 60) throw new Error('25분 넘게 끝나지 않음 — ComfyUI 검은 창의 마지막 줄을 보내 주세요'); }
 }
 
 try { await check(); } catch (e) { console.log('\n✗ ' + e.message.replace(/ \(fetch failed\)/, '') + '\n'); process.exit(1); }
