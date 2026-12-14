@@ -24,10 +24,22 @@ async function check() {
   const ck = (await j('/object_info/CheckpointLoaderSimple')).CheckpointLoaderSimple.input.required.ckpt_name[0];
   const cn = (await j('/object_info/ControlNetLoader')).ControlNetLoader.input.required.control_net_name[0];
   const ok1 = ck.includes(MODELS.ckpt), ok2 = cn.includes(MODELS.controlnet);
-  console.log(ok1 ? '✓' : '✗', 'SDXL 모델', MODELS.ckpt, ok1 ? '' : `\n   models/checkpoints 에 있는 것: ${ck.join(', ') || '(없음)'}`);
-  console.log(ok2 ? '✓' : '✗', 'ControlNet', MODELS.controlnet, ok2 ? '' : `\n   models/controlnet 에 있는 것: ${cn.join(', ') || '(없음)'}`);
+  let fp = {}; try { fp = await j('/internal/folder_paths'); } catch {}
+  const dirCk = (fp.checkpoints || [])[0], dirCn = (fp.controlnet || [])[0];
+  console.log(ok1 ? '✓' : '✗', 'SDXL 모델', MODELS.ckpt, ok1 ? '' : `\n   넣을 폴더: ${dirCk || '(ComfyUI의 models\\checkpoints)'}\n   지금 있는 것: ${ck.join(', ') || '(없음)'}`);
+  console.log(ok2 ? '✓' : '✗', 'ControlNet', MODELS.controlnet, ok2 ? '' : `\n   넣을 폴더: ${dirCn || '(ComfyUI의 models\\controlnet)'}\n   지금 있는 것: ${cn.join(', ') || '(없음)'}`);
+  // --move: 다운로드 폴더에 받은 두 파일을 ComfyUI 모델 폴더로 옮긴다(같은 이름이 이미 있으면 건드리지 않음)
+  if (process.argv.includes('--move') && (!ok1 || !ok2)) {
+    const dl = path.join(process.env.USERPROFILE || process.env.HOME || '', 'Downloads');
+    const mv = (src, dir, name) => { const a = path.join(dl, src), b = dir && path.join(dir, name);
+      if (!b) return console.log('  옮길 폴더를 모름:', name); if (fs.existsSync(b)) return console.log('  이미 있음:', b); if (!fs.existsSync(a)) return console.log('  다운로드 폴더에 없음:', a);
+      fs.mkdirSync(dir, { recursive: true }); try { fs.renameSync(a, b); } catch { fs.copyFileSync(a, b); fs.unlinkSync(a); } console.log('  옮김:', b); };
+    if (!ok1) mv('sd_xl_base_1.0.safetensors', dirCk, MODELS.ckpt);
+    if (!ok2) mv('diffusion_pytorch_model_promax.safetensors', dirCn, MODELS.controlnet);
+    console.log('  → 옮겼으면 ComfyUI를 한 번 껐다 켜거나, 화면에서 R(새로고침)을 누른 뒤 다시 --check 해 주세요.');
+  }
   if (!('SetUnionControlNetType' in (await j('/object_info')))) throw new Error('ComfyUI가 오래된 판입니다(SetUnionControlNetType 노드 없음). 업데이트해 주세요.');
-  if (!ok1 || !ok2) throw new Error('모델 파일 위치나 이름을 확인해 주세요(위 목록). 이름이 다르면 COMFY_CKPT / COMFY_CN 환경 변수로 알려 줄 수 있습니다.');
+  if (!ok1 || !ok2) throw new Error(process.argv.includes('--move') ? '모델을 옮긴 뒤 다시 확인해 주세요.' : '모델이 아직 ComfyUI 폴더에 없습니다. 다운로드 폴더에서 옮기려면:  node tools/comfy/run.mjs --check --move');
 }
 
 async function upload(file) {
