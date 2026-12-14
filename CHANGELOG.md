@@ -172,3 +172,4 @@
 - `scripts/fonts/get.sh` → `get.mjs`(Windows에서도 돔).
 - sources.json tools에 SDXL·xinsir·ComfyUI·three·opentype·rembg 라이선스 기록(rembg 사람 오려내기 가중치는 확인 필요).
 - (12/14 오후) 학교 PC 첫 실행: 재질 글자 8장 모두 한글이 읽힘. 벨벳 → 굵은 글꼴 + 주제 색(`materials.json` colors), 마스크 짧은 줄 키우기. `tools/comfy/poster.mjs`: 재질 글자 → 정보 얹은 포스터 + 검수. `--move`로 모델을 ComfyUI가 읽는 폴더로 옮김.
+- (12/14) `tools/comfy/setup-d.ps1`: D 드라이브에 ComfyUI 포터블판 설치 + 모델 옮기기 + Manager + 글자 지우기 도구(inpaint 노드·LaMa) + 바탕화면 켜기. 라이선스 sources.json에 기록.

@@ -11,7 +11,20 @@
 3. `tools/comfy/run.mjs`: ComfyUI(127.0.0.1:8188)에 주문하고, 결과를 `workspace/comfy/out/`에 받는다. 이 폴더는 git에 올리지 않는다.
 4. 주제에 맞는 재질은 `data/comfy/materials.json`의 `themes`에 정해 둔다(컨셉 먼저). 예: 크리스마스는 눈·뜨개, 반려동물은 털, 와인은 벨벳.
 
-## 처음 한 번
+## D 드라이브 설치 (12/14 운영자 요청)
+C 드라이브 대신 D 드라이브에 포터블판을 둔다. CanAG 폴더의 PowerShell에서 실행한다.
+```
+git pull
+powershell -ExecutionPolicy Bypass -File tools\comfy\setup-d.ps1
+```
+- `D:\ComfyUI\ComfyUI_windows_portable`에 설치한다.
+- 데스크톱 앱 폴더에 있던 모델 두 개를 D로 옮긴다.
+- ComfyUI-Manager를 켠다.
+- 글자 지우기 도구(inpaint 노드 + LaMa)를 설치한다.
+- 바탕화면에 "CanAG ComfyUI 켜기" 바로가기를 만든다.
+- 여러 번 돌려도 된다. 이미 된 단계는 건너뛴다.
+
+## 처음 한 번 (데스크톱 앱, 예전 방식)
 1. ComfyUI를 설치한다(데스크톱 앱 권장).
 2. 받은 모델 두 개를 옮긴다.
    - `sd_xl_base_1.0.safetensors` → `ComfyUI\models\checkpoints\`
