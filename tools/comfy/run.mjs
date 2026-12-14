@@ -84,11 +84,13 @@ if (!process.argv.includes('--check')) {
   const scene = process.argv.includes('--scene');
   const groups = scene ? Object.entries(M.scenes || {}).filter(([t]) => all.some((j) => j.theme === t)).map(([t, v]) => t + '|' + v.mat) : [...new Set(all.map((j) => j.theme + '|' + j.mat))];
   console.log('주문', groups.length * seeds, '장', scene ? '· 장면 속 글자' : '· 구도 ' + layouts.join(', '));
-  for (const gk of groups) for (let s = 1; s <= seeds; s++) {
+  outer: for (const gk of groups) for (let s = 1; s <= seeds; s++) {
     const lays = scene ? M.scenes[gk.split('|')[0]].layouts : layouts;
     const lay = lays[(s - 1) % lays.length]; const job0 = all.find((j) => j.theme + '|' + j.mat === gk && j.layout === lay); if (!job0) { console.log('✗ 마스크 없음', gk, lay); continue; } const job = { ...job0, scene };
     try { const r = await render(job, 1000 + s); done.push({ ...job, seed: 1000 + s, ...r }); console.log('✓', path.basename(r.file), r.sec + '초'); }
-    catch (e) { console.log('✗', job.theme, job.mat, e.message); }
+    catch (e) { const why = e.cause ? ` (${e.cause.code || e.cause.message})` : ''; console.log('✗', job.theme, job.mat, e.message + why);
+      // 연결 자체가 끊겼으면 나머지도 다 실패하니 멈춘다
+      try { await fetch(URL0 + '/system_stats', { signal: AbortSignal.timeout(3000) }); } catch { console.log('\n✗ ComfyUI 연결이 끊겼습니다. ComfyUI 검은 창이 닫혔거나 멈췄는지 봐 주세요(마지막 줄을 보내 주시면 원인을 찾겠습니다).'); break outer; } }
   }
   fs.writeFileSync(path.join(OUT, 'made.json'), JSON.stringify({ at: new Date().toISOString(), models: MODELS, items: done }, null, 1));
   console.log('끝', done.length, '장 →', path.join(OUT, 'out'));
