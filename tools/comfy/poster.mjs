@@ -12,7 +12,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 const DIR = path.resolve(ROOT, arg('dir', 'workspace/comfy'));
 const made = JSON.parse(fs.readFileSync(path.join(DIR, 'made.json'), 'utf8')).items;
-const T = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/themes100.json'), 'utf8')).themes.map((t) => [t.id, t]));
+const T = Object.fromEntries(['themes100.json', 'themes-extra.json'].flatMap((f) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates', f), 'utf8')).themes; } catch { return []; } }).map((t) => [t.id, t]));
 const OUT = path.join(DIR, 'posters'); fs.mkdirSync(path.join(OUT, 'html'), { recursive: true });
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -26,6 +26,18 @@ function infoBlock(t, style) {
     <div class="ab" style="left:70px;right:70px;bottom:62px;display:flex;align-items:flex-end;gap:36px;color:#fff;white-space:normal">
       ${big ? `<div style="font:400 120px/0.9 'Anton','Noto Sans KR';white-space:nowrap">${esc(big)}</div>` : ''}
       <div style="font:700 30px/1.45 'Noto Sans KR'">${esc(rest || (big ? '' : d))}${rest || !big ? '<br>' : ''}${esc(t.place || '')}${t.price ? ' · ' + esc(t.price) : ''}<br><span style="font-weight:400;opacity:.9">${esc(t.sub || '')}</span></div></div>`;
+  // classic: 클래식 공연 — 아래 짙은 그라데이션 위에 가운데 정렬 명조, 가는 선, 프로그램
+  if (style === 'classic') return `<div class="ab" style="left:0;right:0;bottom:0;height:330px;background:linear-gradient(180deg,rgba(8,6,4,0),rgba(8,6,4,.9) 40%)"></div>
+    <div class="ab" style="left:0;right:0;bottom:66px;text-align:center;color:#f3e7cf;white-space:normal">
+      <div style="font:700 26px 'Noto Serif KR';letter-spacing:.42em">${esc(t.sub || '')}</div>
+      <div style="width:220px;margin:18px auto;border-top:1px solid #c9a96a"></div>
+      <div style="font:400 28px/1.6 'Noto Serif KR'">${esc((t.items || []).slice(0, 3).join('  ·  '))}</div>
+      <div style="font:700 30px/1.6 'Noto Serif KR';margin-top:8px">${esc(t.date || '')}  |  ${esc(t.place || '')}</div></div>`;
+  // gallery: 미술관 — 왼쪽 정렬, 작은 산세리프, 전시 라벨처럼 칸 나눔
+  if (style === 'gallery') return `<div class="ab" style="left:56px;right:56px;bottom:52px;background:rgba(250,250,248,.94);color:#151515;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:0;font:400 22px/1.5 'Noto Sans KR'">
+      <div style="padding:22px 24px;border-right:1px solid #151515"><b style="font:700 30px/1.3 'Noto Sans KR'">${esc(t.sub || '')}</b><br>${esc(t.desc || '')}</div>
+      <div style="padding:22px 24px;border-right:1px solid #151515"><span style="font:700 16px 'Space Mono';letter-spacing:.12em">DATE</span><br><b style="font-size:26px">${esc(big || d)}</b><br>${esc(rest)}</div>
+      <div style="padding:22px 24px"><span style="font:700 16px 'Space Mono';letter-spacing:.12em">PLACE</span><br><b style="font-size:26px">${esc(t.place || '')}</b><br>${esc(t.price || '')}</div></div>`;
   if (style === 'ticket') return `<div class="ab" style="left:60px;right:60px;bottom:56px;height:170px;background:#f6f1e7;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.35);display:flex;align-items:center;color:#1c1a18">
     <div style="width:300px;text-align:center;font:400 78px/1 'Anton','Noto Sans KR'">${esc(big || '')}</div>
     <div style="height:120px;border-left:3px dashed #1c1a18;opacity:.5"></div>
@@ -35,7 +47,7 @@ function infoBlock(t, style) {
 function html(t, img, style = 'plain') {
   const info = [t.date, t.place, t.price].filter(Boolean);
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Space+Mono:wght@700&family=Anton&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@400;700&family=Space+Mono:wght@700&family=Anton&display=swap">
 <style>html,body{margin:0}section.tpl{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Noto Sans KR',sans-serif;word-break:keep-all}
 .bg{position:absolute;inset:0;background:url('${img}') center/cover}.ab{position:absolute;white-space:nowrap}
 .en{left:0;right:0;top:64px;text-align:center;font:700 30px 'Space Mono';letter-spacing:.32em}
@@ -62,7 +74,7 @@ for (const it of made) {
   const t = T[it.theme]; if (!t || !fs.existsSync(it.file)) continue;
   const id = path.basename(it.file, '.png'); const f = path.join(OUT, 'html', id + '.html');
   const img = 'data:image/png;base64,' + fs.readFileSync(it.file).toString('base64');
-  const style = arg('style') || STYLES[hash(id) % STYLES.length]; fs.writeFileSync(f, html(t, img, style));
+  const style = arg('style') || it.posterStyle || STYLES[hash(id) % STYLES.length]; fs.writeFileSync(f, html(t, img, style));
   const pg = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   await pg.goto('file:///' + f.replace(/\\/g, '/'), { waitUntil: 'networkidle' }); await pg.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 30000 });
   await pg.evaluate(() => document.fonts.ready); await pg.locator('section.tpl').screenshot({ path: path.join(OUT, id + '.png') }); await pg.close();

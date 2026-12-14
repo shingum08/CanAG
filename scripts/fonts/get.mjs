@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../assets/fonts');
-export const FONT_SRC = ['ofl/blackhansans/BlackHanSans-Regular.ttf', 'ofl/jua/Jua-Regular.ttf', 'ofl/dohyeon/DoHyeon-Regular.ttf', 'ofl/delagothicone/DelaGothicOne-Regular.ttf', 'ofl/bagelfatone/BagelFatOne-Regular.ttf', 'ofl/anton/Anton-Regular.ttf', 'ofl/shrikhand/Shrikhand-Regular.ttf', 'ofl/gaegu/Gaegu-Bold.ttf', 'ofl/nanumbrushscript/NanumBrushScript-Regular.ttf', 'ofl/songmyung/SongMyung-Regular.ttf'];
+export const FONT_SRC = ['ofl/blackhansans/BlackHanSans-Regular.ttf', 'ofl/jua/Jua-Regular.ttf', 'ofl/dohyeon/DoHyeon-Regular.ttf', 'ofl/delagothicone/DelaGothicOne-Regular.ttf', 'ofl/bagelfatone/BagelFatOne-Regular.ttf', 'ofl/anton/Anton-Regular.ttf', 'ofl/shrikhand/Shrikhand-Regular.ttf', 'ofl/gaegu/Gaegu-Bold.ttf', 'ofl/nanumbrushscript/NanumBrushScript-Regular.ttf', 'ofl/songmyung/SongMyung-Regular.ttf', 'ofl/nanummyeongjo/NanumMyeongjo-ExtraBold.ttf'];
 export async function getFonts() {
   fs.mkdirSync(DIR, { recursive: true });
   for (const f of FONT_SRC) { const out = path.join(DIR, path.basename(f)); if (fs.existsSync(out)) continue;

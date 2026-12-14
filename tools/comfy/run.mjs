@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { workflow, MODELS } from './workflow.mjs';
-import { makeMasks, LAYOUTS } from './masks.mjs';
+import { makeMasks, makeSceneMasks, LAYOUTS } from './masks.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 // 포터블판은 8188, 데스크톱 앱은 8000을 쓴다. 둘 다 찾아본다.
@@ -59,15 +59,15 @@ async function upload(file) {
 async function render(job, seed) {
   const name = await upload(job.file); const mat = M.materials[job.mat];
   const color = (M.colors || {})[job.theme] || mat.defaultColor || ''; const fill = (x) => x.replaceAll('{color}', color);
-  const sc = job.scene && (M.scenes || {})[job.theme];
+  const sc = job.sceneId && M.scenes[job.sceneId];
   const prompt = sc ? `${sc.prompt}, poster composition, rich detailed scene` : `${fill(mat.prompt)}, ${fill(mat.bg)}, centered composition, poster`;
-  const wf = workflow({ mask: name, prompt, negative: sc?.negative ? `${M.negative}, ${sc.negative}` : M.negative, type: mat.type, seed, ...(sc ? { strength: 1.0, end: 0.9 } : {}), prefix: `canag/${job.theme}-${sc ? 'scene' : job.mat}-${job.layout}-${seed}` });
+  const wf = workflow({ mask: name, prompt, negative: sc?.negative ? `${M.negative}, ${sc.negative}` : M.negative, type: (sc && sc.type) || mat.type, seed, ...(sc ? { strength: 1.0, end: 0.9 } : {}), prefix: `canag/${sc ? job.sceneId : job.theme + '-' + job.mat}-${job.layout}-${seed}` });
   const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: wf, client_id: 'canag' }) });
   const t0 = Date.now();
   for (;;) { await new Promise((r) => setTimeout(r, 1500)); const h = await j('/history/' + prompt_id); const it = h[prompt_id];
     if (it?.status?.status_str === 'error') throw new Error(JSON.stringify(it.status.messages).slice(0, 400));
     const im = it && Object.values(it.outputs || {}).flatMap((o) => o.images || [])[0];
-    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${sc ? 'scene' : job.mat}-${job.layout}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
+    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${sc ? (job.sceneId.includes('-') && job.sceneId !== job.theme ? job.sceneId : job.theme + '-scene') : job.theme + '-' + job.mat}-${job.layout}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
     const el = (Date.now() - t0) / 1000;
     if (!it && Math.round(el) % 30 === 0) { try { const q = await j('/queue'); const run = (q.queue_running || []).some((x) => x[1] === prompt_id); console.log(`  … ${Math.round(el)}초 ${run ? '그리는 중' : '대기 줄에 있음'} (ComfyUI 검은 창에 진행 막대가 보이면 정상)`); } catch {} }
     if (el > 25 * 60) throw new Error('25분 넘게 끝나지 않음 — ComfyUI 검은 창의 마지막 줄을 보내 주세요'); }
@@ -76,19 +76,25 @@ async function render(job, seed) {
 try { await check(); } catch (e) { console.log('\n✗ ' + e.message.replace(/ \(fetch failed\)/, '') + '\n'); process.exit(1); }
 if (!process.argv.includes('--check')) {
   fs.mkdirSync(path.join(OUT, 'out'), { recursive: true });
-  // 구도: 시드마다 다른 구도(1번째 center, 2번째 left, 3번째 arc, 4번째 tilt). --layouts로 고를 수 있다
-  const layouts = arg('layouts', LAYOUTS.join(',')).split(',');
-  const all = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, process.argv.includes('--scene') ? 'masks-sharp' : 'masks'), layouts, sharp: process.argv.includes('--scene') });
-  const seeds = +arg('seeds', 1); const done = [];
-  // --scene: 글자가 장면 속 물건이 되는 주문(materials.json scenes). 주제마다 정한 재질·구도만 쓴다
-  const scene = process.argv.includes('--scene');
-  const groups = scene ? Object.entries(M.scenes || {}).filter(([t]) => all.some((j) => j.theme === t)).map(([t, v]) => t + '|' + v.mat) : [...new Set(all.map((j) => j.theme + '|' + j.mat))];
-  console.log('주문', groups.length * seeds, '장', scene ? '· 장면 속 글자' : '· 구도 ' + layouts.join(', '));
-  outer: for (const gk of groups) for (let s = 1; s <= seeds; s++) {
-    const lays = scene ? M.scenes[gk.split('|')[0]].layouts : layouts;
-    const lay = lays[(s - 1) % lays.length]; const job0 = all.find((j) => j.theme + '|' + j.mat === gk && j.layout === lay); if (!job0) { console.log('✗ 마스크 없음', gk, lay); continue; } const job = { ...job0, scene };
+  const scene = process.argv.includes('--scene'); const seeds = +arg('seeds', 1); const done = [];
+  const want = arg('themes') ? arg('themes').split(',') : null; const wantIds = arg('scenes') ? arg('scenes').split(',') : null;
+  let groups; // 그룹마다 시드 수만큼 그린다
+  if (scene) { // --scene: 글자가 장면 속 물건이 되는 주문(materials.json scenes). 장면마다 글꼴·구도·포스터 모양이 정해져 있다
+    const ids = Object.entries(M.scenes || {}).filter(([id, v]) => (wantIds ? wantIds.includes(id) : !want || want.includes(v.theme || id))).map(([id]) => id);
+    const all = await makeSceneMasks({ ids, out: path.join(OUT, 'masks-scene') });
+    groups = ids.map((id) => ({ name: id, pick: (s) => { const lays = M.scenes[id].layouts; const lay = lays[(s - 1) % lays.length]; return all.find((j) => j.sceneId === id && j.layout === lay); } }));
+    console.log('주문', groups.length * seeds, '장 · 장면 속 글자:', ids.join(', '));
+  } else { // 구도: 시드마다 다른 구도(1번째 center, 2번째 left, 3번째 arc, 4번째 tilt). --layouts로 고를 수 있다
+    const layouts = arg('layouts', LAYOUTS.join(',')).split(',');
+    const all = await makeMasks({ themes: want, out: path.join(OUT, 'masks'), layouts });
+    const keys = [...new Set(all.map((j) => j.theme + '|' + j.mat))];
+    groups = keys.map((k) => ({ name: k, pick: (s) => all.find((j) => j.theme + '|' + j.mat === k && j.layout === layouts[(s - 1) % layouts.length]) }));
+    console.log('주문', groups.length * seeds, '장 · 구도', layouts.join(', '));
+  }
+  outer: for (const g of groups) for (let s = 1; s <= seeds; s++) {
+    const job = g.pick(s); if (!job) { console.log('✗ 마스크 없음', g.name); continue; }
     try { const r = await render(job, 1000 + s); done.push({ ...job, seed: 1000 + s, ...r }); console.log('✓', path.basename(r.file), r.sec + '초'); }
-    catch (e) { const why = e.cause ? ` (${e.cause.code || e.cause.message})` : ''; console.log('✗', job.theme, job.mat, e.message + why);
+    catch (e) { const why = e.cause ? ` (${e.cause.code || e.cause.message})` : ''; console.log('✗', g.name, e.message + why);
       // 연결 자체가 끊겼으면 나머지도 다 실패하니 멈춘다
       try { await fetch(URL0 + '/system_stats', { signal: AbortSignal.timeout(3000) }); } catch { console.log('\n✗ ComfyUI 연결이 끊겼습니다. ComfyUI 검은 창이 닫혔거나 멈췄는지 봐 주세요(마지막 줄을 보내 주시면 원인을 찾겠습니다).'); break outer; } }
   }

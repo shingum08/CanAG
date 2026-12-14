@@ -16,7 +16,7 @@ export const W = 896, H = 1152;
 // 재질마다 어울리는 글꼴: 통통한 재질은 둥근 글꼴, 네온·크롬은 굵은 고딕
 const FONT_FOR = { snow: 'Jua-Regular.ttf', ice: 'BlackHanSans-Regular.ttf', fur: 'Jua-Regular.ttf', velvet: 'Jua-Regular.ttf', knit: 'Jua-Regular.ttf', balloon: 'BagelFatOne-Regular.ttf', chrome: 'BlackHanSans-Regular.ttf', flower: 'Jua-Regular.ttf', 'neon-glass': 'Jua-Regular.ttf', smoke: 'BlackHanSans-Regular.ttf', wood: 'DoHyeon-Regular.ttf', fire: 'BlackHanSans-Regular.ttf' };
 
-const lines = (s) => { const w = s.split(/\s+/).filter(Boolean); if (w.length <= 1 || [...s].length <= 5) return [s]; let best = null; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '); const d = Math.abs(a.length - b.length); if (!best || d < best[0]) best = [d, [a, b]]; } return best[1]; };
+const lines = (s) => { const w = s.split(/\s+/).filter(Boolean); if (w.length <= 1) return [s]; /* 띄어쓰기가 있으면 짧아도 두 줄로(글자를 크게) */ let best = null; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '); const d = Math.abs(a.length - b.length); if (!best || d < best[0]) best = [d, [a, b]]; } return best[1]; };
 
 // 구도(layout) 4가지: 같은 재질이라도 판 구성이 달라지게(운영자: 구도·밀도까지 봐야 함)
 //  center 가운데 두 줄 · left 왼쪽 정렬로 크게(판의 70%를 채움) · arc 위로 휜 한 줄 · tilt 원근으로 기울인 두 줄
@@ -46,9 +46,25 @@ export function maskSVG(text, fontFile, soft, layout = 'center') {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feMorphology operator="dilate" radius="${soft ? 6 : 0}"/><feGaussianBlur stdDeviation="${soft ? 14 : 0}"/></filter></defs><rect width="100%" height="100%" fill="#000"/><g fill="#fff" ${soft ? 'filter="url(#b)"' : ''}>${g}</g>${soft ? `<g fill="#fff" opacity=".55">${g}</g>` : ''}</svg>`;
 }
 
+export const loadThemes = () => ['themes100.json', 'themes-extra.json'].flatMap((f) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates', f), 'utf8')).themes; } catch { return []; } });
+
+// 장면 주문용 마스크: 장면마다 글꼴·구도가 다르다(materials.json scenes). 획이 뭉개지지 않게 날카롭게.
+export async function makeSceneMasks({ ids, out }) {
+  await getFonts();
+  const T = Object.fromEntries(loadThemes().map((t) => [t.id, t]));
+  const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'), 'utf8'));
+  fs.mkdirSync(out, { recursive: true }); const b = await openBrowser(); const pg = await b.newPage({ viewport: { width: W, height: H } }); const made = [];
+  for (const id of ids) { const sc = M.scenes[id]; const theme = sc.theme || id; const t = T[theme]; if (!t) { console.log('주제 없음', theme); continue; }
+    const type = sc.type || M.materials[sc.mat].type;
+    for (const layout of sc.layouts) { const file = path.join(out, `${id}-${layout}.png`);
+      await pg.setContent(`<body style="margin:0">${maskSVG(t.ko, sc.font || FONT_FOR[sc.mat] || 'Jua-Regular.ttf', false, layout)}</body>`); await pg.screenshot({ path: file });
+      made.push({ sceneId: id, theme, ko: t.ko, en: t.en, mat: sc.mat, type, layout, file, posterStyle: sc.poster }); } }
+  await b.close(); return made;
+}
+
 export async function makeMasks({ themes, out, layouts = ['center'], sharp = false }) {
   await getFonts();
-  const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/themes100.json'), 'utf8')).themes;
+  const T = loadThemes();
   const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'), 'utf8'));
   fs.mkdirSync(out, { recursive: true }); const b = await openBrowser(); const pg = await b.newPage({ viewport: { width: W, height: H } }); const made = [];
   for (const t of T) {

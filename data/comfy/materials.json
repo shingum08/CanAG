@@ -324,6 +324,82 @@
     "arc"
    ],
    "prompt": "3d letters made of soft cream fluffy fur standing on a cozy living room rug, a small puppy and a kitten resting next to the letters, warm afternoon window light, plants and cushions in the background, heartwarming, photograph, photorealistic"
+  },
+  "classical-violin": {
+   "theme": "classical",
+   "mat": "wood",
+   "type": "depth",
+   "font": "NanumMyeongjo-ExtraBold.ttf",
+   "layouts": [
+    "left",
+    "center"
+   ],
+   "poster": "classic",
+   "prompt": "elegant 3d serif letters carved from glossy honey-colored violin maple wood with flamed grain, thin steel strings stretched across the letters, resting on deep black velvet, a single warm spotlight from above, dust particles in the light beam, luxurious, cinematic still life photograph, photorealistic, highly detailed"
+  },
+  "classical-hall": {
+   "theme": "classical",
+   "mat": "velvet",
+   "type": "depth",
+   "font": "NanumMyeongjo-ExtraBold.ttf",
+   "layouts": [
+    "arc",
+    "left"
+   ],
+   "poster": "classic",
+   "prompt": "monumental 3d serif letters of white carrara marble with thin gold veins standing on the stage of a grand classical concert hall, rows of red velvet seats, crystal chandeliers, warm golden stage lights, a grand piano in soft focus, elegant, cinematic photograph, photorealistic",
+   "negative": "people faces"
+  },
+  "art-chrome": {
+   "theme": "modern-art",
+   "mat": "chrome",
+   "type": "depth",
+   "font": "BlackHanSans-Regular.ttf",
+   "layouts": [
+    "left",
+    "tilt"
+   ],
+   "poster": "gallery",
+   "prompt": "huge glossy inflated chrome letters as a contemporary art sculpture installation in a bright white cube gallery, polished concrete floor reflecting the sculpture, two small visitors looking at it, soft skylight, minimal, museum photography, photorealistic",
+   "negative": "people faces close-up"
+  },
+  "art-paint": {
+   "theme": "modern-art",
+   "mat": "balloon",
+   "type": "depth",
+   "font": "BagelFatOne-Regular.ttf",
+   "layouts": [
+    "center",
+    "left"
+   ],
+   "poster": "gallery",
+   "prompt": "thick 3d letters made of glossy squeezed oil paint impasto in vivid primary colors, cobalt blue, cadmium yellow, and pink, each letter a different color, on a white canvas, palette knife texture, paint drips, top-down studio photograph, contemporary art, photorealistic",
+   "negative": "brush handle"
+  },
+  "swing-neon": {
+   "theme": "swing-party",
+   "mat": "neon-glass",
+   "type": "canny/lineart/anime_lineart/mlsd",
+   "font": "Jua-Regular.ttf",
+   "layouts": [
+    "arc",
+    "center"
+   ],
+   "poster": "ticket",
+   "prompt": "glowing retro neon tube sign letters in warm pink and golden yellow, mounted on an old red brick wall of a 1940s jazz club at night, neon light bloom and reflections, a small stage with a double bass and brass instruments below in soft focus, vintage, cinematic photograph, photorealistic"
+  },
+  "swing-brass": {
+   "theme": "swing-party",
+   "mat": "chrome",
+   "type": "depth",
+   "font": "BlackHanSans-Regular.ttf",
+   "layouts": [
+    "left",
+    "arc"
+   ],
+   "poster": "band",
+   "prompt": "3d letters made of polished golden brass like a trumpet and saxophone, standing on a 1940s ballroom stage, warm spotlights, golden confetti falling, big band music stands and a trumpet in soft focus behind, a dancing swing couple silhouette in the background, festive, cinematic photograph, photorealistic",
+   "negative": "people faces close-up"
   }
  }
 }
