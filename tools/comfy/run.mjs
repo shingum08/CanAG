@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { workflow, MODELS } from './workflow.mjs';
-import { makeMasks } from './masks.mjs';
+import { makeMasks, LAYOUTS } from './masks.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 // 포터블판은 8188, 데스크톱 앱은 8000을 쓴다. 둘 다 찾아본다.
@@ -54,23 +54,27 @@ async function render(job, seed) {
   const name = await upload(job.file); const mat = M.materials[job.mat];
   const color = (M.colors || {})[job.theme] || mat.defaultColor || ''; const fill = (x) => x.replaceAll('{color}', color);
   const prompt = `${fill(mat.prompt)}, ${fill(mat.bg)}, centered composition, poster`;
-  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, prefix: `canag/${job.theme}-${job.mat}-${seed}` });
+  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, prefix: `canag/${job.theme}-${job.mat}-${job.layout}-${seed}` });
   const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: wf, client_id: 'canag' }) });
   const t0 = Date.now();
   for (;;) { await new Promise((r) => setTimeout(r, 1500)); const h = await j('/history/' + prompt_id); const it = h[prompt_id];
     if (it?.status?.status_str === 'error') throw new Error(JSON.stringify(it.status.messages).slice(0, 400));
     const im = it && Object.values(it.outputs || {}).flatMap((o) => o.images || [])[0];
-    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${job.mat}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
+    if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`); const f = path.join(OUT, 'out', `${job.theme}-${job.mat}-${job.layout}-${seed}.png`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); return { file: f, sec: Math.round((Date.now() - t0) / 1000), prompt }; }
     if (Date.now() - t0 > 10 * 60e3) throw new Error('10분 넘게 끝나지 않음'); }
 }
 
 try { await check(); } catch (e) { console.log('\n✗ ' + e.message.replace(/ \(fetch failed\)/, '') + '\n'); process.exit(1); }
 if (!process.argv.includes('--check')) {
   fs.mkdirSync(path.join(OUT, 'out'), { recursive: true });
-  const jobs = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, 'masks') });
+  // 구도: 시드마다 다른 구도(1번째 center, 2번째 left, 3번째 arc, 4번째 tilt). --layouts로 고를 수 있다
+  const layouts = arg('layouts', LAYOUTS.join(',')).split(',');
+  const all = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.join(OUT, 'masks'), layouts });
   const seeds = +arg('seeds', 1); const done = [];
-  console.log('주문', jobs.length * seeds, '장');
-  for (const job of jobs) for (let s = 1; s <= seeds; s++) {
+  const groups = [...new Set(all.map((j) => j.theme + '|' + j.mat))];
+  console.log('주문', groups.length * seeds, '장 · 구도', layouts.join(', '));
+  for (const gk of groups) for (let s = 1; s <= seeds; s++) {
+    const lay = layouts[(s - 1) % layouts.length]; const job = all.find((j) => j.theme + '|' + j.mat === gk && j.layout === lay);
     try { const r = await render(job, 1000 + s); done.push({ ...job, seed: 1000 + s, ...r }); console.log('✓', path.basename(r.file), r.sec + '초'); }
     catch (e) { console.log('✗', job.theme, job.mat, e.message); }
   }

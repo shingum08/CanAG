@@ -18,18 +18,35 @@ const FONT_FOR = { snow: 'Jua-Regular.ttf', ice: 'BlackHanSans-Regular.ttf', fur
 
 const lines = (s) => { const w = s.split(/\s+/).filter(Boolean); if (w.length <= 1 || [...s].length <= 5) return [s]; let best = null; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '); const d = Math.abs(a.length - b.length); if (!best || d < best[0]) best = [d, [a, b]]; } return best[1]; };
 
-export function maskSVG(text, fontFile, soft) {
+// 구도(layout) 4가지: 같은 재질이라도 판 구성이 달라지게(운영자: 구도·밀도까지 봐야 함)
+//  center 가운데 두 줄 · left 왼쪽 정렬로 크게(판의 70%를 채움) · arc 위로 휜 한 줄 · tilt 원근으로 기울인 두 줄
+export const LAYOUTS = ['center', 'left', 'arc', 'tilt'];
+export function maskSVG(text, fontFile, soft, layout = 'center') {
   const buf = fs.readFileSync(path.join(ROOT, 'assets/fonts', fontFile)); const font = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length));
-  const L = lines(text); const boxW = W * .84, boxH = H * .62 / L.length; const gap = H * .04;
-  const ps = L.map((l) => { const p = font.getPath(l, 0, 0, 100); const b = p.getBoundingBox(); const s = Math.min(boxW / (b.x2 - b.x1), boxH / (b.y2 - b.y1)); return { l, s, b }; });
-  const s0 = Math.min(...ps.map((p) => p.s)); // 짧은 줄은 조금 더 크게(최대 1.25배)
-  for (const p of ps) p.s = Math.min(p.s, s0 * 1.25);
-  const hs = ps.map((p) => (p.b.y2 - p.b.y1) * p.s); const tot = hs.reduce((a, b) => a + b, 0) + gap * (L.length - 1); let y = (H - tot) / 2;
-  const d = ps.map((p, i) => { const s = p.s; const w = (p.b.x2 - p.b.x1) * s; const x = (W - w) / 2 - p.b.x1 * s; const yy = y - p.b.y1 * s; y += hs[i] + gap; return font.getPath(p.l, x, yy, 100 * s).toPathData(2); }).join(' ');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feMorphology operator="dilate" radius="${soft ? 6 : 0}"/><feGaussianBlur stdDeviation="${soft ? 14 : 0}"/></filter></defs><rect width="100%" height="100%" fill="#000"/><path d="${d}" fill="#fff" ${soft ? 'filter="url(#b)"' : ''}/>${soft ? `<path d="${d}" fill="#fff" opacity=".55"/>` : ''}</svg>`;
+  const L = lines(text); const left = layout === 'left';
+  // 줄마다 크기: left는 줄마다 폭을 꽉 채운다(짧은 줄이 더 커짐), 나머지는 짧은 줄을 최대 1.25배까지
+  const boxW = W * (left ? .9 : .84), boxH = H * (left ? .36 : .62 / L.length); const gap = H * (left ? .02 : .04);
+  const ps = L.map((l) => { const p = font.getPath(l, 0, 0, 100); const b = p.getBoundingBox(); return { l, b, s: Math.min(boxW / (b.x2 - b.x1), boxH / (b.y2 - b.y1)) }; });
+  if (!left) { const s0 = Math.min(...ps.map((p) => p.s)); for (const p of ps) p.s = Math.min(p.s, s0 * 1.25); }
+  const arc = layout === 'arc' && L.length > 1; // arc: 첫 줄은 위로 휜 호, 둘째 줄은 크게 곧게
+  if (arc) ps[1].s = Math.min(W * .9 / (ps[1].b.x2 - ps[1].b.x1), H * .34 / (ps[1].b.y2 - ps[1].b.y1));
+  const hs = ps.map((p) => (p.b.y2 - p.b.y1) * p.s); const tot = hs.reduce((a, b) => a + b, 0) + gap * (L.length - 1);
+  let y = left ? H * .12 : (H - tot) / 2 + (arc ? H * .06 : 0); const parts = [];
+  ps.forEach((p, i) => { const s = p.s; const w = (p.b.x2 - p.b.x1) * s;
+    if (arc && i === 0) { // 글자마다 호 위에 돌려 놓기
+      const chars = [...p.l]; const adv = chars.map((c) => font.getAdvanceWidth(c, 100 * s)); const totw = adv.reduce((a, b) => a + b, 0); const span = .7;
+      const R = totw / span, cx = W / 2, cy = y + hs[i] + R * .92; let acc = 0;
+      chars.forEach((c, k) => { const mid = acc + adv[k] / 2; acc += adv[k]; if (c === ' ') return; const th = -span / 2 + (mid / totw) * span;
+        const gx = cx + R * Math.sin(th), gy = cy - R * Math.cos(th);
+        parts.push(`<path d="${font.getPath(c, -adv[k] / 2, 0, 100 * s).toPathData(2)}" transform="translate(${gx.toFixed(1)} ${gy.toFixed(1)}) rotate(${(th * 180 / Math.PI).toFixed(2)})"/>`); });
+    } else { const x = left ? W * .05 - p.b.x1 * s : (W - w) / 2 - p.b.x1 * s; parts.push(`<path d="${font.getPath(p.l, x, y - p.b.y1 * s, 100 * s).toPathData(2)}"/>`); }
+    y += hs[i] + gap; });
+  let g = parts.join('');
+  if (layout === 'tilt') g = `<g transform="translate(${W / 2} ${H / 2}) rotate(-9) skewX(-8) scale(.92) translate(${-W / 2} ${-H / 2})">${g}</g>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feMorphology operator="dilate" radius="${soft ? 6 : 0}"/><feGaussianBlur stdDeviation="${soft ? 14 : 0}"/></filter></defs><rect width="100%" height="100%" fill="#000"/><g fill="#fff" ${soft ? 'filter="url(#b)"' : ''}>${g}</g>${soft ? `<g fill="#fff" opacity=".55">${g}</g>` : ''}</svg>`;
 }
 
-export async function makeMasks({ themes, out }) {
+export async function makeMasks({ themes, out, layouts = ['center'] }) {
   await getFonts();
   const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/themes100.json'), 'utf8')).themes;
   const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/materials.json'), 'utf8'));
@@ -37,15 +54,16 @@ export async function makeMasks({ themes, out }) {
   for (const t of T) {
     if (themes && !themes.includes(t.id)) continue; const mats = M.themes[t.id]; if (!mats) continue;
     for (const mat of mats) {
-      const type = M.materials[mat].type; const soft = type === 'depth'; const file = path.join(out, `${t.id}-${mat}.png`);
-      await pg.setContent(`<body style="margin:0">${maskSVG(t.ko, FONT_FOR[mat] || 'Jua-Regular.ttf', soft)}</body>`); await pg.screenshot({ path: file });
-      made.push({ theme: t.id, ko: t.ko, en: t.en, mat, type, file });
+      const type = M.materials[mat].type; const soft = type === 'depth';
+      for (const layout of layouts) { const file = path.join(out, `${t.id}-${mat}-${layout}.png`);
+        await pg.setContent(`<body style="margin:0">${maskSVG(t.ko, FONT_FOR[mat] || 'Jua-Regular.ttf', soft, layout)}</body>`); await pg.screenshot({ path: file });
+        made.push({ theme: t.id, ko: t.ko, en: t.en, mat, type, layout, file }); }
     }
   }
   await b.close(); return made;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const made = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.resolve(ROOT, arg('out', 'workspace/comfy/masks')) });
+  const made = await makeMasks({ themes: arg('themes') ? arg('themes').split(',') : null, out: path.resolve(ROOT, arg('out', 'workspace/comfy/masks')), layouts: arg('layouts', LAYOUTS.join(',')).split(',') });
   console.log('마스크', made.length, '장');
 }

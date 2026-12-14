@@ -26,7 +26,7 @@
   "velvet": {
    "ko": "벨벳",
    "type": "depth",
-   "prompt": "3d letters covered in rich {color} crushed velvet fabric, soft plush sheen, luxury, draped velvet cloth around, warm soft spotlight, elegant, photorealistic",
+   "prompt": "3d letters covered in rich {color} crushed velvet fabric, soft plush sheen, warm spotlight shining on the letters, high contrast, luxury, elegant, photorealistic",
    "bg": "smooth draped {color} velvet cloth background, softly lit",
    "defaultColor": "deep burgundy"
   },
@@ -40,9 +40,9 @@
   "balloon": {
    "ko": "풍선",
    "type": "depth",
-   "prompt": "3d inflatable balloon letters, glossy latex, shiny highlights, puffy rounded, floating, cheerful, studio photography, photorealistic",
+   "prompt": "3d inflatable foil balloon letters, {color}, glossy metallic latex, shiny highlights, puffy rounded, cheerful party, studio photography, photorealistic",
    "bg": "bright solid color background",
-   "defaultColor": "bright"
+   "defaultColor": "each letter a different bright color"
   },
   "chrome": {
    "ko": "크롬",
@@ -67,10 +67,11 @@
   },
   "smoke": {
    "ko": "연기",
-   "type": "depth",
-   "prompt": "letters formed from swirling soft smoke and mist, ethereal, backlit, dark background, photorealistic",
+   "type": "canny/lineart/anime_lineart/mlsd",
+   "prompt": "glowing white smoke and mist tracing the shapes of the letters, wisps of smoke, ethereal, backlit, high contrast, photorealistic",
    "bg": "black background",
-   "defaultColor": "white"
+   "defaultColor": "white",
+   "_상태": "12/14 1차: depth로는 연기가 글자를 가려 읽기 어려움 → 선(canny) 방식으로 다시 시험"
   },
   "wood": {
    "ko": "나무",
@@ -122,8 +123,7 @@
    "fur"
   ],
   "kids-day": [
-   "balloon",
-   "fur"
+   "balloon"
   ],
   "circus": [
    "balloon"
@@ -219,8 +219,8 @@
    "fire"
   ],
   "halloween": [
-   "smoke",
-   "fire"
+   "fire",
+   "smoke"
   ],
   "ceramics": [
    "wood"
@@ -246,7 +246,7 @@
   "theater": "theater red",
   "sleep-tips": "lavender",
   "fashion": "black",
-  "kids-day": "rainbow colored",
+  "kids-day": "each letter a different bright color, rainbow",
   "circus": "red and yellow",
   "donut": "pink and chocolate",
   "gelato": "pastel mint and pink",
@@ -255,5 +255,20 @@
   "bingsu": "milky white and red bean",
   "coffee": "warm coffee brown",
   "knitting": "mustard yellow"
+ },
+ "_1차평가": {
+  "좋음": [
+   "fur(pets)",
+   "knit",
+   "snow",
+   "wood",
+   "fire",
+   "balloon"
+  ],
+  "고침": [
+   "velvet: 어두움 → 조명·대비",
+   "smoke: 글자 가림 → canny",
+   "balloon: 한 색 → 글자마다 다른 색"
+  ]
  }
 }
