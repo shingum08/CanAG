@@ -61,7 +61,7 @@ async function render(job, seed) {
   const color = (M.colors || {})[job.theme] || mat.defaultColor || ''; const fill = (x) => x.replaceAll('{color}', color);
   const sc = job.scene && (M.scenes || {})[job.theme];
   const prompt = sc ? `${sc.prompt}, poster composition, rich detailed scene` : `${fill(mat.prompt)}, ${fill(mat.bg)}, centered composition, poster`;
-  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, ...(sc ? { strength: 0.78, end: 0.7 } : {}), prefix: `canag/${job.theme}-${sc ? 'scene' : job.mat}-${job.layout}-${seed}` });
+  const wf = workflow({ mask: name, prompt, negative: M.negative, type: mat.type, seed, ...(sc ? { strength: 1.0, end: 0.9 } : {}), prefix: `canag/${job.theme}-${sc ? 'scene' : job.mat}-${job.layout}-${seed}` });
   const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: wf, client_id: 'canag' }) });
   const t0 = Date.now();
   for (;;) { await new Promise((r) => setTimeout(r, 1500)); const h = await j('/history/' + prompt_id); const it = h[prompt_id];
