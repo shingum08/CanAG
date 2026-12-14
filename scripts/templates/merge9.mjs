@@ -8,7 +8,7 @@ const named = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/refs-k-
 const REF = {}; const SETN = { genspark: '레퍼런스 1차', 'set-B': 'B안', 'set-C': 'C안', 'set-H': '핸드오프', 'set-K': '컨셉 60종' };
 for (const s of Object.keys(SETN)) for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'workspace/refs', s, 'all.json'), 'utf8'))) REF[s === 'genspark' ? 'A-' + x.id : x.id] = { set: s, size: x.size, fonts: x.fonts || '' };
 const CON = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/templates/concepts100.json'), 'utf8')).themes; const TN = Object.fromEntries(themes.map((t) => [t.id, t.ko]));
-const mk = (c) => { const R = REF[c.ref]; return { id: c.id, theme: c.theme, themeName: TN[c.theme], comp: c.ref, compName: `틀 ${c.ref} 변형`, concept: CON[c.theme]?.key, transforms: c.log.filter((x) => /^(도형|레터링|장식|뒤집기)/.test(x)), size: R.size, ref: c.ref, refSet: R.set, log: c.log, qa: c.qa, category: SETN[R.set], fonts: { display: { family: R.fonts.split(',')[0]?.trim() || '' }, korean: { family: R.fonts.split(',')[1]?.trim() || '' } } }; };
+const mk = (c) => { const R = REF[c.ref]; return { id: c.id, theme: c.theme, themeName: TN[c.theme], comp: c.ref, compName: `틀 ${c.ref} 변형`, concept: CON[c.theme]?.key, transforms: c.log.filter((x) => /^(도형|레터링|장식|뒤집기|필기체)/.test(x)), size: R.size, ref: c.ref, refSet: R.set, log: c.log, qa: c.qa, category: SETN[R.set], fonts: { display: { family: R.fonts.split(',')[0]?.trim() || '' }, korean: { family: R.fonts.split(',')[1]?.trim() || '' } } }; };
 const cands = [];
 for (const run of a.runs.split(',')) {
   const dir = path.resolve(ROOT, run); const bad = fs.existsSync(path.join(dir, 'recheck.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'recheck.json'), 'utf8')) : {};
@@ -32,5 +32,5 @@ for (const c of kept) {
   for (const [d, ext] of [['html', 'html'], ['png', 'png']]) fs.copyFileSync(path.join(c.dir, d, `${c.id}.${ext}`), path.join(OUT, d, `${c.id}.${ext}`));
   items.push(c.item);
 }
-fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify({ version: 9, made: new Date().toISOString(), note: '주제 100가지 × 2장. 주제에 맞는 틀만 골라 변형(도형·레터링·뒤집기·장식)', runs: a.runs, candidates: cands.length, items }, null, 1));
+fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify({ version: a.version ? +a.version : 9, made: new Date().toISOString(), note: '주제 100가지 × 2장. 주제에 맞는 틀만 골라 변형(도형·레터링·뒤집기·장식)', runs: a.runs, candidates: cands.length, items }, null, 1));
 console.log('고름', items.length, '모자란 주제', short.length, short.join(' '));

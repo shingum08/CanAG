@@ -90,8 +90,15 @@ function inPage() {
       if (hit && hit !== el && !el.contains(hit) && !hit.contains(el) && (![...hit.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) || [hit, hit.parentElement].some((q) => q && (/rgba?\((?![^)]*,\s*0(\.0+)?\))/.test(getComputedStyle(q).backgroundColor) && !/rgba\(0, 0, 0, 0\)/.test(getComputedStyle(q).backgroundColor)) && !q.contains(el))) && !hit.closest('[aria-hidden="true"]')) { hid++; coverBy = coverBy || (hit.tagName.toLowerCase() + (hit.className && typeof hit.className === 'string' ? '.' + hit.className.split(' ')[0] : '')); }
     }
     const covered = pts && hid / pts > 0.12 ? coverBy : null; // 한 글자만 가려져도 읽기가 깨진다
+    // 단어 중간 줄바꿈(운영자 12/14: AFTERGLOW → AFTE/RGL/OW처럼 끊으면 다른 말이 된다): 한 단어 안의 이웃 글자가 다른 줄에 있으면 오류
+    let midBreak = null;
+    if (!cs.writingMode.startsWith('vertical')) for (const n of nodes) { const t = n.textContent; let prevTop = null, prevCh = '';
+      for (let i = 0; i < t.length && !midBreak; i++) { const ch = t[i]; if (/\s/.test(ch)) { prevTop = null; prevCh = ''; continue; }
+        const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + 1); const q = r.getClientRects()[0]; if (!q || q.width < .5) continue;
+        if (prevTop != null && /[A-Za-z가-힣0-9]/.test(ch) && /[A-Za-z가-힣0-9]/.test(prevCh) && Math.abs(q.top - prevTop) > parseFloat(cs.fontSize) * .5) midBreak = prevCh + '/' + ch;
+        prevTop = q.top; prevCh = ch; } }
     elOf.push(el);
-    out.texts.push({ covered,
+    out.texts.push({ covered, midBreak,
       id: id++, text: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 60), full: nodes.map(n => n.textContent).join('').replace(/\s+/g, ' ').trim().slice(0, 400),
       lines, box, clipped, offscreen, fontSize: parseFloat(cs.fontSize), fontWeight: cs.fontWeight,
       family: cs.fontFamily, color: cs.color, stroke: strokeW > 0 ? cs.webkitTextStrokeColor : null,
@@ -121,6 +128,12 @@ function ticker(t) { const w = (t.full || t.text).split(/[\s✦·•|/★*]+/).f
 function inter(a, b) { const w = Math.min(a[2], b[2]) - Math.max(a[0], b[0]), h = Math.min(a[3], b[3]) - Math.max(a[1], b[1]); return w > 0 && h > 0 ? w * h : 0; }
 const area = r => (r[2] - r[0]) * (r[3] - r[1]);
 
+function hsvOf([r, g, b]) { r /= 255; g /= 255; b /= 255; const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; let h = 0; if (d) h = (mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4) * 60; return [(h + 360) % 360, mx ? d / mx : 0, mx]; }
+function darkOnHue(fg, bg) {
+  const L = (p) => (.299 * p[0] + .587 * p[1] + .114 * p[2]) / 255; if (L(fg) > .22) return null;
+  const med = [0, 1, 2].map((k) => bg.map((p) => p[k]).sort((x, y) => x - y)[bg.length >> 1]); const [h, sv, v] = hsvOf(med);
+  if (L(med) < .32) return '어두운'; if (sv > .5 && v > .3 && (h >= 340 || h <= 15)) return '빨간'; if (sv > .45 && v > .25 && h >= 200 && h <= 265) return '파란'; return null;
+}
 function sampleBg(png, rect, W, H) {
   const px = [];
   const x0 = Math.max(0, Math.floor(rect[0])), y0 = Math.max(0, Math.floor(rect[1])), x1 = Math.min(W - 1, Math.ceil(rect[2])), y1 = Math.min(H - 1, Math.ceil(rect[3]));
@@ -162,6 +175,7 @@ export async function checkFile(browser, file, { size, must = [], outDir } = {})
     else if (t.offscreen) add(lv, '화면 밖', `"${t.text}" 글자가 화면 밖으로 나감${note}`, t.box);
   }
   // 1-2) 그림·도형·사진 칸이 글자를 덮음(12/13: 네모칸이 "사중주"를 가림)
+  for (const t of m.texts) if (t.midBreak) add('error', '단어 중간 줄바꿈', `"${t.text}" 단어가 중간(${t.midBreak})에서 다음 줄로 넘어감`, t.box);
   for (const t of m.texts) if (t.covered) { const big = t.fontSize >= short * 0.25; add(big ? 'warn' : 'error', '글자 가림', `"${t.text}" 글자를 ${t.covered} 이(가) 덮음${big ? ' (사진 뒤로 일부러 숨긴 큰 장식 글자면 괜찮음)' : ''}`, t.box); }
   // 2) 글자끼리 겹침
   for (let i = 0; i < m.texts.length; i++) for (let j = i + 1; j < m.texts.length; j++) {
@@ -193,6 +207,8 @@ export async function checkFile(browser, file, { size, must = [], outDir } = {})
     const need = large ? 3 : 4.5;
     t.contrast = +med.toFixed(2);
     if (med < need * 0.67 && t.fontSize >= short * 0.25) add('warn', '배경 글자', `"${t.text}" 대비 ${med.toFixed(1)}:1 — 아주 큰 글자라 바탕 무늬로 쓴 것일 수 있음(눈으로 확인)`, t.box);
+    // 운영자(12/14): 검정 글자는 어두운 바탕, 빨강·파랑 바탕에서 잘 안 읽힌다 → 대비 숫자가 넘어도 오류
+    else if (darkOnHue(c.rgb, bg)) add('error', '검정 글자 가독성', `"${t.text}" 짙은 글자가 ${darkOnHue(c.rgb, bg)} 바탕 위에 있음 — 흰 글자로`, t.box);
     else if (med < need * 0.67) add('error', '대비 부족', `"${t.text}" 글자 대비 ${med.toFixed(1)}:1 (최소 ${(need * 0.67).toFixed(1)}:1, 권장 ${need}:1)`, t.box);
     else if (med < need) add('warn', '대비 낮음', `"${t.text}" 글자 대비 ${med.toFixed(1)}:1 (권장 ${need}:1)`, t.box);
     else if (low < need * 0.75) add('warn', '부분 대비 낮음', `"${t.text}" 일부 배경에서 대비 ${low.toFixed(1)}:1 (사진 위 글자?)`, t.box);
