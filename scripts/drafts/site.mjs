@@ -5,8 +5,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const NAME = { 'hiphop-live': '힙합 라이브', 'dance-battle': '스트릿 댄스 배틀', 'skate-jam': '스케이트 잼' };
 const sec = d.pins.map((p) => { const its = d.items.filter((i) => i.pin === p.id);
   return `<section><header><p class="k">핀 공부 · ${esc(p.date)}</p><h2>${esc(p.name)}</h2><p class="n">오케이 ${its.length}장</p></header>
-  <details><summary>이 핀에서 배운 것</summary><ul>${p.learned.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></details>
-  <div class="g">${its.map((i) => `<figure><img src="${esc(i.img)}" alt="${esc(NAME[i.theme] || i.theme)} 시안" loading="lazy"><figcaption>${esc(NAME[i.theme] || i.theme)} · ${i.lang === 'ko' ? '한글' : '영문'} <span>${esc(i.id)}</span></figcaption></figure>`).join('')}</div></section>`; }).join('');
+  ${p.grades ? `<p class="n">${esc(p.grades)}</p>` : ''}<details><summary>이 핀에서 배운 것</summary><ul>${p.learned.map((l) => `<li>${esc(l)}</li>`).join('')}</ul></details>
+  <div class="g">${its.map((i) => `<figure><img src="${esc(i.img)}" alt="${esc(NAME[i.theme] || i.theme)} 시안" loading="lazy"><figcaption>${esc(NAME[i.theme] || i.theme)} · ${i.lang === 'ko' ? '한글' : '영문'} · <b>${esc(i.grade || 'A')}</b><span>${esc(i.design || '')} · ${esc(i.id)}</span></figcaption></figure>`).join('')}</div></section>`; }).join('');
 const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CanAG 시안 창고</title>
 <style>:root{--bg:#f6f4ef;--ink:#1b1a17;--mute:#6d675d;--line:#dcd6ca}@media (prefers-color-scheme:dark){:root{--bg:#161512;--ink:#eeeae2;--mute:#a39c90;--line:#34312b}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,'Noto Sans KR',sans-serif}main{max-width:1180px;margin:0 auto;padding:40px 24px 80px}

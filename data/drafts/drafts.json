@@ -13,14 +13,63 @@
     "짧은 한글 제목(4글자 이하)은 한 줄로, 짧은 단어를 더 크게(역삼각형 금지)",
     "바탕 조각·스프레이·낙서는 시안마다 모양·개수·위치를 다르게",
     "포스터의 목적은 날짜·장소 알리기: 정보 글자를 크게(날짜 줄은 더 크게, 한글 60px·영문 46px 이상), 성격 태그는 오른쪽 위에 세로로",
-    "벽을 빈틈없이: 큰 스프레이로 먼저 덮고 종이·작은 스프레이·낙서 24개 이상, 인물은 화면 70% 이상, 제목은 가운데 크게"
+    "벽을 빈틈없이: 큰 스프레이로 먼저 덮고 종이·작은 스프레이·낙서 24개 이상, 인물은 화면 70% 이상, 제목은 가운데 크게",
+    "한글 세로 제목은 눕히지 말고 한 글자씩 세로로 쌓는다(세로쓰기)",
+    "글자가 인물 뒤로 가는 디자인은 제목을 위쪽에 두고 인물은 아래에서 시작(제목이 대부분 보이게)"
    ],
    "rejected": {
     "dance-battle-ko-2": "글씨가 너무 작음",
     "hiphop-live-en-2": "글씨가 너무 작음",
     "hiphop-live-ko-2": "글씨가 너무 작음",
     "hiphop-live-ko-1": "'볼륨/업' 두 줄이 역삼각형 구도 → 한 줄로 고침"
-   }
+   },
+   "designs": {
+    "d01": {
+     "name": "벽 전체 그래피티",
+     "grade": "A"
+    },
+    "d02": {
+     "name": "거대 글자가 인물 뒤로",
+     "grade": "A"
+    },
+    "d03": {
+     "name": "세로 분할 + 세로 제목",
+     "grade": "A"
+    },
+    "d09": {
+     "name": "밤의 네온 스프레이",
+     "grade": "A"
+    },
+    "d05": {
+     "name": "벽에 덧붙인 종이 포스터",
+     "grade": "B"
+    },
+    "d06": {
+     "name": "스텐실 스프레이",
+     "grade": "B"
+    },
+    "d10": {
+     "name": "제목 반복 벽 + 검정 띠",
+     "grade": "C(다듬는 중)"
+    },
+    "d11": {
+     "name": "원형 배지 + 둘레 글씨",
+     "grade": "C(다듬는 중)"
+    },
+    "d04": {
+     "name": "스티커 폭탄",
+     "grade": "X"
+    },
+    "d07": {
+     "name": "만화 망점",
+     "grade": "X"
+    },
+    "d08": {
+     "name": "오려 붙인 글자",
+     "grade": "X"
+    }
+   },
+   "grades": "A 바로 쓸 수 있음 · B 나쁘지 않음 · C 다듬어야 함 · X 별로 (운영자 12/15)"
   }
  ],
  "items": [
@@ -33,7 +82,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/dance-battle-en-1.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "dance-battle-en-2",
@@ -44,7 +94,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/dance-battle-en-2.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "dance-battle-ko-1",
@@ -55,7 +106,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/dance-battle-ko-1.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "hiphop-live-en-1",
@@ -66,7 +118,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/hiphop-live-en-1.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "skate-jam-en-1",
@@ -77,7 +130,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/skate-jam-en-1.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "skate-jam-en-2",
@@ -88,7 +142,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/skate-jam-en-2.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "skate-jam-ko-1",
@@ -99,7 +154,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/skate-jam-ko-1.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "skate-jam-ko-2",
@@ -110,7 +166,8 @@
    "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
    "img": "img/skate-jam-ko-2.jpg",
-   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+   "design": "D01 벽 전체 그래피티 (1차 바탕)",
+   "grade": "A"
   },
   {
    "id": "dance-battle-en-5",
@@ -121,7 +178,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 5",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/dance-battle-en-5.jpg"
+   "img": "img/dance-battle-en-5.jpg",
+   "grade": "A"
   },
   {
    "id": "dance-battle-en-6",
@@ -132,7 +190,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 6",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/dance-battle-en-6.jpg"
+   "img": "img/dance-battle-en-6.jpg",
+   "grade": "A"
   },
   {
    "id": "dance-battle-ko-5",
@@ -143,7 +202,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 5",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/dance-battle-ko-5.jpg"
+   "img": "img/dance-battle-ko-5.jpg",
+   "grade": "A"
   },
   {
    "id": "dance-battle-ko-6",
@@ -154,7 +214,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 6",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/dance-battle-ko-6.jpg"
+   "img": "img/dance-battle-ko-6.jpg",
+   "grade": "A"
   },
   {
    "id": "hiphop-live-en-5",
@@ -165,7 +226,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 5",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/hiphop-live-en-5.jpg"
+   "img": "img/hiphop-live-en-5.jpg",
+   "grade": "A"
   },
   {
    "id": "hiphop-live-en-6",
@@ -176,7 +238,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 6",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/hiphop-live-en-6.jpg"
+   "img": "img/hiphop-live-en-6.jpg",
+   "grade": "A"
   },
   {
    "id": "hiphop-live-ko-5",
@@ -187,7 +250,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 5",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/hiphop-live-ko-5.jpg"
+   "img": "img/hiphop-live-ko-5.jpg",
+   "grade": "A"
   },
   {
    "id": "hiphop-live-ko-6",
@@ -198,7 +262,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 6",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/hiphop-live-ko-6.jpg"
+   "img": "img/hiphop-live-ko-6.jpg",
+   "grade": "A"
   },
   {
    "id": "skate-jam-en-5",
@@ -209,7 +274,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 5",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/skate-jam-en-5.jpg"
+   "img": "img/skate-jam-en-5.jpg",
+   "grade": "A"
   },
   {
    "id": "skate-jam-en-6",
@@ -220,7 +286,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 6",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/skate-jam-en-6.jpg"
+   "img": "img/skate-jam-en-6.jpg",
+   "grade": "A"
   },
   {
    "id": "skate-jam-ko-5",
@@ -231,7 +298,8 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 5",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/skate-jam-ko-5.jpg"
+   "img": "img/skate-jam-ko-5.jpg",
+   "grade": "A"
   },
   {
    "id": "skate-jam-ko-6",
@@ -242,7 +310,68 @@
    "design": "D01 벽 전체 그래피티",
    "recipe": "node scripts/street/poster.mjs --seeds 6",
    "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
-   "img": "img/skate-jam-ko-6.jpg"
+   "img": "img/skate-jam-ko-6.jpg",
+   "grade": "A"
+  },
+  {
+   "id": "d02-hiphop-live-ko-1",
+   "pin": "pin01-no-signal",
+   "design": "D02 거대 글자가 인물 뒤로",
+   "grade": "A",
+   "theme": "hiphop-live",
+   "lang": "ko",
+   "seed": 1,
+   "recipe": "node scripts/street/designs.mjs --only d02",
+   "approved": "2026-12-15 운영자",
+   "img": "img/d02-hiphop-live-ko-1.jpg"
+  },
+  {
+   "id": "d03-dance-battle-en-1",
+   "pin": "pin01-no-signal",
+   "design": "D03 세로 분할 + 세로 제목",
+   "grade": "A",
+   "theme": "dance-battle",
+   "lang": "en",
+   "seed": 1,
+   "recipe": "node scripts/street/designs.mjs --only d03",
+   "approved": "2026-12-15 운영자",
+   "img": "img/d03-dance-battle-en-1.jpg"
+  },
+  {
+   "id": "d09-dance-battle-en-1",
+   "pin": "pin01-no-signal",
+   "design": "D09 밤의 네온 스프레이",
+   "grade": "A",
+   "theme": "dance-battle",
+   "lang": "en",
+   "seed": 1,
+   "recipe": "node scripts/street/designs.mjs --only d09",
+   "approved": "2026-12-15 운영자",
+   "img": "img/d09-dance-battle-en-1.jpg"
+  },
+  {
+   "id": "d05-hiphop-live-en-1",
+   "pin": "pin01-no-signal",
+   "design": "D05 벽에 덧붙인 종이 포스터",
+   "grade": "B",
+   "theme": "hiphop-live",
+   "lang": "en",
+   "seed": 1,
+   "recipe": "node scripts/street/designs.mjs --only d05",
+   "approved": "2026-12-15 운영자",
+   "img": "img/d05-hiphop-live-en-1.jpg"
+  },
+  {
+   "id": "d06-dance-battle-ko-1",
+   "pin": "pin01-no-signal",
+   "design": "D06 스텐실 스프레이",
+   "grade": "B",
+   "theme": "dance-battle",
+   "lang": "ko",
+   "seed": 1,
+   "recipe": "node scripts/street/designs.mjs --only d06",
+   "approved": "2026-12-15 운영자",
+   "img": "img/d06-dance-battle-ko-1.jpg"
   }
  ],
  "artifact": {

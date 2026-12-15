@@ -1,5 +1,7 @@
 // 스트릿 포스터 공용 부품(핀 공부 1에서 나온 것): 찢긴 종이, 스프레이, 낙서, 정보 쪽지, 그래피티 제목(브라우저에서 글꼴 윤곽으로).
-import { esc } from '../masters/lib.mjs';
+import { esc, contrast } from '../masters/lib.mjs';
+// 글자 색이 바탕에서 잘 안 읽히면(4.5:1 미만) 흰색·검정 중 더 잘 읽히는 쪽으로
+const fix = (bg, col) => (contrast(col, bg) >= 4.5 ? col : contrast('#ffffff', bg) >= contrast('#151515', bg) ? '#ffffff' : '#151515');
 
 export const W = 1080, H = 1350;
 export const mk = (r) => ({ pick: (a) => a[Math.floor(r() * a.length)], rr: (a, b) => a + r() * (b - a) });
@@ -46,16 +48,16 @@ export function doodles(r, n, cols, free = () => true, sc = [.55, 1.2]) {
 
 // 정보(크게: 포스터의 목적은 날짜·장소 — 운영자 12/15)
 export const hand = (ko) => (ko ? "'Dokdo'" : "'PermanentMarker'");
-export function infoCard(t, ko, { left = 36, top = 30, right, bottom, bg, col, rot = -3, maxW = 620, size } = {}) {
+export function infoCard(t, ko, { left = 36, top = 30, right, bottom, bg, col, rot = -3, maxW = 620, size } = {}) { col = fix(bg, col);
   const info = ko ? t.infoKo : t.infoEn; const fs = size || (ko ? 60 : 46);
   const pos = `${right != null ? `right:${right}px;` : `left:${left}px;`}${bottom != null ? `bottom:${bottom}px;` : `top:${top}px;`}`;
   return `<div class="ab" style="${pos}max-width:${maxW}px;transform:rotate(${rot}deg);background:${bg};box-shadow:4px 6px 0 rgba(0,0,0,.3);padding:14px 22px 16px;clip-path:polygon(0 4%,6% 0,40% 3%,72% 0,100% 5%,98% 46%,100% 96%,64% 100%,30% 97%,0 100%,2% 52%);color:${col};font:400 ${fs}px/1.08 ${hand(ko)};white-space:normal">${info.map((x, i) => (i === 0 ? `<span style="font-size:1.18em">${esc(x)}</span>` : esc(x))).join('<br>')}</div>`;
 }
-export function tagBox(t, ko, { right = 30, top = 42, left, bottom, bg, col, rot = 4, vertical = true } = {}) {
+export function tagBox(t, ko, { right = 30, top = 42, left, bottom, bg, col, rot = 4, vertical = true } = {}) { col = fix(bg, col);
   const tags = ko ? t.tagsKo : t.tagsEn; const pos = `${left != null ? `left:${left}px;` : `right:${right}px;`}${bottom != null ? `bottom:${bottom}px;` : `top:${top}px;`}`;
   return `<div class="ab nw" style="${pos}max-width:340px;transform:rotate(${rot}deg);background:${bg};color:${col};padding:12px 20px;font:400 ${ko ? 42 : 34}px/1.2 ${hand(ko)};text-align:right">${tags.map(esc).join(vertical ? '<br>' : ' / ')}</div>`;
 }
-export function tape(t, ko, { left = 56, bottom = 46, right, top, bg, col, rot = -5 } = {}) {
+export function tape(t, ko, { left = 56, bottom = 46, right, top, bg, col, rot = -5 } = {}) { col = fix(bg, col);
   const pos = `${right != null ? `right:${right}px;` : `left:${left}px;`}${top != null ? `top:${top}px;` : `bottom:${bottom}px;`}`;
   return `<div class="ab nw" style="${pos}transform:rotate(${rot}deg);background:${bg};color:${col};padding:12px 30px;font:400 ${ko ? 48 : 40}px ${hand(ko)};box-shadow:3px 4px 0 rgba(0,0,0,.35)">${esc(t.tape[ko ? 0 : 1])}</div>`;
 }

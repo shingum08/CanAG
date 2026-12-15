@@ -35,9 +35,9 @@ const D = {
     wall += doodles(r, 16, [P.acc2, P.c2, P.c1], freeTop);
     const L = lines(t, ko, P.c1, P.c2).map((l) => ({ ...l, h: 1.3 }));
     return { body: svg(defs(s) + wall) + ttlSvg('tt', (ko ? t.ko : t.en).join(' ')) +
-      `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .3}px;height:${H * .8}px;transform:translateX(-50%);filter:drop-shadow(12px 16px 0 rgba(0,0,0,.4))">` +
+      `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .4}px;height:${H * .68}px;transform:translateX(-50%);filter:drop-shadow(12px 16px 0 rgba(0,0,0,.4))">` +
       infoCard(t, ko, { left: 30, bottom: 36, top: null, bg: P.paper, col: P.dark, rot: 2 }) + tagBox(t, ko, { bg: P.ink, col: '#f7f3ea' }) + tape(t, ko, { left: 40, top: 40, bottom: null, bg: P.acc2, col: P.ink, rot: -4 }),
-      script: run(title({ id: 'tt', font: gfont(ko), lines: L, cx: W / 2, cy: H * .3, maxW: W * .98, lineH: H * .3, maxH: H * .42, rot: -4, glow: P.acc, extrude: 18, seed: s * 31 })) }; } },
+      script: run(title({ id: 'tt', font: gfont(ko), lines: L, cx: W / 2, cy: H * .31, maxW: W * .96, lineH: H * .3, maxH: H * .36, rot: -4, glow: P.acc, extrude: 18, seed: s * 31 })) }; } },
   // ── D03 세로 분할: 왼쪽 인물 벽, 오른쪽 검정 판에 세로 제목 ──
   d03: { name: '세로 분할 + 세로 제목', make(t, ko, s) { const r = rng('d03' + t.id + s); const { pick, rr } = mk(r); const P = t.pal; const px = W * .6;
     let wall = `<rect width="${W}" height="${H}" fill="${P.bg}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".5"/>`;
@@ -45,11 +45,13 @@ const D = {
     wall += torn(r, -60, rr(300, 700), 520, 360, rr(-12, 12), P.paper) + doodles(r, 14, [P.acc2, P.c2], (x, y) => x < px - 80 && freeTop(x, y));
     let panel = `<rect x="${px}" y="0" width="${W - px}" height="${H}" fill="${P.ink}"/><rect x="${px}" y="0" width="${W - px}" height="${H}" filter="url(#grain)" opacity=".6"/>`;
     for (let i = 0; i < 9; i++) { const x = px + rr(10, W - px - 20), w = rr(8, 18); panel += `<rect x="${x}" y="-10" width="${w}" height="${rr(60, 260)}" rx="${w / 2}" fill="${P.acc}"/>`; }
-    const L = lines(t, ko, P.c1, P.c2).map((l) => ({ ...l, h: 1 }));
+    // 한글은 눕히지 않고 한 글자씩 세로로 쌓는다(세로쓰기). 영문은 90도 돌려 세로로
+    const L = ko ? (t.ko).flatMap((w, wi) => [...w].map((c) => ({ text: c, color: wi ? P.c2 : P.c1 }))) : lines(t, ko, P.c1, P.c2).map((l) => ({ ...l, h: 1 }));
     return { body: svg(defs(s) + wall + panel) + `<img class="ab" src="${fig(t)}" style="left:${px * .5}px;top:${H * .2}px;height:${H * .88}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.4))">` +
       ttlSvg('tt', (ko ? t.ko : t.en).join(' ')) + infoCard(t, ko, { left: 26, top: 30, bg: P.paper, col: P.dark, maxW: 560, size: ko ? 54 : 42 }) +
       tape(t, ko, { left: 40, bottom: 50, bg: P.acc2, col: P.ink, rot: -3 }) + tagBox(t, ko, { right: 24, bottom: 40, top: null, bg: P.acc2, col: P.ink, rot: -2 }),
-      script: run(title({ id: 'tt', font: gfont(ko, true), lines: L, cx: px + (W - px) / 2, cy: H * .46, maxW: H * .8, lineH: (W - px) * .62, maxH: (W - px) * .95, rot: -90, glow: P.acc, extrude: 10, jitter: 6, seed: s * 7 })) }; } },
+      script: run(title(ko ? { id: 'tt', font: gfont(ko, true), lines: L, cx: px + (W - px) / 2, cy: H * .47, maxW: (W - px) * .78, lineH: H * .16, maxH: H * .8, gap: 4, rot: 0, glow: P.acc, extrude: 10, jitter: 8, seed: s * 7 }
+        : { id: 'tt', font: gfont(ko, true), lines: L, cx: px + (W - px) / 2, cy: H * .46, maxW: H * .8, lineH: (W - px) * .62, maxH: (W - px) * .95, rot: -90, glow: P.acc, extrude: 10, jitter: 6, seed: s * 7 })) }; } },
   // ── D04 스티커 폭탄 ──
   d04: { name: '스티커 폭탄', make(t, ko, s) { const r = rng('d04' + t.id + s); const { pick, rr } = mk(r); const P = t.pal; const cols = [P.acc, P.c1, P.acc2, P.c2, P.dark, '#ffffff', P.acc];
     let st = `<rect width="${W}" height="${H}" fill="${P.paper}"/>`; const TAG = ['YO', 'OK', '02', 'GO', 'WOW', 'HEY', 'KR', 'B2', 'ONE'];
@@ -122,34 +124,36 @@ const D = {
   d10: { name: '제목 반복 벽 + 검정 띠', make(t, ko, s) { const r = rng('d10' + t.id + s); const { pick, rr } = mk(r); const P = t.pal; const word = (ko ? t.ko : t.en).join(' ');
     let wall = `<rect width="${W}" height="${H}" fill="${P.bg}"/>`;
     for (let i = 0; i < 12; i++) { const y = 70 + i * 112; const c = pick([P.acc, P.c1, P.acc2, P.paper]); const outline = i % 2;
-      wall += `<text x="${rr(-300, -40).toFixed(0)}" y="${y}" font-family="${ko ? 'Dokdo' : 'Sedgwick'}" font-size="104" ${outline ? `fill="none" stroke="${c}" stroke-width="3"` : `fill="${c}" opacity=".8"`} transform="rotate(${rr(-3, 3).toFixed(1)} ${W / 2} ${y})">${esc(Array(6).fill(word).join('  ·  '))}</text>`; }
+      wall += `<text x="${rr(-300, -40).toFixed(0)}" y="${y}" font-family="${ko ? 'BWPicture' : 'Sedgwick'}" font-size="104" ${outline ? `fill="none" stroke="${c}" stroke-width="3" opacity=".7"` : `fill="${c}" opacity=".45"`} transform="rotate(${rr(-3, 3).toFixed(1)} ${W / 2} ${y})">${esc(Array(6).fill(word).join('  ·  '))}</text>`; }
     wall += `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".35"/>`;
-    const band = `<rect x="-60" y="${H * .55}" width="${W + 120}" height="${H * .26}" fill="${P.ink}" transform="rotate(-6 ${W / 2} ${H * .68})"/>`;
+    const band = `<rect x="-60" y="${H * .5}" width="${W + 120}" height="${H * .34}" fill="${P.ink}" transform="rotate(-6 ${W / 2} ${H * .67})"/><rect x="-60" y="${H * .5 - 16}" width="${W + 120}" height="12" fill="${P.acc2}" transform="rotate(-6 ${W / 2} ${H * .67})"/>`;
     const L = lines(t, ko, P.c1, P.c2);
     return { body: svg(defs(s) + wall) + `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .14}px;height:${H * .92}px;transform:translateX(-50%);filter:drop-shadow(12px 16px 0 rgba(0,0,0,.45))">` + svg(band) +
       ttlSvg('tt', word) + infoCard(t, ko, { bg: P.paper, col: P.dark }) + tagBox(t, ko, { bg: P.ink, col: '#f7f3ea' }) + tape(t, ko, { bg: P.acc2, col: P.ink }),
-      script: run(title({ id: 'tt', font: gfont(ko), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .68, maxW: W * .9, lineH: H * .14, maxH: H * .23, rot: -6, extrude: 8, glow: P.acc, drips: .3, seed: s * 17 })) }; } },
+      script: run(title({ id: 'tt', font: gfont(ko), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .67, maxW: W * .94, lineH: H * .2, maxH: H * .31, rot: -6, extrude: 10, glow: P.acc, drips: .3, seed: s * 17 })) }; } },
   // ── D11 원형 배지 ──
   d11: { name: '원형 배지 + 둘레 글씨', make(t, ko, s) { const r = rng('d11' + t.id + s); const { pick, rr } = mk(r); const P = t.pal; const cx = W / 2, cy = H * .47, R0 = 430;
     let wall = `<rect width="${W}" height="${H}" fill="${P.paper}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".35"/>`;
     for (let i = 0; i < 6; i++) wall += spray(r, rr(60, W - 60), rr(80, H - 80), rr(120, 200), rr(100, 160), pick([P.acc2, P.c1, P.acc]), .5);
     wall += `<circle cx="${cx}" cy="${cy}" r="${R0 - 40}" fill="${P.bg}"/><circle cx="${cx}" cy="${cy}" r="${R0 - 40}" fill="none" filter="url(#grain)"/><circle cx="${cx}" cy="${cy}" r="${R0}" fill="none" stroke="${P.acc}" stroke-width="74" filter="url(#spray)"/>`;
     const ring = (ko ? t.tagsKo : t.tagsEn).join('  ★  ') + '  ★  ' + (ko ? t.ko : t.en).join(' ');
-    wall += `<path id="arc" d="M ${cx - R0 + 10} ${cy} A ${R0 - 10} ${R0 - 10} 0 0 1 ${cx + R0 - 10} ${cy}" fill="none"/><text font-family="${ko ? 'Dokdo' : 'PermanentMarker'}" font-size="${ko ? 54 : 44}" fill="${P.ink}" letter-spacing="4"><textPath href="#arc" startOffset="50%" text-anchor="middle">${esc(ring)}</textPath></text>`;
+    wall += `<path id="arc" d="M ${cx - R0 + 10} ${cy} A ${R0 - 10} ${R0 - 10} 0 0 1 ${cx + R0 - 10} ${cy}" fill="none"/><text font-family="${ko ? 'Dokdo' : 'PermanentMarker'}" font-size="${ko ? 64 : 52}" fill="${P.ink}" letter-spacing="4"><textPath href="#arc" startOffset="50%" text-anchor="middle">${esc(ring)}</textPath></text>`;
     for (let i = 0; i < 10; i++) { const a = rr(0, 6.283), d = rr(R0 + 70, R0 + 200); const x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d * .9; if (freeTop(x, y)) wall += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})">${DOODLES[pick(['sparkle', 'star', 'x', 'bang'])](rr(.5, .9), pick([P.ink, P.c1, P.acc]))}</g>`; }
     const L = lines(t, ko, P.c1, P.c2);
     const ribbon = `<polygon points="40,${H - 210} ${W - 40},${H - 210} ${W - 90},${H - 135} ${W - 40},${H - 60} 40,${H - 60} 90,${H - 135}" fill="${P.ink}"/>`;
-    return { body: svg(defs(s) + wall) + `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .1}px;height:${H * .78}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">` + svg(ribbon) +
+    return { body: svg(defs(s) + wall) + `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .15}px;height:${H * .56}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">` + svg(ribbon) +
       ttlSvg('tt', (ko ? t.ko : t.en).join(' ')) + tape(t, ko, { left: 40, top: 40, bottom: null, bg: P.acc2, col: P.ink }) +
       `<div class="ab nw" style="left:0;right:0;bottom:${H * .065}px;text-align:center;color:#ffffff;font:400 ${ko ? 52 : 42}px ${hand(ko)}">${esc((ko ? t.infoKo : t.infoEn).slice(0, 2).join('  ·  '))}</div>`,
-      script: run(title({ id: 'tt', font: gfont(ko, s % 2 === 0), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .72, maxW: W * .9, lineH: H * .15, maxH: H * .27, rot: -5, extrude: 12, glow: P.acc, seed: s * 19 })) }; } },
+      script: run(title({ id: 'tt', font: gfont(ko, s % 2 === 0), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .7, maxW: W * .96, lineH: H * .2, maxH: H * .33, rot: -5, extrude: 14, glow: P.acc, seed: s * 19 })) }; } },
 };
 
 const PLAN = [['d02', 'hiphop-live', 'ko'], ['d03', 'dance-battle', 'en'], ['d04', 'skate-jam', 'ko'], ['d05', 'hiphop-live', 'en'], ['d06', 'dance-battle', 'ko'],
   ['d07', 'skate-jam', 'en'], ['d08', 'hiphop-live', 'ko'], ['d09', 'dance-battle', 'en'], ['d10', 'skate-jam', 'ko'], ['d11', 'hiphop-live', 'en']];
 const only = arg('only') ? arg('only').split(',') : null; const seed = +arg('seed', 1);
+// --grid: 고른 디자인마다 주제 3 × 한글·영문 모두
+const plan = process.argv.includes('--grid') ? only.flatMap((d) => STREET.flatMap((t) => ['ko', 'en'].map((l) => [d, t.id, l]))) : PLAN;
 const { srv, base } = await serve(); const b = await openBrowser(); const made = [];
-for (const [d, th, lang] of PLAN) {
+for (const [d, th, lang] of plan) {
   if (only && !only.includes(d)) continue; const t = STREET.find((x) => x.id === th); const ko = lang === 'ko'; const id = `${d}-${th}-${lang}-${seed}`;
   const { body, script } = D[d].make(t, ko, seed); const f = path.join(OUT, 'html', id + '.html'); fs.writeFileSync(f, page({ W, H, bg: '#000', body, script }));
   const pg = await b.newPage({ viewport: { width: W, height: H } }); pg.on('pageerror', (e) => console.log('  오류', id, e.message.slice(0, 160)));
