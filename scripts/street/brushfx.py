@@ -122,13 +122,14 @@ def crackle(img, it, r):
     """전체를 덮는 인쇄물 낡음: 흰 긁힘·갈라진 금(원본은 검정 부분과 인물 위에도 있음)"""
     H, W = img.shape[:2]; col = hexrgb(it.get('color', '#f4efe4')) / 255
     m = np.zeros((H, W), np.float32)
+    rx, ry, rw, rh = [v * SS for v in it['rect']] if it.get('rect') else (0, 0, W, H)
     for _ in range(it.get('n', 140)):
-        x, y = r.random() * W, r.random() * H; ang = r.random() * math.pi * 2; pts = []
+        x, y = rx + r.random() * rw, ry + r.random() * rh; ang = r.random() * math.pi * 2; pts = []
         for _ in range(int(r.integers(4, 14))):
             pts.append((int(x), int(y))); ang += r.normal(0, .6); st = r.uniform(8, 40) * SS; x += math.cos(ang) * st; y += math.sin(ang) * st
         cv2.polylines(m, [np.array(pts, np.int32)], False, r.uniform(.35, .9), max(1, int(SS * r.uniform(.6, 1.6))), cv2.LINE_AA)
     for _ in range(it.get('scratches', 60)):  # 길고 곧은 긁힘
-        x, y = r.random() * W, r.random() * H; ang = r.normal(-.3, .5); l = r.uniform(60, 420) * SS
+        x, y = rx + r.random() * rw, ry + r.random() * rh; ang = r.normal(-.3, .5); l = r.uniform(60, 420) * SS
         cv2.line(m, (int(x), int(y)), (int(x + math.cos(ang) * l), int(y + math.sin(ang) * l)), r.uniform(.3, .8), max(1, SS), cv2.LINE_AA)
     m = np.clip(m, 0, 1) * it.get('opacity', .55)
     img[..., :3] = img[..., :3] * (1 - m[..., None]) + col * m[..., None]; img[..., 3] = np.maximum(img[..., 3], m)

@@ -3,7 +3,7 @@
 """
 import argparse, os, json
 import cv2, numpy as np
-ap = argparse.ArgumentParser(); ap.add_argument('orig'); ap.add_argument('mine'); ap.add_argument('--out', required=True); ap.add_argument('--grid', default='3x4')
+ap = argparse.ArgumentParser(); ap.add_argument('orig'); ap.add_argument('mine'); ap.add_argument('--out', required=True); ap.add_argument('--grid', default='3x4'); ap.add_argument('--box', action='append', default=[], help='x0,y0,x1,y1 (원본 크기 기준) 부분 색 비율 — 운영자가 짚은 칸을 같은 자리로 재기')
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 o = cv2.imread(a.orig); m = cv2.imread(a.mine)
 m = cv2.resize(m, (o.shape[1], o.shape[0]), interpolation=cv2.INTER_AREA)
@@ -41,6 +41,11 @@ for j in range(gy):
         row.append(pair)
     for k, p in enumerate(row):
         cv2.imwrite(os.path.join(a.out, f'cell-{j + 1}-{k + 1}.jpg'), p, [cv2.IMWRITE_JPEG_QUALITY, 88])
+for bx in a.box:
+    x0, y0, x1, y1 = map(int, bx.split(','))
+    fo, fm = families(o[y0:y1, x0:x1]), families(m[y0:y1, x0:x1])
+    res.setdefault('부분', {})[bx] = {'원본': fo, '내것': fm}
+    print(f'[부분 {bx}]', ' / '.join(f"{k} {fo[k]}:{fm[k]}" for k in fo), f"| 파랑:아님 원본 {fo['파랑']}:{round(100 - fo['파랑'], 1)} 내것 {fm['파랑']}:{round(100 - fm['파랑'], 1)}")
 json.dump(res, open(os.path.join(a.out, 'poster-compare.json'), 'w'), ensure_ascii=False, indent=1)
 print('전체 색 비율(%)'); [print(' ', k, res['원본'][k], 'vs', res['내것'][k]) for k in res['원본']]
 print('빨강 덩어리 수', res['빨강 덩어리 수'])
