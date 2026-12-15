@@ -179,3 +179,9 @@
 - (12/14) 장면 속 글자 2차(세기 1.0): 12장 중 8장 한글이 읽힘(캠핑·어린이날·반려동물 각 2, 할로윈·와인 각 1). 크리스마스 "마켓"은 장면의 지붕 모양에 끌려 계속 뭉개짐 → 장면 주문은 흐리지 않은 날카로운 마스크로. poster band를 가로 배치로 고침(큰 날짜와 글이 겹치던 문제).
 - (12/14) 크리스마스 장면: 굵은 글꼴(검은고딕) + "전구 글자·지붕" 빼기로 "크리스마스 마켓"이 읽힘. 할로윈은 날카로운 마스크로 해결. 장면 속 글자 6주제 모두 읽히는 시안 확보.
 - (12/14) 운영자 샘플 요청(클래식 공연·현대미술 전시·스윙댄스 파티 각 2장): 장면 6가지(materials.json scenes: classical-violin·classical-hall·art-chrome·art-paint·swing-neon·swing-brass), 주제 추가(themes-extra.json), 장면마다 글꼴(나눔명조 ExtraBold 추가)·구도·포스터 모양(classic·gallery) 지정. 띄어쓰기 있는 짧은 제목도 두 줄로 크게.
+
+## 2026-12-15 핀 한 장씩 공부 1: "NO SIGNAL" (그래피티 스트릿 포스터)
+- 운영자가 꼽은 핵심: 그래피티 손글씨 제목, 인물·배경과 어울리는 색, 실사에 가까운 그림체 인물 + 크레파스 질감. 한글·영문 둘 다.
+- `scripts/street/crayon.py`: 무료 사진 인물 → 오려내기 + 면 단순화 + 팔레트 색 맞춤 + 크레파스 결 + 손 외곽선 + 테두리 빛(AI 0).
+- `scripts/street/poster.mjs`: 찢긴 종이·스프레이·낙서 바탕, 인물, 그래피티 레터링(글자마다 흔들기, 입체 그림자, 흘러내림, 반짝임), 손글씨 정보 카드·테이프. 주제 3개(힙합 라이브·스트릿 댄스 배틀·스케이트 잼) × 한글/영문 × 2.
+- 글꼴 추가: Sedgwick Ave Display, East Sea Dokdo, Black And White Picture, Dokdo, Permanent Marker, Rubik Spray Paint.

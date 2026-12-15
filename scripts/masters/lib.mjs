@@ -21,7 +21,7 @@ export const redOrBlue = (h) => { const [hh, s] = hsv(h); return s > .45 && (hh 
 export const vivid = (cc) => [...cc.colors].sort((a, b) => hsv(b)[1] - hsv(a)[1]);
 
 // 글꼴: 로컬 TTF(opentype·three용) + 같은 글꼴을 CSS로도
-export const FONT_FILES = { BlackHanSans: 'BlackHanSans-Regular.ttf', Jua: 'Jua-Regular.ttf', DoHyeon: 'DoHyeon-Regular.ttf', DelaGothic: 'DelaGothicOne-Regular.ttf', BagelFat: 'BagelFatOne-Regular.ttf', Anton: 'Anton-Regular.ttf', Shrikhand: 'Shrikhand-Regular.ttf', Gaegu: 'Gaegu-Bold.ttf', NanumBrush: 'NanumBrushScript-Regular.ttf', SongMyung: 'SongMyung-Regular.ttf' };
+export const FONT_FILES = { BlackHanSans: 'BlackHanSans-Regular.ttf', Jua: 'Jua-Regular.ttf', DoHyeon: 'DoHyeon-Regular.ttf', DelaGothic: 'DelaGothicOne-Regular.ttf', BagelFat: 'BagelFatOne-Regular.ttf', Anton: 'Anton-Regular.ttf', Shrikhand: 'Shrikhand-Regular.ttf', Gaegu: 'Gaegu-Bold.ttf', NanumBrush: 'NanumBrushScript-Regular.ttf', SongMyung: 'SongMyung-Regular.ttf', Dokdo: 'Dokdo-Regular.ttf', EastSeaDokdo: 'EastSeaDokdo-Regular.ttf', BWPicture: 'BlackAndWhitePicture-Regular.ttf', PermanentMarker: 'PermanentMarker-Regular.ttf', Sedgwick: 'SedgwickAveDisplay-Regular.ttf', RubikSpray: 'RubikSprayPaint-Regular.ttf', NanumMyeongjoEB: 'NanumMyeongjo-ExtraBold.ttf' };
 export const fontFaces = () => Object.entries(FONT_FILES).map(([k, f]) => `@font-face{font-family:'${k}';src:url('/assets/fonts/${f}')}`).join('');
 export const GFONTS = 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@700;900&family=Space+Mono:wght@700&family=Instrument+Serif:ital@0;1&family=Great+Vibes&family=Yellowtail&family=Rye&family=Alfa+Slab+One&family=Fraunces:ital,wght@0,700;1,700&display=swap';
 
