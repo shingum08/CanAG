@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 핀2(GROUND//ZERO) 공부 시작: drafts.json에 운영자 말 기록, 원본 색 비율(어두움 51·주황 15·갈색 21·크림 5·파랑 2·노랑 0%). `tools/comfy/txt2img.mjs`(SDXL 글→그림, --ref IP-Adapter 구도 참고는 학습용) + `data/comfy/prompts.json`.
 - 12/15 새 주제 5장 모두 시안 창고에(운영자 OK). drafts.json 60장, site.mjs에 새 주제 이름·한영 표기·2:3 비율, artifact 1797321481-4c33.
 - 12/15 핀1 규칙으로 새 주제 포스터 5장 `scripts/street/concepts.mjs`(STREET BALL 사선 돌파 / NIGHT RUN 반으로 가른 화면 / WALL JAM 붙인 종이 벽 / RIOT 흑백 복사 잡지 / 난장 붙인 망점 사진+한글 붓 제목). 붓 글자 T R E B H U W J M + 한글 난·장 추가(hand 모드 한글: 글꼴에 없는 글자도 됨). 사진 5장 출처 credits.json, 농구·러닝 사진의 로고·글자 지움. QA 통과.
 - 12/15 블라인드 테스트 결과: 운영자 1위 3번(IP-Adapter)이지만 "거의 차이 없음". 고운 질감 세기 원본 14.9 / 13차 11.4 / 1번 12.7 / 2번 10.7 / 3번 11.6 → 다음은 구조(인물)부터. blindsheet가 원래 순서면 다시 섞게 고침. 핀-학습법·스킬 규칙에 기록.
