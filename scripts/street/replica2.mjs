@@ -80,7 +80,11 @@ function build() {
     const k = (x1 - x0) / x;
     return pos.map((p) => `<img class="ab" alt="" src="${rel(p.f)}" style="left:${(x0 + p.x * k).toFixed(0)}px;top:${(ybase - p.h * k / 2 + p.dy - (x0 + p.x * k - x0) * .07).toFixed(0)}px;width:${(p.w * k / SX).toFixed(0)}px;height:${(p.h * k).toFixed(0)}px;transform:scaleX(${SX}) skewX(-6deg);transform-origin:0 50%;z-index:${p.zi}">`).join('');
   };
-  const GRH = word(GR, true, 18, 620, 245, 230, 3), ZEH = word(ZE, false, 676, 1018, 205, 260, 13);
+  const GRH = '', ZEH = ''; // 3차 손 정의 글자 배치는 4차에서 맵핑으로 대체(word() 함수는 응용 디자인용으로 남김)
+  // 4차: 제목은 원본 글자를 재서 딴 모양(학습용 맵핑, workspace/street/study/pin2)을 우리 방식으로 다시 그림 — 크기·겹침·각이 원본과 같게
+  const MS = path.join(ROOT, 'workspace/street/study/pin2'); const MT = path.join(OUT, 'mapped-title.png');
+  py(['scripts/street/mappedtitle.py', '--masks', path.join(MS, 'masks.npz'), '--spec', path.join(MS, 'spec.json'), '--out', MT, '--report', path.join(MS, 'angles.json')]);
+  const mapped = img(MT, `left:0;top:60px;width:${W}px`);
   const titleHTML = `<div class="ab" style="left:0;top:0;width:${W}px;height:${H}px">${fx('slash')}${GRH}${ZEH}</div>`;
   const tt = (src, cx, cy, wd, rot) => img(src, `left:${cx}px;top:${cy}px;width:${wd}px;transform:translate(-50%,-50%) rotate(${rot}deg)`);
   const slashOld = `<g transform="translate(572 250) skewX(-22)"><rect x="-26" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/><rect x="8" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/></g>`;
@@ -101,7 +105,7 @@ function build() {
   deco += `<path d="M50 640 q40 30 90 40" stroke="${C.cream}" stroke-width="4" fill="none"/><path d="M130 670 l12 12 l-16 6" stroke="${C.cream}" stroke-width="4" fill="none"/>`;
   // 낡은 종이 가장자리(어두운 테두리)
   const edge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vg" cx=".5" cy=".5" r=".72"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0d0b0a" stop-opacity=".75"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#vg)"/></svg>`;
-  return page({ W, H, bg: C.dark, body: photo + svg(1, w) + fx('back') + fx('drip') + fx('title') + titleHTML + head + fx('crown') + fx('front') + svg(4, deco) + info + fx('grunge') + edge });
+  return page({ W, H, bg: C.dark, body: photo + svg(1, w) + fx('back') + mapped + head + fx('crown') + fx('front') + svg(4, deco) + info + fx('grunge') + edge });
 }
 
 const { srv, base } = await serve(); const b = await openBrowser();
