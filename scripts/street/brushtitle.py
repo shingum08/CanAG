@@ -267,10 +267,11 @@ HAND = {
   'N': (1.2, [([(0.1, 1.0), (0.12, -0.02)], 'bj'), ([(0.1, 0.0), (0.92, 1.0)], 'jb'), ([(0.9, 1.0), (1.12, -0.08)], 'bf'), ([(1.06, 0.12), (0.96, -0.12)], 'jf')]),
   # O: 매끈한 타원을 한 바퀴 조금 넘게 → 시작과 끝이 겹치며 뾰족
   'O': (1.0, [([(0.77, 0.09), (0.637, 0.022), (0.492, 0.0), (0.347, 0.027), (0.217, 0.101), (0.115, 0.213), (0.051, 0.354), (0.03, 0.509), (0.056, 0.663), (0.125, 0.801), (0.23, 0.91), (0.363, 0.978), (0.508, 1.0), (0.653, 0.973), (0.783, 0.899), (0.885, 0.787), (0.949, 0.646), (0.97, 0.491), (0.944, 0.337), (0.875, 0.199), (0.77, 0.09), (0.637, 0.022), (0.492, 0.0)], 'ff')]),
-  # S: 위 끝은 위로 솟은 가시, 아래 끝은 위로 꺾어 글자 중심을 향함(규칙 1)
-  'S': (1.0, [([(1.0, -0.1), (0.86, 0.04), (0.45, -0.02), (0.1, 0.1), (0.04, 0.34), (0.5, 0.5), (0.94, 0.64), (0.9, 0.9), (0.55, 1.02), (0.14, 1.0), (-0.05, 0.9), (0.03, 0.72)], 'ff')]),
+  # S: 위 끝은 위로 솟은 가시, 아래 끝은 안으로 꺾어 S 가운데를 향함(시계 2시 40분 시침 방향, 규칙 1)
+  'S': (1.0, [([(1.0, -0.1), (0.86, 0.04), (0.45, -0.02), (0.1, 0.1), (0.04, 0.32), (0.5, 0.45), (0.94, 0.6), (0.92, 0.9), (0.55, 1.02), (0.1, 1.01), (-0.05, 0.9)], 'fj'),
+              ([(-0.06, 0.92), (0.24, 0.865)], 'jf', .6)]),  # 갈고리는 가는 붓으로 따로: 2시 40분 방향(오른쪽 살짝 위)
   'I': (0.34, [([(0.18, -0.06), (0.16, 1.0)], 'fb')]),
-  'i': (0.36, [([(0.2, 0.24), (0.16, 1.0)], 'fb'), ([(0.1, 0.02), (0.26, 0.12)], 'ff')]),
+  'i': (0.42, [([(0.2, 0.24), (0.16, 1.0)], 'fb'), ([(0.1, 0.02), (0.26, 0.12)], 'ff')]),
   # G: 위 끝은 가시로 열리고, 가로 획 끝은 안쪽 빈 공간을 찌름(규칙 1)
   'G': (0.95, [([(0.98, -0.06), (0.62, 0.0), (0.16, 0.12), (0.02, 0.56), (0.28, 1.0), (0.82, 0.94), (0.92, 0.62)], 'fb'), ([(0.94, 0.6), (0.4, 0.56)], 'jf')]),
   # A: 꼭짓점이 위로 삐져나와 뾰족, 두 다리 기울기 다르게(규칙 2), 바닥은 묵직
@@ -306,12 +307,13 @@ def hand_letters(text, width_px, seed):
             inkm[:] = cv2.max(inkm, cv2.dilate(tmp, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow_ * 2 + 1,) * 2)))
             x += SHAPES[c]['adv'] * SHAPES[c].get('scale', 1.0) * hpx * a.sx * a.track + wid * SHAPES[c].get('gap', .5)
             continue
-        for pts, ends in HAND[c][1]:
+        for st_ in HAND[c][1]:
+            pts, ends = st_[0], st_[1]; wm = st_[2] if len(st_) > 2 else 1.0  # 세 번째 값 = 붓 굵기 배수
             P = []
             for u, v in pts:
                 px, py = u * hpx * a.sx - cx0, v * hpx * a.sy - cy0
                 P.append([x + cx0 + px * math.cos(rot) - py * math.sin(rot), pad + dy + cy0 + px * math.sin(rot) + py * math.cos(rot)])
-            ribbon_hand(np.array(P, np.float32), wid, ends[0] == 'f', ends[1] == 'f', r, body, cut, inkm, ends)
+            ribbon_hand(np.array(P, np.float32), wid * wm, ends[0] == 'f', ends[1] == 'f', r, body, cut, inkm, ends)
         x += ad * hpx * a.sx * a.track + wid * .5
     return body, cut, inkm, hpx
 
@@ -346,6 +348,12 @@ def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm, ends='ff'):
     ow = wid * .17; hk = hw + ow * np.clip(w * 1.6, .25, 1)  # 검정 테두리도 끝까지 뾰족하게
     Lk = Q + Nn * (hk + off * wid / 2)[:, None]; Rk = Q - Nn * (hk - off * wid / 2)[:, None]
     cv2.fillPoly(inkm, [np.vstack([Lk, Rk[::-1]]).astype(np.int32)], 255, cv2.LINE_AA)
+    # 꺾이는 모서리 메우기(구간마다 방향이 달라 생기는 검은 삼각형 홈 방지)
+    for vx in poly[1:-1]:
+        j = int(np.argmin(np.linalg.norm(Q - vx, axis=1)))
+        c_ = Q[j] + Nn[j] * off[j] * wid / 2
+        cv2.circle(body, (int(c_[0]), int(c_[1])), max(1, int(hw[j] * .98)), 255, -1, cv2.LINE_AA)
+        cv2.circle(inkm, (int(c_[0]), int(c_[1])), max(1, int(hk[j])), 255, -1, cv2.LINE_AA)
     for _ in range(int(r.integers(1, 4))):
         i0 = int(r.uniform(.15, .85) * (len(Q) - 1)); sgn = r.choice([-1, 1])
         if w[i0] < .5: continue
@@ -365,14 +373,7 @@ def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm, ends='ff'):
         ln = wid * r.uniform(.7, 1.3); bw = wid * r.uniform(.05, .09); sd = np.array([-dv[1], dv[0]])
         cv2.fillPoly(body, [np.array([base - sd * bw - dv * wid * .4, base + dv * ln, base + sd * bw - dv * wid * .4], np.int32)], 255, cv2.LINE_AA)
         cv2.fillPoly(inkm, [np.array([base - sd * (bw + ow * .6) - dv * wid * .4, base + dv * (ln + ow), base + sd * (bw + ow * .6) - dv * wid * .4], np.int32)], 255, cv2.LINE_AA)
-    # 붓털 자국: 획 방향으로 가늘게 1~2줄, 끝 쪽에서 안으로
-    for _ in range(int(r.integers(1, 3))):
-        s_ = r.uniform(-.55, .55); a1 = 1.0; a0 = r.uniform(.55, .85)
-        if r.random() < .3: a0, a1 = 0.0, r.uniform(.15, .4)
-        idx = (t >= a0) & (t <= a1)
-        if idx.sum() < 3: continue
-        line = (Q[idx] + Nn[idx] * (s_ * hw[idx] + off[idx] * wid / 2)[:, None]).astype(np.int32)
-        cv2.polylines(cut, [line], False, 255, max(1, int(wid * .025)), cv2.LINE_AA)
+    # (붓털 자국 선은 뺌: 뾰족한 끝 가운데에 선이 생기면 뱀처럼 보임 — 운영자 12/15)
 
 if a.mode == 'hand':
     body, cut, inkm, size = hand_letters(a.text, a.width * SS, a.seed)

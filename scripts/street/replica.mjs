@@ -87,7 +87,7 @@ function build3(seed) {
   const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/hero1r.png'))}" style="left:50%;top:${H * .03}px;height:${H * .9}px;transform:translateX(-50%);filter:${cut}">`;
   const info = `<div class="ab" style="left:40px;top:250px;transform:rotate(-8deg);color:${C.cream};font:400 66px/1.05 'Sedgwick'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
     <div class="ab" style="right:40px;top:40px;transform:rotate(-6deg);text-align:right;color:${C.ink};font:400 60px/1.05 'Sedgwick'">LIVE /<br>EXPERIMENTAL /<br>AFTER DARK</div>
-    <div class="ab" style="left:36px;bottom:150px;transform:rotate(-3deg);color:${C.ink};font:400 40px/1.1 'Sedgwick'">MUSIC<br>ART<br>BEATS<br>CULTURE</div>
+    <div class="ab" style="left:36px;bottom:96px;transform:rotate(-3deg);color:${C.ink};font:400 40px/1.1 'Sedgwick'">MUSIC<br>ART<br>BEATS<br>CULTURE</div>
     <div class="ab nw" style="left:300px;bottom:70px;transform:rotate(-4deg);background:${C.yellow};color:${C.ink};padding:8px 26px;font:400 44px 'Sedgwick';box-shadow:3px 4px 0 rgba(0,0,0,.3)">LET'S CREATE THE NIGHT</div>`;
   // 5차: 제목은 글꼴을 그림으로 바꿔 붓으로 날려 쓴 갈래를 입힌 PNG(scripts/street/brushtitle.py)
   const tdir = path.join(ROOT, 'workspace/street/title'); fs.mkdirSync(tdir, { recursive: true });
@@ -95,7 +95,7 @@ function build3(seed) {
   const bt = (text, width, fill, sd, out, sy = 1) => execFileSync('python3', ['scripts/street/brushtitle.py', ...(text === 'NO' && fs.existsSync(shapes) ? ['--shapes', shapes] : []), '--text', text, '--width', String(width), '--fill', fill, '--seed', String(sd), '--sy', String(sy), '--track', '1', '--weight', '.31', '--out', path.join(tdir, out)], { cwd: ROOT });
   bt('NO', Math.round(W * .86), C.red, 4, 'no.png', 1); bt('SiGNAL', Math.round(W * .94), '#efe6d3', 3, 'signal.png', 1.4);
   const timg = (f, cx, cy, rot, label) => `<img class="ab" alt="${label}" src="${rel(path.join(tdir, f))}" style="left:${cx}px;top:${cy}px;transform:translate(-50%,-50%) rotate(${rot}deg)">`;
-  const ttl = timg('no.png', W * .4, H * .52, -4, 'NO') + timg('signal.png', W * .5, H * .7, -6, 'SIGNAL');
+  const ttl = timg('no.png', W * .4, H * .52, -4, 'NO') + timg('signal.png', W * .5, H * .685, -6, 'SIGNAL');
   const grunge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>${Array.from({ length: 30 }, () => { const x = r() * W, y = r() * H; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 160 - 80).toFixed(0)} ${(r() * 40 - 20).toFixed(0)}" stroke="#f3eee3" stroke-width="${(r() * 2 + .5).toFixed(1)}" opacity=".45"/>`; }).join('')}<rect width="${W}" height="${H}" fill="url(#vig)"/></svg>`;
   const script = `document.body.dataset.ready='1';`;
   return page({ W, H, bg: C.cream, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + info + grunge, script });
