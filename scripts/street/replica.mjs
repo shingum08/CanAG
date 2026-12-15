@@ -1,0 +1,74 @@
+// 공부용: 핀 "NO SIGNAL"을 내가 읽은 대로 다시 그려 보기(운영자 12/15 — 원본을 어떻게 인식하는지 보기 위해).
+// 창고에 넣지 않는다. 원본 그림·인물은 쓰지 않고 무료 사진(Pixabay) 인물 + 우리 글꼴로 구성만 따라 한다.
+//   node scripts/street/replica.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import { openBrowser } from '../../src/browser.mjs';
+import { rng } from '../../src/mood.mjs';
+import { ROOT, page, OT_HELPER, serve, rel, esc } from '../masters/lib.mjs';
+import { mk, defs, torn, spray, DOODLES, TITLE_JS } from './parts.mjs';
+
+const W = 1080, H = 1620; // 원본 비율 2:3
+const OUT = path.join(ROOT, 'workspace/street/replica'); fs.mkdirSync(OUT, { recursive: true });
+const C = { wall: '#c4bdb0', cream: '#efe5cf', blue: '#2346c8', red: '#d6262b', yellow: '#ffd21a', ink: '#141414', white: '#f6f2ea' };
+
+function build(seed) {
+  const r = rng('replica' + seed); const { rr } = mk(r); const at = (x, y, rot, s, n, c) => `<g transform="translate(${x} ${y}) rotate(${rot})">${DOODLES[n](s, c)}</g>`;
+  // ① 벽: 밝은 회색 콘크리트 + 크림 종이 + 파란 스프레이(왼쪽 위 글씨 뒤, 오른쪽 가운데, 왼쪽 아래) + 검정 종이(오른쪽 위 글씨 뒤)
+  let w = `<rect width="${W}" height="${H}" fill="${C.wall}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".75"/>`;
+  w += torn(r, -40, -30, 620, 360, -3, C.cream) + torn(r, 700, -20, 420, 300, 4, '#2b2b2b') + torn(r, -60, 1180, 520, 460, 5, C.cream) + torn(r, 640, 1250, 520, 420, -4, C.white);
+  w += spray(r, 120, 260, 190, 150, C.blue) + spray(r, 960, 700, 210, 260, C.blue) + spray(r, 160, 980, 170, 210, C.blue) + spray(r, 880, 380, 120, 90, C.blue, .7) + spray(r, 560, 1500, 240, 110, C.blue, .8);
+  w += `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".25"/>`;
+  // ② 낙서: 머리 위 노랑 왕관, 오른쪽 노랑 스마일, 오른쪽 위 빨강 X 두 개, 빨강 낙서선, 왼쪽 노랑 번개, 별
+  w += at(470, 150, -6, 1.15, 'crown', C.yellow) + at(930, 560, 8, 1.15, 'smile', C.yellow) + at(860, 320, 0, .9, 'x', C.red) + at(960, 860, 10, .7, 'x', C.red) + at(70, 520, -8, .7, 'x', C.red);
+  w += at(40, 760, -10, 1.1, 'bolt', C.yellow) + at(820, 1000, 20, 1, 'zigzag', C.yellow) + at(120, 1110, 0, .8, 'star', C.white) + at(940, 1120, 0, .6, 'sparkle', C.yellow);
+  w += `<path d="M760 420 c40 -30 80 30 120 0 s80 30 120 0 M740 470 c40 -30 80 30 120 0" fill="none" stroke="${C.red}" stroke-width="7" filter="url(#crayon)"/>`;
+  // ③ 제목 아래 빨강 붓질
+  const swoosh = `<path d="M90 1440 C 380 1400, 700 1470, 1010 1380" fill="none" stroke="${C.red}" stroke-width="34" stroke-linecap="round" filter="url(#crayon)"/>` + at(820, 1180, 10, 1.3, 'bolt', C.yellow);
+  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/squat.png'))}" style="left:50%;top:${H * .11}px;height:${H * .8}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.3))">`;
+  const info = `<div class="ab" style="left:46px;top:40px;transform:rotate(-3deg);color:${C.blue};font:400 52px/1.12 'PermanentMarker'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
+    <div class="ab" style="right:44px;top:48px;transform:rotate(5deg);text-align:right;color:${C.white};font:400 42px/1.2 'PermanentMarker'">LIVE /<br>EXPERIMENTAL /<br>AFTER DARK</div>
+    <div class="ab" style="left:50px;bottom:120px;transform:rotate(-4deg);color:${C.ink};font:400 34px/1.15 'PermanentMarker'">MUSIC<br>ART<br>NOISE</div>
+    <div class="ab nw" style="right:60px;bottom:70px;transform:rotate(-3deg);background:${C.white};color:${C.ink};padding:10px 22px;font:400 34px 'PermanentMarker';box-shadow:3px 4px 0 rgba(0,0,0,.3)">CREATE YOUR OWN NIGHT</div>`;
+  const ttl = `<svg id="t1" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="NO"></svg><svg id="t2" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="SIGNAL"></svg>`;
+  const script = `${OT_HELPER}${TITLE_JS} window.__async=1;
+    await gTitle(${JSON.stringify({ id: 't1', font: 'PermanentMarker-Regular.ttf', lines: [{ text: 'NO', color: C.red }], cx: W * .36, cy: H * .66, maxW: W * .5, lineH: H * .2, rot: -8, extrude: 10, glow: null, drips: .5, jitter: 6, seed: 3 })});
+    await gTitle(${JSON.stringify({ id: 't2', font: 'SedgwickAveDisplay-Regular.ttf', lines: [{ text: 'SIGNAL', color: C.white }], cx: W * .52, cy: H * .8, maxW: W * .9, lineH: H * .16, rot: -5, extrude: 10, drips: .4, jitter: 8, seed: 5 })});
+    document.body.dataset.ready='1';`;
+  return page({ W, H, bg: C.wall, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${swoosh}</svg>` + ttl + info, script });
+}
+
+
+// 2차: 1차와 원본을 나란히 보고 다르게 본 것을 고침 — 제목을 훨씬 크게·가운데 위로, 마른 붓 결, 글씨 색(왼쪽 위 크림 글씨 on 파랑, 오른쪽 위 검정 글씨 on 크림), 인물 크게, 왕관은 검정, 바코드, 인쇄물 전체의 낡은 질감
+function build2(seed) {
+  const r = rng('replica2' + seed); const at = (x, y, rot, s, n, c) => `<g transform="translate(${x} ${y}) rotate(${rot})">${DOODLES[n](s, c)}</g>`;
+  let w = `<rect width="${W}" height="${H}" fill="${C.wall}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".8"/>`;
+  w += torn(r, 640, -30, 480, 380, 3, C.cream) + torn(r, -40, 1200, 560, 470, 4, C.cream);
+  w += spray(r, 170, 230, 280, 210, C.blue) + spray(r, 60, 620, 160, 260, C.blue) + spray(r, 1000, 560, 150, 220, C.blue, .85) + spray(r, 140, 1380, 220, 160, C.blue, .8);
+  w += spray(r, 900, 980, 220, 170, C.ink, .85) + spray(r, 1000, 1450, 200, 200, C.ink, .9) + spray(r, 380, 1560, 260, 90, C.ink, .8);
+  w += Array.from({ length: 160 }, () => `<circle cx="${(r() * W).toFixed(0)}" cy="${(H * .45 + r() * H * .55).toFixed(0)}" r="${(r() * 4 + .5).toFixed(1)}" fill="${C.ink}" opacity=".8"/>`).join(''); // 검정 튄 점
+  w += at(60, 70, -8, 1.1, 'crown', C.ink) + at(920, 420, 6, 1.25, 'smile', C.yellow) + at(940, 640, 0, .9, 'x', C.red) + at(860, 900, 8, .8, 'x', C.red) + at(10, 520, -18, 1.6, 'bolt', C.yellow);
+  w += `<g transform="translate(980 760)">${Array.from({ length: 22 }, (_, i) => `<rect x="0" y="${i * 9}" width="${60 + (i % 3) * 10}" height="${i % 4 === 0 ? 5 : 3}" fill="${C.ink}"/>`).join('')}</g>`; // 바코드
+  const strokes = `<path d="M40 455 C 140 440, 240 460, 330 445" stroke="${C.red}" stroke-width="16" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M800 300 C 880 285, 960 305, 1060 288" stroke="${C.red}" stroke-width="14" fill="none" stroke-linecap="round" filter="url(#crayon)"/>
+    <path d="M0 1210 C 300 1160, 700 1230, 1080 1130" stroke="${C.red}" stroke-width="30" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M60 1255 C 420 1215, 760 1260, 1060 1190" stroke="${C.yellow}" stroke-width="22" fill="none" stroke-linecap="round" filter="url(#crayon)"/>`;
+  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/squat.png'))}" style="left:52%;top:${H * .05}px;height:${H * .78}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.3))">`;
+  const info = `<div class="ab" style="left:40px;top:170px;transform:rotate(-7deg);color:${C.cream};font:400 64px/1.05 'Sedgwick'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
+    <div class="ab" style="right:40px;top:40px;transform:rotate(-5deg);text-align:right;color:${C.ink};font:400 58px/1.05 'Sedgwick'">LIVE /<br>EXPERIMENTAL /<br>AFTER DARK</div>
+    <div class="ab" style="left:36px;bottom:150px;transform:rotate(-3deg);color:${C.cream};font:400 40px/1.1 'Sedgwick'">MUSIC<br>ART<br>BEATS<br>CULTURE</div>
+    <div class="ab nw" style="left:300px;bottom:70px;transform:rotate(-4deg);background:${C.yellow};color:${C.ink};padding:8px 26px;font:400 44px 'Sedgwick';box-shadow:3px 4px 0 rgba(0,0,0,.3)">CREATE YOUR NIGHT</div>`;
+  const ttl = `<svg id="t1" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="NO"></svg><svg id="t2" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="SIGNAL"></svg>`;
+  // 인쇄물 낡은 질감: 먼지·긁힘·가장자리 어둡게
+  const grunge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><filter id="dust"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix values="0 0 0 0 .08  0 0 0 0 .07  0 0 0 0 .06  0 0 0 -9 6.6"/></filter><radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient></defs>
+    <rect width="${W}" height="${H}" filter="url(#dust)" opacity=".16"/>${Array.from({ length: 26 }, () => { const x = r() * W, y = r() * H; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 160 - 80).toFixed(0)} ${(r() * 40 - 20).toFixed(0)}" stroke="#f3eee3" stroke-width="${(r() * 2 + .5).toFixed(1)}" opacity=".5"/>`; }).join('')}<rect width="${W}" height="${H}" fill="url(#vig)"/><rect width="${W}" height="${H}" fill="#e9dcc0" opacity=".08"/></svg>`;
+  const script = `${OT_HELPER}${TITLE_JS} window.__async=1;
+    await gTitle(${JSON.stringify({ id: 't1', font: 'PermanentMarker-Regular.ttf', lines: [{ text: 'NO', color: C.red }], cx: W * .4, cy: H * .52, maxW: W * .66, lineH: H * .24, rot: -9, extrude: 6, drips: .2, jitter: 8, brush: '#f6c9bd', rough: 7, seed: 3 })});
+    await gTitle(${JSON.stringify({ id: 't2', font: 'SedgwickAveDisplay-Regular.ttf', lines: [{ text: 'SIGNAL', color: C.white }], cx: W * .5, cy: H * .675, maxW: W * .95, lineH: H * .18, rot: -6, extrude: 6, drips: .25, jitter: 10, brush: '#8d877c', rough: 7, seed: 5 })});
+    document.body.dataset.ready='1';`;
+  return page({ W, H, bg: C.wall, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + info + grunge, script });
+}
+const { srv, base } = await serve(); const b = await openBrowser();
+for (const [n, fn] of [['replica', build], ['replica2', build2]]) { const f = path.join(OUT, n + '.html'); fs.writeFileSync(f, fn(1));
+  const pg = await b.newPage({ viewport: { width: W, height: H } }); pg.on('pageerror', (e) => console.log('오류', e.message));
+await pg.goto(base + rel(f), { waitUntil: 'networkidle' }); await pg.waitForFunction(() => document.body.dataset.ready, null, { timeout: 60000 }); await pg.waitForTimeout(300);
+await pg.locator('section.tpl').screenshot({ path: path.join(OUT, n + '.png') }); await pg.close(); }
+await b.close(); srv.close(); console.log('ok');
