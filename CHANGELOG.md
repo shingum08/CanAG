@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 pin-study 스킬을 별도 저장소 `shingum08/PinStudy`에 올림(앞으로 스킬 원본은 거기). 이 저장소 `skills/pin-study/`는 같은 내용의 사본.
 - 12/15 스킬 `skills/pin-study/`(SKILL.md + references: 피드백 규칙, 글자 점검표, 도구) — 핀 학습 과정 전체를 다음에도 반복하지 않게. 패키지 pin-study.skill로 운영자에게 전달.
 - 12/15 `tools/comfy/setup-tools.ps1`: 학교 PC에 SAM2 노드·IP-Adapter 노드+모델·CC0 붓 자국 스캔·종이 질감을 한 번에. 클라우드에도 붓 자국 스캔·Paper005·vtracer 받음.
 - 12/15 핀1 13차: 손목 잘림 해결(인물 0.77H, 손·팔뚝 층을 제목 앞으로, 노란 칠은 O 안에서 끝), 번개 칸 파랑을 마른 붓으로(파랑:나머지 75:25 → 35:65, 원본 31:69), 번개 사선 지그재그, 인물 아래 검정. postercmp `--box`(부분 색 비율), brushfx crackle `rect`.
