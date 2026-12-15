@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 핀2 5차: mappedtitle 입체 옆면을 옻칠 그라데이션+반사로, 채움을 빛 받은 명암+반짝임 선으로(점 무늬 제거), 윤곽 잔물결 평균(꺾임 고정), 무딘 모서리 Chaikin. G 아래 물감 방울 눈물 모양.
 - 12/15 핀2 4차: `scripts/street/mappedtitle.py` 글자 맵핑(원본 글자 영역→씨앗점 분할→매끈한 곡선·직선→꺾인 각도 재기→우리 방식으로 다시 칠해 겹침 순서대로). 씨앗·마스크는 workspace/street/study/pin2(git 제외). 잰 각도 Z 27~32°, G 43°. replica2 제목을 맵핑으로 교체.
 - 12/15 핀2 3차: 제목을 글자마다 따로 그려 겹쳐 쌓기(brushtitle `--glyph` 키 직접, `--innerline` 안쪽 선, 핀2 전용 글자 G R O U N D Z E R2 O2 _gz). replica2가 그림 크기를 재서 차례로 배치(겹침 비율·순서·높이 차). 지그재그 가늘게·마른 붓 + 털 줄, // 두 줄 기둥. 점검표 9번 '겹침' 추가.
 - 12/15 핀2 2차: `scripts/street/editorial.py`(사진을 잡지 표지 그림처럼: 면 납작·지역 대비·S곡선·어두운 윤곽선), brushtitle `--depth --outer --hilite --shade --sideline`(두꺼운 입체 블록 제목), 블록형 글자 폭 반영·Gb 넓힘·Z 넓힘, brushfx `solid/outline/odx/ody/hl`(속 찬 그래피티 획). 손 획 왕관, 번개 지그재그, 붓 물방울. 바지 구김 명암.

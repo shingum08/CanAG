@@ -85,6 +85,10 @@ function build() {
   const MS = path.join(ROOT, 'workspace/street/study/pin2'); const MT = path.join(OUT, 'mapped-title.png');
   py(['scripts/street/mappedtitle.py', '--masks', path.join(MS, 'masks.npz'), '--spec', path.join(MS, 'spec.json'), '--out', MT, '--report', path.join(MS, 'angles.json')]);
   const mapped = img(MT, `left:0;top:60px;width:${W}px`);
+  // 5차: G 아래 물감 방울 — 밑줄에서 내려와 아래로 갈수록 불룩해지는 눈물 모양 한 덩어리(검정 테두리 + 안쪽 흰 반짝임), 옆에 가는 검은 흐름 하나
+  const dripSvg = `<path d="M70 388 C 71 414, 66 428, 65 446 A 17 17 0 0 0 99 447 C 98 428, 93 414, 93 388 Z" fill="${C.orange}" stroke="${C.ink}" stroke-width="6" stroke-linejoin="round"/>`
+    + `<path d="M74 404 C 73 420, 72 432, 72 440" stroke="#ffb48a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/><ellipse cx="78" cy="448" rx="3.5" ry="7" fill="#fff4ea" transform="rotate(12 78 448)"/>`
+    + `<path d="M167 402 C 168 425, 168 440, 170 458 C 172 440, 172 425, 175 402 Z" fill="${C.ink}"/>`;
   const titleHTML = `<div class="ab" style="left:0;top:0;width:${W}px;height:${H}px">${fx('slash')}${GRH}${ZEH}</div>`;
   const tt = (src, cx, cy, wd, rot) => img(src, `left:${cx}px;top:${cy}px;width:${wd}px;transform:translate(-50%,-50%) rotate(${rot}deg)`);
   const slashOld = `<g transform="translate(572 250) skewX(-22)"><rect x="-26" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/><rect x="8" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/></g>`;
@@ -105,7 +109,7 @@ function build() {
   deco += `<path d="M50 640 q40 30 90 40" stroke="${C.cream}" stroke-width="4" fill="none"/><path d="M130 670 l12 12 l-16 6" stroke="${C.cream}" stroke-width="4" fill="none"/>`;
   // 낡은 종이 가장자리(어두운 테두리)
   const edge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vg" cx=".5" cy=".5" r=".72"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0d0b0a" stop-opacity=".75"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#vg)"/></svg>`;
-  return page({ W, H, bg: C.dark, body: photo + svg(1, w) + fx('back') + mapped + head + fx('crown') + fx('front') + svg(4, deco) + info + fx('grunge') + edge });
+  return page({ W, H, bg: C.dark, body: photo + svg(1, w) + fx('back') + mapped + svg(5, dripSvg) + head + fx('crown') + fx('front') + svg(4, deco) + info + fx('grunge') + edge });
 }
 
 const { srv, base } = await serve(); const b = await openBrowser();
