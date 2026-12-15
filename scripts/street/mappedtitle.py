@@ -111,7 +111,9 @@ inkw, ringw, outw = [int(v * SS) for v in S.get('widths', [2, 5, 3])]
 # 1) 입체 두께(5차): 주황 띠 대신 원본처럼 짙은 옻칠 면 — 글자 쪽 짙은 적갈색 → 멀수록 검정, 매끈하게(계단 없음), 위 모서리와 중간에 윤나는 주황 반사
 fullall = np.zeros((H, W), np.uint8)
 for k in S['order']:
-    if k in shapes: fullall = np.maximum(fullall, cv2.dilate(shapes[k], disk(inkw + ringw + outw)))
+    if k in shapes:
+        _w = st[S['style'][k]].get('widths'); _r = int(sum(_w) * SS) if _w else inkw + ringw + outw
+        fullall = np.maximum(fullall, cv2.dilate(shapes[k], disk(_r)))
 side = np.zeros((H, W), np.uint8); tmap = np.zeros((H, W), np.float32)
 for t in np.linspace(1, 0, 40):
     sh_ = cv2.warpAffine(fullall, np.float32([[1, 0, dx * t], [0, 1, dy * t]]), (W, H)); tmap[sh_ > 0] = t; side = np.maximum(side, sh_)
@@ -152,23 +154,24 @@ csh = FIN.get('cast', {'dx': -5, 'dy': 8, 'blur': 4, 'op': .62, 'color': '#1c0a0
 for k in S['order']:
     if k not in shapes: continue
     s = st[S['style'][k]]; f = shapes[k]
+    iw, rw, ow = [int(v * SS) for v in s['widths']] if s.get('widths') else (inkw, ringw, outw)  # 8차: 글자 종류마다 선 굵기(크림은 얇은 검정 선만)
     # 7차: 앞 글자가 뒤 글자 위에 드리우는 그림자(원본: 글자에도 그림자가 짐)
     if fills.any():
-        shm = cv2.warpAffine(cv2.dilate(f, disk(inkw + ringw + outw)), np.float32([[1, 0, csh['dx'] * SS], [0, 1, csh['dy'] * SS]]), (W, H))
+        shm = cv2.warpAffine(cv2.dilate(f, disk(iw + rw + ow)), np.float32([[1, 0, csh['dx'] * SS], [0, 1, csh['dy'] * SS]]), (W, H))
         shm = cv2.GaussianBlur(shm, (0, 0), csh['blur'] * SS)
         put(cv2.multiply(shm, fills, scale=1 / 255), hx(csh['color']), csh['op'])
     sd = sum(map(ord, k))
-    outer = rough(f, inkw + ringw + outw, FIN.get('amp', .55), sd)
+    outer = rough(f, iw + rw + ow, FIN.get('amp', .55), sd)
     put(outer, hx('#141414'))
     for (q, bis) in tips(polys_of[k]):  # 뾰족 끝에서 튀어나간 붓털 2~3가닥
         r4 = np.random.default_rng(int(q[0] * 7 + q[1]))
         for _ in range(r4.integers(2, 4)):
             th = math.atan2(bis[1], bis[0]) + r4.uniform(-.35, .35); L = r4.uniform(5, 15) * SS
-            q0 = q + np.array([math.cos(th), math.sin(th)]) * (inkw + ringw) ; q1 = q0 + np.array([math.cos(th), math.sin(th)]) * L
+            q0 = q + np.array([math.cos(th), math.sin(th)]) * (iw + rw) ; q1 = q0 + np.array([math.cos(th), math.sin(th)]) * L
             hair = np.zeros((H, W), np.uint8); cv2.line(hair, tuple(q0.astype(int)), tuple(q1.astype(int)), 255, max(1, int(r4.uniform(1, 2.5) * SS)), cv2.LINE_AA)
             put(hair, hx('#141414'), .9)
-    if s.get('ring'): put(cv2.bitwise_and(rough(f, inkw + ringw, FIN.get('amp', .55) * .8, sd + 1), outer), hx(s['ring']))
-    put(cv2.dilate(f, disk(inkw)), hx(s.get('ink', '#141414')))
+    if s.get('ring') and rw: put(cv2.bitwise_and(rough(f, iw + rw, FIN.get('amp', .55) * .8, sd + 1), outer), hx(s['ring']))
+    put(cv2.dilate(f, disk(iw)), hx(s.get('ink', '#141414')))
     base = hx(s['fill'])
     # 5차: 금속처럼 반짝이는 명암 — 가장자리 어둡고 가운데 밝은 볼록함 + 왼쪽 위에서 오는 빛 + 끊어지는 반짝임 선(흙바위 같은 점 무늬 없앰)
     dt = cv2.distanceTransform(f, cv2.DIST_L2, 5); dn = np.clip(dt / (9 * SS), 0, 1)
@@ -198,7 +201,7 @@ for k in S['order']:
     bk = cv2.resize(rng.random((max(2, H // (40 * SS)), max(2, W // (40 * SS)))).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)  # 끊는 칸 40px
     band = cv2.bitwise_and((band * (bk > .2)).astype(np.uint8), f)
     put(cv2.GaussianBlur(cv2.dilate(band, disk(SS)), (0, 0), 3 * SS), hx(s['hilite']), .35 * g)  # 번짐
-    put(cv2.GaussianBlur(band, (0, 0), .8 * SS), hx(s['hilite']), 1.0)
+    put(cv2.GaussianBlur(band, (0, 0), .8 * SS), hx(s['hilite']), min(1.0, 1.8 * g))  # 8차: 광택 0이면 띠도 없음(크림 종이 글자)
     core = cv2.bitwise_and(band, (litf > .3).astype(np.uint8) * 255)
     put(cv2.GaussianBlur(cv2.erode(core, disk(max(1, SS // 2))), (0, 0), .5 * SS), hx('#fffaf4'), min(1, 1.1 * g))
     gl = ((dn > .4) & (litf > .4) & (n3 > .55)).astype(np.uint8) * 255  # 넓은 면 위 큰 광택
