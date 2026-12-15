@@ -28,6 +28,8 @@ ap.add_argument('--sx', type=float, default=1.0, help='가로 비율(1보다 크
 ap.add_argument('--mode', default='hand', choices=['hand', 'stroke', 'spike'], help='hand=글자마다 정해 둔 붓 획으로 긋기(원본 방식), stroke=글꼴 뼈대 자동(실험, 지저분함), spike=글꼴 테두리에 가시')
 ap.add_argument('--weight', type=float, default=.26, help='붓 굵기(글자 높이 대비)')
 ap.add_argument('--shapes', default='', help='윤곽선으로 정한 글자(JSON: {글자: {adv, poly}}) — 학습용으로 잰 모양은 workspace에 둠')
+ap.add_argument('--gap', type=float, default=.5, help='글자 사이(붓 굵기 배수). 원본처럼 붙이려면 0 근처')
+ap.add_argument('--labels', default='', help='글자별 번호 그림(PNG, 1부터 글자 순서) — 원본과 글자별 비교용(lettercmp.py)')
 ap.add_argument('--out', required=True)
 a = ap.parse_args()
 rng = np.random.default_rng(a.seed)
@@ -263,21 +265,23 @@ def brush_letters(m, seed):
 #  5) 끝처리는 글자마다 다르게, 같은 처리 반복 금지(왕관처럼 됨)
 # 좌표는 원본을 따라 그린 것이 아니라 위 규칙으로 직접 정한 것
 HAND = {
-  # N: 왼다리 수직(바닥 묵직), 대각선 가파르게, 오른다리는 기울어 위로 솟고 끝이 두 갈래
-  'N': (1.2, [([(0.1, 1.0), (0.12, -0.02)], 'bj'), ([(0.1, 0.0), (0.92, 1.0)], 'jb'), ([(0.9, 1.0), (1.12, -0.08)], 'bf'), ([(1.06, 0.12), (0.96, -0.12)], 'jf')]),
+  # 좌표는 글자 높이=1 기준(x도 높이 단위). 비율·끝 방향은 핀1 원본 SIGNAL을 점검표로 본 결과(docs/디자인-원칙.md 7절)
+  # N: 왼다리 위는 가시, 대각선 가파르게, 오른다리 위 가시가 더 높게, 바닥은 묵직(b) — NO의 N(두 갈래 뿔)과 다름
+  'N': (0.74, [([(0.1, 1.0), (0.09, -0.02)], 'bf'), ([(0.09, 0.06), (0.64, 0.98)], 'jb'), ([(0.64, 1.0), (0.66, -0.08)], 'bf')]),
   # O: 매끈한 타원을 한 바퀴 조금 넘게 → 시작과 끝이 겹치며 뾰족
   'O': (1.0, [([(0.77, 0.09), (0.637, 0.022), (0.492, 0.0), (0.347, 0.027), (0.217, 0.101), (0.115, 0.213), (0.051, 0.354), (0.03, 0.509), (0.056, 0.663), (0.125, 0.801), (0.23, 0.91), (0.363, 0.978), (0.508, 1.0), (0.653, 0.973), (0.783, 0.899), (0.885, 0.787), (0.949, 0.646), (0.97, 0.491), (0.944, 0.337), (0.875, 0.199), (0.77, 0.09), (0.637, 0.022), (0.492, 0.0)], 'ff')]),
-  # S: 위 끝은 위로 솟은 가시, 아래 끝은 안으로 꺾어 S 가운데를 향함(시계 2시 40분 시침 방향, 규칙 1)
-  'S': (1.0, [([(1.0, -0.1), (0.86, 0.04), (0.45, -0.02), (0.1, 0.1), (0.04, 0.32), (0.5, 0.45), (0.94, 0.6), (0.92, 0.9), (0.55, 1.02), (0.12, 1.02), (-0.03, 0.99)], 'fj'),
-              ([(-0.03, 0.99), (0.399, 0.733)], 'jf', .9)]),  # 꼬리: 왼쪽 아래 모서리에서 1시 40분 방향으로 길게(S 폭 절반쯤), 본 획만큼 굵게 시작해 칼끝으로
-  'I': (0.34, [([(0.18, -0.06), (0.16, 1.0)], 'fb')]),
-  'i': (0.42, [([(0.2, 0.24), (0.16, 1.0)], 'fb'), ([(0.1, 0.02), (0.26, 0.12)], 'ff')]),
-  # G: 위 끝은 가시로 열리고, 가로 획 끝은 안쪽 빈 공간을 찌름(규칙 1)
-  'G': (0.95, [([(0.98, -0.06), (0.62, 0.0), (0.16, 0.12), (0.02, 0.56), (0.28, 1.0), (0.82, 0.94), (0.92, 0.62)], 'fb'), ([(0.94, 0.6), (0.4, 0.56)], 'jf')]),
-  # A: 꼭짓점이 위로 삐져나와 뾰족, 두 다리 기울기 다르게(규칙 2), 바닥은 묵직
-  'A': (1.0, [([(0.02, 1.0), (0.56, -0.1)], 'bf'), ([(0.46, 0.04), (0.98, 1.0)], 'jb'), ([(0.24, 0.64), (0.8, 0.56)], 'ff')]),
-  # L: 세로는 위가 뾰족, 밑 획 끝은 위로 차올라 뾰족(규칙 1)
-  'L': (0.84, [([(0.14, -0.06), (0.1, 0.96), (0.72, 0.94), (0.9, 0.7)], 'ff')]),
+  # S: 위 칼날(오른쪽 위 모서리에서 6시 반)과 아래 꼬리(왼쪽 아래 모서리에서 1시 40분)가 엇갈려 마주 봄, 빈 곳은 둘 다 쐐기
+  'S': (0.84, [([(0.8, 0.02), (0.38, 0.0), (0.08, 0.1), (0.02, 0.28), (0.28, 0.4), (0.74, 0.6), (0.84, 0.8), (0.64, 0.97), (0.25, 1.0), (0.04, 0.98)], 'jj'),
+              ([(0.8, 0.02), (0.733, 0.271)], 'jf', .85), ([(0.04, 0.98), (0.346, 0.723)], 'jf', .85)]),  # 칼끝과 가운데 획 사이에 틈을 남김(닿으면 8처럼 읽힘)
+  'I': (0.26, [([(0.14, -0.04), (0.12, 1.0)], 'fb')]),
+  # i: 세로 획은 높게(0.3부터), 점은 위에 확실히 떨어뜨림
+  'i': (0.26, [([(0.15, 0.32), (0.12, 1.0)], 'fb'), ([(0.06, 0.12), (0.2, 0.02)], 'ff', 1.0)]),
+  # G: 위 끝은 오른쪽 아래로 잘린 칼날, 가로 획 끝은 9시 방향으로 안쪽을 찌름
+  'G': (0.66, [([(0.66, 0.2), (0.5, 0.02), (0.2, 0.06), (0.04, 0.36), (0.06, 0.72), (0.28, 0.98), (0.56, 0.96), (0.66, 0.76), (0.66, 0.56)], 'fj'), ([(0.68, 0.55), (0.3, 0.57)], 'jf')]),
+  # A: 꼭짓점이 위로 삐져나와 뾰족, 가로 획은 밖으로 안 나감(빈 곳은 좁은 쐐기)
+  'A': (0.6, [([(0.02, 1.0), (0.33, -0.06)], 'bf'), ([(0.3, 0.02), (0.6, 1.0)], 'jb'), ([(0.17, 0.64), (0.45, 0.62)], 'jj')]),
+  # L: 세로 위는 가시, 밑 획은 길게 뻗어 오른쪽 살짝 위(2시 반)로 칼끝
+  'L': (0.5, [([(0.1, -0.04), (0.08, 0.96)], 'fj'), ([(0.06, 0.94), (0.52, 0.86)], 'jf')]),
 }
 SHAPES = {}
 if a.shapes:
@@ -288,14 +292,16 @@ def hand_letters(text, width_px, seed):
     hpx = 600.0
     wid = hpx * a.weight
     adv = [SHAPES[c]['adv'] * SHAPES[c].get('scale', 1.0) if c in SHAPES else HAND[c][0] if c in HAND else .5 for c in text]
-    tot = sum(adv) * hpx * a.sx * a.track + wid * (2 + .5 * len(text))
+    tot = sum(adv) * hpx * a.sx * a.track + wid * (2 + a.gap * len(text))
     k = width_px / tot; hpx *= k; wid *= k
     pad = int(hpx * .6)
     Wc = int(width_px + pad * 2); Hc = int(hpx * a.sy + pad * 2)
     body = np.zeros((Hc, Wc), np.uint8); cut = np.zeros_like(body); inkm = np.zeros_like(body)
     x = pad + wid * .5
+    global LAB; LAB = np.zeros_like(body); li = 0
     for c, ad in zip(text, adv):
         if c not in HAND and c not in SHAPES: x += ad * hpx * a.sx; continue
+        li += 1; before = body.copy()
         rot = math.radians(r.uniform(-1, 1) * a.jitter); dy = r.uniform(-1, 1) * hpx * .04
         cx0, cy0 = ad * hpx * a.sx / 2, hpx * a.sy / 2
         if c in SHAPES:  # 잰 윤곽선 그대로(기울기 없이), 검정 테두리는 윤곽을 부풀려서
@@ -305,16 +311,22 @@ def hand_letters(text, width_px, seed):
             tmp = np.zeros_like(body); cv2.fillPoly(tmp, [P], 255, cv2.LINE_AA)
             ow_ = int(wid * .17) | 1
             inkm[:] = cv2.max(inkm, cv2.dilate(tmp, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow_ * 2 + 1,) * 2)))
+            LAB[(body > 127) & (before <= 127) & (LAB == 0)] = li
             x += SHAPES[c]['adv'] * SHAPES[c].get('scale', 1.0) * hpx * a.sx * a.track + wid * SHAPES[c].get('gap', .5)
             continue
+        bl = np.zeros_like(body); il = np.zeros_like(body)
         for st_ in HAND[c][1]:
             pts, ends = st_[0], st_[1]; wm = st_[2] if len(st_) > 2 else 1.0  # 세 번째 값 = 붓 굵기 배수
             P = []
             for u, v in pts:
                 px, py = u * hpx * a.sx - cx0, v * hpx * a.sy - cy0
                 P.append([x + cx0 + px * math.cos(rot) - py * math.sin(rot), pad + dy + cy0 + px * math.sin(rot) + py * math.cos(rot)])
-            ribbon_hand(np.array(P, np.float32), wid * wm, ends[0] == 'f', ends[1] == 'f', r, body, cut, inkm, ends)
-        x += ad * hpx * a.sx * a.track + wid * .5
+            ribbon_hand(np.array(P, np.float32), wid * wm, ends[0] == 'f', ends[1] == 'f', r, bl, cut, il, ends)
+        # 글자를 하나씩 겹쳐 그림: 뒤 글자의 검정 테두리가 앞 글자 위를 덮어 글자마다 경계가 생김(원본 규칙 8)
+        body[il > 127] = 0; LAB[il > 127] = 0
+        body[:] = cv2.max(body, bl); inkm[:] = cv2.max(inkm, il)
+        LAB[bl > 127] = li
+        x += ad * hpx * a.sx * a.track + wid * a.gap
     return body, cut, inkm, hpx
 
 def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm, ends='ff'):
@@ -364,6 +376,20 @@ def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm, ends='ff'):
         cv2.fillPoly(body, [tri], 255, cv2.LINE_AA)
         tk = np.array([base - sd * bw * 2.2 - dv * ow, base + dv * (ln + ow * .8), base + sd * bw * 2.2 - dv * ow], np.int32)
         cv2.fillPoly(inkm, [tk], 255, cv2.LINE_AA)
+    # 바닥에 닿는 끝(b): 마른 붓이 떨어지며 생긴 짧은 잔털이 촘촘히(원본 규칙 4). 위 끝에는 달지 않음(왕관 금지)
+    for k_, typ in ((0, ends[0]), (1, ends[1])):
+        if typ != 'b': continue
+        j = 0 if k_ == 0 else len(Q) - 1
+        dd = -D[j] if k_ == 0 else D[j]; nn = np.array([-dd[1], dd[0]])
+        c0 = Q[j] + Nn[j] * off[j] * wid / 2; hwe = max(hw[j], wid * .4)
+        for _ in range(int(r.integers(7, 12))):
+            sft = r.uniform(-1, 1) * hwe * .95
+            ln = wid * r.uniform(.06, .4) ** 1.0 * (1.6 if r.random() < .2 else 1)
+            bw = wid * r.uniform(.03, .07)
+            ang = r.normal(0, .12); dv = dd * math.cos(ang) + nn * math.sin(ang)
+            base = c0 + nn * sft - dd * wid * .05
+            cv2.fillPoly(body, [np.array([base - nn * bw, base + dv * ln, base + nn * bw], np.int32)], 255, cv2.LINE_AA)
+            cv2.fillPoly(inkm, [np.array([base - nn * (bw + wid * .08) - dd * wid * .1, base + dv * (ln + wid * .1), base + nn * (bw + wid * .08) - dd * wid * .1], np.int32)], 255, cv2.LINE_AA)
     # 끝에서 갈라지는 가는 붓털: 자유로운 끝 중 절반쯤만, 1개, 한쪽으로
     if free1 and r.random() < .55:
         i0 = int(len(Q) * r.uniform(.72, .88)); sgn = r.choice([-1, 1])
@@ -386,6 +412,9 @@ ow = int(size * .05)
 ink = prk.copy() if a.mode == 'hand' else cv2.dilate(body, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow * 2 + 1, ow * 2 + 1)))
 ink = facet(ink, size * a.facet * .8) if a.mode == 'spike' else ink
 ink = cv2.max(ink, cv2.max(prk, cv2.dilate(fill, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))))
+if a.mode == 'hand':  # 글자 속 빈 공간(바깥과 안 이어진 곳)은 검정으로(원본처럼)
+    ff = (ink > 127).astype(np.uint8) * 255; fl = ff.copy(); msk = np.zeros((H + 2, W + 2), np.uint8)
+    cv2.floodFill(fl, msk, (0, 0), 255); ink = cv2.max(ink, 255 - fl)
 if a.mode == 'hand':  # 글자 사이를 검정으로 메워 제목 전체를 한 덩어리로(원본처럼)
     kk = int(size * .2) | 1
     ink = cv2.max(ink, cv2.morphologyEx(cv2.dilate(body, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(size * .06) | 1,) * 2)), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kk, kk))))
@@ -437,4 +466,7 @@ out = cv2.resize(out, (W // SS, H // SS), interpolation=cv2.INTER_AREA)
 ys, xs = np.nonzero(out[..., 3] > 8)
 out = out[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
 Image.fromarray(out, 'RGBA').save(a.out)
+if a.labels and a.mode == 'hand':
+    lab = cv2.resize(np.where(fill > 127, LAB, 0).astype(np.uint8), (W // SS, H // SS), interpolation=cv2.INTER_NEAREST)
+    Image.fromarray(lab[ys.min():ys.max() + 1, xs.min():xs.max() + 1]).save(a.labels)
 print(a.out, out.shape[1], out.shape[0])
