@@ -32,7 +32,8 @@
    "seed": 1,
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/dance-battle-en-1.jpg"
+   "img": "img/dance-battle-en-1.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "dance-battle-en-2",
@@ -42,7 +43,8 @@
    "seed": 2,
    "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/dance-battle-en-2.jpg"
+   "img": "img/dance-battle-en-2.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "dance-battle-ko-1",
@@ -52,7 +54,8 @@
    "seed": 1,
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/dance-battle-ko-1.jpg"
+   "img": "img/dance-battle-ko-1.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "hiphop-live-en-1",
@@ -62,7 +65,8 @@
    "seed": 1,
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/hiphop-live-en-1.jpg"
+   "img": "img/hiphop-live-en-1.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "skate-jam-en-1",
@@ -72,7 +76,8 @@
    "seed": 1,
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/skate-jam-en-1.jpg"
+   "img": "img/skate-jam-en-1.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "skate-jam-en-2",
@@ -82,7 +87,8 @@
    "seed": 2,
    "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/skate-jam-en-2.jpg"
+   "img": "img/skate-jam-en-2.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "skate-jam-ko-1",
@@ -92,7 +98,8 @@
    "seed": 1,
    "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/skate-jam-ko-1.jpg"
+   "img": "img/skate-jam-ko-1.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
   },
   {
    "id": "skate-jam-ko-2",
@@ -102,7 +109,140 @@
    "seed": 2,
    "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
    "approved": "2026-12-15 운영자 1차",
-   "img": "img/skate-jam-ko-2.jpg"
+   "img": "img/skate-jam-ko-2.jpg",
+   "design": "D01 벽 전체 그래피티 (1차 바탕)"
+  },
+  {
+   "id": "dance-battle-en-5",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "en",
+   "seed": 5,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 5",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/dance-battle-en-5.jpg"
+  },
+  {
+   "id": "dance-battle-en-6",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "en",
+   "seed": 6,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 6",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/dance-battle-en-6.jpg"
+  },
+  {
+   "id": "dance-battle-ko-5",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "ko",
+   "seed": 5,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 5",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/dance-battle-ko-5.jpg"
+  },
+  {
+   "id": "dance-battle-ko-6",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "ko",
+   "seed": 6,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 6",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/dance-battle-ko-6.jpg"
+  },
+  {
+   "id": "hiphop-live-en-5",
+   "pin": "pin01-no-signal",
+   "theme": "hiphop-live",
+   "lang": "en",
+   "seed": 5,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 5",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/hiphop-live-en-5.jpg"
+  },
+  {
+   "id": "hiphop-live-en-6",
+   "pin": "pin01-no-signal",
+   "theme": "hiphop-live",
+   "lang": "en",
+   "seed": 6,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 6",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/hiphop-live-en-6.jpg"
+  },
+  {
+   "id": "hiphop-live-ko-5",
+   "pin": "pin01-no-signal",
+   "theme": "hiphop-live",
+   "lang": "ko",
+   "seed": 5,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 5",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/hiphop-live-ko-5.jpg"
+  },
+  {
+   "id": "hiphop-live-ko-6",
+   "pin": "pin01-no-signal",
+   "theme": "hiphop-live",
+   "lang": "ko",
+   "seed": 6,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 6",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/hiphop-live-ko-6.jpg"
+  },
+  {
+   "id": "skate-jam-en-5",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "en",
+   "seed": 5,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 5",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/skate-jam-en-5.jpg"
+  },
+  {
+   "id": "skate-jam-en-6",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "en",
+   "seed": 6,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 6",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/skate-jam-en-6.jpg"
+  },
+  {
+   "id": "skate-jam-ko-5",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "ko",
+   "seed": 5,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 5",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/skate-jam-ko-5.jpg"
+  },
+  {
+   "id": "skate-jam-ko-6",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "ko",
+   "seed": 6,
+   "design": "D01 벽 전체 그래피티",
+   "recipe": "node scripts/street/poster.mjs --seeds 6",
+   "approved": "2026-12-15 운영자 4차(12장 전부 오케이)",
+   "img": "img/skate-jam-ko-6.jpg"
   }
  ],
  "artifact": {
