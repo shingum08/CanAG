@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 `tools/comfy/refine.mjs`: 코드 포스터를 SDXL img2img + ControlNet union tile로 살짝 덧그려 손칠 질감 입히기(세기 0.25/0.35/0.45). 학교 PC에서 실행.
 - 12/15 pin-study 스킬 사본을 개별 저장소 `shingum08/PinStudy`(포트폴리오)에 올림. 작업·수정은 CanAG `skills/pin-study/`에서 하고, 바뀌면 개별 저장소에 복사(`skills/README.md`).
 - 12/15 스킬 `skills/pin-study/`(SKILL.md + references: 피드백 규칙, 글자 점검표, 도구) — 핀 학습 과정 전체를 다음에도 반복하지 않게. 패키지 pin-study.skill로 운영자에게 전달.
 - 12/15 `tools/comfy/setup-tools.ps1`: 학교 PC에 SAM2 노드·IP-Adapter 노드+모델·CC0 붓 자국 스캔·종이 질감을 한 번에. 클라우드에도 붓 자국 스캔·Paper005·vtracer 받음.
