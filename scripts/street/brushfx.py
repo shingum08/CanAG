@@ -81,11 +81,25 @@ def stroke(img, it, r):
         # 가닥 색 조금씩 다르게(결)
         m = np.zeros_like(lay);
     a = np.clip(lay, 0, 1) * it.get('opacity', 1.0)
+    if it.get('solid'):  # 속이 꽉 찬 붓(그래피티 획): 가닥 사이를 메움
+        a = np.clip(cv2.morphologyEx(a, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(w * .35) | 1,) * 2)) * 1.4, 0, 1)
+    if it.get('outline'):  # 검정 외곽선(획을 감싸는 테두리, 핀2 지그재그)
+        ow = int(it.get('ow', 6) * SS)
+        o = cv2.dilate((a > .15).astype(np.float32), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow * 2 + 1,) * 2))
+        if it.get('odx') or it.get('ody'):  # 아래로 밀린 두께(입체 그림자)
+            o = np.maximum(o, cv2.warpAffine(o, np.float32([[1, 0, it.get('odx', 0) * SS], [0, 1, it.get('ody', 0) * SS]]), (o.shape[1], o.shape[0])))
+        oc = hexrgb(it['outline']) / 255
+        img[..., :3] = img[..., :3] * (1 - o[..., None]) + oc * o[..., None]; img[..., 3] = np.maximum(img[..., 3], o)
     # 결: 가닥 방향으로 밝기 흔들림
     tone = cv2.GaussianBlur(r.random(img.shape[:2]).astype(np.float32), (0, 0), 1.2)
     c = np.clip(col[None, None, :] * (0.9 + .2 * tone[..., None]), 0, 1)
     img[..., :3] = img[..., :3] * (1 - a[..., None]) + c * a[..., None]
     img[..., 3] = np.maximum(img[..., 3], a)
+    if it.get('hl'):  # 빛 받는 위쪽 가장자리 밝은 선
+        t = max(2, int(w * .12)); ab = (a > .5).astype(np.float32)
+        hl = ab * (1 - cv2.warpAffine(ab, np.float32([[1, 0, 0], [0, 1, t]]), (ab.shape[1], ab.shape[0])))
+        hl = cv2.erode(hl, np.ones((2, 2), np.uint8)) * .85; hc = hexrgb(it['hl']) / 255
+        img[..., :3] = img[..., :3] * (1 - hl[..., None]) + hc * hl[..., None]
     # 끝 근처 물감 튄 점
     for _ in range(int(it.get('splats', 6 * dry))):
         e = Q[-1] if r.random() < .7 else Q[0]; d = D[-1] if e is Q[-1] else -D[0]

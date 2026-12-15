@@ -33,6 +33,12 @@ ap.add_argument('--ring', default='', help='바깥 테두리 색(두 겹 테두�
 ap.add_argument('--ringw', type=float, default=.06, help='바깥 테두리 두께(글자 높이 대비)')
 ap.add_argument('--shcolor', default='', help='입체 그림자 색(비우면 검정)')
 ap.add_argument('--shdx', type=float, default=-.03); ap.add_argument('--shdy', type=float, default=.08)
+ap.add_argument('--depth', type=int, default=8, help='입체 옆면 단계 수(많을수록 매끈한 두께)')
+ap.add_argument('--outer', default='', help='맨 바깥 검정 외곽선 색(입체 옆면까지 감쌈, 핀2)')
+ap.add_argument('--outerw', type=float, default=.035)
+ap.add_argument('--hilite', default='', help='글자 왼쪽 위 가장자리 안쪽 밝은 선(빛 받는 면)')
+ap.add_argument('--shade', type=float, default=0, help='글자 오른쪽 아래 안쪽 그늘 세기 0~1(입체감)')
+ap.add_argument('--sideline', default='', help='입체 옆면에 그을 모서리 선 색(옆면이 면으로 보이게)')
 ap.add_argument('--flat', action='store_true', help='위 끝을 뾰족하지 않고 평평하게(블록형 그래피티, 핀2)')
 ap.add_argument('--labels', default='', help='글자별 번호 그림(PNG, 1부터 글자 순서) — 원본과 글자별 비교용(lettercmp.py)')
 ap.add_argument('--out', required=True)
@@ -294,9 +300,9 @@ HAND = {
   '난': (1.0, [([(0.08, 0.0), (0.06, 0.42), (0.5, 0.38)], 'ff'), ([(0.68, -0.08), (0.66, 0.6)], 'fb'), ([(0.66, 0.27), (0.92, 0.24)], 'jf'), ([(0.12, 0.6), (0.1, 0.97), (0.9, 0.92)], 'ff')]),
   '장': (1.0, [([(0.02, 0.07), (0.56, 0.0)], 'ff'), ([(0.32, 0.06), (0.04, 0.5)], 'jf'), ([(0.3, 0.22), (0.56, 0.5)], 'jf'), ([(0.7, -0.08), (0.68, 0.6)], 'fb'), ([(0.68, 0.27), (0.94, 0.24)], 'jf'), ([(0.575, 0.697), (0.518, 0.677), (0.457, 0.67), (0.395, 0.678), (0.34, 0.7), (0.296, 0.734), (0.269, 0.776), (0.26, 0.823), (0.271, 0.869), (0.3, 0.91), (0.345, 0.943), (0.402, 0.963), (0.463, 0.97), (0.525, 0.962), (0.58, 0.94), (0.624, 0.906), (0.651, 0.864), (0.66, 0.817), (0.649, 0.771), (0.62, 0.73), (0.575, 0.697), (0.518, 0.677), (0.457, 0.67)], 'ff', .85)]),
   # 블록형 G(핀2): 오른쪽 아래가 세로로 올라온 뒤 안으로 꺾이는 턱 — 턱이 없으면 C로 읽힘
-  'Gb': (0.7, [([(0.66, 0.12), (0.48, 0.0), (0.16, 0.06), (0.02, 0.4), (0.06, 0.8), (0.3, 0.98), (0.6, 0.96)], 'qj'), ([(0.6, 0.98), (0.68, 0.5)], 'jj'), ([(0.7, 0.5), (0.38, 0.52)], 'jq')]),
+  'Gb': (0.8, [([(0.72, 0.06), (0.5, 0.0), (0.18, 0.06), (0.02, 0.42), (0.06, 0.8), (0.3, 0.99), (0.66, 0.96)], 'qj'), ([(0.68, 0.98), (0.78, 0.6)], 'jj'), ([(0.8, 0.6), (0.5, 0.62)], 'jq')]),  # 굵게 쓰면 턱이 묻히므로 넓게·턱을 낮게
   'D': (0.72, [([(0.1, -0.04), (0.08, 1.0)], 'fb'), ([(0.08, 0.03), (0.42, 0.0), (0.68, 0.22), (0.7, 0.62), (0.5, 0.94), (0.08, 0.98)], 'jj')]),
-  'Z': (0.72, [([(0.02, 0.06), (0.7, 0.0)], 'fj'), ([(0.7, 0.02), (0.06, 0.96)], 'jj'), ([(0.04, 0.96), (0.74, 0.9)], 'jf')]),
+  'Z': (0.84, [([(0.02, 0.06), (0.74, 0.0)], 'fj'), ([(0.74, 0.02), (0.06, 0.96)], 'jj'), ([(0.04, 0.96), (0.8, 0.9)], 'jf')]),  # 아래 가로획이 다음 글자에 묻히면 7로 읽힘 → 폭 넓게
   'I': (0.26, [([(0.14, -0.04), (0.12, 1.0)], 'fb')]),
   # i: 세로 획은 높게(0.3부터), 점은 위에 확실히 떨어뜨림
   'i': (0.26, [([(0.15, 0.32), (0.12, 1.0)], 'fb'), ([(0.06, 0.12), (0.2, 0.02)], 'ff', 1.0)]),
@@ -315,6 +321,7 @@ def hand_letters(text, width_px, seed):
     r = np.random.default_rng(seed)
     hpx = 600.0
     wid = hpx * a.weight
+    text = [ (c + 'b' if a.flat and c + 'b' in HAND else c) for c in text ]  # 블록형 전용 모양(폭도 그것으로)
     adv = [SHAPES[c]['adv'] * SHAPES[c].get('scale', 1.0) if c in SHAPES else HAND[c][0] if c in HAND else .5 for c in text]
     tot = sum(adv) * hpx * a.sx * a.track + wid * (2 + a.gap * len(text))
     k = width_px / tot; hpx *= k; wid *= k
@@ -324,7 +331,6 @@ def hand_letters(text, width_px, seed):
     x = pad + wid * .5
     global LAB; LAB = np.zeros_like(body); li = 0
     for c, ad in zip(text, adv):
-        if a.flat and c + 'b' in HAND: c = c + 'b'  # 블록형 전용 모양이 있으면 그것으로
         if c not in HAND and c not in SHAPES: x += ad * hpx * a.sx; continue
         li += 1; before = body.copy()
         rot = math.radians(r.uniform(-1, 1) * a.jitter); dy = r.uniform(-1, 1) * hpx * .04
@@ -449,7 +455,7 @@ if a.mode == 'hand':  # 글자 사이를 검정으로 메워 제목 전체를 �
 ring = cv2.dilate(ink, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(size * a.ringw) * 2 + 1,) * 2)) if a.ring else np.zeros_like(ink)
 base = cv2.max(ink, ring)
 sh = np.zeros_like(ink); dx, dy = size * a.shdx, size * a.shdy
-for s in np.linspace(0, 1, 8):
+for s in np.linspace(0, 1, a.depth * 2):
     sh = cv2.max(sh, cv2.warpAffine(base, np.float32([[1, 0, dx * s], [0, 1, dy * s]]), (W, H)))
 if not a.shcolor and not a.ring: ink = cv2.max(ink, sh); sh = np.zeros_like(ink)
 
@@ -494,7 +500,32 @@ rgb = rgb * (1 - lay(ring)) + ringc * lay(ring)
 rgb = rgb * (1 - lay(ink)) + inkc * lay(ink)
 fa = lay(fill)
 rgb = rgb * (1 - fa) + tex * fa
+# 입체 옆면 모서리 선: 옆면 안쪽에 글자 윤곽을 한 번 더(옆면이 두께로 보임)
+if a.sideline:
+    sl = cv2.warpAffine(base, np.float32([[1, 0, dx * .55], [0, 1, dy * .55]]), (W, H))
+    edge = cv2.morphologyEx(sl, cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)); edge = cv2.bitwise_and(edge, cv2.bitwise_and(sh, 255 - base))
+    rgb = rgb * (1 - lay(edge) * .8) + np.array(hexrgb(a.sideline), np.float32) * lay(edge) * .8
+# 빛 받는 면(왼쪽 위 안쪽)과 그늘(오른쪽 아래 안쪽)
+t = max(2, int(size * .035))
+fb = (fill > 127).astype(np.uint8) * 255
+if a.hilite:
+    sft = cv2.warpAffine(fb, np.float32([[1, 0, t], [0, 1, t]]), (W, H))
+    hl = cv2.bitwise_and(fb, 255 - sft); hl = cv2.erode(hl, np.ones((2, 2), np.uint8))
+    hl = cv2.GaussianBlur(hl, (0, 0), .8)
+    rgb = rgb * (1 - lay(hl) * .85) + np.array(hexrgb(a.hilite), np.float32) * lay(hl) * .85
+if a.shade:
+    sft = cv2.warpAffine(fb, np.float32([[1, 0, -t * 2.2], [0, 1, -t * 2.2]]), (W, H))
+    sd = cv2.GaussianBlur(cv2.bitwise_and(fb, 255 - sft), (0, 0), t * .8)
+    sd = cv2.bitwise_and(sd, fb)
+    rgb = rgb * (1 - lay(sd) * a.shade)
 alpha = np.maximum.reduce([sh, ring, ink, fill])
+if a.outer:  # 맨 바깥 외곽선
+    ow2 = max(2, int(size * a.outerw))
+    oa = cv2.dilate(alpha, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow2 * 2 + 1,) * 2))
+    oc = np.array(hexrgb(a.outer), np.float32)
+    keep = lay(alpha)
+    rgb = rgb * keep + oc * (1 - keep)
+    alpha = oa
 out = np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), alpha])
 out = cv2.resize(out, (W // SS, H // SS), interpolation=cv2.INTER_AREA)
 ys, xs = np.nonzero(out[..., 3] > 8)
