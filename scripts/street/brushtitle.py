@@ -27,6 +27,7 @@ ap.add_argument('--sy', type=float, default=1.0, help='세로 비율(1보다 작
 ap.add_argument('--sx', type=float, default=1.0, help='가로 비율(1보다 크면 넓게)')
 ap.add_argument('--mode', default='hand', choices=['hand', 'stroke', 'spike'], help='hand=글자마다 정해 둔 붓 획으로 긋기(원본 방식), stroke=글꼴 뼈대 자동(실험, 지저분함), spike=글꼴 테두리에 가시')
 ap.add_argument('--weight', type=float, default=.26, help='붓 굵기(글자 높이 대비)')
+ap.add_argument('--shapes', default='', help='윤곽선으로 정한 글자(JSON: {글자: {adv, poly}}) — 학습용으로 잰 모양은 workspace에 둠')
 ap.add_argument('--out', required=True)
 a = ap.parse_args()
 rng = np.random.default_rng(a.seed)
@@ -264,11 +265,15 @@ HAND = {
   'A': (1.05, [([(0.0, 1.02), (0.5, -0.02)], 'fj'), ([(0.46, 0.0), (1.02, 1.0)], 'jf'), ([(0.18, 0.66), (0.86, 0.6)], 'ff')]),
   'L': (0.82, [([(0.14, -0.02), (0.06, 0.96), (0.86, 0.9)], 'ff')]),
 }
+SHAPES = {}
+if a.shapes:
+    import json as _j
+    SHAPES = {k: v for k, v in _j.load(open(a.shapes, encoding='utf-8')).items() if not k.startswith('_')}
 def hand_letters(text, width_px, seed):
     r = np.random.default_rng(seed)
     hpx = 600.0
     wid = hpx * a.weight
-    adv = [HAND[c][0] if c in HAND else .5 for c in text]
+    adv = [SHAPES[c]['adv'] * SHAPES[c].get('scale', 1.0) if c in SHAPES else HAND[c][0] if c in HAND else .5 for c in text]
     tot = sum(adv) * hpx * a.sx * a.track + wid * (2 + .5 * len(text))
     k = width_px / tot; hpx *= k; wid *= k
     pad = int(hpx * .6)
@@ -276,9 +281,18 @@ def hand_letters(text, width_px, seed):
     body = np.zeros((Hc, Wc), np.uint8); cut = np.zeros_like(body); inkm = np.zeros_like(body)
     x = pad + wid * .5
     for c, ad in zip(text, adv):
-        if c not in HAND: x += ad * hpx * a.sx; continue
+        if c not in HAND and c not in SHAPES: x += ad * hpx * a.sx; continue
         rot = math.radians(r.uniform(-1, 1) * a.jitter); dy = r.uniform(-1, 1) * hpx * .04
         cx0, cy0 = ad * hpx * a.sx / 2, hpx * a.sy / 2
+        if c in SHAPES:  # 잰 윤곽선 그대로(기울기 없이), 검정 테두리는 윤곽을 부풀려서
+            sc = SHAPES[c].get('scale', 1.0); oy = SHAPES[c].get('dy', 0.0)
+            P = np.array([[x + u * sc * hpx * a.sx, pad + (v * sc + oy) * hpx * a.sy] for u, v in SHAPES[c]['poly']], np.int32)
+            cv2.fillPoly(body, [P], 255, cv2.LINE_AA)
+            tmp = np.zeros_like(body); cv2.fillPoly(tmp, [P], 255, cv2.LINE_AA)
+            ow_ = int(wid * .17) | 1
+            inkm[:] = cv2.max(inkm, cv2.dilate(tmp, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow_ * 2 + 1,) * 2)))
+            x += SHAPES[c]['adv'] * SHAPES[c].get('scale', 1.0) * hpx * a.sx * a.track + wid * SHAPES[c].get('gap', .5)
+            continue
         for pts, ends in HAND[c][1]:
             P = []
             for u, v in pts:
