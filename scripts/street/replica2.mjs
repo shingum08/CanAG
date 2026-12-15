@@ -22,7 +22,7 @@ function build() {
   const r = rng('replica2');
   // 13: 바탕은 AI가 그린 사진 전체(콘크리트·하늘)를 명암 세게 + 그린 듯하게(editorial.py) — 납작한 도형 바탕은 그림 같지 않음(운영자)
   let w = `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".35"/>`;
-  const PHOTO = path.join(ROOT, 'workspace/street/pin2-full-ed2.png'), CUTP = path.join(ROOT, 'workspace/street/pin2-fig-ed.png');
+  const PHOTO = path.join(ROOT, 'workspace/street/pin2-full-ed3.png'), CUTP = path.join(ROOT, 'workspace/street/pin2-fig-ed.png');
   const photo = img(PHOTO, `left:-14px;top:0;width:${W + 28}px;filter:saturate(1.05)`);
   // 오른쪽 주황 붓 자국 지그재그
   const fxd = path.join(OUT, 'fx'); fs.mkdirSync(fxd, { recursive: true });
@@ -56,7 +56,7 @@ function build() {
     ],
     front: [{ pts: [[80, 1460], [420, 1440], [760, 1452]], w: 14, color: C.orange, dry: .5, seed: 4 },
       { pts: [[40, 600], [140, 590]], w: 8, color: C.cream, dry: .5, seed: 5 },
-      { pts: [[60, 780], [230, 770]], w: 34, color: C.orange, dry: .2, seed: 6, taper: [.02, .05] }],
+      { pts: [[0, 0], [1, 0]], w: 1, color: C.orange, dry: 0, seed: 6, opacity: 0 }],
     grunge: [{ kind: 'crackle', n: 90, scratches: 40, color: '#e9dfcf', opacity: .25, seed: 7 }, { kind: 'flecks', rect: [0, 0, W, H], color: '#111', n: 300, seed: 8, opacity: .5 }],
   } };
   fs.writeFileSync(path.join(fxd, 'spec.json'), JSON.stringify(spec)); py(['scripts/street/brushfx.py', path.join(fxd, 'spec.json'), fxd]);
@@ -85,6 +85,8 @@ function build() {
   const MS = path.join(ROOT, 'workspace/street/study/pin2'); const MT = path.join(OUT, 'mapped-title.png');
   py(['scripts/street/mappedtitle.py', '--masks', path.join(MS, 'masks.npz'), '--spec', path.join(MS, 'spec.json'), '--out', MT, '--report', path.join(MS, 'angles.json')]);
   const mapped = img(MT, `left:0;top:60px;width:${W}px`);
+  // 6차: 글자 위 잔점 없애기 — 긁힘·잔점 층에서 제목 자리를 지우고, 마감(texturize)에도 제목 자리를 지킬 곳으로
+  py(['-c', `import cv2,numpy as np,sys\ng=cv2.imread(sys.argv[1],cv2.IMREAD_UNCHANGED); t=cv2.imread(sys.argv[2],cv2.IMREAD_UNCHANGED)[...,3]\nm=np.zeros(g.shape[:2],np.uint8); m[60:60+t.shape[0],:t.shape[1]]=t\nm=cv2.dilate(m,np.ones((7,7),np.uint8)); g[...,3]=(g[...,3].astype(np.float32)*(1-m/255.)).astype(np.uint8); cv2.imwrite(sys.argv[1],g)\nprot=np.zeros(g.shape[:2],np.uint8); prot[:]=m; cv2.imwrite(sys.argv[3],prot)`, path.join(fxd, 'grunge.png'), MT, path.join(OUT, 'title-protect.png')]);
   // 5차: G 아래 물감 방울 — 밑줄에서 내려와 아래로 갈수록 불룩해지는 눈물 모양 한 덩어리(검정 테두리 + 안쪽 흰 반짝임), 옆에 가는 검은 흐름 하나
   const dripSvg = `<path d="M70 388 C 71 414, 66 428, 65 446 A 17 17 0 0 0 99 447 C 98 428, 93 414, 93 388 Z" fill="${C.orange}" stroke="${C.ink}" stroke-width="6" stroke-linejoin="round"/>`
     + `<path d="M74 404 C 73 420, 72 432, 72 440" stroke="#ffb48a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/><ellipse cx="78" cy="448" rx="3.5" ry="7" fill="#fff4ea" transform="rotate(12 78 448)"/>`
@@ -102,9 +104,9 @@ function build() {
     + T(`left:40px;top:470px;transform:rotate(-8deg);color:${C.cream};font:400 40px/1.1 ${EN}`, 'FORM /<br>FUNCTION /<br>MOTION')
     + T(`right:40px;top:460px;transform:rotate(-6deg);color:${C.cream};font:400 36px/1.1 ${EN};text-align:right`, 'ENGINEERED<br>FOR THE STREET')
     + T(`right:70px;top:600px;transform:rotate(-6deg);color:${C.cream};font:400 40px ${EN};border:5px solid ${C.cream};border-radius:50%;padding:8px 26px`, 'GZ-01')
-    + T(`left:40px;top:700px;color:${C.cream};font:400 32px/1.1 ${EN}`, 'LIMITED<br>EDITION – 01')
+    + T(`left:36px;top:850px;color:${C.cream};font:400 32px/1.1 ${EN}`, 'LIMITED<br>EDITION – 01')
     + T(`left:60px;top:1395px;transform:rotate(-3deg);color:${C.cream};font:400 64px ${EN};white-space:nowrap`, "Let's design your next poster");
-  let deco = `<g stroke="${C.cream}" stroke-width="4" fill="none"><circle cx="90" cy="900" r="26"/><path d="M60 900 h60 M90 870 v60"/></g>`;
+  let deco = `<g stroke="${C.cream}" stroke-width="2.5" fill="none" opacity=".9"><circle cx="90" cy="1030" r="22"/><circle cx="90" cy="1030" r="6"/><path d="M58 1030 h64 M90 998 v64"/></g>` + `<g transform="translate(48 940) skewX(-30)">${Array.from({ length: 7 }, (_, i) => `<rect x="${i * 24}" y="0" width="12" height="22" fill="${C.orange}"/>`).join("")}</g>`;
   for (let i = 0; i < 10; i++) for (let j = 0; j < 2; j++) if ((i + j) % 2) deco += `<rect x="${955 + j * 22}" y="${880 + i * 22}" width="22" height="22" fill="${C.cream}"/>`;
   deco += `<path d="M50 640 q40 30 90 40" stroke="${C.cream}" stroke-width="4" fill="none"/><path d="M130 670 l12 12 l-16 6" stroke="${C.cream}" stroke-width="4" fill="none"/>`;
   // 낡은 종이 가장자리(어두운 테두리)
@@ -117,5 +119,5 @@ const f = path.join(OUT, 'replica2.html'); fs.writeFileSync(f, build());
 const pg = await b.newPage({ viewport: { width: W, height: H } }); await pg.goto(base + rel(f), { waitUntil: 'networkidle' });
 await pg.waitForFunction(() => document.body.dataset.ready, null, { timeout: 60000 }); await pg.waitForTimeout(300);
 await pg.locator('section.tpl').screenshot({ path: path.join(OUT, 'replica2.png') }); await pg.close(); await b.close(); srv.close();
-py(['scripts/street/texturize.py', path.join(OUT, 'replica2.png'), path.join(OUT, 'replica2-tex.png'), '--paper', '.12', '--stamps', '18', '--seed', '22']);
+py(['scripts/street/texturize.py', path.join(OUT, 'replica2.png'), path.join(OUT, 'replica2-tex.png'), '--paper', '.12', '--stamps', '18', '--seed', '22', '--protect', path.join(OUT, 'title-protect.png')]);
 console.log('ok');

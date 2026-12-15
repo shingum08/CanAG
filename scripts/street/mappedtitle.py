@@ -143,15 +143,41 @@ for k in S['order']:
     litf = np.clip((gx * .55 + gy * .85) / (np.sqrt(gx * gx + gy * gy) + 1e-6), -1, 1)
     shade = .86 + .14 * dn ** .5 + .12 * litf * (1 - dn)  # 가장자리를 회색으로 죽이지 않게 약하게
     tex = base * (shade * (.97 + .06 * (n2 - .5) + .03 * (n3 - .5)))[..., None]
+    if s.get('shadow'):  # 그늘 쪽·가장자리를 짙은 적갈색으로(원본 주황의 깊은 대비) + 얼룩진 농담
+        amt = np.clip((1 - dn) * np.clip(-litf + .2, 0, 1) * .85 + (n3 - .5) * .35 + (1 - dn) ** 3 * .25, 0, .85)[..., None]
+        tex = tex * (1 - amt) + hx(s['shadow']) * amt
     put(f, 0); fm = lay(f); canvas = canvas * (1 - fm) + tex * fm
-    band = ((dn > .14) & (dn < .3) & (litf > .2)).astype(np.uint8) * 255
-    bk = cv2.resize(rng.random((max(2, H // 16), max(2, W // 16))).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)
-    put(cv2.GaussianBlur(cv2.bitwise_and((band * (bk > .3)).astype(np.uint8), f), (0, 0), .8 * SS), hx(s['hilite']), .85)
-    gl = ((dn > .45) & (litf > .5) & (n2 > .6)).astype(np.uint8) * 255
-    put(cv2.GaussianBlur(cv2.bitwise_and(gl, f), (0, 0), 3 * SS), hx(s['hilite']), .3)
-    il = cv2.morphologyEx(cv2.erode(f, disk(5 * SS)), cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8))
-    brk = cv2.resize(rng.random((H // 30, W // 30)).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)
-    put((il * (brk > .35)).astype(np.uint8), hx(s['inner']), .85)
+    g = s.get('gloss', .5)
+    # 6차: 반짝임 — 빛 받는 쪽 가장자리 안쪽으로 이어진 밝은 띠(끊김 적게) + 그 위 흰 광택 + 부드러운 번짐(젖은 옻칠)
+    band = ((dn > .1) & (dn < .26) & (litf > .15)).astype(np.uint8) * 255
+    bk = cv2.resize(rng.random((max(2, H // (40 * SS)), max(2, W // (40 * SS)))).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)  # 끊는 칸 40px
+    band = cv2.bitwise_and((band * (bk > .2)).astype(np.uint8), f)
+    put(cv2.GaussianBlur(cv2.dilate(band, disk(SS)), (0, 0), 3 * SS), hx(s['hilite']), .35 * g)  # 번짐
+    put(cv2.GaussianBlur(band, (0, 0), .8 * SS), hx(s['hilite']), 1.0)
+    core = cv2.bitwise_and(band, (litf > .3).astype(np.uint8) * 255)
+    put(cv2.GaussianBlur(cv2.erode(core, disk(max(1, SS // 2))), (0, 0), .5 * SS), hx('#fffaf4'), min(1, 1.1 * g))
+    gl = ((dn > .4) & (litf > .4) & (n3 > .55)).astype(np.uint8) * 255  # 넓은 면 위 큰 광택
+    put(cv2.GaussianBlur(cv2.bitwise_and(gl, f), (0, 0), 5 * SS), hx(s['hilite']), .45 * g)
+    scr = np.zeros((H, W), np.uint8); r3 = np.random.default_rng(int(f.sum()) % 99991)
+    ys2, xs2 = np.nonzero(f > 0)
+    for j in r3.choice(len(xs2), size=min(len(xs2), int(len(xs2) / (500 * SS * SS)) + 2), replace=False):
+        x0, y0 = xs2[j], ys2[j]; an = r3.uniform(0, math.pi); L = r3.uniform(5, 18) * SS
+        cv2.line(scr, (int(x0), int(y0)), (int(x0 + math.cos(an) * L), int(y0 + math.sin(an) * L)), 255, 1, cv2.LINE_AA)
+    put(cv2.bitwise_and(scr, f), hx(s['hilite']), .35 * g)  # 가는 흰 긁힘(원본)
+    # 6차: 결 선 — 점선 대신 굵고 길게 이어진 붓 선(가장자리 안쪽) + 그늘 쪽에 짧은 먹 빗금
+    il = cv2.morphologyEx(cv2.erode(f, disk(5 * SS)), cv2.MORPH_GRADIENT, disk(SS))
+    brk = cv2.resize(rng.random((max(2, H // (35 * SS)), max(2, W // (35 * SS)))).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)  # 끊는 칸 35px → 길게 이어짐
+    il = (il * ((brk > .3) & (litf < .4))).astype(np.uint8)
+    put(cv2.GaussianBlur(il, (0, 0), .5 * SS), hx(s['inner']), .9)
+    ys, xs = np.nonzero((dn > .08) & (dn < .4) & (litf < -.15) & (f > 0))
+    if len(xs):
+        hatch = np.zeros((H, W), np.uint8); r2 = np.random.default_rng(len(xs))
+        for j in r2.choice(len(xs), size=min(len(xs), int(len(xs) / (900 * SS * SS)) + 3), replace=False):
+            x0, y0 = xs[j], ys[j]; tx, ty = -gy[y0, x0], gx[y0, x0]; nn = math.hypot(tx, ty) or 1; tx, ty = tx / nn, ty / nn
+            L = r2.uniform(6, 16) * SS; wv = max(1, int(r2.uniform(1, 2.2) * SS))
+            pts = np.array([[x0 - tx * L / 2, y0 - ty * L / 2], [x0 + tx * L / 2, y0 + ty * L / 2]], np.int32)
+            cv2.polylines(hatch, [pts], False, 255, wv, cv2.LINE_AA)
+        put(cv2.bitwise_and(hatch, f), hx(s['inner']), .8)
 
 out = np.dstack([np.clip(canvas, 0, 255), alpha * 255]).astype(np.uint8)
 out = cv2.resize(out, (W0, H0), interpolation=cv2.INTER_AREA)
