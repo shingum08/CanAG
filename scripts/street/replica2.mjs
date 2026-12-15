@@ -31,9 +31,16 @@ function build() {
       { kind: 'crackle', n: 60, scratches: 30, color: '#f0e6d6', opacity: .35, seed: 3 }],
     title: [
       // GROUND 밑 붓 휘두름(속이 찬 굵은 획 + 검정 외곽선 + 아래로 밀린 두께 + 윗변 빛)
-      { pts: [[18, 384], [260, 338], [575, 306]], w: 48, color: C.orange, dry: .15, seed: 11, taper: [.2, .3], solid: true, outline: C.ink, ow: 7, odx: -6, ody: 12, hl: '#ffd2b0' },
+      { pts: [[18, 372], [260, 330], [600, 300]], w: 44, color: C.orange, dry: .15, seed: 11, taper: [.2, .3], solid: true, outline: C.ink, ow: 7, odx: -6, ody: 12, hl: '#ffd2b0' },
       // ZERO 밑 번개 지그재그: 오른쪽으로 → 왼쪽 아래로 꺾여 돌아옴 → 다시 오른쪽 끝까지 날카롭게
-      { pts: [[600, 352], [840, 318], [728, 372], [1014, 326]], w: 50, color: C.orange, dry: .15, seed: 12, sharp: true, taper: [.06, .35], solid: true, outline: C.ink, ow: 7, odx: -6, ody: 12, hl: '#ffd2b0' },
+      // 3차: ZERO 밑 지그재그는 "휘리릭" 스친 붓 — 가늘고 양끝이 길게 빠지며 마른 결이 보이게, 옆에 가는 털 두 줄(꾹 누른 굵은 띠 금지, 운영자)
+      { pts: [[630, 326], [860, 292], [752, 340], [1016, 296]], w: 30, color: C.orange, dry: .45, seed: 12, sharp: true, taper: [.45, .55], solid: true, outline: C.ink, ow: 4, odx: -3, ody: 6, hl: '#ffd2b0' },
+      { pts: [[660, 342], [870, 312], [780, 354], [1000, 318]], w: 7, color: C.orange, dry: .6, seed: 14, sharp: true, taper: [.5, .6] },
+      { pts: [[720, 318], [890, 280]], w: 5, color: '#ffb48a', dry: .7, seed: 15, taper: [.5, .5] },
+    ],
+    slash: [ // 가운데 두 줄: 아래가 굵고 위가 비스듬히 잘린 기둥 두 개, 각각 검정 외곽선·두께·빛, 오른쪽 것이 더 길다
+      { pts: [[600, 318], [646, 128]], w: 36, color: C.orange, dry: .1, seed: 16, sharp: true, taper: [.02, .12], solid: true, outline: C.ink, ow: 5, odx: -4, ody: 8, hl: '#ffd2b0' },
+      { pts: [[640, 326], [692, 112]], w: 38, color: C.orange, dry: .1, seed: 17, sharp: true, taper: [.02, .12], solid: true, outline: C.ink, ow: 5, odx: -4, ody: 8, hl: '#ffd2b0' },
     ],
     drip: [{ pts: [[52, 386], [54, 430], [56, 468]], w: 24, color: C.orange, dry: .05, seed: 13, solid: true, taper: [.02, .02], outline: C.ink, ow: 6, hl: '#ffd2b0' }],
     crown: [ // 손으로 그린 왕관: 획마다 따로, 뾰족한 끝마다 작은 고리, 아래 짧은 선 하나 더(원본)
@@ -57,10 +64,26 @@ function build() {
   // 제목: 인물 머리 뒤로(원근감) — GROUND 크림 + 주황 테두리, ZERO 주황 + 검정 테두리, 가운데 //
   const tdir = path.join(OUT, 'title'); fs.mkdirSync(tdir, { recursive: true });
   // 13: 굵게(.31) + 두꺼운 입체 옆면(shdy .17) + 맨 바깥 검정 + 빛 받는 선·그늘(운영자: 원본은 선도 두께도 훨씬 두껍다)
-  const bt = (t, f, wd, fill, side, sline, hil, sd) => { py(['scripts/street/brushtitle.py', '--text', t, '--width', String(wd), '--sy', '1.6', '--weight', '.31', '--gap', '.14', '--jitter', '3', '--flat', '--track', '1', '--fill', fill, '--ring', C.ink, '--ringw', '.035', '--shcolor', side, '--shdx', '-.07', '--shdy', '.17', '--depth', '10', '--sideline', sline, '--outer', C.ink, '--outerw', '.03', '--hilite', hil, '--shade', '.35', '--seed', String(sd), '--out', path.join(tdir, f)]); return path.join(tdir, f); };
-  const g = bt('GROUND', 'ground.png', 620, '#f2dcbd', '#e8481a', '#7a2a0c', '#fffaf0', 3), z = bt('ZERO', 'zero.png', 440, C.orange, '#6e1f08', '#2a0c04', '#ffd2b0', 4);
+  // 3차: 글자마다 따로 그려 크기·높이·겹침 순서를 다르게 쌓는다(원본: G 뒤에 R이 끼고, O는 R 위에 올라타 R·U 사이에 낑김, Z가 E를, E가 R을 가림)
+  const L = (key, f, wd, cream, sd) => { const out = path.join(tdir, f); py(['scripts/street/brushtitle.py', '--text', 'X', '--glyph', key, '--width', String(wd), '--sy', '1.2', '--weight', key === 'G_gz' ? '.36' : '.4', '--jitter', '0', '--flat', '--track', '1',
+    ...(cream ? ['--fill', '#f2dcbd', '--ring', C.orange, '--ringw', '.05', '--shcolor', '#a8300c', '--sideline', '#4a1606', '--hilite', '#fffaf0', '--innerline', '#1a120e']
+      : ['--fill', C.orange, '--ring', C.ink, '--ringw', '.03', '--shcolor', '#5e1a06', '--sideline', '#2a0c04', '--hilite', '#ffc79e', '--innerline', '#3a0d02']),
+    '--shdx', '-.07', '--shdy', '.14', '--depth', '10', '--outer', C.ink, '--outerw', '.03', '--shade', '.32', '--seed', String(sd), '--out', out]); return out; };
+  // [글자, 높이, 위아래 어긋남, 겹침 순서(클수록 위), 앞 글자와 겹치는 비율] — 그림 크기를 재서 차례로 붙이고 단어 폭에 맞춰 줄임
+  const GR = [['G_gz', 1.36, 18, 9, 0], ['R_gz', 1.0, 8, 6, .2], ['O_gz', .9, -18, 8, .24], ['U_gz', .96, -6, 5, .18], ['N_gz', .98, -12, 4, .14], ['D_gz', .96, -20, 5, .14]];
+  const ZE = [['Z_gz', 1.12, 14, 9, 0], ['E_gz', 1.0, 4, 7, .4], ['R2_gz', 1.04, 6, 5, .34], ['O2_gz', 1.14, -14, 6, .3]];
+  const SX = .8; // 글자 폭을 좁혀 빽빽하게(원본은 길쭉하고 무거운 글자)
+  const word = (list, cream, x0, x1, ybase, hbase, sd) => {
+    const files = list.map(([k], i) => L(k, `${k}.png`, 420, cream, sd + i));
+    const sz = JSON.parse(execFileSync('python3', ['-c', `import json,sys\nfrom PIL import Image\nprint(json.dumps([Image.open(f).size for f in sys.argv[1:]]))`, ...files]).toString());
+    let x = 0; const pos = list.map(([k, hm, dy, zi, ov], i) => { const h = hbase * hm, w = h * sz[i][0] / sz[i][1] * SX; if (i) x -= w * ov; const p = { x, w, h, dy, zi, f: files[i] }; x += w; return p; });
+    const k = (x1 - x0) / x;
+    return pos.map((p) => `<img class="ab" alt="" src="${rel(p.f)}" style="left:${(x0 + p.x * k).toFixed(0)}px;top:${(ybase - p.h * k / 2 + p.dy - (x0 + p.x * k - x0) * .07).toFixed(0)}px;width:${(p.w * k / SX).toFixed(0)}px;height:${(p.h * k).toFixed(0)}px;transform:scaleX(${SX}) skewX(-6deg);transform-origin:0 50%;z-index:${p.zi}">`).join('');
+  };
+  const GRH = word(GR, true, 18, 620, 245, 230, 3), ZEH = word(ZE, false, 676, 1018, 205, 260, 13);
+  const titleHTML = `<div class="ab" style="left:0;top:0;width:${W}px;height:${H}px">${fx('slash')}${GRH}${ZEH}</div>`;
   const tt = (src, cx, cy, wd, rot) => img(src, `left:${cx}px;top:${cy}px;width:${wd}px;transform:translate(-50%,-50%) rotate(${rot}deg)`);
-  const slash = `<g transform="translate(572 250) skewX(-22)"><rect x="-26" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/><rect x="8" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/></g>`;
+  const slashOld = `<g transform="translate(572 250) skewX(-22)"><rect x="-26" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/><rect x="8" y="-90" width="18" height="170" fill="${C.orange}" stroke="${C.ink}" stroke-width="8"/></g>`;
   const swoosh = '';
   const drip = `<path d="M54 392 v74 a12 12 0 0 0 24 0 v-74 z" fill="${C.orange}" stroke="${C.ink}" stroke-width="5"/>`;
   const fig = '';
@@ -78,7 +101,7 @@ function build() {
   deco += `<path d="M50 640 q40 30 90 40" stroke="${C.cream}" stroke-width="4" fill="none"/><path d="M130 670 l12 12 l-16 6" stroke="${C.cream}" stroke-width="4" fill="none"/>`;
   // 낡은 종이 가장자리(어두운 테두리)
   const edge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vg" cx=".5" cy=".5" r=".72"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0d0b0a" stop-opacity=".75"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#vg)"/></svg>`;
-  return page({ W, H, bg: C.dark, body: photo + svg(1, w) + fx('back') + tt(g, 300, 230, 620, -7) + tt(z, 790, 200, 440, -7) + svg(3, slash) + fx('drip') + fx('title') + head + fx('crown') + fx('front') + svg(4, deco) + info + fx('grunge') + edge });
+  return page({ W, H, bg: C.dark, body: photo + svg(1, w) + fx('back') + fx('drip') + fx('title') + titleHTML + head + fx('crown') + fx('front') + svg(4, deco) + info + fx('grunge') + edge });
 }
 
 const { srv, base } = await serve(); const b = await openBrowser();

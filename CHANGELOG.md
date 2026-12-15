@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 핀2 3차: 제목을 글자마다 따로 그려 겹쳐 쌓기(brushtitle `--glyph` 키 직접, `--innerline` 안쪽 선, 핀2 전용 글자 G R O U N D Z E R2 O2 _gz). replica2가 그림 크기를 재서 차례로 배치(겹침 비율·순서·높이 차). 지그재그 가늘게·마른 붓 + 털 줄, // 두 줄 기둥. 점검표 9번 '겹침' 추가.
 - 12/15 핀2 2차: `scripts/street/editorial.py`(사진을 잡지 표지 그림처럼: 면 납작·지역 대비·S곡선·어두운 윤곽선), brushtitle `--depth --outer --hilite --shade --sideline`(두꺼운 입체 블록 제목), 블록형 글자 폭 반영·Gb 넓힘·Z 넓힘, brushfx `solid/outline/odx/ody/hl`(속 찬 그래피티 획). 손 획 왕관, 번개 지그재그, 붓 물방울. 바지 구김 명암.
 - 12/15 핀2 따라 그리기 1차 `scripts/street/replica2.mjs`: 인물은 SDXL+원본 윤곽선(학습용)으로 그린 그림을 오려 바지를 초콜릿 갈색으로, 제목은 brushtitle 새 옵션(`--flat` 블록형, `--ring` 두 겹 테두리, `--shcolor`·`--shdx/dy` 색 그림자, 블록형 G 'Gb', D·Z 추가), 머리만 제목 앞으로 다시 얹어 원근. brushfx 짧은 색(#111) 처리.
 - 12/15 txt2img.mjs: `--cn`(ControlNet union 윤곽선으로 구도 붙잡기), VAE 디코드를 조각(VAEDecodeTiled)으로 — 통째로 풀면 12GB에서 장당 10분+ 멈춤(txt2img·refine 둘 다). 핀2 1차: 글로만은 사진 품질 좋지만 올려다본 시점·큰 운동화·갈색 바지가 안 나옴 → 원본 인물 윤곽선(제목·글씨 지움, 학습용)으로 구도 붙잡기.
