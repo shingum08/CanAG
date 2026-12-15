@@ -102,7 +102,11 @@ report = {}; shapes = {}; polys_of = {}
 # 9차: 나누기 오류로 남의 글자 위로 늘어진 가는 띠 깎기 — spec carve {"E": [["R2", 4]]}: E에서 R2를 4px 키운 자리를 빼고 큰 덩어리만 남김
 for k, rules in S.get('carve', {}).items():
     m = M[k].copy()
-    for other, r in rules: m[cv2.dilate(M[other], disk(int(r))) > 0] = 0
+    for rule in rules:  # [이웃, px] 또는 [이웃, px, 위쪽 px]: 이웃 윗변 위로 떠 있는 띠까지
+        other, r = rule[0], int(rule[1]); up = int(rule[2]) if len(rule) > 2 else 0
+        cut = cv2.dilate(M[other], disk(r))
+        if up: cut = np.maximum(cut, cv2.dilate(M[other], np.ones((2 * up + 1, 2 * r + 1), np.uint8), anchor=(r, 0)))
+        m[cut > 0] = 0
     n_, lab, stt, _ = cv2.connectedComponentsWithStats((m > 0).astype(np.uint8))
     big = [i for i in range(1, n_) if stt[i, cv2.CC_STAT_AREA] > 150]
     M[k] = (np.isin(lab, big) * 255).astype(np.uint8)
