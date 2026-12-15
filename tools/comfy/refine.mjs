@@ -36,7 +36,7 @@ function graph(img, denoise, seed, prefix, styleImg) {
     8: { class_type: 'SetUnionControlNetType', inputs: { control_net: ['7', 0], type: 'tile' } },
     9: { class_type: 'ControlNetApplyAdvanced', inputs: { positive: ['2', 0], negative: ['3', 0], control_net: ['8', 0], image: ['5', 0], strength: TILE, start_percent: 0, end_percent: 0.9, vae: ['1', 2] } },
     10: { class_type: 'KSampler', inputs: { model: ['1', 0], seed, steps: 30, cfg: 5, sampler_name: 'dpmpp_2m', scheduler: 'karras', positive: ['9', 0], negative: ['9', 1], latent_image: ['6', 0], denoise } },
-    11: { class_type: 'VAEDecode', inputs: { samples: ['10', 0], vae: ['1', 2] } },
+    11: { class_type: 'VAEDecodeTiled', inputs: { samples: ['10', 0], vae: ['1', 2], tile_size: 512, overlap: 64, temporal_size: 64, temporal_overlap: 8 } },
     12: { class_type: 'SaveImage', inputs: { images: ['11', 0], filename_prefix: prefix } },
   };
   if (styleImg) { // IP-Adapter: 노드 이름·입력은 ComfyUI_IPAdapter_plus IPAdapterPlus.py(IPAdapterUnifiedLoader, IPAdapterAdvanced)에서 확인

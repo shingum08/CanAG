@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 txt2img.mjs: `--cn`(ControlNet union 윤곽선으로 구도 붙잡기), VAE 디코드를 조각(VAEDecodeTiled)으로 — 통째로 풀면 12GB에서 장당 10분+ 멈춤(txt2img·refine 둘 다). 핀2 1차: 글로만은 사진 품질 좋지만 올려다본 시점·큰 운동화·갈색 바지가 안 나옴 → 원본 인물 윤곽선(제목·글씨 지움, 학습용)으로 구도 붙잡기.
 - 12/15 핀2(GROUND//ZERO) 공부 시작: drafts.json에 운영자 말 기록, 원본 색 비율(어두움 51·주황 15·갈색 21·크림 5·파랑 2·노랑 0%). `tools/comfy/txt2img.mjs`(SDXL 글→그림, --ref IP-Adapter 구도 참고는 학습용) + `data/comfy/prompts.json`.
 - 12/15 새 주제 5장 모두 시안 창고에(운영자 OK). drafts.json 60장, site.mjs에 새 주제 이름·한영 표기·2:3 비율, artifact 1797321481-4c33.
 - 12/15 핀1 규칙으로 새 주제 포스터 5장 `scripts/street/concepts.mjs`(STREET BALL 사선 돌파 / NIGHT RUN 반으로 가른 화면 / WALL JAM 붙인 종이 벽 / RIOT 흑백 복사 잡지 / 난장 붙인 망점 사진+한글 붓 제목). 붓 글자 T R E B H U W J M + 한글 난·장 추가(hand 모드 한글: 글꼴에 없는 글자도 됨). 사진 5장 출처 credits.json, 농구·러닝 사진의 로고·글자 지움. QA 통과.
