@@ -99,6 +99,11 @@ def put(mask, color, op=1.0):
     m = lay(mask) * op; canvas = canvas * (1 - m) + color * m; alpha[:] = np.maximum(alpha, m[..., 0])
 
 report = {}; shapes = {}; polys_of = {}
+# 11차: 나누기 오류로 남의 글자 조각을 가져간 경우 돌려주기 — spec give {"E": [["R2", 12]]}: E 중 R2 바로 위 12px 안에 있는 부분을 R2로(R의 둥근 윗변이 E에 들어가 있었음). 지우지 않고 돌려준다
+for k, rules in S.get('give', {}).items():
+    for other, up in rules:
+        band = cv2.dilate(M[other], np.ones((int(up) + 1, 1), np.uint8), anchor=(0, 0))
+        mv = (M[k] > 0) & (band > 0); M[k] = M[k].copy(); M[k][mv] = 0; M[other] = M[other].copy(); M[other][mv] = 255
 # 9차: 나누기 오류로 남의 글자 위로 늘어진 가는 띠 깎기 — spec carve {"E": [["R2", 4]]}: E에서 R2를 4px 키운 자리를 빼고 큰 덩어리만 남김
 for k, rules in S.get('carve', {}).items():
     m = M[k].copy()
