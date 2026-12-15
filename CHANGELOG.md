@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 스킬 `skills/pin-study/`(SKILL.md + references: 피드백 규칙, 글자 점검표, 도구) — 핀 학습 과정 전체를 다음에도 반복하지 않게. 패키지 pin-study.skill로 운영자에게 전달.
 - 12/15 `tools/comfy/setup-tools.ps1`: 학교 PC에 SAM2 노드·IP-Adapter 노드+모델·CC0 붓 자국 스캔·종이 질감을 한 번에. 클라우드에도 붓 자국 스캔·Paper005·vtracer 받음.
 - 12/15 핀1 13차: 손목 잘림 해결(인물 0.77H, 손·팔뚝 층을 제목 앞으로, 노란 칠은 O 안에서 끝), 번개 칸 파랑을 마른 붓으로(파랑:나머지 75:25 → 35:65, 원본 31:69), 번개 사선 지그재그, 인물 아래 검정. postercmp `--box`(부분 색 비율), brushfx crackle `rect`.
 - 12/15 포스터 전체 비교 도구 `scripts/street/postercmp.py`(색 계열 면적·빨강 덩어리 수·12칸 나란히), 마른 붓 획 `scripts/street/brushfx.py`(붓털 가닥·끊김·깃털 끝·물감 점, 낙서/바코드/낡은 긁힘 층). 핀1 따라 그리기 12차: 붓 자국 층으로 교체, 인물 옷 검정으로(노랑 14→5%), 빨강 13곳. `docs/핀-학습법.md`, sources.json tools에 SAM2·IPAdapter·tile·CC0 붓 자국·ambientCG·VTracer.
