@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 블라인드 테스트 도구: `scripts/street/texturize.py`(1번: CC0 붓 자국 스캔·종이 질감 겹치기, 지킬 곳은 약하게), `protect_blend.py`(덧그린 그림에서 제목 65%·정보 글씨·손·얼굴은 원래 그림으로), `blindsheet.py`(섞어서 A~D, 정답은 workspace key.json). replica.mjs가 지킬 곳 지도 `replica3-mask.png`도 만듦.
 - 12/15 refine.mjs `--style`(IP-Adapter PLUS, style transfer, 노드 입력은 IPAdapterPlus.py에서 확인)·`--tag`. 블라인드 테스트(13차 vs 1 코드 질감 vs 2 세게 덧그리기 vs 3 IP-Adapter) 준비.
 - 12/15 `tools/comfy/refine.mjs`: 코드 포스터를 SDXL img2img + ControlNet union tile로 살짝 덧그려 손칠 질감 입히기(세기 0.25/0.35/0.45). 학교 PC에서 실행.
 - 12/15 pin-study 스킬 사본을 개별 저장소 `shingum08/PinStudy`(포트폴리오)에 올림. 작업·수정은 CanAG `skills/pin-study/`에서 하고, 바뀌면 개별 저장소에 복사(`skills/README.md`).

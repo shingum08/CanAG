@@ -70,7 +70,7 @@ function build2(seed) {
 
 // 3차(운영자 12/15): 얼굴 각도·표정(영화 주인공처럼 아래에서 올려다본 각도, 턱을 든 자신감), 붓을 날려 쓴 날카로운 제목, 페인트가 흘러내리는 스마일,
 //   인물 둘레 흰 종이 오림선, 인물 오른쪽 검정 금 간 벽 — 원본 800×1200을 확대해서 다시 봄
-function build3(seed) {
+function build3(seed, mask = false) {
   const r = rng('replica3' + seed); const at = (x, y, rot, s, n, c) => `<g transform="translate(${x} ${y}) rotate(${rot})">${DOODLES[n](s, c)}</g>`;
   let w = `<rect width="${W}" height="${H}" fill="${C.cream}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".7"/>`;
   w += smear(r, -60, 160, 660, 300, -6, C.blue) + smear(r, 380, -40, 520, 200, -4, C.blue, .95); // 13차: 번개 칸·왼쪽 아래 파랑은 마른 붓(brushfx back)으로 — 종이가 비치게
@@ -128,10 +128,15 @@ function build3(seed) {
   execFileSync('python3', ['scripts/street/brushfx.py', path.join(fxdir, 'spec.json'), fxdir], { cwd: ROOT });
   const fxl = (n) => `<img class="ab" alt="" src="${rel(path.join(fxdir, n + '.png'))}" style="left:0;top:0;width:${W}px;height:${H}px">`;
   const script = `document.body.dataset.ready='1';`;
+  // 지킬 곳 지도(덧그린 그림에서 13차의 깨끗한 그림으로 되살릴 곳): 제목·정보 글씨·손·얼굴을 흰색으로
+  if (mask) { const wh = (x) => `<div class="ab" style="left:0;top:0;width:${W}px;height:${H}px;filter:brightness(0) invert(1)">${x}</div>`;
+    const head = fig.replace('filter:${cut}', '').replace(/filter:[^;"]*/, '').replace('style="', 'style="clip-path:inset(0 0 74% 0);');
+    const gr = (x) => wh(x).replace('invert(1)', 'invert(.65)'); // 제목은 65%만 지킴(손칠 질감이 35% 남게)
+    return page({ W, H, bg: '#000', body: gr(ttl) + wh(info) + wh(arm) + wh(head), script }); }
   return page({ W, H, bg: C.cream, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fxl('back') + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + fxl('front') + arm + info + grunge + fxl('grunge'), script });
 }
 const { srv, base } = await serve(); const b = await openBrowser();
-for (const [n, fn] of [['replica3', build3]]) { const f = path.join(OUT, n + '.html'); fs.writeFileSync(f, fn(1));
+for (const [n, fn] of [['replica3', build3], ['replica3-mask', (sd) => build3(sd, true)]]) { const f = path.join(OUT, n + '.html'); fs.writeFileSync(f, fn(1));
   const pg = await b.newPage({ viewport: { width: W, height: H } }); pg.on('pageerror', (e) => console.log('오류', e.message));
 await pg.goto(base + rel(f), { waitUntil: 'networkidle' }); await pg.waitForFunction(() => document.body.dataset.ready, null, { timeout: 60000 }); await pg.waitForTimeout(300);
 await pg.locator('section.tpl').screenshot({ path: path.join(OUT, n + '.png') }); await pg.close(); }
