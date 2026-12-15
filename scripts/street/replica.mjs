@@ -78,17 +78,14 @@ function build3(seed) {
   w += torn(r, 640, 330, 520, 760, 2, '#1a1a1a') + torn(r, 700, 1180, 460, 460, -3, '#1a1a1a'); // 인물 오른쪽 검정 벽
   w += Array.from({ length: 40 }, () => { const x = 650 + r() * 430, y = 340 + r() * 1250; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 60 - 30).toFixed(0)} ${(r() * 50).toFixed(0)} l${(r() * 40 - 20).toFixed(0)} ${(r() * 40).toFixed(0)}" stroke="#e9e2d2" stroke-width="${(r() * 1.6 + .6).toFixed(1)}" fill="none" opacity=".7"/>`; }).join(''); // 흰 금
   w += Array.from({ length: 220 }, () => `<circle cx="${(r() * W).toFixed(0)}" cy="${(r() * H).toFixed(0)}" r="${(r() * 3.5 + .4).toFixed(1)}" fill="${r() < .5 ? C.ink : '#ffffff'}" opacity=".7"/>`).join('');
-  w += at(90, 80, -6, 1.2, 'crown', C.ink) + at(900, 440, 0, 1.35, 'smileDrip', C.yellow) + at(870, 690, 0, 1.2, 'x', C.red) + at(960, 1060, 8, .9, 'x', C.red) + at(10, 560, -18, 1.7, 'bolt', C.yellow);
-  w += `<g transform="translate(985 820)">${Array.from({ length: 24 }, (_, i) => `<rect x="0" y="${i * 9}" width="${62 + (i % 3) * 9}" height="${i % 4 === 0 ? 5 : 3}" fill="${C.ink}"/>`).join('')}</g>`;
-  const strokes = `<path d="M30 520 C 160 500, 280 520, 400 498" stroke="${C.red}" stroke-width="14" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M760 330 C 860 312, 960 330, 1060 300" stroke="${C.red}" stroke-width="12" fill="none" stroke-linecap="round" filter="url(#crayon)"/>
-    <path d="M-20 1255 C 300 1200, 720 1270, 1100 1160" stroke="${C.red}" stroke-width="34" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M40 1300 C 420 1250, 780 1300, 1080 1220" stroke="${C.yellow}" stroke-width="24" fill="none" stroke-linecap="round" filter="url(#crayon)"/>
-    <path d="M520 760 L 1020 620" stroke="${C.yellow}" stroke-width="16" stroke-linecap="round" filter="url(#crayon)"/>`;
+  w += at(90, 80, -6, 1.2, 'crown', C.ink) + at(900, 440, 0, 1.35, 'smileDrip', C.yellow);
+  const strokes = ''; // 12차: 붓 자국은 brushfx.py 층으로(아래 fx)
   const cut = 'drop-shadow(9px 0 0 #f4efe4) drop-shadow(-9px 0 0 #f4efe4) drop-shadow(0 9px 0 #f4efe4) drop-shadow(0 -9px 0 #f4efe4) drop-shadow(8px 12px 0 rgba(0,0,0,.35))';
-  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/hero1r.png'))}" style="left:50%;top:${H * .03}px;height:${H * .9}px;transform:translateX(-50%);filter:${cut}">`;
-  const info = `<div class="ab" style="left:40px;top:250px;transform:rotate(-8deg);color:${C.cream};font:400 66px/1.05 'Sedgwick'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
+  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/hero1r-dark.png'))}" style="left:50%;top:${H * .03}px;height:${H * .9}px;transform:translateX(-50%);filter:${cut}">`;
+  const info = `<div class="ab" style="left:40px;top:190px;transform:rotate(-8deg);color:${C.cream};font:400 66px/1.05 'Sedgwick'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
     <div class="ab" style="right:40px;top:40px;transform:rotate(-6deg);text-align:right;color:${C.ink};font:400 60px/1.05 'Sedgwick'">LIVE /<br>EXPERIMENTAL /<br>AFTER DARK</div>
     <div class="ab" style="left:36px;bottom:96px;transform:rotate(-3deg);color:${C.ink};font:400 40px/1.1 'Sedgwick'">MUSIC<br>ART<br>BEATS<br>CULTURE</div>
-    <div class="ab nw" style="left:300px;bottom:70px;transform:rotate(-4deg);background:${C.yellow};color:${C.ink};padding:8px 26px;font:400 44px 'Sedgwick';box-shadow:3px 4px 0 rgba(0,0,0,.3)">LET'S CREATE THE NIGHT</div>`;
+    <div class="ab nw" style="left:300px;bottom:70px;transform:rotate(-4deg);color:${C.ink};padding:8px 26px;font:400 44px 'Sedgwick'">LET'S CREATE THE NIGHT</div>`;
   // 5차: 제목은 글꼴을 그림으로 바꿔 붓으로 날려 쓴 갈래를 입힌 PNG(scripts/street/brushtitle.py)
   const tdir = path.join(ROOT, 'workspace/street/title'); fs.mkdirSync(tdir, { recursive: true });
   const shapes = path.join(ROOT, 'workspace/street/study/pin1-shapes.json'); // 원본 N을 잰 학습용 윤곽(저장소 밖)
@@ -97,8 +94,39 @@ function build3(seed) {
   const timg = (f, cx, cy, rot, label) => `<img class="ab" alt="${label}" src="${rel(path.join(tdir, f))}" style="left:${cx}px;top:${cy}px;transform:translate(-50%,-50%) rotate(${rot}deg)">`;
   const ttl = timg('no.png', W * .4, H * .52, -4, 'NO') + timg('signal.png', W * .5, H * .685, -6, 'SIGNAL');
   const grunge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>${Array.from({ length: 30 }, () => { const x = r() * W, y = r() * H; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 160 - 80).toFixed(0)} ${(r() * 40 - 20).toFixed(0)}" stroke="#f3eee3" stroke-width="${(r() * 2 + .5).toFixed(1)}" opacity=".45"/>`; }).join('')}<rect width="${W}" height="${H}" fill="url(#vig)"/></svg>`;
+  // 12차: 원본의 붓 자국(노란 페인트·밑줄·X·별표·번개·띠)과 바코드, 낡은 인쇄 긁힘을 brushfx.py 층으로
+  const Y = C.yellow, Rd = C.red, Bl = C.blue;
+  const spec = { size: [W, H], layers: {
+    back: [
+      { pts: [[-20, 520], [120, 490], [240, 505]], w: 80, color: Bl, dry: .7, seed: 11 },
+      { pts: [[-20, 650], [150, 610], [250, 625]], w: 70, color: Bl, dry: .8, seed: 12 },
+      { kind: 'flecks', rect: [0, 460, 250, 300], color: '#f4efe4', n: 90, seed: 13, opacity: .8 }, { kind: 'crackle', n: 30, scratches: 12, opacity: .7, seed: 18 },
+      { pts: [[46, 468], [150, 482], [112, 596], [198, 606], [150, 748]], w: 34, color: Y, dry: .3, seed: 14, sharp: true, taper: [.04, .4] },
+      { pts: [[-10, 790], [120, 762], [215, 736]], w: 30, color: Rd, dry: .7, seed: 15 },
+      { pts: [[-10, 832], [90, 816], [170, 800]], w: 20, color: Rd, dry: .8, seed: 16 },
+      { kind: 'barcode', rect: [1014, 650, 50, 140], bg: '#efe6d3', seed: 17 },
+    ],
+    front: [
+      { pts: [[590, 912], [760, 858], [920, 800], [1050, 760]], w: 40, color: Y, dry: .45, seed: 21, taper: [.35, .25] },
+      { pts: [[34, 452], [220, 428], [430, 392]], w: 16, color: Rd, dry: .6, seed: 22 },
+      { pts: [[690, 266], [880, 246], [1062, 222]], w: 16, color: Rd, dry: .6, seed: 23 },
+      { pts: [[976, 500], [1066, 596]], w: 22, color: Rd, dry: .5, seed: 24 }, { pts: [[1068, 498], [974, 598]], w: 22, color: Rd, dry: .5, seed: 25 },
+      { pts: [[860, 1350], [1000, 1480]], w: 30, color: Rd, dry: .5, seed: 26 }, { pts: [[1004, 1340], [866, 1488]], w: 30, color: Rd, dry: .5, seed: 27 },
+      { pts: [[290, 1302], [700, 1258], [1090, 1186]], w: 34, color: Rd, dry: .6, seed: 28 },
+      { pts: [[210, 1352], [640, 1310], [1090, 1236]], w: 24, color: Y, dry: .6, seed: 29 },
+      { pts: [[275, 1530], [540, 1516], [800, 1508]], w: 84, color: Y, dry: .3, seed: 30, taper: [.06, .1] },
+      { pts: [[300, 1572], [540, 1562], [780, 1556]], w: 12, color: Rd, dry: .6, seed: 31 },
+      { pts: [[28, 1550], [120, 1540], [210, 1532]], w: 12, color: Rd, dry: .6, seed: 32 },
+      { pts: [[110, 1548], [112, 1612]], w: 12, color: Rd, dry: .4, seed: 33 }, { pts: [[82, 1560], [140, 1602]], w: 12, color: Rd, dry: .4, seed: 34 }, { pts: [[140, 1558], [82, 1604]], w: 12, color: Rd, dry: .4, seed: 35 },
+    ],
+    grunge: [{ kind: 'crackle', n: 150, scratches: 70, opacity: .42, seed: 41 }],
+  } };
+  const fxdir = path.join(ROOT, 'workspace/street/replica/fx'); fs.mkdirSync(fxdir, { recursive: true });
+  fs.writeFileSync(path.join(fxdir, 'spec.json'), JSON.stringify(spec));
+  execFileSync('python3', ['scripts/street/brushfx.py', path.join(fxdir, 'spec.json'), fxdir], { cwd: ROOT });
+  const fxl = (n) => `<img class="ab" alt="" src="${rel(path.join(fxdir, n + '.png'))}" style="left:0;top:0;width:${W}px;height:${H}px">`;
   const script = `document.body.dataset.ready='1';`;
-  return page({ W, H, bg: C.cream, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + info + grunge, script });
+  return page({ W, H, bg: C.cream, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fxl('back') + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + fxl('front') + info + grunge + fxl('grunge'), script });
 }
 const { srv, base } = await serve(); const b = await openBrowser();
 for (const [n, fn] of [['replica3', build3]]) { const f = path.join(OUT, n + '.html'); fs.writeFileSync(f, fn(1));
