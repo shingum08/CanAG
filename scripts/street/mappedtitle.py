@@ -17,48 +17,46 @@ H0, W0 = next(iter(M.values())).shape; H, W = H0 * SS, W0 * SS
 hx = lambda h: np.array([int(h.lstrip('#')[i:i + 2], 16) for i in (4, 2, 0)], np.float32)  # BGR
 
 disk = lambda r: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
-def smooth_contour(c, sig=5.5, corner=115):
-    """윤곽을 따라 잔물결만 평균내 지우고(곡선은 매끈하게), 날카롭게 꺾인 모서리(안쪽 각 corner° 이하)는 그 자리에 고정 — 삐뚤빼뚤한 라인 정리(운영자 12/15)"""
-    P = c[:, 0, :].astype(np.float32); n = len(P)
-    if n < 12: return c
-    seg = np.linalg.norm(np.roll(P, -1, 0) - P, axis=1); cum = np.concatenate([[0], np.cumsum(seg)]); tot = cum[-1]
-    step = 1.0 * SS; m = max(12, int(tot / step)); ts = np.linspace(0, tot, m, endpoint=False)
-    idx = np.clip(np.searchsorted(cum, ts, side='right') - 1, 0, n - 1); fr = ((ts - cum[idx]) / np.maximum(seg[idx], 1e-6))[:, None]
-    Q = P[idx] + (np.roll(P, -1, 0)[idx] - P[idx]) * fr
-    # 모서리 찾기: 앞뒤 L만큼 떨어진 점으로 각도
-    L = int(10 * SS / step); u = np.roll(Q, L, 0) - Q; v = np.roll(Q, -L, 0) - Q
-    ang = np.degrees(np.arccos(np.clip((u * v).sum(1) / (np.linalg.norm(u, axis=1) * np.linalg.norm(v, axis=1) + 1e-6), -1, 1)))
-    k = int(sig * 3 * SS / step) | 1; g = np.exp(-0.5 * (np.arange(-k, k + 1) * step / (sig * SS)) ** 2); g /= g.sum()
-    Qs = np.stack([np.convolve(np.concatenate([Q[-k:, d], Q[:, d], Q[:k, d]]), g, 'valid') for d in (0, 1)], 1)
-    # 모서리 근처는 원래 점 쪽으로(가까울수록 더)
-    isc = (ang < corner).astype(np.float32)
-    near = np.convolve(np.concatenate([isc[-k:], isc, isc[:k]]), np.ones(2 * int(3 * SS / step) + 1), 'same')[k:-k] > 0
-    w = np.where(near, 1.0, 0.0)[:, None]
-    # 모서리 사이 구간은 직선이 곧게 보이도록 한 번 더 평활
-    out = Qs * (1 - w) + Q * w
-    return out.reshape(-1, 1, 2).astype(np.int32)
-
-def chaikin(p, it=2, keep=75):
-    P = p[:, 0, :].astype(np.float32)
+def _turn(P):
+    a = np.roll(P, 1, 0) - P; b = np.roll(P, -1, 0) - P
+    return np.degrees(np.arccos(np.clip((a * b).sum(1) / (np.linalg.norm(a, axis=1) * np.linalg.norm(b, axis=1) + 1e-9), -1, 1)))
+def _tri(P):
+    a = np.roll(P, 1, 0); c = np.roll(P, -1, 0)
+    return np.abs((a[:, 0] - P[:, 0]) * (c[:, 1] - P[:, 1]) - (c[:, 0] - P[:, 0]) * (a[:, 1] - P[:, 1])) / 2
+def geofit(c, eps=2.5, amin=80, sharp=150, it=4):
+    """7차(운영자 12/15: 원본은 글자 자체는 반듯하고 거친 건 끝마감·묻은 페인트뿐):
+    윤곽 → 다각형(eps px 안 잔물결 버림) → 작은 톱니·계단 지움(꼭짓점 삼각형 넓이 < amin px²) →
+    날카로운 꼭짓점(안쪽 각 < sharp°)은 그대로 두고 완만한 꼭짓점만 깎아 고른 곡선으로. 곧은 변은 완전히 곧게."""
+    P = cv2.approxPolyDP(c, eps * SS, True)[:, 0, :].astype(np.float64)
+    if len(P) < 3: return c
+    while len(P) > 4:
+        A = _tri(P); i = int(A.argmin())
+        if A[i] >= amin * SS * SS: break
+        P = np.delete(P, i, 0)
+    fixed = _turn(P) < sharp
     for _ in range(it):
-        n = len(P); Q = []
+        n = len(P); Q = []; F = []
         for i in range(n):
-            a_, b_, c_ = P[i - 1], P[i], P[(i + 1) % n]; u, v = a_ - b_, c_ - b_
-            ang = math.degrees(math.acos(np.clip(np.dot(u, v) / (np.linalg.norm(u) * np.linalg.norm(v) + 1e-6), -1, 1)))
-            if ang < keep: Q.append(b_)
-            else: Q += [b_ * .75 + a_ * .25, b_ * .75 + c_ * .25]
-        P = np.array(Q, np.float32)
+            a_, b_, c_ = P[i - 1], P[i], P[(i + 1) % n]
+            if fixed[i]: Q.append(b_); F.append(True)
+            else: Q += [b_ * .75 + a_ * .25, b_ * .75 + c_ * .25]; F += [False, False]
+        P = np.array(Q); fixed = np.array(F)
     return P.round().astype(np.int32)[:, None, :]
-def smooth(m):
-    """얼룩진 마스크 → 매끈한 곡선·곧은 직선·날카로운 모서리: 크게 키워 흐림→문턱, 윤곽을 다각형으로 근사해 다시 채움"""
+
+GEO = S.get('geo', {})
+def smooth(m, k=''):
+    """얼룩진 마스크 → 반듯한 글자(geofit). 구멍(O·R 속)은 더 둥글게"""
+    g = dict(GEO); g.update(GEO.get('per', {}).get(k, {}))
     m = cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR)
-    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, disk(SS)); m = cv2.morphologyEx(m, cv2.MORPH_OPEN, disk(2 * SS))  # 좁은 틈(U 위)은 닫지 않게 작게  # 질감 때문에 생긴 이빨 자국 메우기
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, disk(SS)); m = cv2.morphologyEx(m, cv2.MORPH_OPEN, disk(2 * SS))
     m = (cv2.GaussianBlur(m, (0, 0), 1.2 * SS) > 127).astype(np.uint8) * 255
     cs, hi = cv2.findContours(m, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)
     out = np.zeros_like(m); polys = []
     for i, c in enumerate(cs):
         if cv2.contourArea(c) < 30 * SS * SS: continue
-        p = smooth_contour(c); polys.append((p, hi[0][i][3] >= 0))
+        hole = hi[0][i][3] >= 0
+        p = geofit(c, g.get('eps', 2.5), g.get('hole_amin', 40) if hole else g.get('amin', 80), g.get('hole_sharp', 110) if hole else g.get('sharp', 150))
+        polys.append((p, hole))
     for p, hole in polys:
         if not hole: cv2.fillPoly(out, [p], 255, cv2.LINE_AA)
     for p, hole in polys:
@@ -100,10 +98,10 @@ def put(mask, color, op=1.0):
     global canvas, alpha
     m = lay(mask) * op; canvas = canvas * (1 - m) + color * m; alpha[:] = np.maximum(alpha, m[..., 0])
 
-report = {}; shapes = {}
+report = {}; shapes = {}; polys_of = {}
 for k in S['order']:
     if k not in M: continue
-    shapes[k], polys = smooth(M[k])
+    shapes[k], polys = smooth(M[k], k); polys_of[k] = polys
     raw = cv2.resize(M[k], (W, H)); raw = (cv2.GaussianBlur(raw, (0, 0), 1.5 * SS) > 127).astype(np.uint8) * 255
     cs, hi = cv2.findContours(raw, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_NONE)
     report[k] = angles([(cv2.approxPolyDP(c, 2.5 * SS, True), hi[0][i][3] >= 0) for i, c in enumerate(cs) if cv2.contourArea(c) > 60 * SS * SS])
@@ -129,11 +127,47 @@ streak = cv2.bitwise_and(((tm[..., 0] > .3) & (tm[..., 0] < .4)).astype(np.uint8
 brk0 = cv2.resize(rng.random((max(2, H // 24), max(2, W // 24))).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)
 put(cv2.GaussianBlur((streak * (brk0 > .4)).astype(np.uint8), (0, 0), 1.0 * SS), glint, .5)
 # 2) 글자마다 뒤→앞 순서로: 바깥 검정 → 색 띠 → 검정 선 → 채움(질감·빛·그늘·안쪽 선)
+# 7차: 끝마감만 거칠게 — 글자(채움) 윤곽은 반듯, 그 바깥 검정·색 띠의 바깥쪽 가장자리만 마른 붓처럼 들쭉날쭉
+FIN = S.get('finish', {})
+nstreak = cv2.resize(np.random.default_rng(11).random((max(2, H // (6 * SS)), max(2, W // (22 * SS)))).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC)  # 가로로 긴 붓결
+def rough(f, r, amp, sd):
+    d = cv2.distanceTransform(255 - f, cv2.DIST_L2, 5)
+    nz = .7 * nstreak + .3 * noise(12, sd)  # 털처럼 보송하지 않게 굵은 붓결만
+    return ((d <= r * (1 + amp * (nz - .5) * 2)) | (f > 0)).astype(np.uint8) * 255
+def tips(polys, maxang=70):
+    out = []
+    for p, hole in polys:
+        if hole: continue
+        P = p[:, 0, :].astype(np.float64); n = len(P)
+        for i in range(n):
+            a_, b_, c_ = P[i - 1], P[i], P[(i + 1) % n]; u, v = a_ - b_, c_ - b_
+            nu, nv = np.linalg.norm(u), np.linalg.norm(v)
+            if nu < 2 or nv < 2: continue
+            ang = math.degrees(math.acos(np.clip(np.dot(u, v) / (nu * nv), -1, 1)))
+            if ang < maxang and (u[0] * v[1] - u[1] * v[0]) < 0:  # 볼록한 뾰족 끝
+                bis = -(u / nu + v / nv); bis /= (np.linalg.norm(bis) + 1e-9); out.append((b_, bis))
+    return out
+fills = np.zeros((H, W), np.uint8)
+csh = FIN.get('cast', {'dx': -5, 'dy': 8, 'blur': 4, 'op': .62, 'color': '#1c0a04'})
 for k in S['order']:
     if k not in shapes: continue
     s = st[S['style'][k]]; f = shapes[k]
-    put(cv2.dilate(f, disk(inkw + ringw + outw)), hx('#141414'))
-    if s.get('ring'): put(cv2.dilate(f, disk(inkw + ringw)), hx(s['ring']))
+    # 7차: 앞 글자가 뒤 글자 위에 드리우는 그림자(원본: 글자에도 그림자가 짐)
+    if fills.any():
+        shm = cv2.warpAffine(cv2.dilate(f, disk(inkw + ringw + outw)), np.float32([[1, 0, csh['dx'] * SS], [0, 1, csh['dy'] * SS]]), (W, H))
+        shm = cv2.GaussianBlur(shm, (0, 0), csh['blur'] * SS)
+        put(cv2.multiply(shm, fills, scale=1 / 255), hx(csh['color']), csh['op'])
+    sd = sum(map(ord, k))
+    outer = rough(f, inkw + ringw + outw, FIN.get('amp', .55), sd)
+    put(outer, hx('#141414'))
+    for (q, bis) in tips(polys_of[k]):  # 뾰족 끝에서 튀어나간 붓털 2~3가닥
+        r4 = np.random.default_rng(int(q[0] * 7 + q[1]))
+        for _ in range(r4.integers(2, 4)):
+            th = math.atan2(bis[1], bis[0]) + r4.uniform(-.35, .35); L = r4.uniform(5, 15) * SS
+            q0 = q + np.array([math.cos(th), math.sin(th)]) * (inkw + ringw) ; q1 = q0 + np.array([math.cos(th), math.sin(th)]) * L
+            hair = np.zeros((H, W), np.uint8); cv2.line(hair, tuple(q0.astype(int)), tuple(q1.astype(int)), 255, max(1, int(r4.uniform(1, 2.5) * SS)), cv2.LINE_AA)
+            put(hair, hx('#141414'), .9)
+    if s.get('ring'): put(cv2.bitwise_and(rough(f, inkw + ringw, FIN.get('amp', .55) * .8, sd + 1), outer), hx(s['ring']))
     put(cv2.dilate(f, disk(inkw)), hx(s.get('ink', '#141414')))
     base = hx(s['fill'])
     # 5차: 금속처럼 반짝이는 명암 — 가장자리 어둡고 가운데 밝은 볼록함 + 왼쪽 위에서 오는 빛 + 끊어지는 반짝임 선(흙바위 같은 점 무늬 없앰)
@@ -147,6 +181,17 @@ for k in S['order']:
         amt = np.clip((1 - dn) * np.clip(-litf + .2, 0, 1) * .85 + (n3 - .5) * .35 + (1 - dn) ** 3 * .25, 0, .85)[..., None]
         tex = tex * (1 - amt) + hx(s['shadow']) * amt
     put(f, 0); fm = lay(f); canvas = canvas * (1 - fm) + tex * fm
+    fills = np.maximum(fills, f)
+    # 7차: 가장자리 안쪽 그늘 — 검정 선 바로 안쪽이 부드럽게 가라앉음(그늘 쪽 더 짙게)
+    shw = SS * (4 + FIN.get('occ_w', 10) * np.clip(-litf + .15, 0, 1) * (.5 + n3))  # 그늘 쪽은 넓게, 끝은 가늘게 사라짐
+    occ = np.clip(1 - dt / shw, 0, 1) ** 1.3 * (.4 + .6 * np.clip(-litf + .3, 0, 1)) * (f > 0)
+    put((occ * 255).astype(np.uint8), hx(FIN.get('occ', '#2a0e06')), FIN.get('occ_op', .8))
+    if s.get('stain'):  # 크림 글자에 묻은 붉은 페인트(가장자리 쪽 얼룩, 거친 테두리)
+        ys3, xs3 = np.nonzero((dn < .35) & (f > 0)); r5 = np.random.default_rng(sd + 5); stn = np.zeros((H, W), np.uint8)
+        for j in r5.choice(len(xs3), size=min(len(xs3), s.get('stain_n', 3)), replace=False):
+            cv2.ellipse(stn, (int(xs3[j]), int(ys3[j])), (int(r5.uniform(4, 11) * SS), int(r5.uniform(2, 6) * SS)), r5.uniform(0, 180), 0, 360, 255, -1, cv2.LINE_AA)
+        stn = ((cv2.GaussianBlur(stn, (0, 0), 2 * SS) / 255.) * (.6 + .8 * noise(3, sd + 9)) > .55).astype(np.uint8) * 255
+        put(cv2.bitwise_and(stn, f), hx(s['stain']), .7)
     g = s.get('gloss', .5)
     # 6차: 반짝임 — 빛 받는 쪽 가장자리 안쪽으로 이어진 밝은 띠(끊김 적게) + 그 위 흰 광택 + 부드러운 번짐(젖은 옻칠)
     band = ((dn > .1) & (dn < .26) & (litf > .15)).astype(np.uint8) * 255
