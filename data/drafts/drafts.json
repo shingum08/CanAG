@@ -28,7 +28,8 @@
     "부분 색 비율도 칸 단위로 맞춘다(번개 칸 파랑 31:나머지 69, 마른 붓으로 종이·검은 금이 비치게)",
     "번개는 오른쪽 위로 솟는 사선 지그재그(가로획이 평평하면 3처럼 읽힘)",
     "인물 손이 제목 뒤로 사라지면 잘린 것처럼 보임: 손은 제목 위로 꺼내 얹거나 숨기고, 붓 자국이 피부를 가로지르지 않게",
-    "마감 질감(종이·붓 스캔·AI 덧그리기·IP-Adapter)은 블라인드 테스트에서 '비슷비슷함' — 원본과의 차이는 구조(인물·페인트 층)에 있다"
+    "마감 질감(종이·붓 스캔·AI 덧그리기·IP-Adapter)은 블라인드 테스트에서 '비슷비슷함' — 원본과의 차이는 구조(인물·페인트 층)에 있다",
+    "새 주제 5장(농구·야간 러닝·그래피티 라이브·펑크·한밤 장터)에 같은 규칙을 적용 — 운영자: 따라 그리기만큼은 아니지만 처음 목표만큼 다채롭게 좋아짐"
    ],
    "rejected": {
     "dance-battle-ko-2": "글씨가 너무 작음",
@@ -80,6 +81,26 @@
     "d08": {
      "name": "오려 붙인 글자",
      "grade": "X"
+    },
+    "n01": {
+     "name": "STREET BALL 사선 돌파 — 솟는 인물 + 주황 사선 띠 두 줄 제목",
+     "grade": "OK"
+    },
+    "n02": {
+     "name": "NIGHT RUN 반으로 가른 화면 — 달리는 인물 + 형광 종이띠 세운 제목",
+     "grade": "OK"
+    },
+    "n03": {
+     "name": "WALL JAM 붙인 종이 벽 — 스프레이 뿌린 자리에 제목",
+     "grade": "OK"
+    },
+    "n04": {
+     "name": "RIOT 흑백 복사 잡지 — 검은 띠 빨간 제목 + 오려 붙인 딱지",
+     "grade": "OK"
+    },
+    "n05": {
+     "name": "난장 붙인 망점 사진 + 한글 붓 제목",
+     "grade": "OK"
     }
    },
    "grades": "A 바로 쓸 수 있음 · B 나쁘지 않음 · C 다듬어야 함 · X 별로 (운영자 12/15)"
@@ -745,10 +766,81 @@
    "recipe": "node scripts/street/designs.mjs --only d11 --grid",
    "approved": "2026-12-15 운영자(전부 시안에)",
    "img": "img/d11-skate-jam-ko-1-cy.jpg"
+  },
+  {
+   "id": "n01-streetball",
+   "pin": "pin01-no-signal",
+   "design": "STREET BALL 사선 돌파 — 솟는 인물 + 주황 사선 띠 두 줄 제목",
+   "grade": "OK",
+   "theme": "streetball",
+   "lang": "mix",
+   "seed": 1,
+   "recipe": "node scripts/street/concepts.mjs",
+   "approved": "2026-12-15 운영자(\"모두 시안에\" — 아까 따라 그리기만큼은 아니지만 다채롭게 좋아짐)",
+   "img": "img/n01-streetball.jpg",
+   "ratio": "2/3",
+   "stage": "새 주제 응용"
+  },
+  {
+   "id": "n02-night-run",
+   "pin": "pin01-no-signal",
+   "design": "NIGHT RUN 반으로 가른 화면 — 달리는 인물 + 형광 종이띠 세운 제목",
+   "grade": "OK",
+   "theme": "night-run",
+   "lang": "mix",
+   "seed": 1,
+   "recipe": "node scripts/street/concepts.mjs",
+   "approved": "2026-12-15 운영자(\"모두 시안에\" — 아까 따라 그리기만큼은 아니지만 다채롭게 좋아짐)",
+   "img": "img/n02-night-run.jpg",
+   "ratio": "2/3",
+   "stage": "새 주제 응용"
+  },
+  {
+   "id": "n03-wall-jam",
+   "pin": "pin01-no-signal",
+   "design": "WALL JAM 붙인 종이 벽 — 스프레이 뿌린 자리에 제목",
+   "grade": "OK",
+   "theme": "wall-jam",
+   "lang": "mix",
+   "seed": 1,
+   "recipe": "node scripts/street/concepts.mjs",
+   "approved": "2026-12-15 운영자(\"모두 시안에\" — 아까 따라 그리기만큼은 아니지만 다채롭게 좋아짐)",
+   "img": "img/n03-wall-jam.jpg",
+   "ratio": "2/3",
+   "stage": "새 주제 응용"
+  },
+  {
+   "id": "n04-punk-live",
+   "pin": "pin01-no-signal",
+   "design": "RIOT 흑백 복사 잡지 — 검은 띠 빨간 제목 + 오려 붙인 딱지",
+   "grade": "OK",
+   "theme": "punk-live",
+   "lang": "mix",
+   "seed": 1,
+   "recipe": "node scripts/street/concepts.mjs",
+   "approved": "2026-12-15 운영자(\"모두 시안에\" — 아까 따라 그리기만큼은 아니지만 다채롭게 좋아짐)",
+   "img": "img/n04-punk-live.jpg",
+   "ratio": "2/3",
+   "stage": "새 주제 응용"
+  },
+  {
+   "id": "n05-night-market",
+   "pin": "pin01-no-signal",
+   "design": "난장 붙인 망점 사진 + 한글 붓 제목",
+   "grade": "OK",
+   "theme": "night-market",
+   "lang": "ko",
+   "seed": 1,
+   "recipe": "node scripts/street/concepts.mjs",
+   "approved": "2026-12-15 운영자(\"모두 시안에\" — 아까 따라 그리기만큼은 아니지만 다채롭게 좋아짐)",
+   "img": "img/n05-night-market.jpg",
+   "ratio": "2/3",
+   "stage": "새 주제 응용"
   }
  ],
  "artifact": {
   "title": "CanAG 시안 창고",
-  "slug": "9854fca1-e838-4b57-a253-c04547af940e"
+  "slug": "9854fca1-e838-4b57-a253-c04547af940e",
+  "version": "1797321481-4c33"
  }
 }
