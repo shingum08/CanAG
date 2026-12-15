@@ -9,7 +9,10 @@ ap = argparse.ArgumentParser(); ap.add_argument('items', nargs='+'); ap.add_argu
 ap.add_argument('--font', default='assets/fonts/BlackHanSans-Regular.ttf')
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 items = [it.split('=', 1) for it in a.items]
-random.Random(a.seed).shuffle(items)
+orig = list(items); rr = random.Random(a.seed)
+for _ in range(20):  # 섞었는데 원래 순서 그대로면 다시 섞음(12/15 첫 시험에서 그대로 나옴)
+    rr.shuffle(items)
+    if [x[0] for x in items] != [x[0] for x in orig]: break
 labels = [chr(65 + i) for i in range(len(items))]
 W, H = 1080, 1620
 key = {}; ims = []
