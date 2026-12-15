@@ -85,7 +85,7 @@ function make(t, lang, seed) {
     eye: (x, y, s, c) => `<g filter="url(#crayon)" fill="none" stroke="${c}" stroke-width="${8 * s}"><path d="M${x - 60 * s} ${y} Q${x} ${y - 46 * s} ${x + 60 * s} ${y} Q${x} ${y + 46 * s} ${x - 60 * s} ${y}Z"/><circle cx="${x}" cy="${y}" r="${16 * s}" fill="${c}"/></g>`,
   });
   // 정보 칸(왼쪽 위·오른쪽 위·왼쪽 아래)은 비워 둔다
-  const free = (x, y) => !((x < 500 && y < 280) || (x > 560 && y < 140) || (x < 560 && y > 1180));
+  const free = (x, y) => !((x < 660 && y < 330) || (x > 680 && y < 260) || (x < 640 && y > 1170));
   const nd = 24 + Math.floor(r() * 8); const names = Array.from({ length: nd }, () => pick(Object.keys(D)));
   // 벽 낙서 글씨(태그): 짧은 무작위 단어를 그래피티 글꼴로 작게
   const TAGS = ['YO', 'SEOUL', '88', 'WOW', 'ZZ', 'KR', 'OK', 'HEY', 'GO', 'ONE', '02', 'B2'];
@@ -107,11 +107,11 @@ function make(t, lang, seed) {
   for (let i = 0; i < 4; i++) { const n = pick(['x', 'star', 'sparkle', 'zigzag', 'bang', 'crown', 'smile', 'bolt']); let x, y, k = 0; do { x = rr(120, W - 200); y = rr(260, H * .5); } while (!free(x, y) && ++k < 30);
     front += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(${rr(-25, 25).toFixed(0)})">${D[n](0, 0, rr(.5, .85), pick([P.acc2, P.c2, P.c1]))}</g>`; }
   const frontSvg = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true"><defs><filter id="crayon2"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="${seed + 9}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></defs>${front.replaceAll('url(#crayon)', 'url(#crayon2)')}</svg>`;
-  const fig = `<img class="ab" src="${rel(figPath)}" style="left:50%;top:150px;height:${Math.round(H * 1.02)}px;max-width:${Math.round(W * 1.08)}px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">`;
+  const fig = `<img class="ab" src="${rel(figPath)}" style="left:50%;top:190px;height:${Math.round(H * 1.0)}px;max-width:${Math.round(W * 1.08)}px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">`;
   // 정보: 왼쪽 위 종이 위 손글씨(짙은 색), 오른쪽 위 검정 테이프 위 흰 글씨, 아래 노랑 테이프
-  const infoHtml = `<div class="ab" style="left:36px;top:30px;max-width:440px;transform:rotate(-3deg);background:${P.paper};box-shadow:4px 6px 0 rgba(0,0,0,.3);padding:14px 22px 16px;clip-path:polygon(0 4%,6% 0,40% 3%,72% 0,100% 5%,98% 46%,100% 96%,64% 100%,30% 97%,0 100%,2% 52%);color:${P.dark};font:400 ${ko ? 46 : 34}px/1.12 ${handFont};white-space:normal">${info.map(esc).join('<br>')}</div>
-    <div class="ab nw" style="right:30px;top:42px;transform:rotate(4deg);background:${P.ink};color:#f7f3ea;padding:10px 18px;font:400 ${ko ? 34 : 26}px/1.25 ${handFont};text-align:right">${tags.map(esc).join(' / ')}</div>
-    <div class="ab nw" style="left:56px;bottom:46px;transform:rotate(-5deg);background:${P.acc2};color:${P.ink};padding:10px 26px;font:400 ${ko ? 38 : 30}px ${handFont};box-shadow:3px 4px 0 rgba(0,0,0,.35)">${esc(t.tape[ko ? 0 : 1])}</div>`;
+  const infoHtml = `<div class="ab" style="left:36px;top:30px;max-width:620px;transform:rotate(-3deg);background:${P.paper};box-shadow:4px 6px 0 rgba(0,0,0,.3);padding:14px 22px 16px;clip-path:polygon(0 4%,6% 0,40% 3%,72% 0,100% 5%,98% 46%,100% 96%,64% 100%,30% 97%,0 100%,2% 52%);color:${P.dark};font:400 ${ko ? 60 : 46}px/1.08 ${handFont};white-space:normal">${info.map((x, i) => i === 0 ? `<span style="font-size:1.18em">${esc(x)}</span>` : esc(x)).join('<br>')}</div>
+    <div class="ab nw" style="right:30px;top:42px;max-width:330px;transform:rotate(4deg);background:${P.ink};color:#f7f3ea;padding:12px 20px;font:400 ${ko ? 42 : 34}px/1.2 ${handFont};text-align:right">${tags.map(esc).join('<br>')}</div>
+    <div class="ab nw" style="left:56px;bottom:46px;transform:rotate(-5deg);background:${P.acc2};color:${P.ink};padding:12px 30px;font:400 ${ko ? 48 : 40}px ${handFont};box-shadow:3px 4px 0 rgba(0,0,0,.35)">${esc(t.tape[ko ? 0 : 1])}</div>`;
   const ttl = `<svg id="ttl" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="${esc(words.join(' '))}"></svg>`;
   const script = `${OT_HELPER} window.__async=1;
 const f=await loadFont('${fontTitle}'); const W=${W},H=${H}; const words=${JSON.stringify(words)}; const cols=['${P.c1}','${P.c2}']; let seed=${seed * 97 + 13}; const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
