@@ -54,23 +54,25 @@ function make(t, lang, seed) {
   };
   // 바탕 조각·스프레이·낙서를 시안마다 다르게(운영자 12/15: 배경이 다 같고 색만 바뀐 건 별로) — 개수·모양·위치·각도를 무작위로
   const pick = (arr) => arr[Math.floor(r() * arr.length)]; const rr = (a0, a1) => a0 + r() * (a1 - a0);
-  const ivoryBase = r() < .35; const baseCol = ivoryBase ? P.paper : P.bg; const pieceCols = ivoryBase ? [P.ink, P.bg, P.ink] : [P.paper, P.paper, P.ink];
+  const ivoryBase = false; const baseCol = P.bg; const pieceCols = [P.paper, P.paper, P.ink, P.paper]; // 운영자 12/15: 빈 백지처럼 보이면 안 됨 → 벽 전체를 덮는다
   const tornShape = (kind, x, y, w, h, rot, col) => { if (kind === 'rect' || kind === 'strip') return torn(x, y, w, h, rot, col);
     const n = 26, pts = []; for (let i = 0; i < n; i++) { const a = i / n * 6.283; const rad = kind === 'tri' ? (1 + .5 * Math.cos(3 * a)) : 1; pts.push([x + w / 2 + Math.cos(a) * w / 2 * rad * (0.9 + r() * .2), y + h / 2 + Math.sin(a) * h / 2 * rad * (0.9 + r() * .2)]); }
     return `<polygon points="${pts.map((p) => p.map((v) => v.toFixed(1)).join(',')).join(' ')}" fill="${col}" transform="rotate(${rot} ${x + w / 2} ${y + h / 2})" filter="url(#paper)"/>`; };
   let layer = `<rect width="${W}" height="${H}" fill="${baseCol}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity="${ivoryBase ? .25 : .5}"/>`;
-  const np = 3 + Math.floor(r() * 4);
-  for (let i = 0; i < np; i++) { const kind = pick(['rect', 'rect', 'strip', 'blob', 'tri']); const col = pick(pieceCols);
-    const w = kind === 'strip' ? rr(700, 1200) : rr(260, 620), h = kind === 'strip' ? rr(90, 170) : rr(220, 560);
-    layer += tornShape(kind, rr(-200, W - 200), rr(-100, H - 200), w, h, rr(-24, 24), col); }
   layer += `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".16"/>`;
   const sprays = { blob: (x, y, c) => spray(x, y, rr(110, 220), rr(90, 180), c),
     drip: (x, y, c) => spray(x, y, rr(90, 150), rr(70, 120), c) + Array.from({ length: 4 + Math.floor(r() * 4) }, () => { const dx = x + rr(-100, 100), w = rr(6, 14); return `<rect x="${dx}" y="${y + 40}" width="${w}" height="${rr(80, 260)}" rx="${w / 2}" fill="${c}"/>`; }).join(''),
     stroke: (x, y, c) => `<path d="M${x - 260} ${y} q130 ${rr(-120, 120)} 260 0 t260 0" fill="none" stroke="${c}" stroke-width="${rr(60, 110)}" stroke-linecap="round" filter="url(#spray)" opacity=".9"/>`,
     ring: (x, y, c) => `<circle cx="${x}" cy="${y}" r="${rr(90, 160)}" fill="none" stroke="${c}" stroke-width="${rr(34, 60)}" filter="url(#spray)" opacity=".9"/>`,
     dots: (x, y, c) => Array.from({ length: 70 }, () => `<circle cx="${(x + rr(-220, 220)).toFixed(0)}" cy="${(y + rr(-160, 160)).toFixed(0)}" r="${rr(1, 9).toFixed(1)}" fill="${c}"/>`).join('') };
-  const ns = 2 + Math.floor(r() * 3);
-  for (let i = 0; i < ns; i++) layer += sprays[pick(Object.keys(sprays))](rr(80, W - 80), rr(120, H - 160), pick([P.acc, P.acc, P.c1, P.acc2]));
+  // 큰 스프레이로 벽을 먼저 덮고(격자 위 고르게, 위치는 흔들기), 그 위에 작은 스프레이
+  for (let gy = 0; gy < 4; gy++) for (let gx = 0; gx < 3; gx++) if (r() < .72) layer += spray(W * (gx + .5) / 3 + rr(-90, 90), H * (gy + .5) / 4 + rr(-80, 80), rr(170, 260), rr(140, 210), pick([P.acc, P.acc, P.acc, P.dark, P.c1]));
+  const np = 4 + Math.floor(r() * 4);
+  for (let i = 0; i < np; i++) { const kind = pick(['rect', 'rect', 'strip', 'blob', 'tri']); const col = pick(pieceCols);
+    const w = kind === 'strip' ? rr(700, 1200) : rr(240, 520), h = kind === 'strip' ? rr(90, 170) : rr(200, 460);
+    layer += tornShape(kind, rr(-200, W - 200), rr(-100, H - 200), w, h, rr(-24, 24), col); }
+  const ns = 4 + Math.floor(r() * 4);
+  for (let i = 0; i < ns; i++) layer += sprays[pick(Object.keys(sprays))](rr(80, W - 80), rr(120, H - 160), pick([P.acc, P.acc, P.c1, P.acc2, P.c2]));
   Object.assign(D, {
     heart: (x, y, s, c) => `<path d="M${x} ${y + 40 * s} C${x - 70 * s} ${y - 10 * s} ${x - 30 * s} ${y - 60 * s} ${x} ${y - 20 * s} C${x + 30 * s} ${y - 60 * s} ${x + 70 * s} ${y - 10 * s} ${x} ${y + 40 * s}Z" fill="none" stroke="${c}" stroke-width="${9 * s}" stroke-linejoin="round" filter="url(#crayon)"/>`,
     spiral: (x, y, s, c) => `<path d="${Array.from({ length: 40 }, (_, i) => { const a = i * .45, d = 4 + i * 1.6; return (i ? 'L' : 'M') + (x + Math.cos(a) * d * s).toFixed(1) + ' ' + (y + Math.sin(a) * d * s).toFixed(1); }).join(' ')}" fill="none" stroke="${c}" stroke-width="${8 * s}" stroke-linecap="round" filter="url(#crayon)"/>`,
@@ -84,9 +86,13 @@ function make(t, lang, seed) {
   });
   // 정보 칸(왼쪽 위·오른쪽 위·왼쪽 아래)은 비워 둔다
   const free = (x, y) => !((x < 500 && y < 280) || (x > 560 && y < 140) || (x < 560 && y > 1180));
-  const nd = 5 + Math.floor(r() * 4); const names = Object.keys(D).sort(() => r() - .5).slice(0, nd);
+  const nd = 24 + Math.floor(r() * 8); const names = Array.from({ length: nd }, () => pick(Object.keys(D)));
+  // 벽 낙서 글씨(태그): 짧은 무작위 단어를 그래피티 글꼴로 작게
+  const TAGS = ['YO', 'SEOUL', '88', 'WOW', 'ZZ', 'KR', 'OK', 'HEY', 'GO', 'ONE', '02', 'B2'];
+  for (let i = 0; i < 6 + Math.floor(r() * 5); i++) { let x, y, k = 0; do { x = rr(40, W - 160); y = rr(100, H - 80); } while (!free(x, y) && ++k < 30);
+    layer += `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" font-family="Sedgwick" font-size="${rr(34, 70).toFixed(0)}" fill="${pick([P.c2, P.acc2, P.c1, P.paper])}" transform="rotate(${rr(-20, 20).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})" filter="url(#crayon)" opacity=".9">${pick(TAGS)}</text>`; }
   for (const n of names) { let x, y, k = 0; do { x = rr(60, W - 160); y = rr(80, H - 120); } while (!free(x, y) && ++k < 30);
-    const g = D[n](0, 0, rr(.65, 1.3), pick([P.acc2, P.acc2, P.c1, P.c2, P.acc])); layer += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(${rr(-25, 25).toFixed(0)})">${g}</g>`; }
+    const g = D[n](0, 0, rr(.55, 1.25), pick([P.acc2, P.acc2, P.c1, P.c2, P.paper])); layer += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(${rr(-25, 25).toFixed(0)})">${g}</g>`; }
   const bgSvg = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true"><defs>
       <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="${seed}"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter>
       <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="${seed + 3}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10"/><feDropShadow dx="3" dy="5" stdDeviation="4" flood-opacity=".35"/></filter>
@@ -97,7 +103,11 @@ function make(t, lang, seed) {
   </svg>`;
   // 인물: 가운데, 위에서 아래까지(제목이 다리 앞을 지나가게)
   const figPath = path.join(ROOT, 'workspace/street', t.fig);
-  const fig = `<img class="ab" src="${rel(figPath)}" style="left:50%;top:230px;height:${H - 240}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">`;
+  let front = ''; // 인물 위에 붙는 낙서 몇 개(인물과 벽을 한 덩어리로)
+  for (let i = 0; i < 4; i++) { const n = pick(['x', 'star', 'sparkle', 'zigzag', 'bang', 'crown', 'smile', 'bolt']); let x, y, k = 0; do { x = rr(120, W - 200); y = rr(260, H * .5); } while (!free(x, y) && ++k < 30);
+    front += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(${rr(-25, 25).toFixed(0)})">${D[n](0, 0, rr(.5, .85), pick([P.acc2, P.c2, P.c1]))}</g>`; }
+  const frontSvg = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true"><defs><filter id="crayon2"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="${seed + 9}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></defs>${front.replaceAll('url(#crayon)', 'url(#crayon2)')}</svg>`;
+  const fig = `<img class="ab" src="${rel(figPath)}" style="left:50%;top:150px;height:${Math.round(H * 1.02)}px;max-width:${Math.round(W * 1.08)}px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">`;
   // 정보: 왼쪽 위 종이 위 손글씨(짙은 색), 오른쪽 위 검정 테이프 위 흰 글씨, 아래 노랑 테이프
   const infoHtml = `<div class="ab" style="left:36px;top:30px;max-width:440px;transform:rotate(-3deg);background:${P.paper};box-shadow:4px 6px 0 rgba(0,0,0,.3);padding:14px 22px 16px;clip-path:polygon(0 4%,6% 0,40% 3%,72% 0,100% 5%,98% 46%,100% 96%,64% 100%,30% 97%,0 100%,2% 52%);color:${P.dark};font:400 ${ko ? 46 : 34}px/1.12 ${handFont};white-space:normal">${info.map(esc).join('<br>')}</div>
     <div class="ab nw" style="right:30px;top:42px;transform:rotate(4deg);background:${P.ink};color:#f7f3ea;padding:10px 18px;font:400 ${ko ? 34 : 26}px/1.25 ${handFont};text-align:right">${tags.map(esc).join(' / ')}</div>
@@ -110,12 +120,12 @@ const f=await loadFont('${fontTitle}'); const W=${W},H=${H}; const words=${JSON.
 const one=${JSON.stringify(oneLine)}; const wl=words.map(w=>[...w].length); const big=wl.indexOf(Math.min(...wl));
 const mk=(ws)=>{ const size=100; let x=0; const gl=[]; ws.forEach((w,wi)=>{ const sc=one&&ws.length>1&&wi===big?1.4:1; if(wi) x+=f.getAdvanceWidth(' ',size)*0.55; for(const c of [...w]){ gl.push({c,x,sc,rot:(R()-.5)*10,dy:(R()-.5)*size*.08}); x+=f.getAdvanceWidth(c,size*sc)*0.92; } }); return {w:ws.join(' '),gl,adv:x}; };
 const lines=one?[mk(words)]:words.map(w=>mk([w]));
-const targetW=one?[W*.92]:[W*.84, W*.88]; const out=[]; const defs=[];
+const targetW=one?[W*.94]:[W*.88, W*.9]; const out=[]; const defs=[];
 // 1) 줄마다 크기와 글자 상자를 먼저 재고 2) 줄끼리 겹치지 않게 위에서부터 쌓는다(입체 그림자·물감 줄이 아래 줄 글자를 가리지 않게)
-const M=lines.map((L,i)=>{ const s0=targetW[i%2]/L.adv; const s=Math.min(s0, one?H*.26/70:(i===0?H*.2:H*.24)/70); const size=100*s; const x0=(W-L.adv*s)/2 + (i===0?-28:28);
+const M=lines.map((L,i)=>{ const s0=targetW[i%2]/L.adv; const s=Math.min(s0, one?H*.3/70:(i===0?H*.24:H*.28)/70); const size=100*s; const x0=(W-L.adv*s)/2 + (i===0?-28:28);
   const parts=L.gl.map(g=>{ const p=f.getPath(g.c, 0, 0, size*g.sc); const bb=p.getBoundingBox(); return {g, d:p.toPathData(2), bb, gx:x0+g.x*s, dy:g.dy*s}; }).filter(p=>p.bb.x2>p.bb.x1);
   const top=Math.min(...parts.map(p=>p.bb.y1+p.dy)), bot=Math.max(...parts.map(p=>p.bb.y2+p.dy)); return {L,size,parts,top,bot}; });
-const gap=H*.025; const tot=M.reduce((a,m)=>a+(m.bot-m.top),0)+gap*(M.length-1); let cur=H*.86-tot;
+const gap=H*.025; const tot=M.reduce((a,m)=>a+(m.bot-m.top),0)+gap*(M.length-1); let cur=Math.min(H*.6-tot/2, H*.88-tot); // 가운데 쪽에 크게
 M.forEach((m,i)=>{ const y=cur-m.top; cur+=m.bot-m.top+gap; const size=m.size; const parts=m.parts;
   const all=parts.map(p=>{ const cx=(p.bb.x1+p.bb.x2)/2, cy=(p.bb.y1+p.bb.y2)/2; return '<path d="'+p.d+'" transform="translate('+p.gx.toFixed(1)+' '+(y+p.dy).toFixed(1)+') rotate('+p.g.rot.toFixed(1)+' '+cx.toFixed(1)+' '+cy.toFixed(1)+')"/>'; }).join('');
   const col=cols[i%2]; const sw=size*.13; let g=''; const allB=one?parts.filter(p=>p.g.sc>1).map(p=>{ const cx=(p.bb.x1+p.bb.x2)/2, cy=(p.bb.y1+p.bb.y2)/2; return '<path d="'+p.d+'" transform="translate('+p.gx.toFixed(1)+' '+(y+p.dy).toFixed(1)+') rotate('+p.g.rot.toFixed(1)+' '+cx.toFixed(1)+' '+cy.toFixed(1)+')"/>'; }).join(''):'';
@@ -129,9 +139,9 @@ M.forEach((m,i)=>{ const y=cur-m.top; cur+=m.bot-m.top+gap; const size=m.size; c
   g+='<g clip-path="url(#cl'+i+')" fill="none" stroke="#ffffff" stroke-width="'+(size*.035)+'" opacity=".75" transform="translate('+(-size*.03)+' '+(-size*.035)+')">'+all+'</g>'; // 윗면 반짝임
   g+='<g clip-path="url(#cl'+i+')" filter="url(#tex)"><rect x="0" y="0" width="'+W+'" height="'+H+'" fill="#000" opacity=".18"/></g>'; // 스프레이 결
   out.push(g); });
-document.getElementById('ttl').innerHTML='<defs><filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter><filter id="tex"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.55"/></filter>'+defs.join('')+'</defs><g transform="rotate(-6 '+W/2+' '+H*.7+')">'+out.join('')+'</g>';
+document.getElementById('ttl').innerHTML='<defs><filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter><filter id="tex"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.55"/></filter>'+defs.join('')+'</defs><g transform="rotate(-6 '+W/2+' '+H*.6+')">'+out.join('')+'</g>';
 document.body.dataset.ready='1';`;
-  return page({ W, H, bg: P.bg, body: bgSvg + fig + ttl + infoHtml, script });
+  return page({ W, H, bg: P.bg, body: bgSvg + fig + frontSvg + ttl + infoHtml, script });
 }
 
 const { srv, base } = await serve(); const b = await openBrowser(); const made = [];
