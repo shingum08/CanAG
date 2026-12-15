@@ -185,3 +185,5 @@
 - `scripts/street/crayon.py`: 무료 사진 인물 → 오려내기 + 면 단순화 + 팔레트 색 맞춤 + 크레파스 결 + 손 외곽선 + 테두리 빛(AI 0).
 - `scripts/street/poster.mjs`: 찢긴 종이·스프레이·낙서 바탕, 인물, 그래피티 레터링(글자마다 흔들기, 입체 그림자, 흘러내림, 반짝임), 손글씨 정보 카드·테이프. 주제 3개(힙합 라이브·스트릿 댄스 배틀·스케이트 잼) × 한글/영문 × 2.
 - 글꼴 추가: Sedgwick Ave Display, East Sea Dokdo, Black And White Picture, Dokdo, Permanent Marker, Rubik Spray Paint.
+- (12/15) 운영자 1차 평가: 9장 오케이·3장 탈락(글씨 작음). 지적 반영 — 바탕 조각(아이보리·검정)·스프레이·낙서를 시안마다 무작위 모양·개수·위치로, 낙서 9가지 추가, 4글자 이하 한글 제목은 한 줄 + 짧은 단어 1.4배(볼륨 업), 제목 전체 크기 키움.
+- 시안 창고 시작: `data/drafts/drafts.json`(기록), `scripts/drafts/site.mjs`(화면), 공개물 "CanAG 시안 창고". 메인 창고는 비워 둠.

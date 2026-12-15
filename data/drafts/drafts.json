@@ -1,0 +1,110 @@
+{
+ "_설명": "시안 창고(메인 창고와 별도). 운영자가 오케이한 시안만. 그림은 workspace/drafts(git 제외), 여기에는 기록만.",
+ "pins": [
+  {
+   "id": "pin01-no-signal",
+   "name": "NO SIGNAL (그래피티 스트릿 파티 포스터)",
+   "date": "2026-12-15",
+   "learned": [
+    "그래피티 손글씨 제목: 글자마다 흔들기·두꺼운 검정 외곽선·입체 그림자·물감 흘러내림·윗면 반짝임·스프레이 번짐",
+    "인물·배경 색 조화: 인물 색에 맞춘 원색 3개 + 검정·아이보리",
+    "실사에 가까운 그림체 인물 + 크레파스 결(scripts/street/crayon.py)",
+    "한글·영문 둘 다",
+    "짧은 한글 제목(4글자 이하)은 한 줄로, 짧은 단어를 더 크게(역삼각형 금지)",
+    "바탕 조각·스프레이·낙서는 시안마다 모양·개수·위치를 다르게"
+   ],
+   "rejected": {
+    "dance-battle-ko-2": "글씨가 너무 작음",
+    "hiphop-live-en-2": "글씨가 너무 작음",
+    "hiphop-live-ko-2": "글씨가 너무 작음",
+    "hiphop-live-ko-1": "'볼륨/업' 두 줄이 역삼각형 구도 → 한 줄로 고침"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "dance-battle-en-1",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "en",
+   "seed": 1,
+   "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/dance-battle-en-1.jpg"
+  },
+  {
+   "id": "dance-battle-en-2",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "en",
+   "seed": 2,
+   "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/dance-battle-en-2.jpg"
+  },
+  {
+   "id": "dance-battle-ko-1",
+   "pin": "pin01-no-signal",
+   "theme": "dance-battle",
+   "lang": "ko",
+   "seed": 1,
+   "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/dance-battle-ko-1.jpg"
+  },
+  {
+   "id": "hiphop-live-en-1",
+   "pin": "pin01-no-signal",
+   "theme": "hiphop-live",
+   "lang": "en",
+   "seed": 1,
+   "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/hiphop-live-en-1.jpg"
+  },
+  {
+   "id": "skate-jam-en-1",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "en",
+   "seed": 1,
+   "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/skate-jam-en-1.jpg"
+  },
+  {
+   "id": "skate-jam-en-2",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "en",
+   "seed": 2,
+   "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/skate-jam-en-2.jpg"
+  },
+  {
+   "id": "skate-jam-ko-1",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "ko",
+   "seed": 1,
+   "recipe": "node scripts/street/poster.mjs --seeds 1  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/skate-jam-ko-1.jpg"
+  },
+  {
+   "id": "skate-jam-ko-2",
+   "pin": "pin01-no-signal",
+   "theme": "skate-jam",
+   "lang": "ko",
+   "seed": 2,
+   "recipe": "node scripts/street/poster.mjs --seeds 2  (1차 바탕 — 같은 시드도 지금 코드로는 바탕이 바뀜)",
+   "approved": "2026-12-15 운영자 1차",
+   "img": "img/skate-jam-ko-2.jpg"
+  }
+ ],
+ "artifact": {
+  "title": "CanAG 시안 창고",
+  "slug": "9854fca1-e838-4b57-a253-c04547af940e"
+ }
+}
