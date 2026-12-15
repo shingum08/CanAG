@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 핀1 규칙으로 새 주제 포스터 5장 `scripts/street/concepts.mjs`(STREET BALL 사선 돌파 / NIGHT RUN 반으로 가른 화면 / WALL JAM 붙인 종이 벽 / RIOT 흑백 복사 잡지 / 난장 붙인 망점 사진+한글 붓 제목). 붓 글자 T R E B H U W J M + 한글 난·장 추가(hand 모드 한글: 글꼴에 없는 글자도 됨). 사진 5장 출처 credits.json, 농구·러닝 사진의 로고·글자 지움. QA 통과.
 - 12/15 블라인드 테스트 결과: 운영자 1위 3번(IP-Adapter)이지만 "거의 차이 없음". 고운 질감 세기 원본 14.9 / 13차 11.4 / 1번 12.7 / 2번 10.7 / 3번 11.6 → 다음은 구조(인물)부터. blindsheet가 원래 순서면 다시 섞게 고침. 핀-학습법·스킬 규칙에 기록.
 - 12/15 블라인드 테스트 도구: `scripts/street/texturize.py`(1번: CC0 붓 자국 스캔·종이 질감 겹치기, 지킬 곳은 약하게), `protect_blend.py`(덧그린 그림에서 제목 65%·정보 글씨·손·얼굴은 원래 그림으로), `blindsheet.py`(섞어서 A~D, 정답은 workspace key.json). replica.mjs가 지킬 곳 지도 `replica3-mask.png`도 만듦.
 - 12/15 refine.mjs `--style`(IP-Adapter PLUS, style transfer, 노드 입력은 IPAdapterPlus.py에서 확인)·`--tag`. 블라인드 테스트(13차 vs 1 코드 질감 vs 2 세게 덧그리기 vs 3 IP-Adapter) 준비.
