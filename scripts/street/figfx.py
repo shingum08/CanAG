@@ -35,3 +35,14 @@ x = (g + (n - .5) * .25 > .5).astype(np.float32)
 xr = np.zeros((H, W, 4), np.uint8); xr[..., :3] = np.where(x[..., None] > 0, [238, 234, 225], [16, 16, 16]).astype(np.uint8); xr[..., 3] = a.astype(np.uint8)
 Image.fromarray(xr).save(base + '-xerox.png')
 print('OK')
+# cyber: 크레파스 인물에 사이버펑크 색(그림자 보라 → 중간 자홍 → 밝은 곳 하늘색) + 양쪽 네온 테두리 빛
+sh_c, mid_c, hi_c = np.array([40, 16, 80], np.float32), np.array([255, 43, 214], np.float32), np.array([25, 240, 255], np.float32)
+gg = g[..., None]
+grad = np.where(gg < .5, sh_c + (mid_c - sh_c) * (gg / .5), mid_c + (hi_c - mid_c) * ((gg - .5) / .5))
+cy = rgb * .38 + grad * .62
+inside = (a > 128).astype(np.uint8); dist = cv2.distanceTransform(inside, cv2.DIST_L2, 5); rim = np.clip(1 - dist / 16, 0, 1) * inside
+gx = cv2.Sobel(cv2.GaussianBlur(a, (0, 0), 9), cv2.CV_32F, 1, 0); left = (gx > 0).astype(np.float32)
+cy = cy * (1 - rim[..., None] * .8) + (hi_c * left[..., None] + mid_c * (1 - left[..., None])) * rim[..., None] * .8
+out = np.dstack([np.clip(cy, 0, 255), a]).astype(np.uint8)
+Image.fromarray(out).save(base + '-cyber.png')
+print('cyber OK')

@@ -26,6 +26,19 @@ const run = (calls) => `${OT_HELPER}${TITLE_JS} window.__async=1; ${calls} docum
 const ttlSvg = (id, label, z = '') => `<svg id="${id}" class="ab" width="${W}" height="${H}" style="left:0;top:0;${z}" role="img" aria-label="${esc(label)}"></svg>`;
 const freeTop = (x, y) => !((x < 660 && y < 330) || (x > 680 && y < 280) || (x < 640 && y > 1170));
 
+// 사이버펑크 팔레트·바탕(보라 그라데이션 + 원근 네온 격자 + 주사선)
+const CY = { bg: '#120a24', bg2: '#1f1046', mag: '#ff2bd6', cyan: '#19f0ff', yel: '#f9f871', ink: '#0b0614' };
+const NEON_DEFS = `<defs><filter id="nglow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="cyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${CY.bg2}"/><stop offset=".6" stop-color="${CY.bg}"/><stop offset="1" stop-color="#2a0b3d"/></linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0 H0 V48" fill="none" stroke="${CY.cyan}" stroke-width="1" opacity=".35"/></pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern></defs>`;
+const cyberBase = (r, s) => { const { pick, rr } = mk(r); let w = `<rect width="${W}" height="${H}" fill="url(#cyg)"/>`;
+  for (let i = 0; i <= 14; i++) { const x = W / 2 + (i - 7) * 150; w += `<line x1="${W / 2 + (i - 7) * 30}" y1="${H * .66}" x2="${x * 3 - W}" y2="${H + 40}" stroke="${CY.mag}" stroke-width="2" opacity=".45"/>`; }
+  for (let j = 0; j < 9; j++) { const y = H * .66 + Math.pow(j / 8, 1.8) * H * .36; w += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="${CY.mag}" stroke-width="2" opacity=".45"/>`; }
+  for (let i = 0; i < 6; i++) w += spray(r, rr(60, W - 60), rr(80, H * .7), rr(150, 260), rr(120, 200), pick([CY.mag, CY.cyan, '#5b2bff']), .32);
+  return w + `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".35"/>`; };
+const scan = () => `<rect width="${W}" height="${H}" fill="url(#scan)"/>`;
+
 const D = {
   // ── D02 거대 글자가 인물 뒤로 ──
   d02: { name: '거대 글자가 인물 뒤로', make(t, ko, s) { const r = rng('d02' + t.id + s); const { pick, rr } = mk(r); const P = t.pal;
@@ -120,31 +133,37 @@ const D = {
     return { body: svg(defs(s) + wall + neon) + `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .14}px;height:${H * .9}px;transform:translateX(-50%);filter:brightness(.62) saturate(1.25) drop-shadow(0 0 6px ${P.acc}) drop-shadow(0 0 22px ${P.acc})">` +
       ttlSvg('tt', (ko ? t.ko : t.en).join(' ')) + infoCard(t, ko, { bg: '#16161f', col: '#ffffff' }) + tagBox(t, ko, { bg: P.c1, col: '#ffffff' }) + tape(t, ko, { bg: P.acc2, col: P.ink }),
       script: run(title({ id: 'tt', font: gfont(ko, true), lines: L.map((l) => ({ ...l, h: 1.1 })), cx: W / 2, cy: H * .66, maxW: W * .9, lineH: H * .21, maxH: H * .4, rot: -5, extrude: 0, outline: P.acc, glow: P.c1, glowOp: .95, drips: .25, seed: s * 9 })) }; } },
-  // ── D10 제목을 벽 가득 반복 + 검정 띠 ──
-  d10: { name: '제목 반복 벽 + 검정 띠', make(t, ko, s) { const r = rng('d10' + t.id + s); const { pick, rr } = mk(r); const P = t.pal; const word = (ko ? t.ko : t.en).join(' ');
-    let wall = `<rect width="${W}" height="${H}" fill="${P.bg}"/>`;
-    for (let i = 0; i < 12; i++) { const y = 70 + i * 112; const c = pick([P.acc, P.c1, P.acc2, P.paper]); const outline = i % 2;
-      wall += `<text x="${rr(-300, -40).toFixed(0)}" y="${y}" font-family="${ko ? 'BWPicture' : 'Sedgwick'}" font-size="104" ${outline ? `fill="none" stroke="${c}" stroke-width="3" opacity=".7"` : `fill="${c}" opacity=".45"`} transform="rotate(${rr(-3, 3).toFixed(1)} ${W / 2} ${y})">${esc(Array(6).fill(word).join('  ·  '))}</text>`; }
-    wall += `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".35"/>`;
-    const band = `<rect x="-60" y="${H * .5}" width="${W + 120}" height="${H * .34}" fill="${P.ink}" transform="rotate(-6 ${W / 2} ${H * .67})"/><rect x="-60" y="${H * .5 - 16}" width="${W + 120}" height="12" fill="${P.acc2}" transform="rotate(-6 ${W / 2} ${H * .67})"/>`;
-    const L = lines(t, ko, P.c1, P.c2);
-    return { body: svg(defs(s) + wall) + `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .14}px;height:${H * .92}px;transform:translateX(-50%);filter:drop-shadow(12px 16px 0 rgba(0,0,0,.45))">` + svg(band) +
-      ttlSvg('tt', word) + infoCard(t, ko, { bg: P.paper, col: P.dark }) + tagBox(t, ko, { bg: P.ink, col: '#f7f3ea' }) + tape(t, ko, { bg: P.acc2, col: P.ink }),
-      script: run(title({ id: 'tt', font: gfont(ko), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .67, maxW: W * .94, lineH: H * .2, maxH: H * .31, rot: -6, extrude: 10, glow: P.acc, drips: .3, seed: s * 17 })) }; } },
-  // ── D11 원형 배지 ──
-  d11: { name: '원형 배지 + 둘레 글씨', make(t, ko, s) { const r = rng('d11' + t.id + s); const { pick, rr } = mk(r); const P = t.pal; const cx = W / 2, cy = H * .47, R0 = 430;
-    let wall = `<rect width="${W}" height="${H}" fill="${P.paper}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".35"/>`;
-    for (let i = 0; i < 6; i++) wall += spray(r, rr(60, W - 60), rr(80, H - 80), rr(120, 200), rr(100, 160), pick([P.acc2, P.c1, P.acc]), .5);
-    wall += `<circle cx="${cx}" cy="${cy}" r="${R0 - 40}" fill="${P.bg}"/><circle cx="${cx}" cy="${cy}" r="${R0 - 40}" fill="none" filter="url(#grain)"/><circle cx="${cx}" cy="${cy}" r="${R0}" fill="none" stroke="${P.acc}" stroke-width="74" filter="url(#spray)"/>`;
+  // ── D10 제목 반복 벽 + 검정 띠 (12/15 운영자: 인물·배경색 다듬고 배경 글씨를 더 그래피티답게, 네온·사이버펑크) ──
+  d10: { name: '제목 반복 벽 + 네온 띠', make(t, ko, s) { const r = rng('d10' + t.id + s); const { pick, rr } = mk(r); const C = CY; const word = (ko ? t.ko : t.en).join(' ');
+    let wall = cyberBase(r, s) ;
+    for (let i = 0; i < 11; i++) { const y = 90 + i * 118; const st = i % 3; const x0 = rr(-320, -60).toFixed(0); const txt = esc(Array(5).fill(word).join('   '));
+      const fam = ko ? (i % 2 ? 'EastSeaDokdo' : 'BWPicture') : (i % 2 ? 'Sedgwick' : 'PermanentMarker'); const fz = ko ? 118 : 104; const tr = `transform="rotate(-6 ${W / 2} ${y})"`;
+      if (st === 0) wall += `<text x="${x0}" y="${y}" font-family="${fam}" font-size="${fz}" fill="none" stroke="${C.cyan}" stroke-width="3" filter="url(#nglow)" opacity=".75" ${tr}>${txt}</text>`; // 네온 외곽선
+      else if (st === 1) wall += `<g ${tr} opacity=".8"><text x="${+x0 + 6}" y="${y + 7}" font-family="${fam}" font-size="${fz}" fill="${C.ink}">${txt}</text><text x="${x0}" y="${y}" font-family="${fam}" font-size="${fz}" fill="${C.mag}" stroke="${C.ink}" stroke-width="9" paint-order="stroke">${txt}</text></g>`; // 통통한 스로업
+      else wall += `<text x="${x0}" y="${y}" font-family="${fam}" font-size="${fz}" fill="${C.yel}" opacity=".55" filter="url(#crayon)" ${tr}>${txt}</text>`; // 태그
+      if (st !== 0) for (let k = 0; k < 6; k++) { const dx = rr(0, W), w = rr(5, 10); wall += `<rect x="${dx}" y="${y + 8}" width="${w}" height="${rr(30, 120)}" rx="${w / 2}" fill="${st === 1 ? C.mag : C.yel}" opacity=".6" ${tr}/>`; } }
+    wall += scan();
+    const band = `<g transform="rotate(-6 ${W / 2} ${H * .67})"><rect x="-60" y="${H * .5}" width="${W + 120}" height="${H * .34}" fill="${C.ink}" opacity=".93"/><rect x="-60" y="${H * .5 - 10}" width="${W + 120}" height="8" fill="${C.cyan}" filter="url(#nglow)"/><rect x="-60" y="${H * .84 + 2}" width="${W + 120}" height="8" fill="${C.mag}" filter="url(#nglow)"/></g>`;
+    const L = lines(t, ko, C.mag, C.yel);
+    return { body: svg(defs(s) + NEON_DEFS + wall) + `<img class="ab" src="${fig(t, 'cyber')}" style="left:50%;top:${H * .13}px;height:${H * .92}px;transform:translateX(-50%);filter:drop-shadow(0 0 14px ${C.mag}) drop-shadow(10px 14px 0 rgba(0,0,0,.5))">` + svg(NEON_DEFS + band) +
+      ttlSvg('tt', word) + infoCard(t, ko, { bg: C.ink, col: '#ffffff' }) + tagBox(t, ko, { bg: C.cyan, col: C.ink }) + tape(t, ko, { bg: C.yel, col: C.ink }),
+      script: run(title({ id: 'tt', font: gfont(ko), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .67, maxW: W * .94, lineH: H * .2, maxH: H * .31, rot: -6, extrude: 8, ink: C.ink, glow: C.mag, glowOp: .8, drips: .3, seed: s * 17 })) }; } },
+  // ── D11 원형 배지 (네온 고리) ──
+  d11: { name: '네온 원형 배지 + 둘레 글씨', make(t, ko, s) { const r = rng('d11' + t.id + s); const { pick, rr } = mk(r); const C = CY; const cx = W / 2, cy = H * .45, R0 = 430;
+    let wall = cyberBase(r, s);
+    const TAGS = ['YO', 'SEOUL', '88', 'WOW', 'KR', 'NEON', '02', 'B2', 'HYPE', 'LOUD'];
+    for (let i = 0; i < 16; i++) { let x, y, k = 0; do { x = rr(30, W - 200); y = rr(110, H - 60); } while ((!freeTop(x, y) || Math.hypot(x - cx, y - cy) < R0 + 40) && ++k < 50);
+      const c = pick([C.cyan, C.mag, C.yel]); wall += `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" font-family="Sedgwick" font-size="${rr(44, 92).toFixed(0)}" fill="none" stroke="${c}" stroke-width="2.5" filter="url(#nglow)" transform="rotate(${rr(-20, 20).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})">${pick(TAGS)}</text>`; }
+    wall += `<circle cx="${cx}" cy="${cy}" r="${R0 - 30}" fill="${C.ink}" opacity=".9"/><circle cx="${cx}" cy="${cy}" r="${R0 - 30}" fill="url(#grid)" opacity=".5"/>`;
+    wall += `<circle cx="${cx}" cy="${cy}" r="${R0}" fill="none" stroke="${C.cyan}" stroke-width="14" filter="url(#nglow)"/><circle cx="${cx}" cy="${cy}" r="${R0 - 30}" fill="none" stroke="${C.mag}" stroke-width="8" filter="url(#nglow)"/>`;
     const ring = (ko ? t.tagsKo : t.tagsEn).join('  ★  ') + '  ★  ' + (ko ? t.ko : t.en).join(' ');
-    wall += `<path id="arc" d="M ${cx - R0 + 10} ${cy} A ${R0 - 10} ${R0 - 10} 0 0 1 ${cx + R0 - 10} ${cy}" fill="none"/><text font-family="${ko ? 'Dokdo' : 'PermanentMarker'}" font-size="${ko ? 64 : 52}" fill="${P.ink}" letter-spacing="4"><textPath href="#arc" startOffset="50%" text-anchor="middle">${esc(ring)}</textPath></text>`;
-    for (let i = 0; i < 10; i++) { const a = rr(0, 6.283), d = rr(R0 + 70, R0 + 200); const x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d * .9; if (freeTop(x, y)) wall += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})">${DOODLES[pick(['sparkle', 'star', 'x', 'bang'])](rr(.5, .9), pick([P.ink, P.c1, P.acc]))}</g>`; }
-    const L = lines(t, ko, P.c1, P.c2);
-    const ribbon = `<polygon points="40,${H - 210} ${W - 40},${H - 210} ${W - 90},${H - 135} ${W - 40},${H - 60} 40,${H - 60} 90,${H - 135}" fill="${P.ink}"/>`;
-    return { body: svg(defs(s) + wall) + `<img class="ab" src="${fig(t)}" style="left:50%;top:${H * .15}px;height:${H * .56}px;transform:translateX(-50%);filter:drop-shadow(10px 14px 0 rgba(0,0,0,.35))">` + svg(ribbon) +
-      ttlSvg('tt', (ko ? t.ko : t.en).join(' ')) + tape(t, ko, { left: 40, top: 40, bottom: null, bg: P.acc2, col: P.ink }) +
-      `<div class="ab nw" style="left:0;right:0;bottom:${H * .065}px;text-align:center;color:#ffffff;font:400 ${ko ? 52 : 42}px ${hand(ko)}">${esc((ko ? t.infoKo : t.infoEn).slice(0, 2).join('  ·  '))}</div>`,
-      script: run(title({ id: 'tt', font: gfont(ko, s % 2 === 0), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .7, maxW: W * .96, lineH: H * .2, maxH: H * .33, rot: -5, extrude: 14, glow: P.acc, seed: s * 19 })) }; } },
+    wall += `<path id="arc" d="M ${cx - R0 - 40} ${cy} A ${R0 + 40} ${R0 + 40} 0 0 1 ${cx + R0 + 40} ${cy}" fill="none"/><text font-family="${ko ? 'Dokdo' : 'PermanentMarker'}" font-size="${Math.min(ko ? 62 : 50, (Math.PI * (R0 + 40) * .92) / ([...ring].length * (ko ? .95 : .62))).toFixed(0)}" fill="${C.yel}" filter="url(#nglow)" letter-spacing="3"><textPath href="#arc" startOffset="50%" text-anchor="middle">${esc(ring)}</textPath></text>` + scan();
+    const L = lines(t, ko, C.mag, C.cyan);
+    const ribbon = `<polygon points="40,${H - 210} ${W - 40},${H - 210} ${W - 90},${H - 135} ${W - 40},${H - 60} 40,${H - 60} 90,${H - 135}" fill="${C.ink}" stroke="${C.cyan}" stroke-width="5" filter="url(#nglow)"/><polygon points="40,${H - 210} ${W - 40},${H - 210} ${W - 90},${H - 135} ${W - 40},${H - 60} 40,${H - 60} 90,${H - 135}" fill="${C.ink}"/>`;
+    return { body: svg(defs(s) + NEON_DEFS + wall) + `<img class="ab" src="${fig(t, 'cyber')}" style="left:50%;top:${H * .14}px;height:${H * .56}px;transform:translateX(-50%);filter:drop-shadow(0 0 12px ${C.cyan})">` + svg(NEON_DEFS + ribbon) +
+      ttlSvg('tt', (ko ? t.ko : t.en).join(' ')) + tape(t, ko, { left: 40, top: 40, bottom: null, bg: C.yel, col: C.ink }) +
+      `<div class="ab nw" style="left:0;right:0;bottom:${H * .065}px;text-align:center;color:#ffffff;font:400 ${ko ? 52 : 42}px ${hand(ko)};text-shadow:0 0 10px ${C.cyan}">${esc((ko ? t.infoKo : t.infoEn).slice(0, 2).join('  ·  '))}</div>`,
+      script: run(title({ id: 'tt', font: gfont(ko, s % 2 === 0), lines: L.map((l) => ({ ...l, h: 1.05 })), cx: W / 2, cy: H * .7, maxW: W * .96, lineH: H * .2, maxH: H * .33, rot: -5, extrude: 12, ink: C.ink, glow: C.mag, glowOp: .85, seed: s * 19 })) }; } },
 };
 
 const PLAN = [['d02', 'hiphop-live', 'ko'], ['d03', 'dance-battle', 'en'], ['d04', 'skate-jam', 'ko'], ['d05', 'hiphop-live', 'en'], ['d06', 'dance-battle', 'ko'],
