@@ -6,7 +6,7 @@ import path from 'node:path';
 import { openBrowser } from '../../src/browser.mjs';
 import { rng } from '../../src/mood.mjs';
 import { ROOT, page, OT_HELPER, serve, rel, esc } from '../masters/lib.mjs';
-import { mk, defs, torn, spray, DOODLES, TITLE_JS } from './parts.mjs';
+import { mk, defs, torn, spray, splash, smear, DOODLES, TITLE_JS } from './parts.mjs';
 
 const W = 1080, H = 1620; // 원본 비율 2:3
 const OUT = path.join(ROOT, 'workspace/street/replica'); fs.mkdirSync(OUT, { recursive: true });
@@ -72,7 +72,8 @@ function build2(seed) {
 function build3(seed) {
   const r = rng('replica3' + seed); const at = (x, y, rot, s, n, c) => `<g transform="translate(${x} ${y}) rotate(${rot})">${DOODLES[n](s, c)}</g>`;
   let w = `<rect width="${W}" height="${H}" fill="${C.cream}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".7"/>`;
-  w += spray(r, 150, 300, 300, 260, C.blue) + spray(r, 60, 760, 170, 300, C.blue) + spray(r, 120, 1430, 240, 180, C.blue, .85) + spray(r, 560, 40, 260, 120, C.blue, .7);
+  w += smear(r, -60, 160, 660, 420, -6, C.blue) + smear(r, -80, 560, 300, 520, -3, C.blue) + smear(r, 380, -40, 520, 200, -4, C.blue, .95) + smear(r, -60, 1330, 560, 260, 4, C.blue);
+  w += splash(r, 230, 330, 200, C.blue) + splash(r, 110, 900, 140, C.blue) + splash(r, 640, 60, 120, C.blue) + splash(r, 170, 1450, 160, C.blue);
   w += torn(r, 640, 330, 520, 760, 2, '#1a1a1a') + torn(r, 700, 1180, 460, 460, -3, '#1a1a1a'); // 인물 오른쪽 검정 벽
   w += Array.from({ length: 40 }, () => { const x = 650 + r() * 430, y = 340 + r() * 1250; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 60 - 30).toFixed(0)} ${(r() * 50).toFixed(0)} l${(r() * 40 - 20).toFixed(0)} ${(r() * 40).toFixed(0)}" stroke="#e9e2d2" stroke-width="${(r() * 1.6 + .6).toFixed(1)}" fill="none" opacity=".7"/>`; }).join(''); // 흰 금
   w += Array.from({ length: 220 }, () => `<circle cx="${(r() * W).toFixed(0)}" cy="${(r() * H).toFixed(0)}" r="${(r() * 3.5 + .4).toFixed(1)}" fill="${r() < .5 ? C.ink : '#ffffff'}" opacity=".7"/>`).join('');
@@ -82,7 +83,7 @@ function build3(seed) {
     <path d="M-20 1255 C 300 1200, 720 1270, 1100 1160" stroke="${C.red}" stroke-width="34" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M40 1300 C 420 1250, 780 1300, 1080 1220" stroke="${C.yellow}" stroke-width="24" fill="none" stroke-linecap="round" filter="url(#crayon)"/>
     <path d="M520 760 L 1020 620" stroke="${C.yellow}" stroke-width="16" stroke-linecap="round" filter="url(#crayon)"/>`;
   const cut = 'drop-shadow(9px 0 0 #f4efe4) drop-shadow(-9px 0 0 #f4efe4) drop-shadow(0 9px 0 #f4efe4) drop-shadow(0 -9px 0 #f4efe4) drop-shadow(8px 12px 0 rgba(0,0,0,.35))';
-  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/hero1.png'))}" style="left:50%;top:${H * .03}px;height:${H * .9}px;transform:translateX(-50%);filter:${cut}">`;
+  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/hero1r.png'))}" style="left:50%;top:${H * .03}px;height:${H * .9}px;transform:translateX(-50%);filter:${cut}">`;
   const info = `<div class="ab" style="left:40px;top:250px;transform:rotate(-8deg);color:${C.cream};font:400 66px/1.05 'Sedgwick'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
     <div class="ab" style="right:40px;top:40px;transform:rotate(-6deg);text-align:right;color:${C.ink};font:400 60px/1.05 'Sedgwick'">LIVE /<br>EXPERIMENTAL /<br>AFTER DARK</div>
     <div class="ab" style="left:36px;bottom:150px;transform:rotate(-3deg);color:${C.ink};font:400 40px/1.1 'Sedgwick'">MUSIC<br>ART<br>BEATS<br>CULTURE</div>

@@ -12,6 +12,8 @@ export const defs = (seed) => `<defs>
   <filter id="spray" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="${seed + 5}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="70"/><feGaussianBlur stdDeviation="7"/></filter>
   <filter id="crayon"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="${seed + 7}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter>
   <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="splashf" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".055" numOctaves="4" seed="${seed + 13}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="34"/></filter>
+  <filter id="smearf" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="${seed + 17}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="26" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".006 .32" numOctaves="2" seed="${seed + 19}" result="s"/><feColorMatrix in="s" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -5 3.6" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
   <filter id="wrinkle"><feTurbulence type="fractalNoise" baseFrequency=".012 .05" numOctaves="3" seed="${seed + 11}" result="n"/><feDiffuseLighting in="n" surfaceScale="3" lighting-color="#fff"><feDistantLight azimuth="235" elevation="55"/></feDiffuseLighting><feComposite in2="SourceGraphic" operator="in"/></filter>
 </defs>`;
 
@@ -25,6 +27,23 @@ export function spray(r, cx, cy, rx, ry, col, op = .9) {
   return `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${col}" filter="url(#spray)" opacity="${op}"/>` +
     Array.from({ length: 34 }, () => { const a = r() * 6.283, d = (1 + r() * .9) * Math.max(rx, ry); return `<circle cx="${(cx + Math.cos(a) * d).toFixed(0)}" cy="${(cy + Math.sin(a) * d * .8).toFixed(0)}" r="${(1 + r() * 5).toFixed(1)}" fill="${col}"/>`; }).join('');
 }
+// 벽에 페인트를 통째로 집어던진 자국(운영자 12/15: 스프레이처럼 예쁘게 '치익'이 아니라 날카롭고 거칠게)
+export function splash(r, cx, cy, R, col, op = 1) {
+  const N = 70; const pts = [];
+  for (let i = 0; i < N; i++) { const a = i / N * 6.283; let d = R * (0.72 + r() * .3); if (r() < .18) d = R * (1.25 + r() * .9); pts.push([cx + Math.cos(a) * d, cy + Math.sin(a) * d * .85]); }
+  let g = `<polygon points="${pts.map((p) => p.map((v) => v.toFixed(0)).join(',')).join(' ')}" fill="${col}" filter="url(#splashf)"/>`;
+  for (let i = 0; i < 9; i++) { const a = r() * 6.283, l = R * (1.3 + r() * 1.1), w = R * (.05 + r() * .06); const ex = Math.cos(a), ey = Math.sin(a) * .85;
+    g += `<polygon points="${(cx - ey * w).toFixed(0)},${(cy + ex * w).toFixed(0)} ${(cx + ex * l).toFixed(0)},${(cy + ey * l).toFixed(0)} ${(cx + ey * w).toFixed(0)},${(cy - ex * w).toFixed(0)}" fill="${col}"/>`; }
+  for (let i = 0; i < 46; i++) { const a = r() * 6.283, d = R * (1.05 + r() * 1.5), s = Math.max(2, R * .07 * (1 - (d / R - 1) / 1.6) * (0.4 + r())); const x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d * .85;
+    g += `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${(s * 1.8).toFixed(1)}" ry="${(s * .7).toFixed(1)}" fill="${col}" transform="rotate(${(a * 57.3).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})"/>`; }
+  for (let i = 0; i < 4; i++) { const x = cx + (r() - .5) * R * 1.2, w = 6 + r() * 9; g += `<rect x="${x.toFixed(0)}" y="${(cy + R * .5).toFixed(0)}" width="${w.toFixed(0)}" height="${(R * (.5 + r() * 1.1)).toFixed(0)}" rx="${(w / 2).toFixed(1)}" fill="${col}"/>`; }
+  return `<g opacity="${op}">${g}</g>`;
+}
+// 넓은 붓·롤러로 거칠게 문댄 페인트(가장자리가 들쭉날쭉, 결 사이로 벽이 비침)
+export function smear(r, x, y, w, h, rot, col, op = 1) {
+  return `<g opacity="${op}" transform="rotate(${rot} ${x + w / 2} ${y + h / 2})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${col}" filter="url(#smearf)"/></g>`;
+}
+
 export const DOODLES = {
   crown: (s, c) => `<path d="M0 ${60 * s} L${8 * s} 0 L${38 * s} ${38 * s} L${62 * s} ${-6 * s} L${88 * s} ${36 * s} L${116 * s} ${2 * s} L${120 * s} ${62 * s} Z" fill="none" stroke="${c}" stroke-width="${9 * s}" stroke-linejoin="round" filter="url(#crayon)"/>`,
   smileDrip: (s, c) => `<g filter="url(#crayon)"><g fill="none" stroke="${c}" stroke-width="${11 * s}" stroke-linecap="round"><circle r="${62 * s}"/><path d="M${-32 * s} ${-26 * s} l${20 * s} ${20 * s} M${-32 * s} ${-6 * s} l${20 * s} ${-20 * s} M${12 * s} ${-26 * s} l${20 * s} ${20 * s} M${12 * s} ${-6 * s} l${20 * s} ${-20 * s}"/><path d="M${-36 * s} ${16 * s} Q0 ${54 * s} ${36 * s} ${16 * s}"/></g>${[-38, -18, 4, 22, 40].map((x, i) => { const top = Math.sqrt(Math.max(0, 62 * 62 - x * x)) * s; const len = [38, 70, 50, 92, 30][i] * s; const w = (i % 2 ? 7 : 9) * s; return `<rect x="${x * s - w / 2}" y="${top - 4 * s}" width="${w}" height="${len}" rx="${w / 2}" fill="${c}"/><circle cx="${x * s}" cy="${top + len - 2 * s}" r="${w * .75}" fill="${c}"/>`; }).join('')}</g>`,

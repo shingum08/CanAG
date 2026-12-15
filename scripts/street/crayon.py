@@ -14,6 +14,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('src'); ap.add_argument('out')
 ap.add_argument('--shadow', default='#2b3a8f'); ap.add_argument('--light', default='#ffe7b8'); ap.add_argument('--accent', default='#e6392f')
 ap.add_argument('--height', type=int, default=1500); ap.add_argument('--seed', type=int, default=7)
+ap.add_argument('--real', type=float, default=0.0)  # 0~1: 사진 느낌을 얼마나 남길지(옷·반지·목걸이 같은 디테일은 더 남긴다)
 a = ap.parse_args()
 rng = np.random.default_rng(a.seed)
 hx = lambda h: np.array([int(h[i:i + 2], 16) for i in (5, 3, 1)], np.float32)  # BGR
@@ -87,6 +88,16 @@ brk = cv2.GaussianBlur(rng.random((H, W)).astype(np.float32), (0, 0), 4); brk = 
 line = line * (0.55 + 0.45 * brk) * np.clip(1 + 0.25 * tex, 0.5, 1.3)
 ink = np.array([40, 22, 26], np.float32)  # BGR 짙은 남색-검정
 base = base * (1 - np.clip(line, 0, 1)[..., None] * 0.9) + ink * np.clip(line, 0, 1)[..., None] * 0.9
+
+# 5-1) 사진 디테일 살리기(운영자 12/15: 의상·반지·목걸이는 사진에 가깝게) — 디테일이 많은 곳일수록 원본(색 맞춘)을 더 섞는다
+if a.real > 0:
+    orig = img.astype(np.float32)
+    hsv2 = cv2.cvtColor(img, cv2.COLOR_BGR2HSV).astype(np.float32); hsv2[..., 1] = np.clip(hsv2[..., 1] * 1.15, 0, 255); orig = cv2.cvtColor(hsv2.astype(np.uint8), cv2.COLOR_HSV2BGR).astype(np.float32)
+    blur = cv2.GaussianBlur(orig, (0, 0), 1.2); orig = cv2.addWeighted(orig, 1.6, blur, -0.6, 0)  # 선명하게
+    gry = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32); det = cv2.GaussianBlur(np.abs(cv2.Laplacian(gry, cv2.CV_32F)), (0, 0), 6); det = np.clip(det / (np.percentile(det[mask > 128], 90) + 1e-6), 0, 1)
+    k = np.clip(a.real + det * 0.45, 0, 0.92)[..., None]
+    base = base * (1 - k) + orig * k
+    base = base * (1 + 0.05 * tex[..., None])  # 크레파스 결은 얇게 남김
 
 # 6) 가장자리: 조금 거칠게(크레파스로 칠하다 삐져나간 듯)
 alpha = mask.astype(np.float32) / 255
