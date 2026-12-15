@@ -59,7 +59,7 @@ for (const d of DEN) for (const s of SEEDS) {
       fs.writeFileSync(path.join(OUT, name + '.png'), Buffer.from(await r.arrayBuffer()));
       console.log(`✓ ${name}.png (${Math.round((Date.now() - t0) / 1000)}초)`); break;
     }
-    if ((Date.now() - t0) / 1000 > 20 * 60) { console.log(`✗ ${name}: 20분 넘게 끝나지 않음 — ComfyUI 검은 창 마지막 줄을 보내 주세요`); break; }
+    if ((Date.now() - t0) / 1000 > 60 * 60) { console.log(`✗ ${name}: 60분 넘게 끝나지 않음 — 그래도 ComfyUI가 끝까지 그리면 D:\\ComfyUI\\...\\output\\canag-refine 에 저장됩니다`); break; }
   }
 }
 console.log(`끝. 결과 폴더: ${OUT}`);
