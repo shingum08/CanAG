@@ -86,6 +86,14 @@
    "prompt": "3d letters made of burning fire and embers, glowing flames, sparks, night, photorealistic",
    "bg": "dark night background",
    "defaultColor": "orange"
+  },
+  "brushpaint": {
+   "ko": "붓 페인트 레터링",
+   "type": "canny/lineart/anime_lineart/mlsd",
+   "defaultColor": "bright red",
+   "prompt": "hand-painted graffiti lettering made with a wide dry paint brush, fast confident brush strokes with sharp tapered flicks at the ends, rough bristle texture and dry-brush streaks, {color} acrylic paint, thick black brush outline, paint splatter, flat graphic, centered",
+   "bg": "isolated on plain off-white paper background, nothing else",
+   "_용도": "12/15 핀1 공부: 원본 'NO SIGNAL'의 붓으로 날려 쓴 제목은 글꼴로는 안 나옴 → 우리 한글·영문 마스크 + 붓 페인트 프롬프트. 흰 바탕이라 오려서(색 거리) 포스터에 얹는다."
   }
  },
  "themes": {
@@ -233,6 +241,15 @@
   ],
   "honeybee": [
    "wood"
+  ],
+  "hiphop-live": [
+   "brushpaint"
+  ],
+  "dance-battle": [
+   "brushpaint"
+  ],
+  "skate-jam": [
+   "brushpaint"
   ]
  },
  "_색": "prompt·bg의 {color}는 colors[주제] 값(주제 핵심 색, 컨셉 먼저). 없으면 재질 기본색(defaultColor).",
@@ -254,7 +271,10 @@
   "camping": "warm orange",
   "bingsu": "milky white and red bean",
   "coffee": "warm coffee brown",
-  "knitting": "mustard yellow"
+  "knitting": "mustard yellow",
+  "hiphop-live": "bright red",
+  "dance-battle": "hot pink",
+  "skate-jam": "orange"
  },
  "_1차평가": {
   "좋음": [

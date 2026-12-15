@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 export const W = 896, H = 1152;
 // 재질마다 어울리는 글꼴: 통통한 재질은 둥근 글꼴, 네온·크롬은 굵은 고딕
-const FONT_FOR = { snow: 'Jua-Regular.ttf', ice: 'BlackHanSans-Regular.ttf', fur: 'Jua-Regular.ttf', velvet: 'Jua-Regular.ttf', knit: 'Jua-Regular.ttf', balloon: 'BagelFatOne-Regular.ttf', chrome: 'BlackHanSans-Regular.ttf', flower: 'Jua-Regular.ttf', 'neon-glass': 'Jua-Regular.ttf', smoke: 'BlackHanSans-Regular.ttf', wood: 'DoHyeon-Regular.ttf', fire: 'BlackHanSans-Regular.ttf' };
+const FONT_FOR = { snow: 'Jua-Regular.ttf', ice: 'BlackHanSans-Regular.ttf', fur: 'Jua-Regular.ttf', velvet: 'Jua-Regular.ttf', knit: 'Jua-Regular.ttf', balloon: 'BagelFatOne-Regular.ttf', chrome: 'BlackHanSans-Regular.ttf', flower: 'Jua-Regular.ttf', 'neon-glass': 'Jua-Regular.ttf', smoke: 'BlackHanSans-Regular.ttf', wood: 'DoHyeon-Regular.ttf', fire: 'BlackHanSans-Regular.ttf', brushpaint: 'BlackHanSans-Regular.ttf' };
 
 const lines = (s) => { const w = s.split(/\s+/).filter(Boolean); if (w.length <= 1) return [s]; /* 띄어쓰기가 있으면 짧아도 두 줄로(글자를 크게) */ let best = null; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '); const d = Math.abs(a.length - b.length); if (!best || d < best[0]) best = [d, [a, b]]; } return best[1]; };
 

@@ -27,6 +27,7 @@ export function spray(r, cx, cy, rx, ry, col, op = .9) {
 }
 export const DOODLES = {
   crown: (s, c) => `<path d="M0 ${60 * s} L${8 * s} 0 L${38 * s} ${38 * s} L${62 * s} ${-6 * s} L${88 * s} ${36 * s} L${116 * s} ${2 * s} L${120 * s} ${62 * s} Z" fill="none" stroke="${c}" stroke-width="${9 * s}" stroke-linejoin="round" filter="url(#crayon)"/>`,
+  smileDrip: (s, c) => `<g filter="url(#crayon)"><g fill="none" stroke="${c}" stroke-width="${11 * s}" stroke-linecap="round"><circle r="${62 * s}"/><path d="M${-32 * s} ${-26 * s} l${20 * s} ${20 * s} M${-32 * s} ${-6 * s} l${20 * s} ${-20 * s} M${12 * s} ${-26 * s} l${20 * s} ${20 * s} M${12 * s} ${-6 * s} l${20 * s} ${-20 * s}"/><path d="M${-36 * s} ${16 * s} Q0 ${54 * s} ${36 * s} ${16 * s}"/></g>${[-38, -18, 4, 22, 40].map((x, i) => { const top = Math.sqrt(Math.max(0, 62 * 62 - x * x)) * s; const len = [38, 70, 50, 92, 30][i] * s; const w = (i % 2 ? 7 : 9) * s; return `<rect x="${x * s - w / 2}" y="${top - 4 * s}" width="${w}" height="${len}" rx="${w / 2}" fill="${c}"/><circle cx="${x * s}" cy="${top + len - 2 * s}" r="${w * .75}" fill="${c}"/>`; }).join('')}</g>`,
   smile: (s, c) => `<g filter="url(#crayon)" fill="none" stroke="${c}" stroke-width="${9 * s}" stroke-linecap="round"><circle r="${62 * s}"/><path d="M${-30 * s} ${-22 * s} l${18 * s} ${18 * s} M${-30 * s} ${-4 * s} l${18 * s} ${-18 * s} M${14 * s} ${-22 * s} l${18 * s} ${18 * s} M${14 * s} ${-4 * s} l${18 * s} ${-18 * s}"/><path d="M${-34 * s} ${18 * s} Q0 ${52 * s} ${34 * s} ${18 * s}"/></g>`,
   bolt: (s, c) => `<path d="M0 0 L${70 * s} ${40 * s} L${40 * s} ${50 * s} L${120 * s} ${110 * s}" fill="none" stroke="${c}" stroke-width="${11 * s}" stroke-linejoin="round" stroke-linecap="round" filter="url(#crayon)"/>`,
   x: (s, c) => `<path d="M0 0 l${60 * s} ${60 * s} M${60 * s} 0 l${-60 * s} ${60 * s}" stroke="${c}" stroke-width="${12 * s}" stroke-linecap="round" filter="url(#crayon)"/>`,
@@ -69,20 +70,34 @@ window.gTitle = async (o) => {
   const lines=o.lines; const wl=lines.map(l=>[...l.text.replace(/ /g,'')].length);
   const mkl=(L)=>{ let x=0; const gl=[]; const ws=L.text.split(' '); ws.forEach((w,wi)=>{ const sc=(L.emph!=null&&wi===L.emph)?1.4:1; if(wi) x+=f.getAdvanceWidth(' ',100)*.55; for(const c of [...w]){ gl.push({c,x,sc,rot:(R()-.5)*(o.jitter??10),dy:(R()-.5)*100*.08}); x+=f.getAdvanceWidth(c,100*sc)*(o.track??.92);} }); return {gl,adv:x}; };
   const M=lines.map((L,i)=>{ const m=mkl(L); const s=(o.maxW*(L.w||1))/m.adv; const size=100*Math.min(s, (L.h||1)*o.lineH/70);
-    const parts=m.gl.map(g=>{ const p=f.getPath(g.c,0,0,size*g.sc); return {g,d:p.toPathData(2),bb:p.getBoundingBox(),gx:g.x*size/100,dy:g.dy*size/100}; }).filter(p=>p.bb.x2>p.bb.x1);
+    const parts=m.gl.map(g=>{ const p=f.getPath(g.c,0,0,size*g.sc); let d=p.toPathData(2);
+      let spk='', spkI=''; if(o.flick){ // 붓을 날려 쓴 끝: 아주 뾰족한 모서리에만, 바깥으로 가늘어지는 붓끝(외곽선과 따로 그려 검정이 번지지 않게)
+        const P2=new Path2D(d); const cv=document.createElement('canvas').getContext('2d'); const cs=[]; let cur=[];
+        for(const c of p.commands){ if(c.type==='M'){ if(cur.length) cs.push(cur); cur=[[c.x,c.y]]; } else if(c.type==='Z'){ if(cur.length) cs.push(cur); cur=[]; } else cur.push([c.x,c.y]); } if(cur.length) cs.push(cur);
+        let cnt=0; for(const pts of cs){ const n=pts.length; if(n<3) continue; for(let i=0;i<n;i++){ if(cnt>=(o.flickMax??4)) break; const a=pts[(i-1+n)%n], v=pts[i], b=pts[(i+1)%n];
+          const ax=a[0]-v[0], ay=a[1]-v[1], bx=b[0]-v[0], by=b[1]-v[1]; const la=Math.hypot(ax,ay)||1, lb=Math.hypot(bx,by)||1; const cos=(ax*bx+ay*by)/(la*lb);
+          if(la<size*.03||lb<size*.03) continue; if(cos>0.15 && R()<(o.flickP??.6)){ let dx=-(ax/la+bx/lb), dy=-(ay/la+by/lb); const l=Math.hypot(dx,dy)||1; dx/=l; dy/=l;
+            const len=size*(.04+R()*(o.flick)); const tx=v[0]+dx*len, ty=v[1]+dy*len; if(cv.isPointInPath(P2,tx,ty)) continue; const w=size*(.02+R()*.015);
+            const tri=(k,ww)=>'M'+(v[0]-dy*ww).toFixed(1)+' '+(v[1]+dx*ww).toFixed(1)+' L'+(v[0]+dx*len*k).toFixed(1)+' '+(v[1]+dy*len*k).toFixed(1)+' L'+(v[0]+dy*ww).toFixed(1)+' '+(v[1]-dx*ww).toFixed(1)+'Z ';
+            spk+=tri(1,w); spkI+=tri(1.22,w*1.9); cnt++; } } } }
+      return {g,d,spk,spkI,bb:p.getBoundingBox(),gx:g.x*size/100,dy:g.dy*size/100}; }).filter(p=>p.bb.x2>p.bb.x1);
     const top=Math.min(...parts.map(p=>p.bb.y1+p.dy)), bot=Math.max(...parts.map(p=>p.bb.y2+p.dy)); const wd=Math.max(...parts.map(p=>p.gx+p.bb.x2)); return {L,size,parts,top,bot,wd}; });
   const gap=o.gap??H*.02; let tot=M.reduce((a,m)=>a+(m.bot-m.top),0)+gap*(M.length-1);
   let k=1; if(o.maxH&&tot>o.maxH){ k=o.maxH/tot; } // 넘치면 전체 축소
   let cur=o.cy-tot*k/2; const out=[]; const defs=[]; const ink=o.ink||'#151515';
   M.forEach((m,i)=>{ const size=m.size*k; const y=cur-m.top*k; cur+=(m.bot-m.top)*k+gap*k; const x0=o.cx-m.wd*k/2+(m.L.dx||0);
     const all=m.parts.map(p=>{ const cx=(p.bb.x1+p.bb.x2)/2, cy=(p.bb.y1+p.bb.y2)/2; return '<path d="'+p.d+'" transform="translate('+(x0+p.gx*k).toFixed(1)+' '+(y+p.dy*k).toFixed(1)+') scale('+k+') rotate('+p.g.rot.toFixed(1)+' '+cx.toFixed(1)+' '+cy.toFixed(1)+')"/>'; }).join('');
+    const tf=(p)=>{ const cx=(p.bb.x1+p.bb.x2)/2, cy=(p.bb.y1+p.bb.y2)/2; return 'translate('+(x0+p.gx*k).toFixed(1)+' '+(y+p.dy*k).toFixed(1)+') scale('+k+') rotate('+p.g.rot.toFixed(1)+' '+cx.toFixed(1)+' '+cy.toFixed(1)+')'; };
+    const spI=m.parts.filter(p=>p.spkI).map(p=>'<path d="'+p.spkI+'" transform="'+tf(p)+'"/>').join(''), spC=m.parts.filter(p=>p.spk).map(p=>'<path d="'+p.spk+'" transform="'+tf(p)+'"/>').join('');
     const col=m.L.color; const sw=size*.13/k; let g='';
     if(o.outer) g+='<g fill="'+o.outer+'" stroke="'+o.outer+'" stroke-width="'+(sw*3.4)+'" stroke-linejoin="round">'+all+'</g>'; // 스티커처럼 바깥 흰 테두리
     if(o.glow) g+='<g fill="'+o.glow+'" stroke="'+o.glow+'" stroke-width="'+(sw*2.4)+'" opacity="'+(o.glowOp??.55)+'" filter="url(#tglow)">'+all+'</g>';
     const ex=o.extrude??14; for(let e=ex;e>=1;e--) g+='<g fill="'+ink+'" stroke="'+ink+'" stroke-width="'+sw+'" stroke-linejoin="round" transform="translate('+(e*1.1)+' '+(e*1.3)+')">'+all+'</g>';
     let drips=''; if(o.drips!==0) m.parts.forEach(p=>{ if(R()<(o.drips??.45)){ const bx=x0+(p.gx+p.bb.x1+(p.bb.x2-p.bb.x1)*(.2+R()*.6))*k; const by=y+(p.dy+p.bb.y2)*k-6; const len=size*(.15+R()*.4); const w=size*(.05+R()*.04); drips+='<path d="M'+(bx-w/2).toFixed(1)+' '+by.toFixed(1)+' v'+len.toFixed(1)+' a'+(w/2).toFixed(1)+' '+(w/2).toFixed(1)+' 0 0 0 '+w.toFixed(1)+' 0 v'+(-len).toFixed(1)+'z"/>'; } });
     g+='<g fill="'+col+'" stroke="'+ink+'" stroke-width="'+(size*.13*.55)+'">'+drips+'</g>';
+    if(spI) g+='<g fill="'+(o.outline||ink)+'">'+spI+'</g>'; // 붓끝 검정 테두리
     g+='<g fill="'+col+'" stroke="'+(o.outline||ink)+'" stroke-width="'+sw+'" stroke-linejoin="round" paint-order="stroke">'+all+'</g>';
+    if(spC) g+='<g fill="'+col+'">'+spC+'</g>'; // 붓끝
     if(m.L.emph!=null&&m.L.color2){ const big=m.parts.filter(p=>p.g.sc>1).map(p=>{ const cx=(p.bb.x1+p.bb.x2)/2, cy=(p.bb.y1+p.bb.y2)/2; return '<path d="'+p.d+'" transform="translate('+(x0+p.gx*k).toFixed(1)+' '+(y+p.dy*k).toFixed(1)+') scale('+k+') rotate('+p.g.rot.toFixed(1)+' '+cx.toFixed(1)+' '+cy.toFixed(1)+')"/>'; }).join(''); g+='<g fill="'+m.L.color2+'">'+big+'</g>'; }
     const id=o.id+'c'+i; defs.push('<clipPath id="'+id+'">'+all+'</clipPath>');
     if(o.shine!==false) g+='<g clip-path="url(#'+id+')" fill="none" stroke="#ffffff" stroke-width="'+(size*.035/k)+'" opacity=".75" transform="translate('+(-size*.03)+' '+(-size*.035)+')">'+all+'</g>';

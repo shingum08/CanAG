@@ -1,7 +1,62 @@
 {
  "_설명": "themes100 밖에 운영자가 요청한 주제(12/14 샘플). 문구는 지어낸 예시.",
  "themes": [
-  {"id": "modern-art", "fam": "culture", "energy": "mid", "ko": "보이지 않는 형태", "en": "INVISIBLE FORMS", "sub": "현대미술 기획전", "date": "3월 7일 — 5월 31일", "place": "성수 아트홀 2관", "price": "12,000원", "desc": "작가 12명이 만든 보이지 않는 것들의 모양."},
-  {"id": "swing-party", "fam": "music", "energy": "dynamic", "ko": "스윙 나잇", "en": "SWING NIGHT", "sub": "빅밴드 라이브 & 소셜 댄스", "date": "6월 20일 토요일 저녁 8시", "place": "을지로 볼룸", "price": "25,000원", "desc": "빅밴드 연주에 맞춰 밤새 추는 린디합."}
+  {
+   "id": "modern-art",
+   "fam": "culture",
+   "energy": "mid",
+   "ko": "보이지 않는 형태",
+   "en": "INVISIBLE FORMS",
+   "sub": "현대미술 기획전",
+   "date": "3월 7일 — 5월 31일",
+   "place": "성수 아트홀 2관",
+   "price": "12,000원",
+   "desc": "작가 12명이 만든 보이지 않는 것들의 모양."
+  },
+  {
+   "id": "swing-party",
+   "fam": "music",
+   "energy": "dynamic",
+   "ko": "스윙 나잇",
+   "en": "SWING NIGHT",
+   "sub": "빅밴드 라이브 & 소셜 댄스",
+   "date": "6월 20일 토요일 저녁 8시",
+   "place": "을지로 볼룸",
+   "price": "25,000원",
+   "desc": "빅밴드 연주에 맞춰 밤새 추는 린디합."
+  },
+  {
+   "id": "hiphop-live",
+   "fam": "music",
+   "energy": "dynamic",
+   "ko": "볼륨 업",
+   "en": "VOLUME UP",
+   "sub": "언더그라운드 힙합 라이브",
+   "date": "11월 28일 금요일 밤 11시",
+   "place": "을지로 지하 B2",
+   "price": "20,000원"
+  },
+  {
+   "id": "dance-battle",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "스트릿 배틀",
+   "en": "STREET BATTLE",
+   "sub": "2대2 댄스 배틀",
+   "date": "12월 6일 토요일 오후 3시",
+   "place": "홍대 야외 특설무대",
+   "price": "무료"
+  },
+  {
+   "id": "skate-jam",
+   "fam": "sport",
+   "energy": "dynamic",
+   "ko": "스케이트 잼",
+   "en": "SKATE JAM",
+   "sub": "초보부터 고수까지 누구나",
+   "date": "9월 14일 일요일 오후 1시",
+   "place": "뚝섬 스케이트파크",
+   "price": "무료"
+  }
  ]
 }

@@ -66,8 +66,37 @@ function build2(seed) {
     document.body.dataset.ready='1';`;
   return page({ W, H, bg: C.wall, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + info + grunge, script });
 }
+
+// 3차(운영자 12/15): 얼굴 각도·표정(영화 주인공처럼 아래에서 올려다본 각도, 턱을 든 자신감), 붓을 날려 쓴 날카로운 제목, 페인트가 흘러내리는 스마일,
+//   인물 둘레 흰 종이 오림선, 인물 오른쪽 검정 금 간 벽 — 원본 800×1200을 확대해서 다시 봄
+function build3(seed) {
+  const r = rng('replica3' + seed); const at = (x, y, rot, s, n, c) => `<g transform="translate(${x} ${y}) rotate(${rot})">${DOODLES[n](s, c)}</g>`;
+  let w = `<rect width="${W}" height="${H}" fill="${C.cream}"/><rect width="${W}" height="${H}" filter="url(#grain)" opacity=".7"/>`;
+  w += spray(r, 150, 300, 300, 260, C.blue) + spray(r, 60, 760, 170, 300, C.blue) + spray(r, 120, 1430, 240, 180, C.blue, .85) + spray(r, 560, 40, 260, 120, C.blue, .7);
+  w += torn(r, 640, 330, 520, 760, 2, '#1a1a1a') + torn(r, 700, 1180, 460, 460, -3, '#1a1a1a'); // 인물 오른쪽 검정 벽
+  w += Array.from({ length: 40 }, () => { const x = 650 + r() * 430, y = 340 + r() * 1250; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 60 - 30).toFixed(0)} ${(r() * 50).toFixed(0)} l${(r() * 40 - 20).toFixed(0)} ${(r() * 40).toFixed(0)}" stroke="#e9e2d2" stroke-width="${(r() * 1.6 + .6).toFixed(1)}" fill="none" opacity=".7"/>`; }).join(''); // 흰 금
+  w += Array.from({ length: 220 }, () => `<circle cx="${(r() * W).toFixed(0)}" cy="${(r() * H).toFixed(0)}" r="${(r() * 3.5 + .4).toFixed(1)}" fill="${r() < .5 ? C.ink : '#ffffff'}" opacity=".7"/>`).join('');
+  w += at(90, 80, -6, 1.2, 'crown', C.ink) + at(900, 440, 0, 1.35, 'smileDrip', C.yellow) + at(870, 690, 0, 1.2, 'x', C.red) + at(960, 1060, 8, .9, 'x', C.red) + at(10, 560, -18, 1.7, 'bolt', C.yellow);
+  w += `<g transform="translate(985 820)">${Array.from({ length: 24 }, (_, i) => `<rect x="0" y="${i * 9}" width="${62 + (i % 3) * 9}" height="${i % 4 === 0 ? 5 : 3}" fill="${C.ink}"/>`).join('')}</g>`;
+  const strokes = `<path d="M30 520 C 160 500, 280 520, 400 498" stroke="${C.red}" stroke-width="14" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M760 330 C 860 312, 960 330, 1060 300" stroke="${C.red}" stroke-width="12" fill="none" stroke-linecap="round" filter="url(#crayon)"/>
+    <path d="M-20 1255 C 300 1200, 720 1270, 1100 1160" stroke="${C.red}" stroke-width="34" fill="none" stroke-linecap="round" filter="url(#crayon)"/><path d="M40 1300 C 420 1250, 780 1300, 1080 1220" stroke="${C.yellow}" stroke-width="24" fill="none" stroke-linecap="round" filter="url(#crayon)"/>
+    <path d="M520 760 L 1020 620" stroke="${C.yellow}" stroke-width="16" stroke-linecap="round" filter="url(#crayon)"/>`;
+  const cut = 'drop-shadow(9px 0 0 #f4efe4) drop-shadow(-9px 0 0 #f4efe4) drop-shadow(0 9px 0 #f4efe4) drop-shadow(0 -9px 0 #f4efe4) drop-shadow(8px 12px 0 rgba(0,0,0,.35))';
+  const fig = `<img class="ab" src="${rel(path.join(ROOT, 'workspace/street/hero1.png'))}" style="left:50%;top:${H * .03}px;height:${H * .9}px;transform:translateX(-50%);filter:${cut}">`;
+  const info = `<div class="ab" style="left:40px;top:250px;transform:rotate(-8deg);color:${C.cream};font:400 66px/1.05 'Sedgwick'">FRIDAY — 23:00<br>WAREHOUSE 07<br>ONE NIGHT ONLY</div>
+    <div class="ab" style="right:40px;top:40px;transform:rotate(-6deg);text-align:right;color:${C.ink};font:400 60px/1.05 'Sedgwick'">LIVE /<br>EXPERIMENTAL /<br>AFTER DARK</div>
+    <div class="ab" style="left:36px;bottom:150px;transform:rotate(-3deg);color:${C.ink};font:400 40px/1.1 'Sedgwick'">MUSIC<br>ART<br>BEATS<br>CULTURE</div>
+    <div class="ab nw" style="left:300px;bottom:70px;transform:rotate(-4deg);background:${C.yellow};color:${C.ink};padding:8px 26px;font:400 44px 'Sedgwick';box-shadow:3px 4px 0 rgba(0,0,0,.3)">LET'S CREATE THE NIGHT</div>`;
+  const ttl = `<svg id="t1" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="NO"></svg><svg id="t2" class="ab" width="${W}" height="${H}" style="left:0;top:0" role="img" aria-label="SIGNAL"></svg>`;
+  const grunge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>${Array.from({ length: 30 }, () => { const x = r() * W, y = r() * H; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 160 - 80).toFixed(0)} ${(r() * 40 - 20).toFixed(0)}" stroke="#f3eee3" stroke-width="${(r() * 2 + .5).toFixed(1)}" opacity=".45"/>`; }).join('')}<rect width="${W}" height="${H}" fill="url(#vig)"/></svg>`;
+  const script = `${OT_HELPER}${TITLE_JS} window.__async=1;
+    await gTitle(${JSON.stringify({ id: 't1', font: 'Knewave-Regular.ttf', lines: [{ text: 'NO', color: C.red }], cx: W * .4, cy: H * .52, maxW: W * .72, lineH: H * .25, rot: -10, extrude: 5, drips: .1, jitter: 6, track: .9, brush: '#ff8f80', rough: 5, flick: .22, flickP: .8, flickMax: 6, seed: 3 })});
+    await gTitle(${JSON.stringify({ id: 't2', font: 'Knewave-Regular.ttf', lines: [{ text: 'SiGNAL', color: '#efe6d3' }], cx: W * .5, cy: H * .69, maxW: W * .96, lineH: H * .19, rot: -6, extrude: 6, drips: .15, jitter: 8, track: .9, brush: '#4a4640', rough: 5, flick: .2, flickP: .7, flickMax: 5, seed: 5 })});
+    document.body.dataset.ready='1';`;
+  return page({ W, H, bg: C.cream, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + info + grunge, script });
+}
 const { srv, base } = await serve(); const b = await openBrowser();
-for (const [n, fn] of [['replica', build], ['replica2', build2]]) { const f = path.join(OUT, n + '.html'); fs.writeFileSync(f, fn(1));
+for (const [n, fn] of [['replica3', build3]]) { const f = path.join(OUT, n + '.html'); fs.writeFileSync(f, fn(1));
   const pg = await b.newPage({ viewport: { width: W, height: H } }); pg.on('pageerror', (e) => console.log('오류', e.message));
 await pg.goto(base + rel(f), { waitUntil: 'networkidle' }); await pg.waitForFunction(() => document.body.dataset.ready, null, { timeout: 60000 }); await pg.waitForTimeout(300);
 await pg.locator('section.tpl').screenshot({ path: path.join(OUT, n + '.png') }); await pg.close(); }
