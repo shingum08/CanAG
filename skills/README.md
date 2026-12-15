@@ -4,7 +4,7 @@ CanAG에서 쓰는 Claude 스킬을 모은다. 여기서 쓰고 고치며, 스�
 
 | 스킬 | 하는 일 | 개별 저장소 |
 |---|---|---|
-| `pin-study` | 핀(참고 디자인) 한 장을 따라 그리며 규칙을 뽑고 새 디자인으로 (글자 맵핑 포함) | https://github.com/shingum08/PinStudy |
+| `pin-study` | 핀(참고 디자인) 한 장을 따라 그리며 규칙을 뽑고 새 디자인으로 (글자 맵핑 포함, 핀1·핀2 사례집) | https://github.com/shingum08/PinStudy |
 
 ## 개별 저장소로 복사하기
 스킬을 고친 뒤:
