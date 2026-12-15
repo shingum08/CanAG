@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 refine.mjs `--style`(IP-Adapter PLUS, style transfer, 노드 입력은 IPAdapterPlus.py에서 확인)·`--tag`. 블라인드 테스트(13차 vs 1 코드 질감 vs 2 세게 덧그리기 vs 3 IP-Adapter) 준비.
 - 12/15 `tools/comfy/refine.mjs`: 코드 포스터를 SDXL img2img + ControlNet union tile로 살짝 덧그려 손칠 질감 입히기(세기 0.25/0.35/0.45). 학교 PC에서 실행.
 - 12/15 pin-study 스킬 사본을 개별 저장소 `shingum08/PinStudy`(포트폴리오)에 올림. 작업·수정은 CanAG `skills/pin-study/`에서 하고, 바뀌면 개별 저장소에 복사(`skills/README.md`).
 - 12/15 스킬 `skills/pin-study/`(SKILL.md + references: 피드백 규칙, 글자 점검표, 도구) — 핀 학습 과정 전체를 다음에도 반복하지 않게. 패키지 pin-study.skill로 운영자에게 전달.
