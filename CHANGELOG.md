@@ -2,6 +2,7 @@
 
 ## 0.9.0 (진행 중) — 2026-12-11 퀄리티 올리기
 
+- 12/15 핀2 따라 그리기 1차 `scripts/street/replica2.mjs`: 인물은 SDXL+원본 윤곽선(학습용)으로 그린 그림을 오려 바지를 초콜릿 갈색으로, 제목은 brushtitle 새 옵션(`--flat` 블록형, `--ring` 두 겹 테두리, `--shcolor`·`--shdx/dy` 색 그림자, 블록형 G 'Gb', D·Z 추가), 머리만 제목 앞으로 다시 얹어 원근. brushfx 짧은 색(#111) 처리.
 - 12/15 txt2img.mjs: `--cn`(ControlNet union 윤곽선으로 구도 붙잡기), VAE 디코드를 조각(VAEDecodeTiled)으로 — 통째로 풀면 12GB에서 장당 10분+ 멈춤(txt2img·refine 둘 다). 핀2 1차: 글로만은 사진 품질 좋지만 올려다본 시점·큰 운동화·갈색 바지가 안 나옴 → 원본 인물 윤곽선(제목·글씨 지움, 학습용)으로 구도 붙잡기.
 - 12/15 핀2(GROUND//ZERO) 공부 시작: drafts.json에 운영자 말 기록, 원본 색 비율(어두움 51·주황 15·갈색 21·크림 5·파랑 2·노랑 0%). `tools/comfy/txt2img.mjs`(SDXL 글→그림, --ref IP-Adapter 구도 참고는 학습용) + `data/comfy/prompts.json`.
 - 12/15 새 주제 5장 모두 시안 창고에(운영자 OK). drafts.json 60장, site.mjs에 새 주제 이름·한영 표기·2:3 비율, artifact 1797321481-4c33.

@@ -15,7 +15,9 @@ import cv2, numpy as np
 SS = 2
 
 def hexrgb(h):
-    h = h.lstrip('#'); return np.array([int(h[i:i + 2], 16) for i in (0, 2, 4)], np.float32)
+    h = h.lstrip('#')
+    if len(h) == 3: h = ''.join(c * 2 for c in h)  # '#111' 같은 짧은 색도
+    return np.array([int(h[i:i + 2], 16) for i in (0, 2, 4)], np.float32)
 
 def smooth(pts, n):
     P = np.array(pts, np.float32) * SS

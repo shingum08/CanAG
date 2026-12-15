@@ -29,6 +29,11 @@ ap.add_argument('--mode', default='hand', choices=['hand', 'stroke', 'spike'], h
 ap.add_argument('--weight', type=float, default=.26, help='붓 굵기(글자 높이 대비)')
 ap.add_argument('--shapes', default='', help='윤곽선으로 정한 글자(JSON: {글자: {adv, poly}}) — 학습용으로 잰 모양은 workspace에 둠')
 ap.add_argument('--gap', type=float, default=.5, help='글자 사이(붓 굵기 배수). 원본처럼 붙이려면 0 근처')
+ap.add_argument('--ring', default='', help='바깥 테두리 색(두 겹 테두리: 안쪽 검정 + 바깥 색 띠, 핀2)')
+ap.add_argument('--ringw', type=float, default=.06, help='바깥 테두리 두께(글자 높이 대비)')
+ap.add_argument('--shcolor', default='', help='입체 그림자 색(비우면 검정)')
+ap.add_argument('--shdx', type=float, default=-.03); ap.add_argument('--shdy', type=float, default=.08)
+ap.add_argument('--flat', action='store_true', help='위 끝을 뾰족하지 않고 평평하게(블록형 그래피티, 핀2)')
 ap.add_argument('--labels', default='', help='글자별 번호 그림(PNG, 1부터 글자 순서) — 원본과 글자별 비교용(lettercmp.py)')
 ap.add_argument('--out', required=True)
 a = ap.parse_args()
@@ -288,6 +293,10 @@ HAND = {
   # 한글: 한 글자 칸(폭 1) 안에 초성·중성·종성 위치를 정함
   '난': (1.0, [([(0.08, 0.0), (0.06, 0.42), (0.5, 0.38)], 'ff'), ([(0.68, -0.08), (0.66, 0.6)], 'fb'), ([(0.66, 0.27), (0.92, 0.24)], 'jf'), ([(0.12, 0.6), (0.1, 0.97), (0.9, 0.92)], 'ff')]),
   '장': (1.0, [([(0.02, 0.07), (0.56, 0.0)], 'ff'), ([(0.32, 0.06), (0.04, 0.5)], 'jf'), ([(0.3, 0.22), (0.56, 0.5)], 'jf'), ([(0.7, -0.08), (0.68, 0.6)], 'fb'), ([(0.68, 0.27), (0.94, 0.24)], 'jf'), ([(0.575, 0.697), (0.518, 0.677), (0.457, 0.67), (0.395, 0.678), (0.34, 0.7), (0.296, 0.734), (0.269, 0.776), (0.26, 0.823), (0.271, 0.869), (0.3, 0.91), (0.345, 0.943), (0.402, 0.963), (0.463, 0.97), (0.525, 0.962), (0.58, 0.94), (0.624, 0.906), (0.651, 0.864), (0.66, 0.817), (0.649, 0.771), (0.62, 0.73), (0.575, 0.697), (0.518, 0.677), (0.457, 0.67)], 'ff', .85)]),
+  # 블록형 G(핀2): 오른쪽 아래가 세로로 올라온 뒤 안으로 꺾이는 턱 — 턱이 없으면 C로 읽힘
+  'Gb': (0.7, [([(0.66, 0.12), (0.48, 0.0), (0.16, 0.06), (0.02, 0.4), (0.06, 0.8), (0.3, 0.98), (0.6, 0.96)], 'qj'), ([(0.6, 0.98), (0.68, 0.5)], 'jj'), ([(0.7, 0.5), (0.38, 0.52)], 'jq')]),
+  'D': (0.72, [([(0.1, -0.04), (0.08, 1.0)], 'fb'), ([(0.08, 0.03), (0.42, 0.0), (0.68, 0.22), (0.7, 0.62), (0.5, 0.94), (0.08, 0.98)], 'jj')]),
+  'Z': (0.72, [([(0.02, 0.06), (0.7, 0.0)], 'fj'), ([(0.7, 0.02), (0.06, 0.96)], 'jj'), ([(0.04, 0.96), (0.74, 0.9)], 'jf')]),
   'I': (0.26, [([(0.14, -0.04), (0.12, 1.0)], 'fb')]),
   # i: 세로 획은 높게(0.3부터), 점은 위에 확실히 떨어뜨림
   'i': (0.26, [([(0.15, 0.32), (0.12, 1.0)], 'fb'), ([(0.06, 0.12), (0.2, 0.02)], 'ff', 1.0)]),
@@ -315,6 +324,7 @@ def hand_letters(text, width_px, seed):
     x = pad + wid * .5
     global LAB; LAB = np.zeros_like(body); li = 0
     for c, ad in zip(text, adv):
+        if a.flat and c + 'b' in HAND: c = c + 'b'  # 블록형 전용 모양이 있으면 그것으로
         if c not in HAND and c not in SHAPES: x += ad * hpx * a.sx; continue
         li += 1; before = body.copy()
         rot = math.radians(r.uniform(-1, 1) * a.jitter); dy = r.uniform(-1, 1) * hpx * .04
@@ -332,6 +342,8 @@ def hand_letters(text, width_px, seed):
         bl = np.zeros_like(body); il = np.zeros_like(body)
         for st_ in HAND[c][1]:
             pts, ends = st_[0], st_[1]; wm = st_[2] if len(st_) > 2 else 1.0  # 세 번째 값 = 붓 굵기 배수
+            if a.flat and c not in 'Oo':  # 블록형: 위쪽에 있는 뾰족 끝(f)을 평평한 끝(q)으로(O는 고리라 제외)
+                ends = ''.join('q' if (e == 'f' and pts[0 if k == 0 else -1][1] < .3) else e for k, e in enumerate(ends))
             P = []
             for u, v in pts:
                 px, py = u * hpx * a.sx - cx0, v * hpx * a.sy - cy0
@@ -348,8 +360,8 @@ def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm, ends='ff'):
     def ext(p_, q_, L): d = p_ - q_; d /= (np.linalg.norm(d) or 1); return p_ + d * L
     poly = poly.copy()
     # b = 바닥에 닿는 묵직한 끝(늘리지 않고 평평하게 자름)
-    poly[0] = ext(poly[0], poly[1], wid * (r.uniform(.3, .6) if free0 else 0 if ends[0] == 'b' else .15))
-    poly[-1] = ext(poly[-1], poly[-2], wid * (r.uniform(.8, 1.3) if free1 else 0 if ends[1] == 'b' else .15))
+    poly[0] = ext(poly[0], poly[1], wid * (r.uniform(.3, .6) if free0 else 0 if ends[0] in 'bq' else .15))
+    poly[-1] = ext(poly[-1], poly[-2], wid * (r.uniform(.8, 1.3) if free1 else 0 if ends[1] in 'bq' else .15))
     seglen = np.linalg.norm(np.diff(poly, axis=0), axis=1); tot = seglen.sum()
     ts = np.linspace(0, tot, max(8, int(tot / 1.5)))
     cum = np.concatenate([[0], np.cumsum(seglen)])
@@ -360,8 +372,8 @@ def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm, ends='ff'):
     D = Dseg[seg]
     Nn = np.stack([-D[:, 1], D[:, 0]], 1)
     t = ts / tot
-    tap0 = min(.35, wid * r.uniform(.5, .9) / tot) if free0 else .004 if ends[0] == 'b' else min(.2, wid * .35 / tot)
-    tap1 = min(.5, wid * r.uniform(1.6, 2.6) / tot) if free1 else .004 if ends[1] == 'b' else min(.2, wid * .35 / tot)
+    tap0 = min(.35, wid * r.uniform(.5, .9) / tot) if free0 else .004 if ends[0] in 'bq' else min(.2, wid * .35 / tot)
+    tap1 = min(.5, wid * r.uniform(1.6, 2.6) / tot) if free1 else .004 if ends[1] in 'bq' else min(.2, wid * .35 / tot)
     w = np.minimum(np.clip(t / tap0, 0, 1) ** .6, np.clip((1 - t) / tap1, 0, 1) ** .8)
     w *= 1 + .1 * np.sin(t * math.pi * r.uniform(1, 2) + r.random() * 6)
     w = np.maximum(w, .0)
@@ -433,11 +445,13 @@ if a.mode == 'hand':  # 글자 속 빈 공간(바깥과 안 이어진 곳)은 �
 if a.mode == 'hand':  # 글자 사이를 검정으로 메워 제목 전체를 한 덩어리로(원본처럼)
     kk = int(size * .2) | 1
     ink = cv2.max(ink, cv2.morphologyEx(cv2.dilate(body, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(size * .06) | 1,) * 2)), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kk, kk))))
-# 그림자: 외곽선을 아래·왼쪽으로 밀어 겹치기
-sh = np.zeros_like(ink); dx, dy = -size * .03, size * .08
-for s in np.linspace(0, 1, 6):
-    sh = cv2.max(sh, cv2.warpAffine(ink, np.float32([[1, 0, dx * s], [0, 1, dy * s]]), (W, H)))
-ink = cv2.max(ink, sh)
+# 바깥 색 테두리(두 겹 테두리) + 그림자: 외곽선을 아래·왼쪽으로 밀어 겹치기(색을 따로 둘 수 있게 층으로)
+ring = cv2.dilate(ink, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(size * a.ringw) * 2 + 1,) * 2)) if a.ring else np.zeros_like(ink)
+base = cv2.max(ink, ring)
+sh = np.zeros_like(ink); dx, dy = size * a.shdx, size * a.shdy
+for s in np.linspace(0, 1, 8):
+    sh = cv2.max(sh, cv2.warpAffine(base, np.float32([[1, 0, dx * s], [0, 1, dy * s]]), (W, H)))
+if not a.shcolor and not a.ring: ink = cv2.max(ink, sh); sh = np.zeros_like(ink)
 
 # 4) 속 질감: 바탕색 + 거친 점 + 금 간 선 + 마른 붓 빈틈
 fc = np.array(hexrgb(a.fill), np.float32)
@@ -472,10 +486,15 @@ tex = tex * (1 - dry[..., None] * .55) + dark * dry[..., None] * .55
 
 # 5) 합치기
 inkc = dark
-rgb = np.where((fill > 0)[..., None], 0, 1) * inkc + 0
-fa = fill.astype(np.float32)[..., None] / 255
-rgb = inkc * (1 - fa) + tex * fa
-alpha = np.maximum(ink, fill)
+shc = np.array(hexrgb(a.shcolor), np.float32) if a.shcolor else dark
+ringc = np.array(hexrgb(a.ring), np.float32) if a.ring else dark
+lay = lambda m: m.astype(np.float32)[..., None] / 255
+rgb = shc * lay(sh)
+rgb = rgb * (1 - lay(ring)) + ringc * lay(ring)
+rgb = rgb * (1 - lay(ink)) + inkc * lay(ink)
+fa = lay(fill)
+rgb = rgb * (1 - fa) + tex * fa
+alpha = np.maximum.reduce([sh, ring, ink, fill])
 out = np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), alpha])
 out = cv2.resize(out, (W // SS, H // SS), interpolation=cv2.INTER_AREA)
 ys, xs = np.nonzero(out[..., 3] > 8)
