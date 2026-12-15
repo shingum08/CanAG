@@ -24,6 +24,9 @@ ap.add_argument('--jitter', type=float, default=7, help='글자마다 기울기(
 ap.add_argument('--facet', type=float, default=.014, help='각지게 깎는 정도')
 ap.add_argument('--splinter', type=float, default=1.0, help='붓끝 가시 세기')
 ap.add_argument('--sy', type=float, default=1.0, help='세로 비율(1보다 작으면 납작하게)')
+ap.add_argument('--sx', type=float, default=1.0, help='가로 비율(1보다 크면 넓게)')
+ap.add_argument('--mode', default='hand', choices=['hand', 'stroke', 'spike'], help='hand=글자마다 정해 둔 붓 획으로 긋기(원본 방식), stroke=글꼴 뼈대 자동(실험, 지저분함), spike=글꼴 테두리에 가시')
+ap.add_argument('--weight', type=float, default=.26, help='붓 굵기(글자 높이 대비)')
 ap.add_argument('--out', required=True)
 a = ap.parse_args()
 rng = np.random.default_rng(a.seed)
@@ -56,8 +59,8 @@ m0 = m0[max(ys.min() - pad, 0):ys.max() + pad, max(xs.min() - pad, 0):xs.max() +
 m0 = (m0 > 127).astype(np.uint8) * 255
 # 결과 폭에 맞춰 크기 조정(×SS)
 inner_w = xs.max() - xs.min()
-k = a.width * SS / inner_w
-m0 = cv2.resize(m0, None, fx=k, fy=k * a.sy, interpolation=cv2.INTER_LINEAR)
+k = a.width * SS / (inner_w * a.sx)
+m0 = cv2.resize(m0, None, fx=k * a.sx, fy=k * a.sy, interpolation=cv2.INTER_LINEAR)
 m0 = (m0 > 127).astype(np.uint8) * 255
 H, W = m0.shape
 size = (ys.max() - ys.min()) * k * a.sy  # 글자 높이(px, ×SS)
@@ -146,12 +149,217 @@ def splinter(m, strength, seed):
     fill = cv2.subtract(cv2.max(body, pr), cut)
     return body, fill, prk
 
-body, fill, prk = splinter(m, a.splinter, a.seed)
+
+# 3-b) 붓으로 다시 긋기: 글꼴의 가운데 선(뼈대)을 획 단위로 나눠, 획마다 붓 리본을 그림
+#  - 끝은 칼끝처럼 길게 가늘어짐(한쪽으로 치우친 뾰족 끝), 갈래는 1~2개만 비대칭으로
+#  - 옆면은 붓이 나간 방향으로 쓸린 톱니, 속에는 획 방향 붓털 자국(빈틈)
+def skeleton_strokes(m):
+    from skimage.morphology import skeletonize
+    sk = skeletonize(m > 0).astype(np.uint8)
+    nb = cv2.filter2D(sk, -1, np.ones((3, 3), np.float32), borderType=cv2.BORDER_CONSTANT) - sk
+    junc = ((sk == 1) & (nb >= 3)).astype(np.uint8)
+    juncD = cv2.dilate(junc, np.ones((5, 5), np.uint8))
+    seg = sk.copy(); seg[juncD > 0] = 0
+    n, lab = cv2.connectedComponents(seg, connectivity=8)
+    out = []
+    for i in range(1, n):
+        ys, xs = np.nonzero(lab == i)
+        pts = set(zip(ys.tolist(), xs.tolist()))
+        if len(pts) < 6: continue
+        def nbrs(p):
+            return [(p[0] + dy, p[1] + dx) for dy in (-1, 0, 1) for dx in (-1, 0, 1) if (dy or dx) and (p[0] + dy, p[1] + dx) in pts]
+        ends = [p for p in pts if len(nbrs(p)) <= 1]
+        closed = not ends
+        start = ends[0] if ends else next(iter(pts))
+        path = [start]; seen = {start}
+        while True:
+            nx = [q for q in nbrs(path[-1]) if q not in seen]
+            if not nx: break
+            path.append(nx[0]); seen.add(nx[0])
+        P = np.array([[x, y] for y, x in path], np.float32)
+        def touches(pt):  # 이 끝이 다른 획과 이어지는 곳인가
+            y, x = int(pt[1]), int(pt[0]); y0, x0 = max(0, y - 4), max(0, x - 4)
+            return juncD[y0:y + 5, x0:x + 5].any()
+        out.append((P, closed, (not closed) and not touches(P[0]), (not closed) and not touches(P[-1])))
+    return out
+
+def ribbon(P, wid, free0, free1, r, body, cut, closed):
+    # 꺾이는 곳은 각지게 남기고(approxPolyDP) 일정 간격으로 다시 찍기
+    poly = cv2.approxPolyDP(P.reshape(-1, 1, 2), max(2.0, wid * .08), closed).reshape(-1, 2).astype(np.float32)
+    if closed:  # 고리(O)는 한 곳을 열어 양끝이 겹치며 가늘어지게
+        k0 = int(r.integers(0, len(poly))); poly = np.vstack([poly[k0:], poly[:k0 + 1]]); free0 = free1 = True
+    if len(poly) < 2: return
+    # 이어지는 끝은 조금 늘려 다른 획과 맞물리게, 자유로운 끝은 붓이 날아가듯 길게 빼기
+    def ext(a, b, L): d = a - b; d /= (np.linalg.norm(d) or 1); return a + d * L
+    poly[0] = ext(poly[0], poly[1], wid * (r.uniform(.5, 1.0) if free0 else .35))
+    poly[-1] = ext(poly[-1], poly[-2], wid * (r.uniform(.7, 1.4) if free1 else .35))
+    seglen = np.linalg.norm(np.diff(poly, axis=0), axis=1); tot = seglen.sum()
+    if tot < 4: return
+    ts = np.linspace(0, tot, max(8, int(tot / 2)))
+    cum = np.concatenate([[0], np.cumsum(seglen)])
+    Q = np.array([np.interp(ts, cum, poly[:, 0]), np.interp(ts, cum, poly[:, 1])]).T
+    D = np.gradient(Q, axis=0); D /= (np.linalg.norm(D, axis=1, keepdims=True) + 1e-6)
+    Nn = np.stack([-D[:, 1], D[:, 0]], 1)
+    t = ts / tot
+    # 굵기: 시작은 살짝 뾰족, 끝은 길게 칼끝처럼(자유로운 끝만)
+    tap0 = min(.45, wid * r.uniform(.9, 1.6) / tot) if free0 else .02
+    tap1 = min(.55, wid * r.uniform(1.6, 2.8) / tot) if free1 else .02
+    w = np.ones_like(t)
+    w = np.minimum(w, np.clip(t / tap0, 0, 1) ** .7)
+    w = np.minimum(w, np.clip((1 - t) / tap1, 0, 1) ** .85)
+    w *= 1 + .12 * np.sin(t * math.pi * r.uniform(1, 2.5) + r.random() * 6)  # 붓 누르기 강약
+    # 뾰족 끝은 가운데가 아니라 한쪽으로 치우치게(붓을 비스듬히 뗌)
+    bias0, bias1 = r.uniform(-.6, .6), r.uniform(-.7, .7)
+    off = bias0 * (1 - np.clip(t / max(tap0, 1e-3), 0, 1)) + bias1 * (1 - np.clip((1 - t) / max(tap1, 1e-3), 0, 1))
+    # 옆면 톱니: 천천히 커졌다 뚝 끊기는 톱날(붓 진행 방향으로 쓸림)
+    def saw(seed_):
+        rr = np.random.default_rng(seed_); per = rr.uniform(.04, .09) * tot / max(tot / wid, 1) * 3
+        ph = (ts / max(per, 3) + rr.random()) % 1
+        amp = rr.random(len(ts)) ** 2 * .22
+        return 1 + ph ** 3 * amp - .05
+    hw = wid / 2 * w
+    L = Q + Nn * (hw * saw(r.integers(1e9)) + off * wid / 2)[:, None]
+    R_ = Q - Nn * (hw * saw(r.integers(1e9)) - off * wid / 2)[:, None]
+    cv2.fillPoly(body, [np.vstack([L, R_[::-1]]).astype(np.int32)], 255, cv2.LINE_AA)
+    # 끝에서 갈라져 나가는 가는 붓털 1~2개(비대칭, 길이 제각각)
+    for end, free in ((0, free0), (1, free1)):
+        if not free or r.random() < .35: continue
+        for _ in range(int(r.integers(1, 3))):
+            i0 = int(len(Q) * (r.uniform(.05, .2) if end == 0 else r.uniform(.78, .93)))
+            sgn = r.choice([-1, 1]); dd = D[i0] * (1 if end else -1)
+            base = Q[i0] + Nn[i0] * sgn * hw[i0] * r.uniform(.4, .9)
+            ang = sgn * r.uniform(.08, .3); dv = np.array([dd[0] * math.cos(ang) - dd[1] * math.sin(ang), dd[0] * math.sin(ang) + dd[1] * math.cos(ang)])
+            ln = wid * r.uniform(.6, 1.6); bw = wid * r.uniform(.04, .09)
+            sd = np.array([-dv[1], dv[0]])
+            cv2.fillPoly(body, [np.array([base - sd * bw - dv * wid * .3, base + dv * ln, base + sd * bw - dv * wid * .3], np.int32)], 255, cv2.LINE_AA)
+    # 속의 붓털 자국: 획 방향으로 가는 빈틈 몇 줄(주로 끝 쪽에서 시작)
+    for _ in range(int(r.integers(2, 5))):
+        s_ = r.uniform(-.7, .7); a0 = r.uniform(.0, .5); a1 = min(1, a0 + r.uniform(.15, .5))
+        if r.random() < .5: a0, a1 = 1 - a1, 1 - a0
+        idx = (t >= a0) & (t <= a1)
+        if idx.sum() < 3: continue
+        line = (Q[idx] + Nn[idx] * (s_ * hw[idx] + off[idx] * wid / 2)[:, None]).astype(np.int32)
+        cv2.polylines(cut, [line], False, 255, max(1, int(wid * r.uniform(.02, .045))), cv2.LINE_AA)
+
+def brush_letters(m, seed):
+    r = np.random.default_rng(seed)
+    body = np.zeros_like(m); cut = np.zeros_like(m)
+    wid = size * a.weight
+    for P, closed, f0, f1 in skeleton_strokes(m):
+        if not closed and len(P) < wid * .35: continue  # 아주 짧은 곁가지 버림
+        if r.random() < .5 and not closed: P = P[::-1]; f0, f1 = f1, f0  # 긋는 방향 섞기
+        ribbon(P, wid, f0, f1, r, body, cut, closed)
+    fill = cv2.subtract(body, cut)
+    return body, fill, np.zeros_like(m)
+
+# 3-c) 손으로 정한 붓 획 글자: (높이 1 기준 좌표, 긋는 순서·방향대로). 끝 표시 f=자유롭게 날림(길게 뾰족), j=다른 획에 붙음(짧게)
+#  원본 핀: N은 폭이 넓고(높이의 1.2배쯤) 획 끝이 칼끝처럼 뾰족, 꺾임은 각지게
+HAND = {
+  'N': (1.25, [([(0.06, 1.02), (0.2, 0.02)], 'ff'), ([(0.16, 0.0), (0.98, 0.98)], 'jf'), ([(0.96, 1.0), (1.18, -0.06)], 'jf')]),
+  'O': (1.0, [([(0.77, 0.09), (0.637, 0.022), (0.492, 0.0), (0.347, 0.027), (0.217, 0.101), (0.115, 0.213), (0.051, 0.354), (0.03, 0.509), (0.056, 0.663), (0.125, 0.801), (0.23, 0.91), (0.363, 0.978), (0.508, 1.0), (0.653, 0.973), (0.783, 0.899), (0.885, 0.787), (0.949, 0.646), (0.97, 0.491), (0.944, 0.337), (0.875, 0.199), (0.77, 0.09), (0.637, 0.022), (0.492, 0.0)], 'ff')]),  # 매끈한 타원을 한 바퀴 조금 넘게 돌려 끝이 겹치며 뾰족하게
+  'S': (0.85, [([(0.84, 0.14), (0.5, 0.0), (0.12, 0.1), (0.1, 0.4), (0.64, 0.56), (0.82, 0.8), (0.52, 1.0), (0.0, 0.88)], 'ff')]),
+  'I': (0.34, [([(0.16, 0.0), (0.12, 1.0)], 'ff')]),
+  'i': (0.36, [([(0.16, 0.34), (0.14, 1.0)], 'ff'), ([(0.12, 0.02), (0.24, 0.16)], 'ff')]),
+  'G': (0.95, [([(0.9, 0.16), (0.55, 0.0), (0.14, 0.16), (0.02, 0.6), (0.34, 1.0), (0.84, 0.9), (0.88, 0.56), (0.48, 0.56)], 'ff')]),
+  'A': (1.05, [([(0.0, 1.02), (0.5, -0.02)], 'fj'), ([(0.46, 0.0), (1.02, 1.0)], 'jf'), ([(0.18, 0.66), (0.86, 0.6)], 'ff')]),
+  'L': (0.82, [([(0.14, -0.02), (0.06, 0.96), (0.86, 0.9)], 'ff')]),
+}
+def hand_letters(text, width_px, seed):
+    r = np.random.default_rng(seed)
+    hpx = 600.0
+    wid = hpx * a.weight
+    adv = [HAND[c][0] if c in HAND else .5 for c in text]
+    tot = sum(adv) * hpx * a.sx * a.track + wid * (2 + .5 * len(text))
+    k = width_px / tot; hpx *= k; wid *= k
+    pad = int(hpx * .6)
+    Wc = int(width_px + pad * 2); Hc = int(hpx * a.sy + pad * 2)
+    body = np.zeros((Hc, Wc), np.uint8); cut = np.zeros_like(body); inkm = np.zeros_like(body)
+    x = pad + wid * .5
+    for c, ad in zip(text, adv):
+        if c not in HAND: x += ad * hpx * a.sx; continue
+        rot = math.radians(r.uniform(-1, 1) * a.jitter); dy = r.uniform(-1, 1) * hpx * .04
+        cx0, cy0 = ad * hpx * a.sx / 2, hpx * a.sy / 2
+        for pts, ends in HAND[c][1]:
+            P = []
+            for u, v in pts:
+                px, py = u * hpx * a.sx - cx0, v * hpx * a.sy - cy0
+                P.append([x + cx0 + px * math.cos(rot) - py * math.sin(rot), pad + dy + cy0 + px * math.sin(rot) + py * math.cos(rot)])
+            ribbon_hand(np.array(P, np.float32), wid, ends[0] == 'f', ends[1] == 'f', r, body, cut, inkm)
+        x += ad * hpx * a.sx * a.track + wid * .5
+    return body, cut, inkm, hpx
+
+def ribbon_hand(poly, wid, free0, free1, r, body, cut, inkm):
+    def ext(p_, q_, L): d = p_ - q_; d /= (np.linalg.norm(d) or 1); return p_ + d * L
+    poly = poly.copy()
+    poly[0] = ext(poly[0], poly[1], wid * (r.uniform(.3, .6) if free0 else .15))
+    poly[-1] = ext(poly[-1], poly[-2], wid * (r.uniform(.8, 1.3) if free1 else .15))
+    seglen = np.linalg.norm(np.diff(poly, axis=0), axis=1); tot = seglen.sum()
+    ts = np.linspace(0, tot, max(8, int(tot / 1.5)))
+    cum = np.concatenate([[0], np.cumsum(seglen)])
+    Q = np.array([np.interp(ts, cum, poly[:, 0]), np.interp(ts, cum, poly[:, 1])]).T
+    # 꺾이는 곳에서 방향이 바뀌므로 구간별 방향(각진 모서리 유지)
+    seg = np.clip(np.searchsorted(cum, ts, side='right') - 1, 0, len(seglen) - 1)
+    Dseg = np.diff(poly, axis=0) / (seglen[:, None] + 1e-6)
+    D = Dseg[seg]
+    Nn = np.stack([-D[:, 1], D[:, 0]], 1)
+    t = ts / tot
+    tap0 = min(.35, wid * r.uniform(.5, .9) / tot) if free0 else min(.2, wid * .35 / tot)
+    tap1 = min(.5, wid * r.uniform(1.6, 2.6) / tot) if free1 else min(.2, wid * .35 / tot)
+    w = np.minimum(np.clip(t / tap0, 0, 1) ** .6, np.clip((1 - t) / tap1, 0, 1) ** .8)
+    w *= 1 + .1 * np.sin(t * math.pi * r.uniform(1, 2) + r.random() * 6)
+    w = np.maximum(w, .0)
+    b0, b1 = r.uniform(-.5, .5), r.uniform(-.6, .6)  # 뾰족 끝을 한쪽으로 치우치게
+    off = b0 * (1 - np.clip(t / tap0, 0, 1)) + b1 * (1 - np.clip((1 - t) / tap1, 0, 1))
+    hw = wid / 2 * w
+    # 옆면은 곧게, 대신 드문드문 붓 진행 방향으로 쓸린 날카로운 조각(뒤로 누운 가시)
+    Lp = Q + Nn * (hw + off * wid / 2)[:, None]
+    Rp = Q - Nn * (hw - off * wid / 2)[:, None]
+    cv2.fillPoly(body, [np.vstack([Lp, Rp[::-1]]).astype(np.int32)], 255, cv2.LINE_AA)
+    ow = wid * .17; hk = hw + ow * np.clip(w * 1.6, .25, 1)  # 검정 테두리도 끝까지 뾰족하게
+    Lk = Q + Nn * (hk + off * wid / 2)[:, None]; Rk = Q - Nn * (hk - off * wid / 2)[:, None]
+    cv2.fillPoly(inkm, [np.vstack([Lk, Rk[::-1]]).astype(np.int32)], 255, cv2.LINE_AA)
+    for _ in range(int(r.integers(1, 4))):
+        i0 = int(r.uniform(.15, .85) * (len(Q) - 1)); sgn = r.choice([-1, 1])
+        if w[i0] < .5: continue
+        base = Q[i0] + Nn[i0] * sgn * (hw[i0] * .8) + Nn[i0] * off[i0] * wid / 2
+        dv = D[i0] * r.choice([-1, 1]) + Nn[i0] * sgn * r.uniform(.15, .35); dv /= np.linalg.norm(dv)
+        ln = wid * r.uniform(.25, .55); bw = wid * r.uniform(.04, .08); sd = np.array([-dv[1], dv[0]])
+        tri = np.array([base - sd * bw, base + dv * ln, base + sd * bw], np.int32)
+        cv2.fillPoly(body, [tri], 255, cv2.LINE_AA)
+        tk = np.array([base - sd * bw * 2.2 - dv * ow, base + dv * (ln + ow * .8), base + sd * bw * 2.2 - dv * ow], np.int32)
+        cv2.fillPoly(inkm, [tk], 255, cv2.LINE_AA)
+    # 끝에서 갈라지는 가는 붓털: 자유로운 끝 중 절반쯤만, 1개, 한쪽으로
+    if free1 and r.random() < .55:
+        i0 = int(len(Q) * r.uniform(.72, .88)); sgn = r.choice([-1, 1])
+        base = Q[i0] + Nn[i0] * sgn * hw[i0] * r.uniform(.5, .9)
+        ang = sgn * r.uniform(.05, .18); dd = D[i0]
+        dv = np.array([dd[0] * math.cos(ang) - dd[1] * math.sin(ang), dd[0] * math.sin(ang) + dd[1] * math.cos(ang)])
+        ln = wid * r.uniform(.7, 1.3); bw = wid * r.uniform(.05, .09); sd = np.array([-dv[1], dv[0]])
+        cv2.fillPoly(body, [np.array([base - sd * bw - dv * wid * .4, base + dv * ln, base + sd * bw - dv * wid * .4], np.int32)], 255, cv2.LINE_AA)
+        cv2.fillPoly(inkm, [np.array([base - sd * (bw + ow * .6) - dv * wid * .4, base + dv * (ln + ow), base + sd * (bw + ow * .6) - dv * wid * .4], np.int32)], 255, cv2.LINE_AA)
+    # 붓털 자국: 획 방향으로 가늘게 1~2줄, 끝 쪽에서 안으로
+    for _ in range(int(r.integers(1, 3))):
+        s_ = r.uniform(-.55, .55); a1 = 1.0; a0 = r.uniform(.55, .85)
+        if r.random() < .3: a0, a1 = 0.0, r.uniform(.15, .4)
+        idx = (t >= a0) & (t <= a1)
+        if idx.sum() < 3: continue
+        line = (Q[idx] + Nn[idx] * (s_ * hw[idx] + off[idx] * wid / 2)[:, None]).astype(np.int32)
+        cv2.polylines(cut, [line], False, 255, max(1, int(wid * .025)), cv2.LINE_AA)
+
+if a.mode == 'hand':
+    body, cut, inkm, size = hand_letters(a.text, a.width * SS, a.seed)
+    H, W = body.shape
+    fill = cv2.subtract(body, cut); prk = inkm
+else:
+    body, fill, prk = brush_letters(m0, a.seed) if a.mode == 'stroke' else splinter(m, a.splinter, a.seed)
 # 검정 외곽선: 몸통은 두껍게, 갈래는 검은 가시가 따라붙게
 ow = int(size * .05)
-ink = cv2.dilate(body, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow * 2 + 1, ow * 2 + 1)))
-ink = facet(ink, size * a.facet * .8)
+ink = prk.copy() if a.mode == 'hand' else cv2.dilate(body, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ow * 2 + 1, ow * 2 + 1)))
+ink = facet(ink, size * a.facet * .8) if a.mode == 'spike' else ink
 ink = cv2.max(ink, cv2.max(prk, cv2.dilate(fill, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))))
+if a.mode == 'hand':  # 글자 사이를 검정으로 메워 제목 전체를 한 덩어리로(원본처럼)
+    kk = int(size * .2) | 1
+    ink = cv2.max(ink, cv2.morphologyEx(cv2.dilate(body, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(size * .06) | 1,) * 2)), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kk, kk))))
 # 그림자: 외곽선을 아래·왼쪽으로 밀어 겹치기
 sh = np.zeros_like(ink); dx, dy = -size * .03, size * .08
 for s in np.linspace(0, 1, 6):

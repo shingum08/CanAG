@@ -91,10 +91,10 @@ function build3(seed) {
     <div class="ab nw" style="left:300px;bottom:70px;transform:rotate(-4deg);background:${C.yellow};color:${C.ink};padding:8px 26px;font:400 44px 'Sedgwick';box-shadow:3px 4px 0 rgba(0,0,0,.3)">LET'S CREATE THE NIGHT</div>`;
   // 5차: 제목은 글꼴을 그림으로 바꿔 붓으로 날려 쓴 갈래를 입힌 PNG(scripts/street/brushtitle.py)
   const tdir = path.join(ROOT, 'workspace/street/title'); fs.mkdirSync(tdir, { recursive: true });
-  const bt = (text, width, fill, sd, out, sy = 1) => execFileSync('python3', ['scripts/street/brushtitle.py', '--text', text, '--width', String(width), '--fill', fill, '--seed', String(sd), '--sy', String(sy), '--out', path.join(tdir, out)], { cwd: ROOT });
-  bt('NO', Math.round(W * .56), C.red, 4, 'no.png', .72); bt('SiGNAL', Math.round(W * .86), '#efe6d3', 3, 'signal.png');
+  const bt = (text, width, fill, sd, out, sy = 1) => execFileSync('python3', ['scripts/street/brushtitle.py', '--text', text, '--width', String(width), '--fill', fill, '--seed', String(sd), '--sy', String(sy), '--track', '1', '--weight', '.31', '--out', path.join(tdir, out)], { cwd: ROOT });
+  bt('NO', Math.round(W * .7), C.red, 4, 'no.png', .95); bt('SiGNAL', Math.round(W * .94), '#efe6d3', 3, 'signal.png', 1.4);
   const timg = (f, cx, cy, rot, label) => `<img class="ab" alt="${label}" src="${rel(path.join(tdir, f))}" style="left:${cx}px;top:${cy}px;transform:translate(-50%,-50%) rotate(${rot}deg)">`;
-  const ttl = timg('no.png', W * .42, H * .53, -10, 'NO') + timg('signal.png', W * .5, H * .69, -6, 'SIGNAL');
+  const ttl = timg('no.png', W * .42, H * .53, -10, 'NO') + timg('signal.png', W * .5, H * .7, -6, 'SIGNAL');
   const grunge = `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0;pointer-events:none" aria-hidden="true"><defs><radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>${Array.from({ length: 30 }, () => { const x = r() * W, y = r() * H; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(r() * 160 - 80).toFixed(0)} ${(r() * 40 - 20).toFixed(0)}" stroke="#f3eee3" stroke-width="${(r() * 2 + .5).toFixed(1)}" opacity=".45"/>`; }).join('')}<rect width="${W}" height="${H}" fill="url(#vig)"/></svg>`;
   const script = `document.body.dataset.ready='1';`;
   return page({ W, H, bg: C.cream, body: `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${w}</svg>` + fig + `<svg class="ab" width="${W}" height="${H}" style="left:0;top:0" aria-hidden="true">${defs(seed)}${strokes}</svg>` + ttl + info + grunge, script });
