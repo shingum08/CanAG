@@ -5,7 +5,8 @@
 //   node tools/comfy/letters.mjs --test2             2차: 우리 렌더(<id>-render.png) img2img 덧그리기 + 굵은 안내 그림
 //   node tools/comfy/letters.mjs --test3             3차: 원본 제목을 IP-Adapter 스타일 참고로(<id>-style.png, 따라 그리기 공부에만)
 //   node tools/comfy/letters.mjs --test4             4차: 햄버거 구성(G·D가 감싸고 가운데 선 맞춤) + 원본 느낌
-//   node tools/comfy/letters.mjs --flux              FLUX.1 schnell: '멋지게'(plain) vs 핀 규칙(rules) vs 규칙 렌더 덧그리기 × 시드 1,2,3
+//   node tools/comfy/letters.mjs --flux              FLUX.1 schnell: '멋지게'(plain) vs 핀 규칙(rules) vs 밑그림 덧그리기(rulesimg·handimg·replicaimg) × 시드 1,2,3
+//   node tools/comfy/letters.mjs --flux --only handimg,replicaimg   밑그림 덧그리기만
 //   node tools/comfy/letters.mjs --test5             5차: 꽉 찬 안내 그림(원본에서 잰 글자 자리, fillguide.py) + 원본 느낌, 1344×640
 //   node tools/comfy/letters.mjs --test6             6차: 핀2 따라 그리기(88점) 제목을 밑그림으로(ground-replica.png 덧그리기, ground-orig-*.png 안내) — 공부용
 //   node tools/comfy/letters.mjs --seeds 1,2          단어 전부(기본 조합)
@@ -78,10 +79,15 @@ if (process.argv.includes('--flux')) {
   try { await j('/system_stats'); } catch { console.log(`✗ ComfyUI(${URL0})에 연결되지 않습니다.`); process.exit(1); }
   const ck = (await j('/object_info/CheckpointLoaderSimple')).CheckpointLoaderSimple.input.required.ckpt_name[0];
   if (!ck.includes(F.ckpt)) { console.log(`✗ ${F.ckpt} 이 ComfyUI 목록에 없습니다. get-flux.ps1로 받은 뒤 ComfyUI를 껐다 켜 주세요.`); process.exit(1); }
-  let renderName = '';
-  const rp = path.join(GUIDE, 'ground-render-h.png');
-  if (fs.existsSync(rp)) { const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(rp)]), 'canag-letter-ground-render-h.png'); fd.append('overwrite', 'true'); renderName = (await j('/upload/image', { method: 'POST', body: fd })).name; }
+  // 밑그림(출발 그림): 규칙 렌더(햄버거) · 핀1 붓 알파벳(우리 획) · 핀2 88점 따라 그리기(공부용) — 있는 것만
+  const starts = {};
+  for (const [k, f] of [['rulesimg', 'ground-render-h.png'], ['handimg', 'ground-hand.png'], ['replicaimg', 'ground-replica.png']]) {
+    const rp = path.join(GUIDE, f); if (!fs.existsSync(rp)) continue;
+    const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(rp)]), 'canag-letter-' + f); fd.append('overwrite', 'true'); starts[k] = (await j('/upload/image', { method: 'POST', body: fd })).name;
+  }
+  const only = arg('only', '').split(',').filter(Boolean);
   const fg = (text, seed, prefix, img) => {
+    const [W, H] = img && !img.includes('render-h') ? C.fill.size : C.size;
     const g = {
       1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: F.ckpt } },
       2: { class_type: 'CLIPTextEncode', inputs: { text, clip: ['1', 1] } },
@@ -92,11 +98,12 @@ if (process.argv.includes('--flux')) {
       7: { class_type: 'SaveImage', inputs: { images: ['6', 0], filename_prefix: prefix } },
     };
     if (img) { g[8] = { class_type: 'LoadImage', inputs: { image: img } }; g[9] = { class_type: 'ImageScale', inputs: { image: ['8', 0], upscale_method: 'lanczos', width: W, height: H, crop: 'disabled' } };
-      g[10] = { class_type: 'VAEEncode', inputs: { pixels: ['9', 0], vae: ['1', 2] } }; g[5].inputs.latent_image = ['10', 0]; g[5].inputs.denoise = F.img_denoise; }
+      g[10] = { class_type: 'VAEEncode', inputs: { pixels: ['9', 0], vae: ['1', 2] } }; g[5].inputs.latent_image = ['10', 0]; g[5].inputs.denoise = img.includes('replica') ? 0.55 : img.includes('hand') ? 0.7 : F.img_denoise; } // 밑그림이 좋을수록 덜 다시 그림
     return g;
   };
   const jobs = [];
-  for (const s of seeds) { jobs.push(['plain', F.plain, s, '']); jobs.push(['rules', F.rules, s, '']); if (renderName) jobs.push(['rulesimg', F.rules, s, renderName]); }
+  for (const s of seeds) { jobs.push(['plain', F.plain, s, '']); jobs.push(['rules', F.rules, s, '']); for (const [k, n] of Object.entries(starts)) jobs.push([k, F.rules, s, n]); }
+  const todo = only.length ? jobs.filter((x) => only.includes(x[0])) : jobs; jobs.length = 0; jobs.push(...todo);
   let k = 0;
   for (const [kind, text, s, img] of jobs) {
     const name = `ground-flux-${kind}-s${s}`; k++;
