@@ -7,7 +7,8 @@
 - `lib.mjs`: 글자를 전부 opentype.js 윤곽선으로(크기·폭 정확히 맞추기 `fit`: fill=가로세로 따로 꽉, 입체 뽑기 `extrude`, 종이 결). `designs.mjs`: T1 모듈 블록 + 필기체 리본(PLAY PARK, BEAT DROP) / T2 입체로 쌓은 세리프(READ more BOOKS, BUILD the CITY) / T3 잘린 거대 세리프 + 정보 격자(SLOW PIANO, PAPER CUTS) / T4 사물을 채운 글자(유리잔 '여름을 마시자', 열기구 '어디든 떠나자') / T5 줄마다 꽉 맞춘 빈티지(GOOD THINGS TAKE TIME, 오늘도 수고했어). 원본 글·그림은 쓰지 않고 구성 원리만.
 - 글꼴 추가(google/fonts OFL): Pinyon Script, Monsieur La Doulaise, Abril Fatface, DM Serif Display, Rubik Mono One, Alfa Slab One, Gloock, Bodoni Moda, IBM Plex Sans KR (`scripts/fonts/get.mjs`).
 - 운영자 판정(19:08): **T3는 쓸만하다 → 템플릿**(`data/templates/lettering.json`, 시안 창고에 t3a·t3b OK + 템플릿 확인용 t3c 새 주제 '한밤의 강연'). T1·T2·T4·T5는 글꼴·글자 디자인 자체를 더 고민. T4는 그릇의 입체감도 중요.
-- T4 2판 `scripts/lettering/vessel.py`(파이썬): 납작한 글자판을 회전체(원통 캔·열기구) 곡면에 감싸 붙임 — 화면 x→각도 asin, 위에서 내려다본 기울기(앞쪽이 처짐), 곡면 법선으로 확산광·반짝임·가장자리 어둡게, 뚜껑·테두리·바닥 그림자·물방울은 따로. 글자 줄은 위아래 여백 줄을 두어 곡면 끝에서 잘리지 않게. 결과 t4v2-can·t4v2-balloon(판정 대기).
+- T4 2판 `scripts/lettering/vessel.py`(파이썬): 납작한 글자판을 회전체(원통 캔·열기구) 곡면에 감싸 붙임 — 화면 x→각도 asin, 위에서 내려다본 기울기(앞쪽이 처짐), 곡면 법선으로 확산광·반짝임·가장자리 어둡게, 뚜껑·테두리·바닥 그림자·물방울은 따로. 글자 줄은 위아래 여백 줄을 두어 곡면 끝에서 잘리지 않게. 결과 t4v2-can·t4v2-balloon.
+- 운영자(22:47): 찻잔 원본은 잔을 따로 그리지 않았다 — '을'의 ㅡ가 잔과 이어져 손잡이가 되고, 글자가 잔 모양을 띤다. → T4 3판 `scripts/lettering/letterobj.py`: ① 그릇을 그리지 않고 글자 사이 틈으로 배경이 보임 ② 줄마다 글자 잉크를 사물 폭 끝까지 붙여 가장자리 획 = 윤곽선(자르지 않음, 곡면 따라 살짝 휨) ③ 글자 획이 뻗어 사물 부분이 됨: 머그 손잡이 = 오른쪽 끝에 닿은 획에서, 열기구 바구니 줄 = 맨 아래 획에서(글자 마스크에서 닿은 자리를 찾아 붙임) ④ 입체감은 글자 자체의 곡면 명암 + 그림자. 결과 t4v3-mug·t4v3-balloon(판정 대기).
 
 ## 12/16 (4) 새 단어 제목 = FLUX 글자 모양 + 핀2 규칙 밑그림 + FLUX 덧칠
 - 운영자: 목표는 픽셀 재현이 아니라 '템플릿을 읽고 새 내용에 응용해 디자인 가치를 내는 것'. 핀2 글자 재사용은 복사라 금지, 원본에 없는 단어 3개(VERY GOOD·KNOCK OUT·RIDE ON)로 검증.
