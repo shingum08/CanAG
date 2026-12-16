@@ -3,6 +3,7 @@
 ## 12/16 (3) 손으로 그린 제목 글자 = ComfyUI로 (운영자: "필요한 프로그램이 있으면 써라")
 - 반성: 12/14에 ComfyUI 재질 글자 도구를 만들었고 12/15에 "붓 제목은 글꼴로 안 나옴 → ComfyUI"라고 적어 두고도, 핀 공부·포스터 10장에서 글꼴 깎기만 붙잡았다.
 - `tools/comfy/lettermasks.py`: 단어마다 ControlNet 안내 그림(검은 바탕 흰 글자, 높이 고르게, 살짝 겹침, ±3°). depth용(흐림)·canny용(윤곽).
+- 1차 시험(GROUND 6장): 철자는 6장 모두 맞음. 하지만 글자가 가늘고 속 빈 주황 윤곽 글씨, 시드 2는 뒤에 어지러운 그래피티 조각이 생김 → 2차(`--test2`): 우리 핀2 렌더를 img2img로 덧그리기(색·입체·배치 유지) + 안내 그림 굵게(bold) + 크림색 강조.
 - `tools/comfy/letters.mjs` + `data/comfy/letters.json`: 철자·배치는 안내 그림이, 글자 모양·손맛·입체는 SDXL(+xinsir union)이. `--test`는 GROUND 3조합 × 시드 2. 파트너 노드(유료 API) 안 씀.
 
 ## 12/16 (2) 제목 글자 두께·높이 조화 (fontmasks rhythm=pin2)

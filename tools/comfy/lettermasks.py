@@ -40,6 +40,7 @@ for w in C['words']:
         x = (W - r.shape[1]) // 2 + (int(W * .04) if i else -int(W * .04) if len(rows) > 1 else 0)
         x = max(0, min(W - r.shape[1], x)); sub = canvas[y:y + r.shape[0], x:x + r.shape[1]]; np.maximum(sub, r, out=sub); y += r.shape[0] - int(8 * s)
     m = (canvas > 127).astype(np.uint8) * 255
+    if w.get('bold'): m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * w['bold'] + 1,) * 2))  # 굵게(12/16 1차: 가늘고 속 빈 글씨)
     cv2.imwrite(os.path.join(OUT, w['id'] + '-depth.png'), cv2.GaussianBlur(cv2.dilate(m, np.ones((5, 5))), (0, 0), 9))
     cv2.imwrite(os.path.join(OUT, w['id'] + '-canny.png'), cv2.Canny(m, 50, 150))
     print(w['id'], w['word'])

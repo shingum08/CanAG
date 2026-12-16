@@ -1,27 +1,132 @@
 {
-  "_설명": "12/16 손으로 그린 제목 글자. 철자·배치는 우리 마스크(tools/comfy/lettermasks.py)가, 글자 모양(손맛·두께·입체)은 SDXL이 그린다. 운영자: 글꼴을 깎은 글자는 '연필 처음 잡은 사람 글씨' → 글자 모양은 그림 AI로.",
-  "size": [1216, 832],
-  "prompt": "hand-drawn graffiti lettering of the word \"{word}\", bold chunky hand-painted capital letters, heavy thick strokes, confident marker and brush work, letters tightly packed and overlapping, {fill} fill with thick black outline, deep {side} 3d block extrusion and drop shadow, clean flat graphic illustration, sticker style, isolated on plain white background",
-  "negative": "photo, photorealistic, realistic scene, blurry, thin letters, skinny letters, cursive script, handwriting, misspelled, extra letters, random text, watermark, logo, frame, border, gradient background, wall, bricks",
-  "tests": {
-    "_설명": "첫 시험(GROUND): 어떤 조합이 원본처럼 손맛이 나면서 철자를 지키는지. depth=흐린 마스크(느슨하게), canny=윤곽(빡빡하게)",
-    "ground": [
-      { "type": "depth", "strength": 0.55, "end": 0.6 },
-      { "type": "depth", "strength": 0.75, "end": 0.7 },
-      { "type": "canny/lineart/anime_lineart/mlsd", "strength": 0.5, "end": 0.6 }
-    ]
-  },
-  "words": [
-    { "id": "ground", "word": "GROUND", "font": "Knewave-Regular.ttf", "fill": "cream", "side": "red-orange" },
-    { "id": "k01", "word": "KNOCK OUT", "font": "Knewave-Regular.ttf", "fill": "cream and red", "side": "dark red" },
-    { "id": "k02", "word": "볼더링 잼", "font": "BlackHanSans-Regular.ttf", "fill": "white and orange", "side": "brown", "ko": true },
-    { "id": "k03", "word": "SURF DAZE", "font": "SedgwickAveDisplay-Regular.ttf", "fill": "turquoise and white", "side": "deep teal" },
-    { "id": "k04", "word": "킥플립", "font": "BlackHanSans-Regular.ttf", "fill": "yellow and white", "side": "brown", "ko": true },
-    { "id": "k05", "word": "브레이킹", "font": "BlackHanSans-Regular.ttf", "fill": "blue and white", "side": "navy", "ko": true },
-    { "id": "k06", "word": "RIDE ON", "font": "Anton-Regular.ttf", "fill": "white and red", "side": "dark red" },
-    { "id": "k07", "word": "구제 장터", "font": "DoHyeon-Regular.ttf", "fill": "mustard yellow and navy", "side": "dark brown", "ko": true },
-    { "id": "k08", "word": "BREW LAB", "font": "Shrikhand-Regular.ttf", "fill": "caramel brown", "side": "dark coffee brown" },
-    { "id": "k09", "word": "밤의 소리", "font": "BlackHanSans-Regular.ttf", "fill": "white and golden yellow", "side": "dark brown", "ko": true },
-    { "id": "k10", "word": "ROLLER DISCO", "font": "Shrikhand-Regular.ttf", "fill": "hot pink and turquoise", "side": "dark purple" }
+ "_설명": "12/16 손으로 그린 제목 글자. 철자·배치는 우리 마스크(tools/comfy/lettermasks.py)가, 글자 모양(손맛·두께·입체)은 SDXL이 그린다. 운영자: 글꼴을 깎은 글자는 '연필 처음 잡은 사람 글씨' → 글자 모양은 그림 AI로.",
+ "size": [
+  1216,
+  832
+ ],
+ "prompt": "hand-drawn graffiti lettering of the word \"{word}\", chunky fat bubble-like hand-painted capital letters, heavy thick strokes, letters tightly packed and overlapping, {fill} letters with thick black outline, {side} 3d block extrusion and drop shadow, clean flat graphic illustration, sticker style, isolated on plain off-white background",
+ "negative": "photo, photorealistic, realistic scene, blurry, thin letters, skinny letters, cursive script, handwriting, misspelled, extra letters, random text, watermark, logo, frame, border, gradient background, wall, bricks",
+ "tests": {
+  "_설명": "첫 시험(GROUND): 어떤 조합이 원본처럼 손맛이 나면서 철자를 지키는지. depth=흐린 마스크(느슨하게), canny=윤곽(빡빡하게)",
+  "ground": [
+   {
+    "type": "depth",
+    "strength": 0.55,
+    "end": 0.6
+   },
+   {
+    "type": "depth",
+    "strength": 0.75,
+    "end": 0.7
+   },
+   {
+    "type": "canny/lineart/anime_lineart/mlsd",
+    "strength": 0.5,
+    "end": 0.6
+   }
+  ],
+  "_설명2": "2차 시험(12/16 11시): 1차 6장은 철자는 모두 맞았지만 글자가 가늘고 속이 빈 주황 윤곽 글씨 → (a) 우리 렌더(핀2 크림 글자·입체)를 img2img로 덧그리기, (b) 안내 그림을 굵게 + 프롬프트에서 크림색 강조",
+  "ground2": [
+   {
+    "mode": "img2img",
+    "denoise": 0.5,
+    "tile": 0.5
+   },
+   {
+    "mode": "img2img",
+    "denoise": 0.65,
+    "tile": 0.45
+   },
+   {
+    "type": "depth",
+    "strength": 0.6,
+    "end": 0.65
+   }
   ]
+ },
+ "words": [
+  {
+   "id": "ground",
+   "word": "GROUND",
+   "font": "Knewave-Regular.ttf",
+   "fill": "cream off-white",
+   "side": "dark red",
+   "bold": 6
+  },
+  {
+   "id": "k01",
+   "word": "KNOCK OUT",
+   "font": "Knewave-Regular.ttf",
+   "fill": "cream and red",
+   "side": "dark red"
+  },
+  {
+   "id": "k02",
+   "word": "볼더링 잼",
+   "font": "BlackHanSans-Regular.ttf",
+   "fill": "white and orange",
+   "side": "brown",
+   "ko": true
+  },
+  {
+   "id": "k03",
+   "word": "SURF DAZE",
+   "font": "SedgwickAveDisplay-Regular.ttf",
+   "fill": "turquoise and white",
+   "side": "deep teal"
+  },
+  {
+   "id": "k04",
+   "word": "킥플립",
+   "font": "BlackHanSans-Regular.ttf",
+   "fill": "yellow and white",
+   "side": "brown",
+   "ko": true
+  },
+  {
+   "id": "k05",
+   "word": "브레이킹",
+   "font": "BlackHanSans-Regular.ttf",
+   "fill": "blue and white",
+   "side": "navy",
+   "ko": true
+  },
+  {
+   "id": "k06",
+   "word": "RIDE ON",
+   "font": "Anton-Regular.ttf",
+   "fill": "white and red",
+   "side": "dark red"
+  },
+  {
+   "id": "k07",
+   "word": "구제 장터",
+   "font": "DoHyeon-Regular.ttf",
+   "fill": "mustard yellow and navy",
+   "side": "dark brown",
+   "ko": true
+  },
+  {
+   "id": "k08",
+   "word": "BREW LAB",
+   "font": "Shrikhand-Regular.ttf",
+   "fill": "caramel brown",
+   "side": "dark coffee brown"
+  },
+  {
+   "id": "k09",
+   "word": "밤의 소리",
+   "font": "BlackHanSans-Regular.ttf",
+   "fill": "white and golden yellow",
+   "side": "dark brown",
+   "ko": true
+  },
+  {
+   "id": "k10",
+   "word": "ROLLER DISCO",
+   "font": "Shrikhand-Regular.ttf",
+   "fill": "hot pink and turquoise",
+   "side": "dark purple"
+  }
+ ]
 }
