@@ -12,14 +12,38 @@ sys.path.insert(0, os.path.dirname(__file__))
 from vessel import hexc, FD, OUT
 
 W, H = 1200, 1600
+RISE = 2.5  # 줄마다 왼쪽→오른쪽으로 살짝 올라감(도)
+DARK = '#1d2600'
 rng = np.random.default_rng(11)
 
 
-def text_mask(text, font, box, stretch=4.0, skew=0.0):
-    """글자 잉크를 box(x,y,w,h)에 꽉 맞춘 마스크(0~1). skew>0이면 오른쪽으로 기울임(이탤릭)."""
+def text_mask(text, font, box, stretch=4.0, skew=0.0, rot=0.0, brush=None):
+    """글자 잉크를 box(x,y,w,h)에 꽉 맞춘 마스크(0~1).
+    skew>0 오른쪽으로 기울임(이탤릭), rot>0 줄 전체가 왼쪽에서 오른쪽으로 올라감(도),
+    brush=(글자 번호, 붓 글꼴): 그 한 글자만 붓으로 갈겨쓴 글자로 바꿈(운영자 12/16: 단단한 글꼴 속 S 하나만 낙서)."""
     x, y, w, h = box
     f = ImageFont.truetype(os.path.join(FD, font), 400)
-    tmp = Image.new('L', (420 * (len(text) + 1), 620), 0); ImageDraw.Draw(tmp).text((20, 20), text, font=f, fill=255)
+    tmp = Image.new('L', (420 * (len(text) + 2), 700), 0); d = ImageDraw.Draw(tmp); d.text((20, 40), text, font=f, fill=255)
+    if brush is not None:  # 한 글자씩 잉크 상자로 놓는다(글자 하나만 다른 글꼴이므로)
+        i, bf, thick = brush if len(brush) == 3 else (*brush, 0.0)
+        gl = []
+        for j, ch in enumerate(text):
+            if ch == ' ': gl.append(None); continue
+            ff = ImageFont.truetype(os.path.join(FD, bf), 520) if j == i else f
+            g = Image.new('L', (900, 900), 0); ImageDraw.Draw(g).text((60, 60), ch, font=ff, fill=255); g = g.crop(g.getbbox()); gl.append(g)
+        capH = max(g.size[1] for j, g in enumerate(gl) if g is not None and j != i)
+        parts = []
+        for j, g in enumerate(gl):
+            if g is None: parts.append(None); continue
+            hh = int(capH * (1.12 if j == i else 1.0)); ww = int(g.size[0] * hh / g.size[1] * (0.85 if j == i else 1.0))
+            g = g.resize((max(1, ww), hh), Image.LANCZOS)
+            if j == i and thick: k = max(3, int(ww * thick)); g = Image.fromarray(cv2.dilate(np.asarray(g), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))))
+            parts.append(g)
+        gap = int(capH * 0.05); totw = sum((p.size[0] if p else capH // 3) for p in parts) + gap * (len(parts) - 1)
+        tmp = Image.new('L', (totw + 40, int(capH * 1.4) + 40), 0); xx = 20
+        for j, g in enumerate(parts):
+            if g is None: xx += capH // 3 + gap; continue
+            yy = 20 + int(capH * 0.2) + (capH - g.size[1]) // 2; tmp.paste(255, (xx, yy), g); xx += g.size[0] + gap
     t = tmp.crop(tmp.getbbox()); tw, th = t.size
     sx, sy = w / tw, h / th
     if sx / sy > stretch: sx = sy * stretch
@@ -31,6 +55,8 @@ def text_mask(text, font, box, stretch=4.0, skew=0.0):
     ox, oy = int(x + (w - ww) / 2), int(y + (h - hh) / 2)
     x0, y0 = max(0, ox), max(0, oy); x1, y1 = min(W, ox + ww), min(H, oy + hh)
     m[y0:y1, x0:x1] = t[y0 - oy:y1 - oy, x0 - ox:x1 - ox]
+    if rot:
+        M = cv2.getRotationMatrix2D((x + w / 2, y + h / 2), rot, 1.0); m = cv2.warpAffine(m, M, (W, H))
     return m
 
 
@@ -113,7 +139,8 @@ def scribble(x0, y0, x1, y1, seed, n=7):
     return m
 
 
-def poster(name, ink, accent, paper, lines_spec, foot=None, numfont='Anton-Regular.ttf'):
+def poster(name, ink, accent, paper, lines_spec, foot=None, numfont='Anton-Regular.ttf', dark='#1d2600'):
+    global DARK; DARK = dark
     cv = np.zeros((H, W, 3), np.float32) + hexc(paper)
     # 1) 도형 콜라주(뒤)
     shapes = [
@@ -134,13 +161,24 @@ def poster(name, ink, accent, paper, lines_spec, foot=None, numfont='Anton-Regul
     for i, L in enumerate(lines_spec):
         x, y, w, h = L['box']
         if L.get('band'):
-            bx0, by0, bx1, by1 = x - 120, y + h * 0.05, W + 20, y + h * 0.95; sk = 70
-            paint(cv, distress(poly([(bx0 + sk, by0 - sk * 0.6), (bx1, by0 - sk * 1.3), (bx1, by1 - sk * 1.3), (bx0, by1)]), 300 + i, holes=0.03, edge=0.2, scratches=30), accent)
-        m = text_mask(L['text'], L.get('font', 'Anton-Regular.ttf'), L['box'], L.get('stretch', 4.0), L.get('skew', 0))
+            bx0, by0, bx1, by1 = x - 120, y + h * 0.02, W + 20, y + h * 1.0; sk = 95
+            rise = (bx1 - bx0) * math.tan(math.radians(RISE + 3))  # 띠는 글자 줄보다 조금 더 기울게
+            paint(cv, distress(poly([(bx0 + sk, by0), (bx1, by0 - rise), (bx1, by1 - rise), (bx0, by1)]), 300 + i, holes=0.03, edge=0.2, scratches=30), accent)
+        m = text_mask(L['text'], L.get('font', 'Anton-Regular.ttf'), L['box'], L.get('stretch', 4.0), L.get('skew', 0), L.get('rot', RISE), L.get('brush'))
         ko = cv2.dilate((m > 0.4).astype(np.float32), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17, 17)))
         paint(cv, cv2.GaussianBlur(ko, (3, 3), 0), paper if not L.get('band') else accent)
         mm = m if L.get('clean') else distress(m, 200 + i, holes=L.get('holes', 0.035), edge=0.3, scratches=L.get('scr', 12), streaks=L.get('streaks', 0.25))
-        paint(cv, mm, L.get('color', ink))
+        if L.get('band'):  # 입체: 뒤로 밀린 짙은 그림자 + 위→아래 명암 + 왼쪽 위 형광 빛 테
+            for k in range(16, 0, -2):  # 뒤로 밀린 입체 옆면
+                paint(cv, cv2.warpAffine(mm, np.float32([[1, 0, k], [0, 1, k * 0.8]]), (W, H)) * 0.9, DARK)
+            yy = np.linspace(0, 1, H, dtype=np.float32)[:, None]; ys = np.nonzero(mm.max(1) > 0.3)[0]
+            t = np.clip((yy - ys.min()) / max(1, ys.max() - ys.min()), 0, 1)
+            col = (hexc('#1c1c1c') * (1 - t[..., None]) + hexc('#000000') * t[..., None])
+            cv[:] = cv * (1 - mm[..., None]) + col * mm[..., None]
+            rim = np.clip(mm - cv2.warpAffine(mm, np.float32([[1, 0, 5], [0, 1, 5]]), (W, H)), 0, 1)
+            paint(cv, cv2.GaussianBlur(rim, (3, 3), 0) * 0.7, accent)
+        else:
+            paint(cv, mm, L.get('color', ink))
     # 3) 별·낙서
     for (x, y, r) in [(940, 560, 90), (430, 1500, 50)]: paint(cv, star4(x, y, r), ink)
     paint(cv, scribble(-40, 1330, 300, 1150, 9), accent)
@@ -157,7 +195,7 @@ def en():
     poster('records', '#111111', '#c5ff1f', '#ece5d3', [
         dict(text='08', box=(170, 10, 620, 600), stretch=1.6, holes=0.06, scr=40, streaks=0.6),
         dict(text='RECORD', box=(130, 640, 960, 250)),
-        dict(text='STORES', box=(110, 900, 1000, 240), skew=0.22, band=True),
+        dict(text='STORES', box=(110, 900, 1000, 240), skew=0.22, band=True, holes=0.015, streaks=0.1, brush=(5, 'PermanentMarker-Regular.ttf', 0.05)),
         dict(text='TO DIG', box=(250, 1150, 700, 170)),
         dict(text='THROUGH THIS WINTER', box=(250, 1330, 700, 60), clean=True),
         dict(text='2027', box=(140, 1395, 860, 160), stretch=1.6),
@@ -168,11 +206,11 @@ def ko():
     poster('market', '#121212', '#ff5a1f', '#ede4d2', [
         dict(text='5', box=(330, 10, 420, 600), stretch=1.4, holes=0.06, scr=40, streaks=0.6),
         dict(text='서울', box=(150, 640, 900, 240), font='BlackHanSans-Regular.ttf'),
-        dict(text='야시장', box=(110, 900, 1000, 240), font='BlackHanSans-Regular.ttf', skew=0.22, band=True),
+        dict(text='야시장', box=(110, 900, 1000, 240), font='BlackHanSans-Regular.ttf', skew=0.22, band=True, holes=0.015, streaks=0.1, brush=(1, 'NanumBrushScript-Regular.ttf', 0.13)),
         dict(text='산책 코스', box=(230, 1150, 760, 170), font='BlackHanSans-Regular.ttf'),
         dict(text='이번 주말엔 여기로 가요', box=(250, 1330, 700, 60), font='DoHyeon-Regular.ttf', clean=True),
         dict(text='2027', box=(140, 1395, 860, 160), stretch=1.6),
-    ], foot='NIGHT MARKET WALK · 광장 · 망원 · 여의도 · 청계 · 동대문')
+    ], dark='#3a1200', foot='NIGHT MARKET WALK · 광장 · 망원 · 여의도 · 청계 · 동대문')
 
 
 if __name__ == '__main__':
