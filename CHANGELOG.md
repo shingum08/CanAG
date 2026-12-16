@@ -1,6 +1,13 @@
 # CHANGELOG
 
 
+
+## 12/16 (5) 글자 = 디자인: 참고 시안 5장의 기법 × 새 주제 2장 = 10장 (`scripts/lettering/`)
+- 운영자: "핀 2일은 얻은 게 거의 없다, 글자를 디자인처럼 못 쓰는 것 아니냐" → Claude 판단: 핀2(붓 칠 그래피티)는 일러스트라 코드로 가장 어려운 종류였고, 운영자가 보여 준 5장 중 3~4장은 글자를 '조립'하는 기법이라 코드로 된다 → 바로 시험.
+- `lib.mjs`: 글자를 전부 opentype.js 윤곽선으로(크기·폭 정확히 맞추기 `fit`: fill=가로세로 따로 꽉, 입체 뽑기 `extrude`, 종이 결). `designs.mjs`: T1 모듈 블록 + 필기체 리본(PLAY PARK, BEAT DROP) / T2 입체로 쌓은 세리프(READ more BOOKS, BUILD the CITY) / T3 잘린 거대 세리프 + 정보 격자(SLOW PIANO, PAPER CUTS) / T4 사물을 채운 글자(유리잔 '여름을 마시자', 열기구 '어디든 떠나자') / T5 줄마다 꽉 맞춘 빈티지(GOOD THINGS TAKE TIME, 오늘도 수고했어). 원본 글·그림은 쓰지 않고 구성 원리만.
+- 글꼴 추가(google/fonts OFL): Pinyon Script, Monsieur La Doulaise, Abril Fatface, DM Serif Display, Rubik Mono One, Alfa Slab One, Gloock, Bodoni Moda, IBM Plex Sans KR (`scripts/fonts/get.mjs`).
+- 결과: workspace/lettering/*.png (운영자 판정 대기).
+
 ## 12/16 (4) 새 단어 제목 = FLUX 글자 모양 + 핀2 규칙 밑그림 + FLUX 덧칠
 - 운영자: 목표는 픽셀 재현이 아니라 '템플릿을 읽고 새 내용에 응용해 디자인 가치를 내는 것'. 핀2 글자 재사용은 복사라 금지, 원본에 없는 단어 3개(VERY GOOD·KNOCK OUT·RIDE ON)로 검증.
 - 1단계 `letters.mjs --flux --shapes`: FLUX가 글자 모양만(크림+검정 테두리, 흰 바탕, 꽉 채움). 18장 중 철자 맞음 VERY GOOD 4/6, KNOCK OUT 3/6, RIDE ON 4/6. 글자가 굵고 서로 붙어 공간을 채움(어제 지적 해결).
