@@ -84,6 +84,29 @@
     "end": 0.7,
     "style": 0.9
    }
+  ],
+  "ground5": [
+   {
+    "guide": "fill",
+    "type": "depth",
+    "strength": 0.6,
+    "end": 0.65,
+    "style": 0.8
+   },
+   {
+    "guide": "fill",
+    "type": "depth",
+    "strength": 0.7,
+    "end": 0.7,
+    "style": 0.8
+   },
+   {
+    "guide": "fill",
+    "type": "canny/lineart/anime_lineart/mlsd",
+    "strength": 0.55,
+    "end": 0.6,
+    "style": 0.8
+   }
   ]
  },
  "words": [
@@ -187,5 +210,68 @@
   "plain": "the word \"GROUND\" in cool graffiti lettering",
   "rules": "the word \"GROUND\" as a hand-painted graffiti poster title. Letterforms are clean and solid with straight confident strokes and sharp angular cuts, only the outer edges are rough and painterly. The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them, all letters share one center line, the whole word tilts slightly up to the right. Cream off-white letter fill with subtle paper texture, thin black outline separating overlapping letters, letters cast small shadows on each other, thick red-orange 3d block extrusion, a bold red brush stroke bar sweeping behind the right end. Plain light grey background, nothing else.",
   "img_denoise": 0.8
- }
+ },
+ "fill": {
+  "_설명": "12/16 운영자: '원본 글자의 크기·위치·디자인을 먼저 분석해 밑바탕에 그려 놓고 색칠해야 하는데, 왜 글자를 작게 그려 놓고 빈칸을 칠하나' → 안내 그림을 원본 제목처럼 화면을 꽉 채운다. 상자는 핀2 원본에서 잰 글자 자리(숫자), 글자 모양은 글꼴. 앞 글자일수록 밝게(깊이 = 앞뒤 겹침).",
+  "size": [
+   1344,
+   640
+  ],
+  "ground": {
+   "font": "Knewave-Regular.ttf",
+   "src_bbox": [
+    22,
+    43,
+    561,
+    309
+   ],
+   "boxes": {
+    "G": [
+     22,
+     211,
+     43,
+     309
+    ],
+    "R": [
+     186,
+     332,
+     73,
+     286
+    ],
+    "O": [
+     273,
+     352,
+     95,
+     248
+    ],
+    "U": [
+     334,
+     419,
+     75,
+     256
+    ],
+    "N": [
+     409,
+     488,
+     74,
+     255
+    ],
+    "D": [
+     469,
+     561,
+     57,
+     239
+    ]
+   },
+   "front_to_back": [
+    "G",
+    "O",
+    "R",
+    "U",
+    "D",
+    "N"
+   ]
+  }
+ },
+ "prompt_fill": "hand-drawn graffiti lettering of the word \"{word}\" filling the whole frame, chunky heavy hand-painted capital letters, letters tightly packed and overlapping, {fill} letters with thick black outline, {side} 3d block extrusion and drop shadow, flat graphic illustration"
 }

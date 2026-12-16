@@ -6,6 +6,7 @@
 //   node tools/comfy/letters.mjs --test3             3차: 원본 제목을 IP-Adapter 스타일 참고로(<id>-style.png, 따라 그리기 공부에만)
 //   node tools/comfy/letters.mjs --test4             4차: 햄버거 구성(G·D가 감싸고 가운데 선 맞춤) + 원본 느낌
 //   node tools/comfy/letters.mjs --flux              FLUX.1 schnell: '멋지게'(plain) vs 핀 규칙(rules) vs 규칙 렌더 덧그리기 × 시드 1,2,3
+//   node tools/comfy/letters.mjs --test5             5차: 꽉 찬 안내 그림(원본에서 잰 글자 자리, fillguide.py) + 원본 느낌, 1344×640
 //   node tools/comfy/letters.mjs --seeds 1,2          단어 전부(기본 조합)
 //   node tools/comfy/letters.mjs --only k04,k09 --seeds 1,2,3
 // 결과: workspace/comfy/out/letters/<id>-<방식><세기>-s<시드>.png (git 제외)
@@ -20,7 +21,7 @@ if (!process.env.COMFY_URL) for (const u of ['http://127.0.0.1:8188', 'http://12
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 const C = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/letters.json'), 'utf8'));
 const SEEDS = arg('seeds', '1,2').split(',').map(Number);
-const TKEY = process.argv.includes('--test4') ? '4' : process.argv.includes('--test3') ? '3' : process.argv.includes('--test2') ? '2' : ''; const TEST = process.argv.includes('--test') || TKEY !== '';
+const TKEY = process.argv.includes('--test5') ? '5' : process.argv.includes('--test4') ? '4' : process.argv.includes('--test3') ? '3' : process.argv.includes('--test2') ? '2' : ''; const TEST = process.argv.includes('--test') || TKEY !== '';
 const only = arg('only', TEST ? 'ground' : '').split(',').filter(Boolean);
 const GUIDE = path.join(ROOT, 'workspace/comfy/letters'); const OUT = path.join(ROOT, 'workspace/comfy/out/letters'); fs.mkdirSync(OUT, { recursive: true });
 const j = async (p, o) => { const r = await fetch(URL0 + p, o); if (!r.ok) throw new Error(`${p} ${r.status} ${(await r.text()).slice(0, 400)}`); return r.json(); };
@@ -39,7 +40,7 @@ function graph(w, cn, c, seed, prefix, styleImg) {
   return g;
 }
 function graph0(w, cn, c, seed, prefix) {
-  const [W, H] = C.size; const prompt = C.prompt.replace('{word}', w.word).replace('{fill}', w.fill).replace('{side}', w.side);
+  const [W, H] = c.guide === 'fill' ? C.fill.size : C.size; const prompt = (c.guide === 'fill' ? C.prompt_fill : C.prompt).replace('{word}', w.word).replace('{fill}', w.fill).replace('{side}', w.side);
   if (c.mode === 'img2img') return { // 우리 렌더를 시작 그림으로: 색·입체·배치는 남기고 글자 손맛만 다시 그림. tile이 구도를 붙잡음
     1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: MODELS.ckpt } },
     2: { class_type: 'CLIPTextEncode', inputs: { text: prompt, clip: ['1', 1] } },
@@ -118,7 +119,7 @@ const words = C.words.filter((w) => !only.length || only.includes(w.id));
 const total = words.reduce((n, w) => n + plan(w).length * SEEDS.length, 0); let k = 0; const T0 = Date.now();
 console.log(`제목 글자 ${total}장 (장당 약 30~60초)`);
 for (const w of words) for (const c of plan(w)) {
-  const kind = c.mode === 'img2img' ? 'render' : c.type === 'depth' ? 'depth' : 'canny'; const gp = path.join(GUIDE, `${w.id}-${kind}.png`);
+  const kind = c.mode === 'img2img' ? 'render' : c.type === 'depth' ? 'depth' : 'canny'; const gp = path.join(GUIDE, `${w.id}${c.guide === 'fill' ? '-fill' : ''}-${kind}.png`);
   if (!fs.existsSync(gp)) { console.log(`✗ 안내 그림이 없습니다: ${gp}`); continue; }
   const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(gp)]), `canag-letter-${w.id}-${kind}.png`); fd.append('overwrite', 'true');
   const up = (await j('/upload/image', { method: 'POST', body: fd })).name;
@@ -126,7 +127,7 @@ for (const w of words) for (const c of plan(w)) {
   if (c.style) { const sp = path.join(GUIDE, `${w.id}-style.png`); if (!fs.existsSync(sp)) { console.log(`✗ 스타일 참고 그림이 없습니다: ${sp}`); continue; }
     const f2 = new FormData(); f2.append('image', new Blob([fs.readFileSync(sp)]), `canag-letter-${w.id}-style.png`); f2.append('overwrite', 'true'); upStyle = (await j('/upload/image', { method: 'POST', body: f2 })).name; }
   for (const s of SEEDS) {
-    const name = `${w.id}${TKEY ? '-t' + TKEY : ''}-${kind}${String(c.mode === 'img2img' ? c.denoise : c.strength).replace('.', '')}${c.style ? '-ip' + String(c.style).replace('.', '') : ''}-s${s}`; k++;
+    const name = `${w.id}${TKEY ? '-t' + TKEY : ''}-${kind}${String(c.mode === 'img2img' ? c.denoise : c.strength).replace('.', '')}${c.style ? '-ip' + String(c.style).replace('.', '') : ''}${c.guide === 'fill' ? '-fill' : ''}-s${s}`; k++;
     const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: graph(w, up, c, s, 'canag-letters/' + name, upStyle), client_id: 'canag' }) });
     const t0 = Date.now();
     for (;;) {
