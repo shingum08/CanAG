@@ -42,6 +42,27 @@
     "strength": 0.6,
     "end": 0.65
    }
+  ],
+  "_설명3": "3차(12/16 11:30): 2차까지 세기만 바꿔서는 '많이 그리면 가늘고, 적게 그리면 글꼴 그대로' → 원본 제목을 IP-Adapter 스타일 참고로 함께 보여 줌. 원본(남의 작품)을 참고로 쓰므로 따라 그리기 공부에만 쓰고 새 포스터에는 쓰지 않는다. 참고 그림은 workspace/comfy/letters/<id>-style.png(git 제외).",
+  "ground3": [
+   {
+    "type": "depth",
+    "strength": 0.6,
+    "end": 0.65,
+    "style": 0.8
+   },
+   {
+    "type": "depth",
+    "strength": 0.6,
+    "end": 0.65,
+    "style": 1.0
+   },
+   {
+    "mode": "img2img",
+    "denoise": 0.75,
+    "tile": 0.4,
+    "style": 0.9
+   }
   ]
  },
  "words": [
