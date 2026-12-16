@@ -15,6 +15,7 @@ ap.add_argument('--styles', default='cream,orange'); ap.add_argument('--style', 
 ap.add_argument('--bg', default='#34506e'); ap.add_argument('--gap', type=float, default=.22, help='단어 사이 // 자리(글자 높이 대비)')
 ap.add_argument('--shear', type=float, default=.18, help='오른쪽 기울기(0=그대로)'); ap.add_argument('--rise', type=float, default=4, help='줄 전체를 오른쪽 위로(도)')
 ap.add_argument('--ring', type=float, default=.05, help='단어를 감싸는 색 띠 두께(글자 높이 대비, 0=없음)'); ap.add_argument('--drips', type=int, default=1)
+ap.add_argument('--fill', type=float, default=.97, help='밑그림에서 제목이 차지하는 비율(덩어리 우선)'); ap.add_argument('--widen', type=float, default=1.0); ap.add_argument('--swoosh', type=float, default=.14, help='밑줄 굵기(글자 높이 대비)')
 a = ap.parse_args()
 words = a.words.split(); n = sum(len(w) for w in words)
 wid = [i for i, w in enumerate(words) for _ in w]
@@ -83,6 +84,8 @@ for j in range(1, n + 1):
     yy, xx = np.nonzero(lab_ == j); lab2[yy, xx + GAP * wid[j - 1]] = j
 lab_ = lab2; Hs, Ws = lab_.shape
 # 원본 분석 1번(달린다): 글자를 오른쪽으로 기울이고(sh) 줄 전체를 오른쪽 위로(rise°) — FLUX 주문만으로는 반쯤만 따라와서 코드로 확실히
+if a.widen != 1:  # 넓은 덩어리: 가로로 늘리면 세로 줄기도 굵어짐
+    lab_ = cv2.resize(lab_.astype(np.uint8), (int(Ws * a.widen), Hs), interpolation=cv2.INTER_NEAREST); Hs, Ws = lab_.shape
 if a.shear or a.rise:
     pad = int(Hs * (abs(a.shear) + .3)); big_ = np.zeros((Hs + 2 * pad, Ws + 2 * pad), lab_.dtype); big_[pad:pad + Hs, pad:pad + Ws] = lab_
     Hb, Wb = big_.shape; cy_ = Hb / 2; cx_ = Wb / 2
@@ -122,7 +125,7 @@ for wi in range(len(words) - 1):
 sw = L['swoosh']; bx = np.array([(b[0] + b[1]) / 2 for b in box]); by = np.array([b[3] for b in box])
 A = np.polyfit(bx, by, 1); xa_ = box[0][0] + (box[0][1] - box[0][0]) * .35; xs_ = np.linspace(xa_, ox + bw * 1.03, 80)
 ys_ = np.polyval(A, xs_) + bh * .05 - np.linspace(0, bh * .10, 80)
-tt = np.linspace(0, 1, 80); wp = bh * .085 * np.clip(np.minimum(tt / .12, 1) * (1 - tt) ** .8 + .15 * (tt < .05), 0, 1)
+tt = np.linspace(0, 1, 80); wp = bh * a.swoosh * np.clip(np.minimum(tt / .12, 1) * (1 - tt) ** .8 + .15 * (tt < .05), 0, 1)
 m = np.zeros((H, W), np.uint8)
 up = [(x, y - w / 2) for x, y, w in zip(xs_, ys_, wp)]; dn = [(x, y + w / 2) for x, y, w in zip(xs_, ys_, wp)]
 cv2.fillPoly(m, [np.array(up + dn[::-1], np.int32)], 255, cv2.LINE_AA); masks['sw'] = m; style['sw'] = sw['style']; deco.insert(0, 'sw')
@@ -159,7 +162,8 @@ hx = lambda h: np.array([int(h.lstrip('#')[i:i + 2], 16) for i in (4, 2, 0)], np
 r = np.random.default_rng(5); nz = cv2.resize(r.random((UH // 8, UW // 8)).astype(np.float32), (UW, UH), interpolation=cv2.INTER_CUBIC)
 nz2 = cv2.resize(r.random((UH // 90, UW // 90)).astype(np.float32), (UW, UH), interpolation=cv2.INTER_CUBIC)
 bg = hx(a.bg) * (.82 + .16 * nz + .2 * nz2)[..., None]
-sc = UW * .94 / W; tw, th = int(W * sc), int(H * sc); t = cv2.resize(t, (tw, th), interpolation=cv2.INTER_AREA)
+ya_, xa_ = np.nonzero(t[..., 3] > 20); t = t[ya_.min():ya_.max() + 1, xa_.min():xa_.max() + 1]  # 제목만 잘라
+sc = min(UW * a.fill / t.shape[1], UH * a.fill / t.shape[0]); tw, th = int(t.shape[1] * sc), int(t.shape[0] * sc); t = cv2.resize(t, (tw, th), interpolation=cv2.INTER_AREA)  # 12/16 운영자: 덩어리가 먼저 — 화면을 꽉
 X, Y = (UW - tw) // 2, (UH - th) // 2; al = t[..., 3:4].astype(np.float32) / 255
 bg[Y:Y + th, X:X + tw] = bg[Y:Y + th, X:X + tw] * (1 - al) + t[..., :3] * al
 cv2.imwrite(a.out + '-under.png', np.clip(bg, 0, 255).astype(np.uint8))
