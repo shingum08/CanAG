@@ -7,6 +7,7 @@
 //   node tools/comfy/letters.mjs --test4             4차: 햄버거 구성(G·D가 감싸고 가운데 선 맞춤) + 원본 느낌
 //   node tools/comfy/letters.mjs --flux              FLUX.1 schnell: '멋지게'(plain) vs 핀 규칙(rules) vs 밑그림 덧그리기(rulesimg·handimg·replicaimg) × 시드 1,2,3
 //   node tools/comfy/letters.mjs --flux --only handimg,replicaimg   밑그림 덧그리기만
+//   node tools/comfy/letters.mjs --flux --img workspace/comfy/letters/verygood-gz.png --word "VERY GOOD" [--denoise 0.6]   새 단어 밑그림 덧그리기
 //   node tools/comfy/letters.mjs --test5             5차: 꽉 찬 안내 그림(원본에서 잰 글자 자리, fillguide.py) + 원본 느낌, 1344×640
 //   node tools/comfy/letters.mjs --test6             6차: 핀2 따라 그리기(88점) 제목을 밑그림으로(ground-replica.png 덧그리기, ground-orig-*.png 안내) — 공부용
 //   node tools/comfy/letters.mjs --seeds 1,2          단어 전부(기본 조합)
@@ -86,8 +87,11 @@ if (process.argv.includes('--flux')) {
     const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(rp)]), 'canag-letter-' + f); fd.append('overwrite', 'true'); starts[k] = (await j('/upload/image', { method: 'POST', body: fd })).name;
   }
   const only = arg('only', '').split(',').filter(Boolean);
+  // 새 단어 밑그림: --img workspace/comfy/letters/verygood-gz.png --word "VERY GOOD" (원본에 없는 단어 시험)
+  const IMG = arg('img', ''); const WORD = arg('word', 'GROUND'); const NAME = arg('name', path.basename(IMG || 'ground', '.png'));
+  if (IMG) { const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(path.resolve(ROOT, IMG))]), 'canag-letter-' + path.basename(IMG)); fd.append('overwrite', 'true'); starts.newimg = (await j('/upload/image', { method: 'POST', body: fd })).name; }
   const fg = (text, seed, prefix, img) => {
-    const [W, H] = img && !img.includes('render-h') ? C.fill.size : C.size;
+    const [W, H] = img && !img.includes('render-h') ? C.fill.size : C.size; // 밑그림은 1344×640 틀
     const g = {
       1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: F.ckpt } },
       2: { class_type: 'CLIPTextEncode', inputs: { text, clip: ['1', 1] } },
@@ -98,15 +102,15 @@ if (process.argv.includes('--flux')) {
       7: { class_type: 'SaveImage', inputs: { images: ['6', 0], filename_prefix: prefix } },
     };
     if (img) { g[8] = { class_type: 'LoadImage', inputs: { image: img } }; g[9] = { class_type: 'ImageScale', inputs: { image: ['8', 0], upscale_method: 'lanczos', width: W, height: H, crop: 'disabled' } };
-      g[10] = { class_type: 'VAEEncode', inputs: { pixels: ['9', 0], vae: ['1', 2] } }; g[5].inputs.latent_image = ['10', 0]; g[5].inputs.denoise = img.includes('replica') ? 0.55 : img.includes('hand') ? 0.7 : F.img_denoise; } // 밑그림이 좋을수록 덜 다시 그림
+      g[10] = { class_type: 'VAEEncode', inputs: { pixels: ['9', 0], vae: ['1', 2] } }; g[5].inputs.latent_image = ['10', 0]; g[5].inputs.denoise = Number(arg('denoise', '')) || (img.includes('replica') ? 0.55 : img.includes('hand') || img.includes('-gz') ? 0.7 : F.img_denoise); } // 밑그림이 좋을수록 덜 다시 그림
     return g;
   };
   const jobs = [];
-  for (const s of seeds) { jobs.push(['plain', F.plain, s, '']); jobs.push(['rules', F.rules, s, '']); for (const [k, n] of Object.entries(starts)) jobs.push([k, F.rules, s, n]); }
+  for (const s of seeds) { jobs.push(['plain', F.plain, s, '']); jobs.push(['rules', F.rules, s, '']); for (const [k, n] of Object.entries(starts)) if (IMG ? k === 'newimg' : true) jobs.push([k, F.rules.replaceAll('"GROUND"', `"${WORD}"`).replace('The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them', 'the first letter of each word is the biggest and frames the word, the other letters are squeezed beside it'), s, n]); if (IMG) { jobs.length = 0; for (const s2 of seeds) jobs.push(['newimg', F.rules.replaceAll('"GROUND"', `"${WORD}"`).replace('The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them', 'the first letter of each word is the biggest and frames the word, the other letters are squeezed beside it'), s2, starts.newimg]); break; } }
   const todo = only.length ? jobs.filter((x) => only.includes(x[0])) : jobs; jobs.length = 0; jobs.push(...todo);
   let k = 0;
   for (const [kind, text, s, img] of jobs) {
-    const name = `ground-flux-${kind}-s${s}`; k++;
+    const name = (kind === 'newimg' ? `${NAME}-flux` : `ground-flux-${kind}`) + `-s${s}`; k++;
     const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: fg(text, s, 'canag-letters/' + name, img), client_id: 'canag' }) });
     const t0 = Date.now();
     for (;;) {
