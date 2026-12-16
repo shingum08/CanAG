@@ -180,5 +180,12 @@
    "fill": "hot pink and turquoise",
    "side": "dark purple"
   }
- ]
+ ],
+ "flux": {
+  "_설명": "FLUX.1 schnell 비교(12/16): plain=대표님 말 그대로 '멋지게', rules=핀 공부 규칙을 말로, rules-img=규칙 렌더(햄버거 배치)를 출발 그림으로. 안내 그림(ControlNet)은 SDXL 전용이라 안 씀.",
+  "ckpt": "flux1-schnell-fp8.safetensors",
+  "plain": "the word \"GROUND\" in cool graffiti lettering",
+  "rules": "the word \"GROUND\" as a hand-painted graffiti poster title. Letterforms are clean and solid with straight confident strokes and sharp angular cuts, only the outer edges are rough and painterly. The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them, all letters share one center line, the whole word tilts slightly up to the right. Cream off-white letter fill with subtle paper texture, thin black outline separating overlapping letters, letters cast small shadows on each other, thick red-orange 3d block extrusion, a bold red brush stroke bar sweeping behind the right end. Plain light grey background, nothing else.",
+  "img_denoise": 0.8
+ }
 }

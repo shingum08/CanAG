@@ -5,6 +5,7 @@
 //   node tools/comfy/letters.mjs --test2             2차: 우리 렌더(<id>-render.png) img2img 덧그리기 + 굵은 안내 그림
 //   node tools/comfy/letters.mjs --test3             3차: 원본 제목을 IP-Adapter 스타일 참고로(<id>-style.png, 따라 그리기 공부에만)
 //   node tools/comfy/letters.mjs --test4             4차: 햄버거 구성(G·D가 감싸고 가운데 선 맞춤) + 원본 느낌
+//   node tools/comfy/letters.mjs --flux              FLUX.1 schnell: '멋지게'(plain) vs 핀 규칙(rules) vs 규칙 렌더 덧그리기 × 시드 1,2,3
 //   node tools/comfy/letters.mjs --seeds 1,2          단어 전부(기본 조합)
 //   node tools/comfy/letters.mjs --only k04,k09 --seeds 1,2,3
 // 결과: workspace/comfy/out/letters/<id>-<방식><세기>-s<시드>.png (git 제외)
@@ -66,6 +67,50 @@ function graph0(w, cn, c, seed, prefix) {
     6: { class_type: 'VAEDecodeTiled', inputs: { samples: ['5', 0], vae: ['1', 2], tile_size: 512, overlap: 64, temporal_size: 64, temporal_overlap: 8 } }, // 12/15: 통째로 풀면 메모리 부족으로 멈춤
     7: { class_type: 'SaveImage', inputs: { images: ['6', 0], filename_prefix: prefix } },
   };
+}
+
+
+// ---- FLUX.1 schnell 비교 (--flux) ----
+if (process.argv.includes('--flux')) {
+  const F = C.flux; const [W, H] = C.size; const seeds = arg('seeds', '1,2,3').split(',').map(Number);
+  try { await j('/system_stats'); } catch { console.log(`✗ ComfyUI(${URL0})에 연결되지 않습니다.`); process.exit(1); }
+  const ck = (await j('/object_info/CheckpointLoaderSimple')).CheckpointLoaderSimple.input.required.ckpt_name[0];
+  if (!ck.includes(F.ckpt)) { console.log(`✗ ${F.ckpt} 이 ComfyUI 목록에 없습니다. get-flux.ps1로 받은 뒤 ComfyUI를 껐다 켜 주세요.`); process.exit(1); }
+  let renderName = '';
+  const rp = path.join(GUIDE, 'ground-render-h.png');
+  if (fs.existsSync(rp)) { const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(rp)]), 'canag-letter-ground-render-h.png'); fd.append('overwrite', 'true'); renderName = (await j('/upload/image', { method: 'POST', body: fd })).name; }
+  const fg = (text, seed, prefix, img) => {
+    const g = {
+      1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: F.ckpt } },
+      2: { class_type: 'CLIPTextEncode', inputs: { text, clip: ['1', 1] } },
+      3: { class_type: 'ConditioningZeroOut', inputs: { conditioning: ['2', 0] } }, // schnell은 부정어를 안 씀
+      4: { class_type: 'EmptySD3LatentImage', inputs: { width: W, height: H, batch_size: 1 } },
+      5: { class_type: 'KSampler', inputs: { model: ['1', 0], seed, steps: 4, cfg: 1, sampler_name: 'euler', scheduler: 'simple', positive: ['2', 0], negative: ['3', 0], latent_image: ['4', 0], denoise: 1 } },
+      6: { class_type: 'VAEDecodeTiled', inputs: { samples: ['5', 0], vae: ['1', 2], tile_size: 512, overlap: 64, temporal_size: 64, temporal_overlap: 8 } },
+      7: { class_type: 'SaveImage', inputs: { images: ['6', 0], filename_prefix: prefix } },
+    };
+    if (img) { g[8] = { class_type: 'LoadImage', inputs: { image: img } }; g[9] = { class_type: 'ImageScale', inputs: { image: ['8', 0], upscale_method: 'lanczos', width: W, height: H, crop: 'disabled' } };
+      g[10] = { class_type: 'VAEEncode', inputs: { pixels: ['9', 0], vae: ['1', 2] } }; g[5].inputs.latent_image = ['10', 0]; g[5].inputs.denoise = F.img_denoise; }
+    return g;
+  };
+  const jobs = [];
+  for (const s of seeds) { jobs.push(['plain', F.plain, s, '']); jobs.push(['rules', F.rules, s, '']); if (renderName) jobs.push(['rulesimg', F.rules, s, renderName]); }
+  let k = 0;
+  for (const [kind, text, s, img] of jobs) {
+    const name = `ground-flux-${kind}-s${s}`; k++;
+    const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: fg(text, s, 'canag-letters/' + name, img), client_id: 'canag' }) });
+    const t0 = Date.now();
+    for (;;) {
+      await new Promise((r) => setTimeout(r, 1500));
+      const it = (await j('/history/' + prompt_id))[prompt_id];
+      if (it?.status?.status_str === 'error') { console.log(`✗ ${name}: ${JSON.stringify(it.status.messages).slice(0, 500)}`); break; }
+      const im = it && Object.values(it.outputs || {}).flatMap((o) => o.images || [])[0];
+      if (im) { const r = await fetch(`${URL0}/view?filename=${encodeURIComponent(im.filename)}&subfolder=${encodeURIComponent(im.subfolder)}&type=${im.type}`);
+        fs.writeFileSync(path.join(OUT, name + '.png'), Buffer.from(await r.arrayBuffer())); console.log(`✓ [${k}/${jobs.length}] ${name}.png (${Math.round((Date.now() - t0) / 1000)}초)`); break; }
+      if ((Date.now() - t0) / 1000 > 20 * 60) { console.log(`✗ ${name}: 20분 넘게 끝나지 않음`); break; }
+    }
+  }
+  console.log(`끝. 결과 폴더: ${OUT}`); process.exit(0);
 }
 
 try { await j('/system_stats'); } catch { console.log(`✗ ComfyUI(${URL0})에 연결되지 않습니다. 바탕화면 'CanAG ComfyUI 켜기'로 켠 뒤 다시 실행해 주세요.`); process.exit(1); }
