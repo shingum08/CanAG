@@ -230,6 +230,24 @@ D.k10 = () => {
   return { bg: '#fff1e0', body: svg(bg + ball + stool) + fig + place('k10', t, 0, 40, 1024) + info + f('grunge') + vign(.3, '#5a0a3a') };
 };
 
+// g01 (12/16 시험) — ComfyUI 4차 글자(햄버거 배치 + 원본 느낌 IP-Adapter)로 만든 포스터. 원본을 참고로 그린 글자라 시안 창고에 넣지 않는다(쓸 만한지 판단용).
+// 구조: 거꾸로 선 브레이커의 손이 제목(GROUND = 바닥)을 짚는다. 제목이 무대 바닥 역할, 오른쪽 빈 곳에 큰 날짜.
+D.g01 = () => {
+  const tsrc = path.join(ROOT, 'workspace/comfy/design', (process.env.G01 || 'depth06-ip08-s1') + '-title.png');
+  const f = fx('g01', { bar: [{ pts: [[560, 1330], [800, 1300], [1060, 1262]], w: 70, color: '#d8321c', dry: .35, seed: 21 }, { pts: [[-40, 1420], [200, 1398]], w: 44, color: '#d8321c', dry: .5, seed: 22 }], ...grunge(91, '#c9d3e0') });
+  const bg = `<defs><radialGradient id="spG" cx=".42" cy=".38" r=".75"><stop offset="0" stop-color="#3b4658"/><stop offset=".55" stop-color="#1d2430"/><stop offset="1" stop-color="#0c0f15"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#spG)"/>`;
+  const sc = 1.16, hx = 505, hy = 906, L = 380 - hx * sc, Tp = 1142 - hy * sc; // 상자를 지운 오림(break-cut-g01), 손바닥이 R 윗면을 짚게
+  const fig = img(ph('break-cut-g01.png'), `left:${L}px;top:${Tp}px;width:${911 * sc}px`, '거꾸로 한 손으로 선 브레이커');
+  const info = T(`left:40px;top:36px;color:#c9d3e0;font:700 26px ${MONO};letter-spacing:.08em`, 'BREAKING 1:1 BATTLE')
+    + T(`right:40px;top:36px;color:#ff6a4a;font:700 26px ${MONO};letter-spacing:.08em`, 'VOL.03')
+    + T(`right:44px;top:330px;text-align:right;color:#f1e6d2;font:400 150px/0.95 ${KO}`, '01.17')
+    + T(`right:44px;top:478px;text-align:right;color:#ff6a4a;font:400 64px ${KO}`, '토 17:00')
+    + T(`right:44px;top:570px;text-align:right;color:#f1e6d2;font:400 46px/1.25 ${KO}`, '성수 언더스테이지<br>B1 원형 무대')
+    + T(`right:44px;top:720px;text-align:right;color:#c9d3e0;font:400 46px/1.25 ${KO}`, '바닥을 지배하는 자가<br>이긴다')
+    + T(`left:40px;top:1440px;color:#c9d3e0;font:700 26px ${MONO};letter-spacing:.06em`, 'DJ · MC · JUDGE ×3 / ENTRY ₩10,000');
+  return { bg: '#0c0f15', body: svg(bg) + f('bar') + place('g01', tsrc, 12, 1100, 1000) + fig + info + f('grunge') + vign(.55, '#05070a') };
+};
+
 const only = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1].split(',') : Object.keys(D);
 const { srv, base } = await serve(); const b = await openBrowser();
 for (const id of only) {
@@ -240,7 +258,7 @@ for (const id of only) {
   // 지킬 곳(제목 자리) → 종이 질감은 약하게
   const prot = path.join(OUT, id + '-protect.png');
   py(['-c', `import cv2,numpy as np,json,sys\nP=json.loads(sys.argv[1]); m=np.zeros((${H},${W}),np.uint8)\nfor s,l,t,w,r in P:\n  a=cv2.imread(s,cv2.IMREAD_UNCHANGED)[...,3]; h=int(a.shape[0]*w/a.shape[1]); a=cv2.resize(a,(int(w),h)); c=np.zeros((${H},${W}),np.uint8)\n  x0,y0=int(l),int(t); xa,ya=max(0,x0),max(0,y0); xb,yb=min(${W},x0+a.shape[1]),min(${H},y0+h)\n  if xb>xa and yb>ya: c[ya:yb,xa:xb]=a[ya-y0:yb-y0,xa-x0:xb-x0]\n  if r: M=cv2.getRotationMatrix2D((x0+a.shape[1]/2,y0+h/2),-r,1); c=cv2.warpAffine(c,M,(${W},${H}))\n  m=np.maximum(m,c)\ncv2.imwrite(sys.argv[2],cv2.dilate(m,np.ones((7,7),np.uint8)))`, JSON.stringify(PROT[id] || []), prot]);
-  py(['scripts/street/texturize.py', raw, path.join(OUT, id + '.png'), '--paper', '.12', '--stamps', '14', '--seed', String(id.slice(1) * 7), '--protect', prot]);
+  py(['scripts/street/texturize.py', raw, path.join(OUT, id + '.png'), '--paper', '.12', '--stamps', '14', '--seed', String(id.slice(1) * 7 + (id[0] === 'g' ? 101 : 0)), '--protect', prot]);
   console.log('ok', id);
 }
 await b.close(); srv.close();
