@@ -94,7 +94,7 @@ if (process.argv.includes('--flux')) {
       3: { class_type: 'ConditioningZeroOut', inputs: { conditioning: ['2', 0] } }, // schnell은 부정어를 안 씀
       4: { class_type: 'EmptySD3LatentImage', inputs: { width: W, height: H, batch_size: 1 } },
       5: { class_type: 'KSampler', inputs: { model: ['1', 0], seed, steps: 4, cfg: 1, sampler_name: 'euler', scheduler: 'simple', positive: ['2', 0], negative: ['3', 0], latent_image: ['4', 0], denoise: 1 } },
-      6: { class_type: 'VAEDecodeTiled', inputs: { samples: ['5', 0], vae: ['1', 2], tile_size: 512, overlap: 64, temporal_size: 64, temporal_overlap: 8 } },
+      6: { class_type: 'VAEDecode', inputs: { samples: ['5', 0], vae: ['1', 2] } }, // FLUX는 한 번에 풀기(12/16 나눠 풀기에서 멈춤)
       7: { class_type: 'SaveImage', inputs: { images: ['6', 0], filename_prefix: prefix } },
     };
     if (img) { g[8] = { class_type: 'LoadImage', inputs: { image: img } }; g[9] = { class_type: 'ImageScale', inputs: { image: ['8', 0], upscale_method: 'lanczos', width: W, height: H, crop: 'disabled' } };
