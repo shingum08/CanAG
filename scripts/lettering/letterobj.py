@@ -96,10 +96,10 @@ def mug():
     # 손잡이 = 오른쪽 끝에 닿은 글자 획에서 뻗어 나옴
     xe = int(cx + R - 3); rs = runs(a[:, xe - 2], 0.5, 12)
     rs = [q for q in rs if ytop + 30 < q[0] < ybot - 60]
-    # 운영자(23:11): 손잡이 위쪽은 둘째 줄 받침(ㄹ)에, 아래쪽은 셋째 줄 ㅇ에 — 줄 높이로 고른다
+    # 운영자(23:13): 손잡이는 첫 줄 '한'의 ㅏ 곁가지에서 둘째 줄 '를'의 받침 ㄹ(윗획)으로
     Hb = ybot - ytop; mid = lambda q: (q[0] + q[1]) / 2
-    up = ([q for q in rs if ytop + 0.45 * Hb < mid(q) < ytop + 0.68 * Hb] or rs[:1])[0]  # ㄹ의 맨 위 획
-    lo = ([q for q in rs if mid(up) + 0.18 * Hb < mid(q) < ytop + 0.9 * Hb] or rs[-1:])[-1]  # ㅇ의 아래쪽
+    up = ([q for q in rs if ytop + 0.05 * Hb < mid(q) < ytop + 0.33 * Hb] or rs[:1])[0]
+    lo = ([q for q in rs if ytop + 0.45 * Hb < mid(q) < ytop + 0.68 * Hb] or rs[-1:])[0]
     print('손잡이 자리', up, lo)
     wdt = int(np.clip(np.median([q[1] - q[0] for q in rs]) * 1.05, 26, 60))
     y1, y2 = (up[0] + up[1]) / 2, (lo[0] + lo[1]) / 2
