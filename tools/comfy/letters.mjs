@@ -112,7 +112,7 @@ if (process.argv.includes('--flux')) {
     jobs.length = 0; const ws = arg('word', 'VERY GOOD').split(',');
     for (const w of ws) for (const s2 of seeds) jobs.push(['shape', F.shapes.replace('{word}', w.trim()), s2, '', w.trim().toLowerCase().replace(/[^a-z0-9]+/g, '')]);
   }
-  const todo = only.length ? jobs.filter((x) => only.includes(x[0])) : jobs; jobs.length = 0; jobs.push(...todo);
+  const todo = only.length ? jobs.filter((x) => only.includes(x[0])) : [...jobs]; jobs.length = 0; jobs.push(...todo); // 12/16: [...jobs] 복사 — 그냥 jobs면 함께 비워져 0장
   let k = 0;
   for (const [kind, text, s, img, wid] of jobs) {
     const name = (kind === 'shape' ? `${wid}-shape` : kind === 'newimg' ? `${NAME}-flux` : `ground-flux-${kind}`) + `-s${s}`; k++;
