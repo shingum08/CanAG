@@ -80,7 +80,7 @@ function t3({ bg, ink, top, krBig, enBig, dateTop, info, info2, dateMid }) {
   o += block(700, 1150, info2);
   o += line(SANS, dateMid, 40, 1100, 19, `fill="${ink}"`, 'start', 1);
   // 가는 십자선 + 네 갈래 별
-  o += `<g stroke="${ink}" stroke-width="1.6"><line x1="190" y1="600" x2="190" y2="960"/><line x1="40" y1="820" x2="420" y2="820"/><line x1="190" y1="1160" x2="190" y2="1420"/><line x1="140" y1="1260" x2="660" y2="1260"/></g>`;
+  o += `<g stroke="${ink}" stroke-width="1.6"><line x1="190" y1="600" x2="190" y2="960"/><line x1="40" y1="820" x2="420" y2="820"/><line x1="190" y1="1160" x2="190" y2="1360"/><line x1="140" y1="1260" x2="660" y2="1260"/></g>`;
   o += star4(190, 820, 26, ink) + star4(190, 1260, 26, ink);
   // 아래: 한글 큰 글자(왼쪽) + 영문 거대 세리프(오른쪽 끝에서 잘림)
   o += txt('NanumMyeongjo-ExtraBold', krBig[0], 30, 1395, 300, 92, `fill="${ink}"`, 'fill', 0, 1.3);
@@ -173,6 +173,10 @@ const D = {
     dateTop: '02.06.2027     토요일     SATURDAY     05:30', dateMid: '02.07.2027     일요일     SUNDAY     05:30',
     info: [['장소', '서촌 작은 홀 2층\nSEOCHON SMALL HALL'], ['연주', '한소리 · 이도윤\nHAN SORI · LEE DOYUN'], ['곡목', '사티 짐노페디 · 쇼팽 야상곡\nSATIE · CHOPIN NOCTURNES'], ['입장', '사전 예약 2만 원\nPRE-BOOK 20,000 KRW']],
     info2: [['장소', '같은 곳\nSAME VENUE'], ['연주', '김하람 솔로\nKIM HARAM SOLO'], ['입장', '현장 2만5천 원\nDOOR 25,000 KRW']] }),
+  't3c-lecture': () => t3({ bg: '#edeff2', ink: '#1c2f8f', top: ['NIGHT', 'TALKS'], krBig: ['한밤의', '강연'], enBig: ['LATE', 'LECTURE'],
+    dateTop: '11.12.2027     금요일     FRIDAY     22:00', dateMid: '11.19.2027     금요일     FRIDAY     22:00',
+    info: [['장소', '연남동 지하 극장\nYEONNAM UNDERGROUND'], ['연사', '우주 · 바다 · 잠의 과학\nSPACE · SEA · SLEEP'], ['진행', '서다인\nSEO DAIN'], ['입장', '1만 원 · 음료 포함\n10,000 KRW WITH A DRINK']],
+    info2: [['연사', '정윤재 해양학자\nJUNG YUNJAE, OCEANOGRAPHER'], ['주제', '깊은 바다의 밤\nNIGHT IN THE DEEP SEA'], ['입장', '1만 원\n10,000 KRW']] }),
   't3b-paper': () => t3({ bg: '#f1ebe0', ink: '#8e1b1b', top: ['PAPER', 'CUTS'], krBig: ['종이의', '시간'], enBig: ['OPEN', 'STUDIO'],
     dateTop: '04.10–04.25.2027     화–일     TUE–SUN     11:00', dateMid: '매주 토요일     SATURDAYS     14:00 워크숍',
     info: [['장소', '성수동 공방 거리 17\nSEONGSU WORKSHOP ROW 17'], ['작가', '오지민 · 류세아 · 박노을\nOH JIMIN · RYU SEA · PARK NOEUL'], ['내용', '종이 접기 · 오리기 · 제본\nFOLD · CUT · BIND'], ['입장', '무료\nFREE ENTRY']],
