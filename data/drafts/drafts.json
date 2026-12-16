@@ -968,6 +968,32 @@
    "img": "workspace/lettering/t4v3-balloon.png",
    "ratio": "3/4",
    "stage": "참고 시안 기법 응용"
+  },
+  {
+   "id": "t6-records",
+   "pin": "lettering-refs-1216",
+   "design": "T6 거친 인쇄 콜라주 타이포(오르막 줄, 강조 낱말 형광 + 고른 글자 옆면, 붓 한 글자)",
+   "grade": "OK",
+   "theme": "record-store-guide",
+   "lang": "en",
+   "recipe": "python3 scripts/lettering/collage.py en",
+   "approved": "2026-12-16 운영자(\"오 매우 좋다~\")",
+   "img": "workspace/lettering/t6-records.png",
+   "ratio": "3/4",
+   "stage": "참고 시안 기법 응용"
+  },
+  {
+   "id": "t6-market",
+   "pin": "lettering-refs-1216",
+   "design": "T6 거친 인쇄 콜라주 타이포(오르막 줄, 강조 낱말 형광 + 고른 글자 옆면, 붓 한 글자)",
+   "grade": "OK",
+   "theme": "night-market-walk",
+   "lang": "ko",
+   "recipe": "python3 scripts/lettering/collage.py ko",
+   "approved": "2026-12-16 운영자(\"오 매우 좋다~\")",
+   "img": "workspace/lettering/t6-market.png",
+   "ratio": "3/4",
+   "stage": "참고 시안 기법 응용"
   }
  ],
  "artifact": {
