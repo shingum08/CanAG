@@ -8,6 +8,7 @@
 //   node tools/comfy/letters.mjs --flux              FLUX.1 schnell: '멋지게'(plain) vs 핀 규칙(rules) vs 밑그림 덧그리기(rulesimg·handimg·replicaimg) × 시드 1,2,3
 //   node tools/comfy/letters.mjs --flux --only handimg,replicaimg   밑그림 덧그리기만
 //   node tools/comfy/letters.mjs --flux --img workspace/comfy/letters/verygood-gz.png --word "VERY GOOD" [--denoise 0.6]   새 단어 밑그림 덧그리기
+//   node tools/comfy/letters.mjs --flux --shapes --word "VERY GOOD,KNOCK OUT,RIDE ON" --seeds 1,2,3,4,5,6   글자 모양만(크림+검정 테두리) → 클라우드에서 떼어 핀2 규칙 밑그림
 //   node tools/comfy/letters.mjs --test5             5차: 꽉 찬 안내 그림(원본에서 잰 글자 자리, fillguide.py) + 원본 느낌, 1344×640
 //   node tools/comfy/letters.mjs --test6             6차: 핀2 따라 그리기(88점) 제목을 밑그림으로(ground-replica.png 덧그리기, ground-orig-*.png 안내) — 공부용
 //   node tools/comfy/letters.mjs --seeds 1,2          단어 전부(기본 조합)
@@ -90,8 +91,8 @@ if (process.argv.includes('--flux')) {
   // 새 단어 밑그림: --img workspace/comfy/letters/verygood-gz.png --word "VERY GOOD" (원본에 없는 단어 시험)
   const IMG = arg('img', ''); const WORD = arg('word', 'GROUND'); const NAME = arg('name', path.basename(IMG || 'ground', '.png'));
   if (IMG) { const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(path.resolve(ROOT, IMG))]), 'canag-letter-' + path.basename(IMG)); fd.append('overwrite', 'true'); starts.newimg = (await j('/upload/image', { method: 'POST', body: fd })).name; }
-  const fg = (text, seed, prefix, img) => {
-    const [W, H] = img && !img.includes('render-h') ? C.fill.size : C.size; // 밑그림은 1344×640 틀
+  const fg = (text, seed, prefix, img, size) => {
+    const [W, H] = size || (img && !img.includes('render-h') ? C.fill.size : C.size); // 밑그림은 1344×640 틀
     const g = {
       1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: F.ckpt } },
       2: { class_type: 'CLIPTextEncode', inputs: { text, clip: ['1', 1] } },
@@ -107,11 +108,15 @@ if (process.argv.includes('--flux')) {
   };
   const jobs = [];
   for (const s of seeds) { jobs.push(['plain', F.plain, s, '']); jobs.push(['rules', F.rules, s, '']); for (const [k, n] of Object.entries(starts)) if (IMG ? k === 'newimg' : true) jobs.push([k, F.rules.replaceAll('"GROUND"', `"${WORD}"`).replace('The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them', 'the first letter of each word is the biggest and frames the word, the other letters are squeezed beside it'), s, n]); if (IMG) { jobs.length = 0; for (const s2 of seeds) jobs.push(['newimg', F.rules.replaceAll('"GROUND"', `"${WORD}"`).replace('The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them', 'the first letter of each word is the biggest and frames the word, the other letters are squeezed beside it'), s2, starts.newimg]); break; } }
+  if (process.argv.includes('--shapes')) { // 글자 모양만(12/16): 단어마다 시드 여러 개
+    jobs.length = 0; const ws = arg('word', 'VERY GOOD').split(',');
+    for (const w of ws) for (const s2 of seeds) jobs.push(['shape', F.shapes.replace('{word}', w.trim()), s2, '', w.trim().toLowerCase().replace(/[^a-z0-9]+/g, '')]);
+  }
   const todo = only.length ? jobs.filter((x) => only.includes(x[0])) : jobs; jobs.length = 0; jobs.push(...todo);
   let k = 0;
-  for (const [kind, text, s, img] of jobs) {
-    const name = (kind === 'newimg' ? `${NAME}-flux` : `ground-flux-${kind}`) + `-s${s}`; k++;
-    const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: fg(text, s, 'canag-letters/' + name, img), client_id: 'canag' }) });
+  for (const [kind, text, s, img, wid] of jobs) {
+    const name = (kind === 'shape' ? `${wid}-shape` : kind === 'newimg' ? `${NAME}-flux` : `ground-flux-${kind}`) + `-s${s}`; k++;
+    const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: fg(text, s, 'canag-letters/' + name, img, kind === 'shape' ? F.shapes_size : null), client_id: 'canag' }) });
     const t0 = Date.now();
     for (;;) {
       await new Promise((r) => setTimeout(r, 1500));

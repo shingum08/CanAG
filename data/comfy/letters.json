@@ -235,7 +235,13 @@
   "ckpt": "flux1-schnell-fp8.safetensors",
   "plain": "the word \"GROUND\" in cool graffiti lettering",
   "rules": "the word \"GROUND\" as a hand-painted graffiti poster title. Letterforms are clean and solid with straight confident strokes and sharp angular cuts, only the outer edges are rough and painterly. The big G on the left and the D on the right frame the word like burger buns, the middle letters R O U N are squeezed between them, all letters share one center line, the whole word tilts slightly up to the right. Cream off-white letter fill with subtle paper texture, thin black outline separating overlapping letters, letters cast small shadows on each other, thick red-orange 3d block extrusion, a bold red brush stroke bar sweeping behind the right end. Plain light grey background, nothing else.",
-  "img_denoise": 0.8
+  "img_denoise": 0.8,
+  "shapes": "the words \"{word}\" written as one line of hand-painted graffiti poster lettering. Huge fat heavy capital letters with very thick stems and small counters, clean solid letterforms with straight confident strokes and sharp angular cuts, each letter overlaps the next one, the first letter of each word is bigger, all letters share one center line, the whole line tilts slightly up to the right, the letters fill the whole image edge to edge with almost no empty space between them. Flat cream off-white letter fill, thick black outline around every letter, black outline separating overlapping letters. No 3d, no shadow, no color, no texture, no decoration, no other text. Plain white background, nothing else.",
+  "shapes_size": [
+   1536,
+   640
+  ],
+  "_설명_shapes": "12/16 오후: 글자 모양만 FLUX로(크림 채움+검정 테두리, 흰 바탕). 테두리가 글자를 갈라 주므로 클라우드에서 글자마다 떼어 핀2 규칙(겹침·칠·//·밑줄)으로 밑그림 → FLUX 덧그리기. letters.mjs --flux --shapes --word \"VERY GOOD,KNOCK OUT,RIDE ON\""
  },
  "fill": {
   "_설명": "12/16 운영자: '원본 글자의 크기·위치·디자인을 먼저 분석해 밑바탕에 그려 놓고 색칠해야 하는데, 왜 글자를 작게 그려 놓고 빈칸을 칠하나' → 안내 그림을 원본 제목처럼 화면을 꽉 채운다. 상자는 핀2 원본에서 잰 글자 자리(숫자), 글자 모양은 글꼴. 앞 글자일수록 밝게(깊이 = 앞뒤 겹침).",
