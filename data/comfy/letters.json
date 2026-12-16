@@ -107,6 +107,32 @@
     "end": 0.6,
     "style": 0.8
    }
+  ],
+  "_설명6": "6차(12/16 14:40): 운영자 '밑그림은 왜 어제 원본을 베낀 느낌(88점 따라 그리기)을 그대로 안 쓰나' → (a) 따라 그리기 88점 제목을 출발 그림으로 덧그리기, (b) 원본에서 뗀 글자 모양 그대로 안내 그림. 원본 글자 모양이라 공부용(GROUND 비교)에만.",
+  "ground6": [
+   {
+    "mode": "img2img",
+    "src": "replica",
+    "guide": "fill",
+    "denoise": 0.35,
+    "tile": 0.5,
+    "style": 0.8
+   },
+   {
+    "mode": "img2img",
+    "src": "replica",
+    "guide": "fill",
+    "denoise": 0.5,
+    "tile": 0.45,
+    "style": 0.8
+   },
+   {
+    "guide": "orig",
+    "type": "depth",
+    "strength": 0.65,
+    "end": 0.7,
+    "style": 0.8
+   }
   ]
  },
  "words": [
