@@ -1,5 +1,13 @@
 # CHANGELOG
 
+
+## 12/16 (4) 새 단어 제목 = FLUX 글자 모양 + 핀2 규칙 밑그림 + FLUX 덧칠
+- 운영자: 목표는 픽셀 재현이 아니라 '템플릿을 읽고 새 내용에 응용해 디자인 가치를 내는 것'. 핀2 글자 재사용은 복사라 금지, 원본에 없는 단어 3개(VERY GOOD·KNOCK OUT·RIDE ON)로 검증.
+- 1단계 `letters.mjs --flux --shapes`: FLUX가 글자 모양만(크림+검정 테두리, 흰 바탕, 꽉 채움). 18장 중 철자 맞음 VERY GOOD 4/6, KNOCK OUT 3/6, RIDE ON 4/6. 글자가 굵고 서로 붙어 공간을 채움(어제 지적 해결).
+- 2단계 `scripts/street/shapetitle.py`: 검정 테두리 안 크림 덩어리를 씨앗으로 글자마다 떼기 → 둘째 단어를 밀어 // 자리 → 핀2 규칙(크림/주황, //, 밑줄 막대, 입체)으로 mappedtitle 렌더 → 1344×640 파랑 벽 밑그림. 칠 색은 workspace/street/gz-style.json(git 제외).
+- 3단계 `letters.mjs --flux --img ... --prompt paint --denoise 0.55|0.7`: FLUX 덧칠. 0.7이 손맛·질감이 더 좋음. 남은 흠: VERY의 E가 F처럼 끊김(FLUX 모양 단계 s4의 흠 — 다른 시드로), 가끔 작은 가짜 서명 글씨.
+- 고친 버그: letters.mjs `--only` 없이 돌리면 작업 목록이 비워져 0장.
+
 ## 12/16 (3) 손으로 그린 제목 글자 = ComfyUI로 (운영자: "필요한 프로그램이 있으면 써라")
 - 반성: 12/14에 ComfyUI 재질 글자 도구를 만들었고 12/15에 "붓 제목은 글꼴로 안 나옴 → ComfyUI"라고 적어 두고도, 핀 공부·포스터 10장에서 글꼴 깎기만 붙잡았다.
 - `tools/comfy/lettermasks.py`: 단어마다 ControlNet 안내 그림(검은 바탕 흰 글자, 높이 고르게, 살짝 겹침, ±3°). depth용(흐림)·canny용(윤곽).
