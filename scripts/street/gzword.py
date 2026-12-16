@@ -7,18 +7,50 @@
 import json, os, subprocess, sys
 import numpy as np, cv2
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..'))
-w1, w2, out = sys.argv[1], sys.argv[2], sys.argv[3]; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+w1, w2, out = sys.argv[1], sys.argv[2], sys.argv[3]; WEIGHT = sys.argv[4] if len(sys.argv) > 4 else 'auto'  # 붓 굵기(글자 높이 대비). 12/16 운영자: 너무 얇다 → .26에서 .4로; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
 L = json.load(open(os.path.join(ROOT, 'data/street/gz-layout.json'))); W, H = L['W'], L['H']
 tmp = out + '-glyphs'; os.makedirs(tmp, exist_ok=True)
 src = open(os.path.join(ROOT, 'scripts/street/brushtitle.py'), encoding='utf-8').read(); a0 = src.index('HAND = {'); b0 = src.index('\n}', a0)
 HAND = eval(src[a0 + 7:b0 + 2])
 
+def runs(row):
+    r, st = [], None
+    for i, v in enumerate(row):
+        if v and st is None: st = i
+        if not v and st is not None: r.append((st, i - st)); st = None
+    if st is not None: r.append((st, len(row) - st))
+    return r
+def weight_of(g):
+    """가로 줄 9개: 크림이 글자 폭에서 차지하는 비율(중앙값), 줄기 두께/높이(중앙값)"""
+    h = g.shape[0]; fill, ws = [], []
+    for f in np.linspace(.3, .7, 9):
+        rr = [(a_, w_) for a_, w_ in runs(g[int(h * f)] > 0) if w_ > 2]
+        ws += [w_ for _, w_ in rr]
+        if len(rr) >= 2: fill.append(sum(w_ for _, w_ in rr) / (rr[-1][0] + rr[-1][1] - rr[0][0]))
+    return (float(np.median(fill)) if fill else None), (float(np.median(ws)) / h if ws else 0)
 def glyph(ch):
+    T = L.get('weight_target')
+    if not T or WEIGHT != 'auto': return glyph_w(ch, WEIGHT)
+    def open_area(g):  # 구멍·입 벌린 곳 넓이(볼록 껍질 - 글자): 붓을 굵혀도 이게 반 아래로 줄면 글자가 막혀 못 읽음(G가 덩어리, 12/16)
+        cs, _ = cv2.findContours(g, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE); hull = cv2.convexHull(np.vstack(cs))
+        hm = np.zeros_like(g); cv2.fillPoly(hm, [hull], 255); return ((hm > 0) & (g == 0)).sum() / max(1, (hm > 0).sum())
+    base = open_area(glyph_w(ch, '0.26'))
+    best = None
+    for wv in T['weights']:  # 원본 굵기에 가장 가까운 붓 굵기(구멍 있는 줄이 없으면 줄기 두께로만)
+        g = glyph_w(ch, str(wv)); am = T.get('aspect_max')
+        if am and g.shape[1] / g.shape[0] > am: g = (cv2.resize(g, (int(g.shape[0] * am), g.shape[0]), interpolation=cv2.INTER_AREA) > 127).astype(np.uint8) * 255
+        fl, sm = weight_of(g)
+        if open_area(g) < base * .75: continue  # 읽히는 게 먼저
+        cost = (abs(fl - T['fill']) if fl is not None else 0) + max(0, sm - T['stem_max']) * 3 + (abs(sm - .19) if fl is None else 0)
+        if best is None or cost < best[0]: best = (cost, g, wv, fl, sm)
+    print(f'  {ch}: 붓 {best[2]} → 가로 비율 {best[3] and round(best[3], 2)}, 줄기/높이 {round(best[4], 3)}')
+    return best[1]
+def glyph_w(ch, WEIGHT):
     key = ch + '_gz' if ch + '_gz' in HAND else ch
-    f = os.path.join(tmp, key + '.png')
+    f = os.path.join(tmp, f'{key}-{WEIGHT}.png')
     if not os.path.exists(f):
         subprocess.run(['python3', os.path.join(ROOT, 'scripts/street/brushtitle.py'), '--text', ch, '--glyph', key, '--flat', '--width', '600',
-                        '--fill', '#ffffff', '--ink', '#000000', '--weight', '.26', '--jitter', '0', '--out', f], check=True, capture_output=True)
+                        '--fill', '#ffffff', '--ink', '#000000', '--weight', WEIGHT, '--jitter', '0', '--out', f], check=True, capture_output=True)
     im = cv2.imread(f, cv2.IMREAD_UNCHANGED); g = ((im[..., 3] > 100) & (im[..., :3].min(2) > 150)).astype(np.uint8) * 255  # 흰 채움만(검정 테두리·구멍 빼고)
     g = cv2.morphologyEx(g, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)); ys, xs = np.nonzero(g)
     return g[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
