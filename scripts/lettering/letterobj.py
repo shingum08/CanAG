@@ -96,10 +96,14 @@ def mug():
     # 손잡이 = 오른쪽 끝에 닿은 글자 획에서 뻗어 나옴
     xe = int(cx + R - 3); rs = runs(a[:, xe - 2], 0.5, 12)
     rs = [q for q in rs if ytop + 30 < q[0] < ybot - 60]
-    up, lo = rs[0], next((q for q in reversed(rs) if q[0] - rs[0][1] > 160), rs[-1])
-    wdt = min(up[1] - up[0], lo[1] - lo[0], 70)
+    # 운영자(23:11): 손잡이 위쪽은 둘째 줄 받침(ㄹ)에, 아래쪽은 셋째 줄 ㅇ에 — 줄 높이로 고른다
+    Hb = ybot - ytop; mid = lambda q: (q[0] + q[1]) / 2
+    up = ([q for q in rs if ytop + 0.45 * Hb < mid(q) < ytop + 0.68 * Hb] or rs[:1])[0]  # ㄹ의 맨 위 획
+    lo = ([q for q in rs if mid(up) + 0.18 * Hb < mid(q) < ytop + 0.9 * Hb] or rs[-1:])[-1]  # ㅇ의 아래쪽
+    print('손잡이 자리', up, lo)
+    wdt = int(np.clip(np.median([q[1] - q[0] for q in rs]) * 1.05, 26, 60))
     y1, y2 = (up[0] + up[1]) / 2, (lo[0] + lo[1]) / 2
-    pts = bez(np.array([xe - 20, y1]), np.array([xe + 230, y1 - 40]), np.array([xe + 240, y2 + 20]), np.array([xe - 20, y2]))
+    k = max(170, min(240, (y2 - y1) * 1.15)); pts = bez(np.array([xe - 20, y1]), np.array([xe + k, y1 - 30]), np.array([xe + k, y2 + 30]), np.array([xe - 20, y2]))
     tube(cv, pts, wdt, cream)
     # 김
     for k, dx in enumerate((-80, 10, 100)):

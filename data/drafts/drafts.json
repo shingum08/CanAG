@@ -153,7 +153,10 @@
     "글자를 '조립'하는 기법(잘라 내기·정보 격자·줄 꽉 맞추기·모양 채우기)은 그림 AI 없이 코드로 된다 — 한 시간에 10장",
     "T3(잘린 거대 세리프 + 정보 격자)는 그대로 템플릿: 글꼴(고대비 세리프)이 원본 성격과 맞아서",
     "글꼴을 늘리고 줄여 칸에 맞추기만 하면(T1 Rubik Mono 늘리기, T5 Anton) 평범한 글꼴 느낌이 남는다 → 글자 모양 자체를 디자인해야 한다",
-    "모양을 채운 글자(T4)는 그릇의 입체감(명암·곡면을 따라 휘는 글자·테두리 두께·그림자)이 있어야 산다"
+    "모양을 채운 글자(T4)는 그릇의 입체감(명암·곡면을 따라 휘는 글자·테두리 두께·그림자)이 있어야 산다",
+    "모양을 채운 글자는 그릇을 따로 그리지 않는다: 글자 덩어리가 곧 사물, 가장자리 획 = 윤곽선, 글자 사이 틈 = 배경",
+    "한 획이 뻗어 사물의 부분이 된다(머그 손잡이, 열기구 줄). 어느 획을 쓸지는 모양이 어울리는 자모로 — 둘째 줄 받침 ㄹ의 윗획에서 셋째 줄 ㅇ으로(운영자 23:11, ㅏ와 ㅇ을 잇는 것보다 자연스러움)",
+    "입체감은 글자 자체에: 곡면을 따라 휘고 법선 명암 + 바닥 그림자"
    ]
   }
  ],
@@ -924,6 +927,45 @@
    "recipe": "node scripts/lettering/designs.mjs t3c-lecture",
    "approved": "",
    "img": "workspace/lettering/t3c-lecture.png",
+   "ratio": "3/4",
+   "stage": "참고 시안 기법 응용"
+  },
+  {
+   "id": "t4v2-can",
+   "pin": "lettering-refs-1216",
+   "design": "T4 2판 그릇 + 곡면에 감싼 글자(캔)",
+   "grade": "OK",
+   "theme": "summer-soda",
+   "lang": "ko",
+   "recipe": "python3 scripts/lettering/vessel.py can",
+   "approved": "2026-12-16 운영자(\"비슷하다~ 풍선도 너무 좋아, 캔 폰트 버전과 이거 둘 다 저장하자\")",
+   "img": "workspace/lettering/t4v2-can.png",
+   "ratio": "3/4",
+   "stage": "참고 시안 기법 응용"
+  },
+  {
+   "id": "t4v3-mug",
+   "pin": "lettering-refs-1216",
+   "design": "T4 3판 글자가 곧 사물(머그, 손잡이 = ㄹ에서 ㅇ으로 이어진 획)",
+   "grade": "OK",
+   "theme": "winter-cafe",
+   "lang": "ko",
+   "recipe": "python3 scripts/lettering/letterobj.py mug",
+   "approved": "2026-12-16 운영자(\"비슷하다~ 풍선도 너무 좋아, 캔 폰트 버전과 이거 둘 다 저장하자\")",
+   "img": "workspace/lettering/t4v3-mug.png",
+   "ratio": "3/4",
+   "stage": "참고 시안 기법 응용"
+  },
+  {
+   "id": "t4v3-balloon",
+   "pin": "lettering-refs-1216",
+   "design": "T4 3판 글자가 곧 사물(열기구, 바구니 줄 = 아래 획)",
+   "grade": "OK",
+   "theme": "travel-photo-exhibition",
+   "lang": "ko",
+   "recipe": "python3 scripts/lettering/letterobj.py balloon",
+   "approved": "2026-12-16 운영자(\"비슷하다~ 풍선도 너무 좋아, 캔 폰트 버전과 이거 둘 다 저장하자\")",
+   "img": "workspace/lettering/t4v3-balloon.png",
    "ratio": "3/4",
    "stage": "참고 시안 기법 응용"
   }
