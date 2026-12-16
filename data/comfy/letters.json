@@ -5,7 +5,7 @@
   832
  ],
  "prompt": "hand-drawn graffiti lettering of the word \"{word}\", chunky fat bubble-like hand-painted capital letters, heavy thick strokes, letters tightly packed and overlapping, {fill} letters with thick black outline, {side} 3d block extrusion and drop shadow, clean flat graphic illustration, sticker style, isolated on plain off-white background",
- "negative": "photo, photorealistic, realistic scene, blurry, thin letters, skinny letters, cursive script, handwriting, misspelled, extra letters, random text, watermark, logo, frame, border, gradient background, wall, bricks",
+ "negative": "photo, photorealistic, realistic scene, blurry, thin letters, skinny letters, cursive script, handwriting, misspelled, extra letters, random text, watermark, logo, frame, border, gradient background, wall, bricks, scattered shapes, debris, bubbles, floating fragments, background pattern, busy background",
  "tests": {
   "_설명": "첫 시험(GROUND): 어떤 조합이 원본처럼 손맛이 나면서 철자를 지키는지. depth=흐린 마스크(느슨하게), canny=윤곽(빡빡하게)",
   "ground": [
@@ -63,6 +63,27 @@
     "tile": 0.4,
     "style": 0.9
    }
+  ],
+  "_설명4": "4차(12/16 14:20): 운영자 — I는 G가 이유 없이 내려오고 R이 솟아 '눈 감고 쓴 글씨', G·H는 쓸 수 있는 범주. 원본은 햄버거처럼 G(가장 큼)와 D가 양 끝에서 ROUND를 감싸 누르는 구성, 크기 차이는 작지만 안정감. → 안내 그림: G 1.24·D 1.1·가운데 1.0, 모두 가운데 선 맞춤, 글자별 기울기 없앰, 단어 전체만 3° 오른쪽 위로. 배경 조각 없애기(negative).",
+  "ground4": [
+   {
+    "type": "depth",
+    "strength": 0.6,
+    "end": 0.65,
+    "style": 0.8
+   },
+   {
+    "type": "depth",
+    "strength": 0.6,
+    "end": 0.65,
+    "style": 1.0
+   },
+   {
+    "type": "depth",
+    "strength": 0.7,
+    "end": 0.7,
+    "style": 0.9
+   }
   ]
  },
  "words": [
@@ -72,7 +93,17 @@
    "font": "Knewave-Regular.ttf",
    "fill": "cream off-white",
    "side": "dark red",
-   "bold": 6
+   "bold": 6,
+   "heights": [
+    1.24,
+    1,
+    1,
+    1,
+    1,
+    1.1
+   ],
+   "rot": 0,
+   "tilt": 3
   },
   {
    "id": "k01",

@@ -4,7 +4,8 @@
 12/16 운영자: "폰트 디자인이 pin2 1차 수준도 안 된다 — 두께와 글자 간 높이의 조화가 중요". 원본을 재서 규칙으로(rhythm="pin2"):
   - 획 두께 ÷ 글자 높이 = 0.13~0.15 (원본 GROUND 0.153, ZERO 0.127). 뚱뚱하면(0.2~0.33) 둔하고 싸 보인다 → 글자마다 깎거나 불려서 맞춘다.
   - 라틴 글자는 길쭉하게: 폭 ÷ 높이 0.45~0.78 (원본). 한글은 0.8~0.9.
-  - 높이 리듬: 첫 글자 1.4배(아래로 0.3 늘어뜨림), 둘째 1.15배, 나머지는 1.0으로 고르게(±3%), 끝 글자 1.05.
+  - 높이 리듬(12/16 운영자 고침): "햄버거" — 양 끝 글자(G·D)가 빵, 가운데 글자는 그 안에 끼워진 속. 모든 글자는 같은 가운데 선에 맞춰 위아래로 고르게 늘어난다.
+    첫 글자만 아래로 늘어뜨리거나 둘째를 솟게 하면 "눈 감고 쓴 글씨"가 된다(탈락).
   - 겹침: 다음 글자 폭의 0.15~0.22. 둥근 글자(O·0·ㅇ이 든 글자) 하나는 0.5로 깊이 끼우고 앞뒤 글자 뒤로.
 예: python3 scripts/street/fontmasks.py title.json out  →  out.npz, out.spec.json
 title.json: {"W":1024,"H":420,"lines":[{"text":"KNOCK","font":"Knewave-Regular.ttf","h":150,"x":30,"base":300,"style":"a",
@@ -81,8 +82,8 @@ for li, L in enumerate(P['lines']):
             if prev_w is not None:
                 ov = L.get('deep', .32) if ci in tuck else L.get('overlap', .07 if hangul else .18) * (1 + rnd.uniform(-.2, .2))  # 한글은 가로획이 칸 끝까지 와서 조금만 겹친다
                 x -= gw * ov
-            drop = (hb * .3 if ci == 0 else 0) + hb * L.get('arc', 0) * ((ci - (n - 1) / 2) / max(1, n / 2)) ** 2
-            y = base - gh + drop - (hb * .06 if ci == 1 else 0)
+            drop = hb * L.get('arc', 0) * ((ci - (n - 1) / 2) / max(1, n / 2)) ** 2
+            y = base - gh + drop + (gh - hb) / 2  # 가운데 선 맞춤: 큰 글자는 위아래로 같이 늘어남(햄버거)
             m = np.zeros((H, W), np.uint8); stamp(m, g, x, y)
             k = f'L{li}_{ci}'
             if m.any():

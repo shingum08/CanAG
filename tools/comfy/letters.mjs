@@ -4,6 +4,7 @@
 //   node tools/comfy/letters.mjs --test              GROUND 하나를 세 가지 조합 × 시드 2 (6장, 첫 시험)
 //   node tools/comfy/letters.mjs --test2             2차: 우리 렌더(<id>-render.png) img2img 덧그리기 + 굵은 안내 그림
 //   node tools/comfy/letters.mjs --test3             3차: 원본 제목을 IP-Adapter 스타일 참고로(<id>-style.png, 따라 그리기 공부에만)
+//   node tools/comfy/letters.mjs --test4             4차: 햄버거 구성(G·D가 감싸고 가운데 선 맞춤) + 원본 느낌
 //   node tools/comfy/letters.mjs --seeds 1,2          단어 전부(기본 조합)
 //   node tools/comfy/letters.mjs --only k04,k09 --seeds 1,2,3
 // 결과: workspace/comfy/out/letters/<id>-<방식><세기>-s<시드>.png (git 제외)
@@ -18,7 +19,7 @@ if (!process.env.COMFY_URL) for (const u of ['http://127.0.0.1:8188', 'http://12
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 const C = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/letters.json'), 'utf8'));
 const SEEDS = arg('seeds', '1,2').split(',').map(Number);
-const TKEY = process.argv.includes('--test3') ? '3' : process.argv.includes('--test2') ? '2' : ''; const TEST = process.argv.includes('--test') || TKEY !== '';
+const TKEY = process.argv.includes('--test4') ? '4' : process.argv.includes('--test3') ? '3' : process.argv.includes('--test2') ? '2' : ''; const TEST = process.argv.includes('--test') || TKEY !== '';
 const only = arg('only', TEST ? 'ground' : '').split(',').filter(Boolean);
 const GUIDE = path.join(ROOT, 'workspace/comfy/letters'); const OUT = path.join(ROOT, 'workspace/comfy/out/letters'); fs.mkdirSync(OUT, { recursive: true });
 const j = async (p, o) => { const r = await fetch(URL0 + p, o); if (!r.ok) throw new Error(`${p} ${r.status} ${(await r.text()).slice(0, 400)}`); return r.json(); };

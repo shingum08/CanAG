@@ -15,23 +15,23 @@ def glyph(ch, font, px):
     ImageDraw.Draw(c).text((pad - bb[0], pad - bb[1]), ch, font=f, fill=255); g = np.array(c)
     ys, xs = np.nonzero(g > 127); return g[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
 
-def word(text, font, h, rnd):
+def word(text, font, h, rnd, heights=None, rot=3):
     gs = []
-    for ch in text:
-        g = glyph(ch, font, int(h * 1.4)); g = cv2.resize(g, (max(4, int(g.shape[1] * h / g.shape[0])), h))
-        a = rnd.uniform(-3, 3); p = h // 3; g = np.pad(g, p); M = cv2.getRotationMatrix2D((g.shape[1] / 2, g.shape[0] / 2), a, 1)
+    for ci, ch in enumerate(text):
+        hh = int(h * (heights[ci] if heights else 1)); g = glyph(ch, font, int(hh * 1.4)); g = cv2.resize(g, (max(4, int(g.shape[1] * hh / g.shape[0])), hh))
+        a = rnd.uniform(-rot, rot); p = h // 3; g = np.pad(g, p); M = cv2.getRotationMatrix2D((g.shape[1] / 2, g.shape[0] / 2), a, 1)
         g = cv2.warpAffine(g, M, (g.shape[1], g.shape[0])); ys, xs = np.nonzero(g > 127); gs.append(g[ys.min():ys.max() + 1, xs.min():xs.max() + 1])
     ov = .03 if any('가' <= c <= '힣' for c in text) else .1; wsum = sum(g.shape[1] for g in gs) - sum(g.shape[1] * ov for g in gs[1:])
     out = np.zeros((max(g.shape[0] for g in gs) + 10, int(wsum) + 10), np.uint8); x = 0
     for i, g in enumerate(gs):
         if i: x -= g.shape[1] * ov
-        y = (out.shape[0] - g.shape[0]) // 2 + rnd.randint(-h // 25, h // 25); y = max(0, min(out.shape[0] - g.shape[0], y))
+        y = (out.shape[0] - g.shape[0]) // 2 + (rnd.randint(-h // 25, h // 25) if rot else 0); y = max(0, min(out.shape[0] - g.shape[0], y))  # rot 0이면 가운데 선 맞춤(햄버거)
         sub = out[y:y + g.shape[0], int(x):int(x) + g.shape[1]]; np.maximum(sub, g[:, :sub.shape[1]], out=sub); x += g.shape[1]
     return out
 
 for w in C['words']:
     rnd = random.Random(7); lines = w['word'].split(' ')
-    rows = [word(t, w['font'], 300 if len(lines) == 1 else 230, rnd) for t in lines]
+    rows = [word(t, w['font'], 300 if len(lines) == 1 else 230, rnd, w.get('heights') if len(lines) == 1 else None, w.get('rot', 3)) for t in lines]
     canvas = np.zeros((H, W), np.uint8)
     s = min(W * .86 / max(r.shape[1] for r in rows), H * .8 / (sum(r.shape[0] for r in rows) - 8 * (len(rows) - 1)), 1.6)
     rows = [cv2.resize(r, (int(r.shape[1] * s), int(r.shape[0] * s))) for r in rows]
@@ -40,6 +40,7 @@ for w in C['words']:
         x = (W - r.shape[1]) // 2 + (int(W * .04) if i else -int(W * .04) if len(rows) > 1 else 0)
         x = max(0, min(W - r.shape[1], x)); sub = canvas[y:y + r.shape[0], x:x + r.shape[1]]; np.maximum(sub, r, out=sub); y += r.shape[0] - int(8 * s)
     m = (canvas > 127).astype(np.uint8) * 255
+    if w.get('tilt'): M = cv2.getRotationMatrix2D((W / 2, H / 2), w['tilt'], 1); m = cv2.warpAffine(m, M, (W, H))  # 단어 전체를 살짝 오른쪽 위로
     if w.get('bold'): m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * w['bold'] + 1,) * 2))  # 굵게(12/16 1차: 가늘고 속 빈 글씨)
     cv2.imwrite(os.path.join(OUT, w['id'] + '-depth.png'), cv2.GaussianBlur(cv2.dilate(m, np.ones((5, 5))), (0, 0), 9))
     cv2.imwrite(os.path.join(OUT, w['id'] + '-canny.png'), cv2.Canny(m, 50, 150))
