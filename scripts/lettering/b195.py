@@ -132,6 +132,33 @@ def t205(lang, seed=2):
     T(cv, KO(lang, 'and ask them loud', '크게 물어보기'), 1140, 1215, 34, '#ffffff', KO(lang, 'DMSerifDisplay-Italic', 'NanumMyeongjo-ExtraBold'), 'ra')
     grain(cv, 16); save(cv, f't205-acid-star-{lang}')
 
+def t205b(lang, seed=1):
+    """원본 핀(NEVER STOP COMPLAINING) 구성에 더 가깝게: 꽉 찬 길쭉한 분홍 제목 + 연기 바탕 + 부푼 크롬 별 + 두 색 입."""
+    M = '#ff3cdc'; cv = canvas('#0a0309')
+    smoke = cv2.GaussianBlur(noise(160, 4, 7), (0, 0), 10); paint(cv, np.clip(smoke - .35, 0, 1) * 1.1, '#6b0f5e'); paint(cv, np.clip(smoke - .7, 0, 1) * 1.6, '#b8209f')
+    r = np.random.default_rng(5)
+    for _ in range(26):
+        y = int(r.uniform(0, H)); h = int(r.uniform(2, 9)); paint(cv, rect(0, y, W, y + h) * float(r.uniform(.05, .25)), M)
+    f = KO(lang, 'Anton-Regular', 'BlackHanSans-Regular')
+    top = tm(KO(lang, 'NEVER STOP.', '멈추지 말고'), f, (20, 10, 1160, 400), 6); bot = tm(KO(lang, 'QUESTIONING', '질문하기'), f, (20, 1190, 1160, 400), 6)
+    tt = np.maximum(top, bot); tt = tt * (1 - (noise(2, 1, 9) > .82) * .7); paint(cv, tt, M)
+    pts = []
+    for k in range(10):
+        a = -math.pi / 2 + k / 10 * 2 * math.pi; rr = 500 if k % 2 == 0 else 270; pts.append((600 + rr * math.cos(a), 810 + rr * math.sin(a)))
+    star = poly(pts); star = crisp(cv2.GaussianBlur(cv2.dilate(star, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41))), (0, 0), 14), 6)
+    dist = cv2.distanceTransform((star > .5).astype(np.uint8), cv2.DIST_L2, 5); hm = np.sqrt(np.clip(dist / 60, 0, 1)) * 40; L = lit(cv2.GaussianBlur(hm, (0, 0), 3))
+    rim = np.clip(star - cv2.erode(star, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (71, 71))), 0, 1)
+    paint(cv, cv2.GaussianBlur(dil(star, 8), (0, 0), 22) * .7, M); paint(cv, dil(star, 6), '#ffffff')
+    col = hexc('#ff5ae0') * (.35 + .85 * L[..., None]); a = rim[..., None]; cv[:] = cv * (1 - a) + np.clip(col, 0, 255) * a
+    inner = cv2.erode(star, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (71, 71)))
+    ph = cover(P('e-mouth-pop', seed), 860, 860, .5, .5); d = duotone(ph, '#14020f', '#ff8be9', 1.0, 1.5)
+    img = np.zeros((H, W, 3), np.float32); img[380:1240, 170:1030] = d; a = inner[..., None]; cv[:] = cv * (1 - a) + img * a
+    paint(cv, np.clip(L - .82, 0, 1) * 5 * rim, '#ffffff')
+    T(cv, KO(lang, 'Know your questions', '궁금한 건'), 60, 450, 36, '#ffffff', KO(lang, 'DMSerifDisplay-Italic', 'NanumMyeongjo-ExtraBold'))
+    T(cv, KO(lang, 'and ask them loud', '크게 물어보기'), 1180, 1120, 30, '#ffffff', KO(lang, 'DMSerifDisplay-Italic', 'NanumMyeongjo-ExtraBold'), 'ra')
+    grain(cv, 18); save(cv, f't205-acid-star-{lang}-b')
+
 JOBS = {f'{k}{l}': (lambda k=k, l=l: globals()[k](l)) for k in [f't{i}' for i in range(195, 206)] for l in ['en', 'ko']}
+JOBS.update({f't205{l}b': (lambda l=l: t205b(l)) for l in ['en', 'ko']})
 if __name__ == '__main__':
     for k in (sys.argv[1:] or list(JOBS)): JOBS[k]()
