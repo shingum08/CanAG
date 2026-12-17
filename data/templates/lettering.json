@@ -181,6 +181,61 @@
     "t15-signal-navy"
    ],
    "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t16-maze-letters",
+   "name": "미로 글자(칸 위 선으로 짠 글자 + 끊긴 틈 + 속줄)",
+   "grade": "템플릿(운영자 12/17 11:06 \"아주 좋아\")",
+   "code": "scripts/lettering/fonts17.py (t16)",
+   "examples": [
+    "t16-codecamp",
+    "t16-miro"
+   ],
+   "colors": "바탕·잉크·강조색은 바꿀 수 있는 값"
+  },
+  {
+   "id": "lt-t17-font-pair-cards",
+   "name": "글꼴 짝 카드(제목+본문, 브랜드 성격별)",
+   "grade": "템플릿(운영자 12/17 11:06 \"아주 좋아\")",
+   "code": "scripts/lettering/fonts17.py (t17) + data/templates/font-pairs.json",
+   "examples": [
+    "t17-pairs",
+    "t17-pairs-ko"
+   ],
+   "colors": "바탕·잉크·강조색은 바꿀 수 있는 값"
+  },
+  {
+   "id": "lt-t18-specimen-grid",
+   "name": "스크롤 멈춤 견본표(칸마다 다른 글꼴·색 + 비스듬한 띠)",
+   "grade": "템플릿(운영자 12/17 11:06 \"아주 좋아\")",
+   "code": "scripts/lettering/fonts17.py (t18)",
+   "examples": [
+    "t18-burger",
+    "t18-bunsik"
+   ],
+   "colors": "바탕·잉크·강조색은 바꿀 수 있는 값"
+  },
+  {
+   "id": "lt-t19-list-planets",
+   "name": "목록 + 행성 구슬 + 행성 지평선",
+   "grade": "템플릿(운영자 12/17 11:06 \"아주 좋아\")",
+   "code": "scripts/lettering/fonts17.py (t19)",
+   "examples": [
+    "t19-jovian",
+    "t19-planetday"
+   ],
+   "colors": "바탕·잉크·강조색은 바꿀 수 있는 값"
+  },
+  {
+   "id": "lt-t20-round-specimen",
+   "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)",
+   "grade": "템플릿(운영자 12/17 11:06 \"아주 좋아\")",
+   "code": "scripts/lettering/fonts17.py (t20)",
+   "examples": [
+    "t20-sundaybake",
+    "t20-jelly"
+   ],
+   "colors": "바탕·잉크·강조색은 바꿀 수 있는 값"
   }
  ],
  "pending": [

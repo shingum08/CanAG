@@ -3,7 +3,7 @@
 
 
 
-## 2026-12-17 오전 (2차) — 핀 12장: GPU 없이 5가지 기법 × 영·한 2장 (T16~T20, 판정 대기)
+## 2026-12-17 오전 (2차) — 핀 12장: GPU 없이 5가지 기법 × 영·한 2장 (T16~T20, 운영자 11:06 "아주 좋아" → 템플릿 등록)
 - `scripts/lettering/fonts17.py`: T16 미로 글자(4×5 칸 중심선으로 영문·숫자·한글 6자를 직접 짬, 긴 선 중간을 끊는 틈, 속줄 버전, 사선 띠) t16-codecamp·t16-miro / T17 글꼴 짝 카드 t17-pairs·t17-pairs-ko / T18 스크롤 멈춤 견본표(칸마다 다른 글꼴·색, 비스듬한 띠, 이음매 별) t18-burger·t18-bunsik / T19 목록 + 코드로 그린 행성 구슬·행성 지평선 t19-jovian·t19-planetday / T20 둥근 글꼴 견본 포스터(사진 칸은 `photos` 인자로 나중에 끼움) t20-sundaybake·t20-jelly.
 - `data/templates/font-pairs.json`: 브랜드 성격별 제목+본문 글꼴 짝 영 12·한 12(실제로 깔린 글꼴만).
 - 글꼴 35종 추가(google/fonts OFL, `scripts/fonts/get.mjs`), 가변 글꼴은 `scripts/fonts/instances.py`로 굵기별 고정 파일을 뽑음.
