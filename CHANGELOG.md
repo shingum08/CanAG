@@ -3,6 +3,10 @@
 
 
 
+## 2026-12-17 낮 — 남은 GPU 작업: 스프레이 글자·수정 견본·페인트 롤러·우주인 (판정 대기)
+- FLUX로 스프레이 흘림 낱말 g-wild·g-style·g-glow를 시드 4개씩 그림. 철자가 맞은 것은 9장 중 3장뿐이었음(WIILD, SSTYLE, STYYLE 같은 오타) → 글자를 FLUX로 그릴 때는 시드를 4개 이상 돌리고 눈으로 철자를 골라야 함. 한글은 FLUX가 못 씀 → 굵은 손글씨 글꼴 + 코드로 흘림·분사·빛.
+- `scripts/lettering/photo1217b.py`: T36 스프레이 흘림 글자(형광 정도 = 초록 - 파랑으로 글자만 떠서 검은 벽에) t36-wildstyle·t36-bamsae / T37 수정 입체 글꼴 견본 t37-prism / T38 페인트 롤러 팝 포스터 t38-paintparty·t38-byeokhwa / T16 우주인판 t16-spacecamp.
+
 ## 2026-12-17 점심 — GPU 재료 58장 + 사진 템플릿 시안 13장 (운영자 12:18 "다 좋아" → 템플릿 11개 추가, T20 사진판은 예시로)
 - 운영자가 컴퓨터 사용 권한을 줌. 터미널은 글자 입력이 막혀 있어서, Claude 앱 안의 브라우저로 켜 둔 ComfyUI(127.0.0.1:8188)에 바로 /prompt를 넣음(Chrome 확장은 localhost를 열지 못함). FLUX schnell 29가지 × 시드 2 = 58장, 한 장 약 6~7초(첫 장은 모델을 불러오느라 약 3분). 결과 폴더 output\canag-gen은 읽기 전용으로 연결해 가져옴 → workspace/comfy/gen(git 제외).
 - `data/comfy/prompts.json`: p-·i-·r-·t- 재료 23개 추가(사람은 실존 인물 아님, 글자·상표 없음). 확인: p-portrait-street s2는 옷에 글자가 생겨서 쓰지 않음.
