@@ -120,9 +120,9 @@ def t38(name, seed, title, font, sticker, sfont, foot, P):
     grain(cv, 10); save(cv, name)
 
 
-def t38b(name, ill, titles, sticker, sfont, foot, P, ko=None):
-    """운영자 12/17: 얼굴을 가리지 않게 롤러를 앞으로 내민 그림(i-roller2) + 제목도 FLUX 붓 글씨(l-*)로. 한글은 FLUX가 못 써서 롤러 물감 질감(t-rollerpaint)으로 글자를 채우고 가장자리를 붓처럼 거칠게."""
-    cv = np.zeros((H, W, 3), np.float32); place(cv, cover(photo('i-roller2', ill), W, H, .5, .2), 0, 0)
+def t38b(name, ill, titles, sticker, sfont, foot, P, ko=None, itag='i-roller3'):
+    """운영자 12/17: 얼굴을 가리지 않고, 롤러 원통이 가로로 보는 사람을 향한 그림(i-roller3, 2차 피드백) + 제목도 FLUX 붓 글씨(l-*)로. 한글은 FLUX가 못 써서 롤러 물감 질감(t-rollerpaint)으로 글자를 채우고 가장자리를 붓처럼 거칠게."""
+    cv = np.zeros((H, W, 3), np.float32); place(cv, cover(photo(itag, ill), W, H, .5, .2), 0, 0)
     paint(cv, halftone(0, 0, 380, 380, 15, 5) * .85, '#111111')
     c = np.zeros((H, W), np.float32); cv2.circle(c, (1040, 1300), 140, 1, -1, cv2.LINE_AA); paint(cv, outline(c, 6), '#111111'); paint(cv, c, P['sticker'])
     m = tm(sticker, sfont, (920, 1250, 240, 100), 2.0, -8); paint(cv, m, '#111111')
@@ -163,8 +163,8 @@ JOBS = {
                     ['ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz', '0123456789', '!?@#$%&()+=<>/'], ['PRI', 'SM', '27'], dict(top='#2a0a5e', bot='#5a1f8a', acc='#c86bff', bar='#e8234a', line='#3b1a70')),
  't38en': lambda: t38('t38-paintparty', 1, [('PAINT', (40, 1050, 760, 230)), ('PARTY', (40, 1270, 760, 230))], 'Anton-Regular.ttf', 'MAKE A MESS.', 'PermanentMarker-Regular.ttf', 'MURAL CLUB / 01', dict(face='#ff7a1a', shadow='#2546ff', sticker='#ff7a1a')),
  't38ko': lambda: t38('t38-byeokhwa', 2, [('벽화', (40, 1040, 620, 240)), ('그리는 날', (40, 1270, 900, 230))], 'BlackHanSans-Regular.ttf', '마음껏!', 'NanumPenScript-Regular.ttf', '동네 벽화 모임 / 01', dict(face='#ff4fa0', shadow='#2546ff', sticker='#ffd21e')),
- 't38en2': lambda: t38b('t38-paintparty', 1, [('l-paint', 4, 30, 1190, 590), ('l-party', 2, 60, 1355, 590)], 'MAKE A MESS.', 'PermanentMarker-Regular.ttf', 'MURAL CLUB / 01', dict(sticker='#ff7a1a')),
- 't38ko2': lambda: t38b('t38-byeokhwa', 3, [('벽화', 'BlackHanSans-Regular.ttf', (40, 1170, 480, 190)), ('그리는 날', 'BlackHanSans-Regular.ttf', (40, 1370, 700, 170))], '마음껏!', 'NanumPenScript-Regular.ttf', '동네 벽화 모임 / 01', dict(sticker='#ffd21e', face='#ff4fa0', shadow='#2546ff'), ko=True),
+ 't38en2': lambda: t38b('t38-paintparty', 4, [('l-paint', 4, 30, 1190, 590), ('l-party', 2, 60, 1355, 590)], 'MAKE A MESS.', 'PermanentMarker-Regular.ttf', 'MURAL CLUB / 01', dict(sticker='#ff7a1a')),
+ 't38ko2': lambda: t38b('t38-byeokhwa', 7, [('벽화', 'BlackHanSans-Regular.ttf', (40, 1170, 480, 190)), ('그리는 날', 'BlackHanSans-Regular.ttf', (40, 1370, 700, 170))], '마음껏!', 'NanumPenScript-Regular.ttf', '동네 벽화 모임 / 01', dict(sticker='#ffd21e', face='#ff4fa0', shadow='#2546ff'), ko=True),
  't16s': t16s,
 }
 if __name__ == '__main__':
