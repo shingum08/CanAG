@@ -19,6 +19,7 @@
 - 변형: 색상 돌리기(사진 든 틀 제외), 제목 글꼴 바꾸기(그 글자를 가진 글꼴만).
 - 주제: `data/remix/topics100.txt` — Muse 1·2차 주제 중 발표 자료 뺀 100개에 한·영 문구를 새로 씀.
 - 무작위에서 뺀 틀: 주제에 묶인 사진 틀(T49·50·69·70·71·78·86·92), 명함 T76, 글자 단위로 그리는 T55·80·100. 메뉴 전용 틀(T47·74·89)은 가격표 주제만, 인물 사진 T48에는 음식 주제 금지.
+- 고르기 화면: artifact 68af4a1d-b6ee-4668-b3e9-316bca10d633(db picks: 좋음·수정필요·별로 + 메모). 정리는 `scripts/lettering/remix_sort.py`(좋음→drafts.json·workspace/remix/good, 수정필요→data/remix/fix-queue.json·workspace/remix/fix, 별로→삭제).
 - 결과: 53개 틀 × 100주제(색상 변형 54장, 글꼴 변형 37장). 목록 `data/remix/run-1217-r1.json`, 그림 workspace/remix(커밋 안 함).
 - 한계: 원형 글(T44)에 한글을 넣으면 산만, 글리치(T65)는 긴 제목이 안 읽힘, 같은 틀 두 번 나온 장은 배치가 같음.
 
