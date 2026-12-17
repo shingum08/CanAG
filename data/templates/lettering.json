@@ -100,6 +100,87 @@
     "t6-records",
     "t6-market"
    ]
+  },
+  {
+   "id": "lt-t7-letter-colors-torn",
+   "name": "글자마다 색 + 찢은 종이 띠",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/poster78.py (t7)",
+   "examples": [
+    "t7-loud",
+    "t7-marathon"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t8-cropped-inverse",
+   "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/poster78.py (t8)",
+   "examples": [
+    "t8-seeyou",
+    "t8-thanks"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t11-groovy",
+   "name": "그루비 겹겹 외곽선 + 라벨 상자 격자",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/fonts12.py (t11)",
+   "examples": [
+    "t11-flea",
+    "t11-summer"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t12-weight-ladder",
+   "name": "굵기 사다리 브랜드 가이드",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/fonts12.py (t12)",
+   "examples": [
+    "t12-solace",
+    "t12-goyo"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t13-urban",
+   "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/fonts12.py (t13)",
+   "examples": [
+    "t13-riders",
+    "t13-walk",
+    "t13-riders-mint",
+    "t13-riders-yellow",
+    "t13-riders-dark"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t14-deco-gold",
+   "name": "아르데코 금빛 격자(칸마다 다른 글꼴)",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/fonts12.py (t14)",
+   "examples": [
+    "t14-greetings",
+    "t14-newyear"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
+  },
+  {
+   "id": "lt-t15-techno-modular",
+   "name": "테크노 조각 글자(칸으로 직접 짠 글자)",
+   "grade": "템플릿(운영자 12/17 \"다 너무 좋아\")",
+   "code": "scripts/lettering/fonts12.py (t15)",
+   "examples": [
+    "t15-signal",
+    "t15-datarush",
+    "t15-signal-navy"
+   ],
+   "colors": "바탕·잉크·강조색은 모두 바꿀 수 있는 값(bg·ink·accent). 색은 내용을 따르고, 잉크와 바탕의 밝기 차이를 크게 유지"
   }
  ],
  "pending": [
@@ -118,5 +199,6 @@
    "name": "줄마다 꽉 맞춘 빈티지",
    "feedback": "글꼴·글자 디자인 자체를 더 고민"
   }
- ]
+ ],
+ "_색": "12/17 운영자: 검정 글씨도 다른 색 응용 가능 — 모든 글자 템플릿의 검정은 '잉크 색' 값. 예: t13-riders-mint/yellow/dark, t15-signal-navy, t6-records-navy"
 }
