@@ -143,10 +143,35 @@ def balloon():
     finish(cv, 'balloon3', '여행 사진전 「떠나는 마음」 · 2027.04.05–04.30', (90, 62, 122))
 
 
+def tangerine():
+    """12/17 변형: 글자가 곧 귤. 위 가운데 글자 획 끝에서 꼭지(같은 획)가 뻗고, 잎 하나."""
+    cv = vgrad([(0, '#bfe3f2'), (0.6, '#e6f4f8'), (0.61, '#d9c7a6'), (1, '#c8b28c')])
+    soft_ellipse(cv, 980, 260, 150, 150, '#fff6dc', 0.6, 40)
+    cx, R, cyc = 600, 360, 760; ytop, ybot = cyc - int(R * 0.86), cyc + int(R * 0.86)
+    soft_ellipse(cv, cx + 120, ybot + 30, R * 1.2, 46, '#7a5a30', 0.45, 18)
+    def r(y):
+        y = np.asarray(y, np.float32); t = (y - cyc) / (R * 0.86); return (R * np.sqrt(np.clip(1 - t * t, 0, None)) ** 0.85).astype(np.float32)
+    dr = lambda y: ((r(np.asarray(y) + 1.0) - r(np.asarray(y) - 1.0)) / 2).astype(np.float32)
+    A = letter_alpha(1500, 1100, [('제주', 0.7), ('감귤', 1), ('따러', 1), ('가요', 0.7)], 'BlackHanSans-Regular.ttf', gap=0.03)
+    col = '#ff8a1c'
+    a = letters_on(cv, cx, ytop, ybot, r, dr, A, col, tilt=0.08, light=(-0.55, -0.6, 0.6), amb=0.55, spec=0.4)
+    # 꼭지 = 맨 위 가운데 글자 획의 윗끝에서 위로
+    xs = [int(x) for x in np.linspace(cx - 60, cx + 60, 13)]; tops = []
+    for x in xs:
+        idx = np.nonzero(a[:, x] > 0.5)[0]
+        if len(idx): tops.append((idx.min(), x))
+    y0, x0 = min(tops)
+    tube(cv, [(x0, y0 + 10), (x0 + 6, y0 - 30), (x0 + 18, y0 - 62)], 18, '#5a7a2a')
+    leaf = np.zeros((H, W), np.float32); cv2.ellipse(leaf, (x0 + 95, y0 - 70), (88, 34), -18, 0, 360, 1, -1, cv2.LINE_AA)
+    cv[:] = cv * (1 - leaf[..., None]) + hexc('#4f9a3a') * leaf[..., None]
+    vein = np.zeros((H, W), np.float32); cv2.line(vein, (x0 + 14, y0 - 50), (x0 + 176, y0 - 98), 1, 3, cv2.LINE_AA); cv[:] = cv * (1 - vein[..., None] * .6) + hexc('#2f6a26') * vein[..., None] * .6
+    finish(cv, 'tangerine', '서귀포 귤밭 체험 · 2027.11.01–12.20', (110, 70, 20))
+
+
 if __name__ == '__main__':
     import vessel
     vessel_finish = vessel.finish
     def fin(canvas, name, foot, col):  # 파일 이름을 t4v3-로
         vessel_finish(canvas, name, foot, col); src = os.path.join(vessel.OUT, f't4v2-{name}.png'); os.replace(src, os.path.join(vessel.OUT, f't4v3-{name.replace("3", "")}.png'))
     globals()['finish'] = fin
-    for w in (sys.argv[1:] or ['mug', 'balloon']): {'mug': mug, 'balloon': balloon}[w]()
+    for w in (sys.argv[1:] or ['mug', 'balloon']): {'mug': mug, 'balloon': balloon, 'tangerine': tangerine}[w]()

@@ -155,8 +155,8 @@ def t17(name, head, pairs, sample, button, foot, P, label=('Heading', 'Body')):
     leaf_branch(cv, 40, 40, 30, 330, P['leaf'], 6, 1.2); leaf_branch(cv, W - 30, 60, 150, 300, P['leaf'], 5, 1.0); leaf_branch(cv, W - 40, H - 60, 215, 280, P['leaf'], 5, 1.0)
     (s1, f1), (s2, f2), (s3, f3) = head
     T(cv, s1, 600, 120, fit(s1, f1, 700, 64), P['acc'], f1, 'mm')
-    m = tm(s2, f2, (110, 160, 980, 140), 3.0); paint(cv, m, P['ink'])
-    T(cv, s3, 600, 345, fit(s3, f3, 900, 26), P['ink2'], f3, 'mm', 0.12)
+    m = tm(s2, f2, (110, 160, 980, 140), 3.0); paint(cv, m, P.get('tink', P['ink']))
+    T(cv, s3, 600, 345, fit(s3, f3, 900, 26), P.get('tink2', P['ink2']), f3, 'mm', 0.12)
     cw, ch, gx, gy, x0, y0 = 340, 236, 30, 22, 60, 400
     for i, (mood, hf, bf) in enumerate(pairs):
         x, y = x0 + (i % 3) * (cw + gx), y0 + (i // 3) * (ch + gy)
@@ -171,7 +171,7 @@ def t17(name, head, pairs, sample, button, foot, P, label=('Heading', 'Body')):
         T(cv, sample, x + cw // 2, y + 210, fit(sample, bf, cw - 40, 17), P['ink2'], bf, 'mm')
     b = rrect(300, 1440, 900, 1508, 34); shadow(cv, b, (0, 6), 10, 0.18); paint(cv, b, P['btn'])
     T(cv, button, 600, 1474, 26, '#ffffff', 'Montserrat-W800' if button.isascii() else 'GothicA1-Bold', 'mm', 0.05)
-    T(cv, foot, 600, 1548, 15, P['ink2'], 'IBMPlexSansKR-Medium', 'mm')
+    T(cv, foot, 600, 1548, 15, P.get('tink2', P['ink2']), 'IBMPlexSansKR-Medium', 'mm')
     save(cv, name)
     return [dict(mood=m.replace('\n', ' '), heading=h, body=b, heading_name=fname(h), body_name=fname(b)) for m, h, b in pairs]
 
@@ -202,7 +202,7 @@ def t18(name, title, tfont, banner, bfont, cells, button, foot, P, lfont='SpaceG
     m = tm(title, tfont, (50, 50, 1100, 250), 1.6); paint(cv, m, P['ink'])
     for (x, y, r) in [(70, 60, 22), (1140, 300, 18), (1090, 60, 12)]: sparkle(cv, x, y, r, P['ink'])
     band = poly([(120, 330), (1090, 300), (1100, 420), (130, 450)]); shadow(cv, band, (6, 8), 2, 0.9, P['ink']); paint(cv, band, P['c'][1])
-    m = text_mask(banner, ff(bfont).split('/')[-1], (170, 330, 880, 96), 3.0, 0.22, 1.8); paint(cv, m, P['ink'])
+    m = text_mask(banner, ff(bfont).split('/')[-1], (170, 330, 880, 96), 3.0, 0.22, 1.8); paint(cv, m, P.get('btext', P['ink']))
     x0, y0, cw, ch = 50, 485, 550, 182
     cv[y0 - 4:y0 + 5 * ch + 4, x0 - 4:x0 + 2 * cw + 4] = hexc(P['ink'])
     for i, (word, font, lab) in enumerate(cells):
@@ -216,7 +216,7 @@ def t18(name, title, tfont, banner, bfont, cells, button, foot, P, lfont='SpaceG
         paint(cv, star4(x, y, r + 6), P['bg']); paint(cv, star4(x, y, r), P['ink'])
     b = rrect(50, 1430, 1150, 1508, 39); paint(cv, b, P['c'][0])
     T(cv, button, 600, 1468, 30, '#ffffff', 'ArchivoBlack-Regular' if button.isascii() else 'GothicA1-Black', 'mm', 0.04)
-    T(cv, foot, 600, 1548, 17, P['ink'], 'IBMPlexSansKR-SemiBold', 'mm')
+    T(cv, foot, 600, 1548, 17, P['ink'], 'IBMPlexSansKR-SemiBold' if not foot.isascii() else 'SpaceGrotesk-W700', 'mm')
     save(cv, name)
 
 C18 = dict(blue='#2546ff', orange='#ff6b1f', yellow='#ffd21e', black='#111111', white='#fbfaf7', red='#e8342b')

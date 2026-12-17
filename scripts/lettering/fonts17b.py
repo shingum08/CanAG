@@ -234,5 +234,54 @@ JOBS = {
                        ('깨', (40, 760, 600, 660), 4, 'dots', '#2fd38a', '#111111'), ('라', (590, 780, 580, 640), -7, 'vwave', '#ff6a1a', '#8a4dff')],
                       'BlackHanSans-Regular', [('틀을\n깨라', 1080, 640, 90), ('형태 / 소리 / 공간', 40, 1430, 0)], '내 포스터 만들기  →', dict(bg='#1a1a1a', ink='#f2efe6', sfont='GothicA1-Black'), seed=4),
 }
+
+# ---------- T21 네온판(운영자 12/17 11:26): 같은 구성, 글자·테두리·하트를 네온관으로 ----------
+def neon(cv, m, c, core='#fffafc', s=10):
+    """네온관: 넓은 빛 → 가까운 빛 → 관 색 → 가운데 흰 심."""
+    glow(cv, m, c, s * 3, .45); glow(cv, m, c, s, .75); paint(cv, m, c)
+    k = max(1, int(s * .22)); cm = cv2.GaussianBlur(cv2.erode((m > .5).astype(np.float32), np.ones((2 * k + 1, 2 * k + 1), np.uint8)), (0, 0), 1.2); paint(cv, cm * .85, core)
+
+def brick(cv, base, mortar, seed=0):
+    cv[:] = hexc(base); r = np.random.default_rng(seed)
+    for row, y in enumerate(range(0, H, 54)):
+        off = 0 if row % 2 else 70
+        for x in range(-off, W, 140):
+            cv[y + 2:y + 52, max(0, x + 2):max(0, x + 138)] *= r.uniform(.85, 1.15)
+        cv[y:y + 2, :] = hexc(mortar)
+        for x in range(-off, W, 140): cv[y:y + 54, max(0, x):max(0, x + 2)] = hexc(mortar)
+    cv += ((noise(3, 2, seed) - .5) * 18)[..., None]
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); v = np.clip(1 - (((xx - 600) / 900) ** 2 + ((yy - 800) / 1100) ** 2), .35, 1)[..., None]; cv *= v
+
+def t21n(name, head, sub, words, button, foot, P, hfont='Raleway-W600', sfont='Pacifico-Regular'):
+    cv = np.zeros((H, W, 3), np.float32); brick(cv, P['wall'], P['mortar'], 2)
+    neon(cv, tm(head, hfont, (120, 70, 960, 90), 3.0), P['title'], s=9)
+    neon(cv, tm(sub, sfont, (220, 168, 760, 80), 3.0), P['sub'], s=9)
+    cw, ch, x0, y0, gx, gy = 500, 300, 70, 290, 60, 34
+    for i, (word, font, tiny) in enumerate(words):
+        x, y = x0 + (i % 2) * (cw + gx), y0 + (i // 2) * (ch + gy); c = P['tubes'][i % len(P['tubes'])]
+        neon(cv, rrect(x, y, x + cw, y + ch, 22, 4), c, s=7)
+        T(cv, f'{i + 1:02d}', x + 24, y + 20, 22, c, 'Montserrat-W800', 'la')
+        m = tm(word, font, (x + 50, y + 70, cw - 100, 150), 2.0); neon(cv, m, c, s=11)
+        x0w, y0w, x1w, y1w = bbox(m); r = np.random.default_rng(i)
+        sw = np.zeros((H, W), np.float32); pts = [(x0w - 30 + t * (x1w - x0w + 60), y1w + 14 - 10 * math.sin(t * math.pi) + 6 * math.sin(t * 9)) for t in np.linspace(0, 1, 60)]
+        cv2.polylines(sw, [np.array(pts, np.int32)], False, 1, 4, cv2.LINE_AA); neon(cv, sw, c, s=6)
+        hx, hy, hs = int(r.uniform(x + 60, x + cw - 60)), int(r.uniform(y + 205, y + 245)), r.uniform(10, 15)
+        hp = [(hx + hs * 16 * math.sin(t) ** 3 / 17, hy - hs * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 17) for t in np.linspace(0, 2 * math.pi, 60)]
+        hm = np.zeros((H, W), np.float32); cv2.polylines(hm, [np.array(hp, np.int32)], True, 1, 3, cv2.LINE_AA); neon(cv, hm, P['title'], s=5)
+        if tiny: T(cv, tiny, x + cw // 2, y + ch - 34, 18, c, 'IBMPlexSansKR-Medium', 'mm', 0.05)
+    neon(cv, rrect(330, 1335, 870, 1415, 40, 4), P['title'], s=8)
+    m = tm(button, sfont if button.isascii() else 'Jua-Regular', (380, 1350, 440, 50), 3.0); neon(cv, m, P['title'], s=7)
+    T(cv, foot, 600, 1470, 18, '#d9d2e6', 'IBMPlexSansKR-Medium', 'mm', 0.04)
+    save(cv, name)
+
+NEON_EN = dict(wall='#2a1b20', mortar='#1a1014', title='#ff3fa4', sub='#33e6ff', tubes=['#ff3fa4', '#33e6ff', '#ffd23f', '#7dff6a', '#b56bff', '#ff7a3d'])
+NEON_KO = dict(wall='#1b1d2a', mortar='#101119', title='#7af0ff', sub='#ff5ec8', tubes=['#7af0ff', '#ff5ec8', '#ffe066', '#9dff7a', '#c58cff', '#ff8a5c'])
+JOBS.update({
+ 't21nen': lambda: t21n('t21-lovenotes-neon', '6 SWEET SCRIPT FONTS', 'for valentine cards', [('Sweetheart', 'GreatVibes-Regular', 'great vibes'), ('forever', 'Pacifico-Regular', 'pacifico'), ('adore', 'PinyonScript-Regular', 'pinyon script'),
+                        ('kisses', 'DancingScript-W700', 'dancing script'), ('honey', 'Lobster-Regular', 'lobster'), ('cherish', 'Italianno-Regular', 'italianno')], 'Pick Your Script', 'Free for commercial use · SIL Open Font License 1.1', NEON_EN),
+ 't21nko': lambda: t21n('t21-goodnight-neon', '감성 손글씨 6종', '밤 인사 카드용', [('잘자요', 'NanumPenScript-Regular', '나눔손글씨 펜'), ('보고싶어', 'NanumBrushScript-Regular', '나눔손글씨 붓'), ('토닥토닥', 'Gaegu-Bold', '개구'),
+                        ('고마워', 'YeonSung-Regular', '연성'), ('좋은꿈', 'EastSeaDokdo-Regular', '동해 독도'), ('내일 봐', 'Dokdo-Regular', '독도')], '카드 만들기', '상업용 무료 · SIL 오픈 폰트 라이선스 1.1', NEON_KO, hfont='GothicA1-Bold', sfont='NanumPenScript-Regular'),
+})
+
 if __name__ == '__main__':
     for k in (sys.argv[1:] or list(JOBS)): JOBS[k]()

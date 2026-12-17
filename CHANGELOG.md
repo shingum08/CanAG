@@ -3,7 +3,12 @@
 
 
 
-## 2026-12-17 오전 (3차) — 핀 20장: GPU 없이 6가지 기법 × 영·한 2장 (T21~T26, 판정 대기)
+## 2026-12-17 낮 — T21 네온판 + 템플릿 21개 변형 1장씩
+- T21 네온판(`fonts17b.py t21n`): 벽돌 벽, 글자·테두리·하트·밑줄을 네온관으로(넓은 빛 → 가까운 빛 → 관 색 → 흰 심). t21-lovenotes-neon·t21-goodnight-neon.
+- 변형(`scripts/lettering/var1217.py`, `designs.mjs t3d`, `letterobj.py tangerine`): 템플릿마다 원본·이전 시안과 다른 자유 주제 1장 → `data/templates/lettering.json` variations. T3 겨울 재즈 / T4 귤(글자가 곧 귤, 꼭지는 위 획에서) / T6 나이트 스케이트 / T7 사일런트 디스코 / T8 졸업 축하 / T11 롤러 디스코 / T12 요가원 / T13 푸드트럭 / T14 바 개업 / T15 로봇 대회 / T16 레트로 오락실 / T17 메뉴판 글꼴 짝 12(→ font-pairs.json ko_menu) / T18 타코(어두운 판) / T19 안쪽 행성 거리(AU) / T20 서핑 캠프 / T21 생일 카드 / T22 캠핑용품 / T23 오로라 크롬 / T24 동굴 공연 / T25 수학 캠프 / T26 미술 동아리.
+- 바꿀 수 있게 한 값: T17 제목색(tink), T18 띠 글자색(btext), T22 판 글자 늘림(pst). 글자 템플릿 21개.
+
+## 2026-12-17 오전 (3차) — 핀 20장: GPU 없이 6가지 기법 × 영·한 2장 (T21~T26, 운영자 11:26 "다 너무 좋아" → 템플릿 등록)
 - `scripts/lettering/fonts17b.py`: T21 꿈꾸는 손글씨 카드 t21-lovenotes·t21-goodnight / T22 공구판 글자(긁힌 금속판·노란 판·나사못·경고 띠, 낡은 페인트) t22-toolsale·t22-gongu / T23 액체 크롬 긴 글자(세로로 굽이치는 금속빛 띠 + 깊이 + 빛 테) t23-liquidsilver·t23-mulbit / T24 글자 터널(겹겹이 줄인 낱말 + 줌 번짐 + 가운데 또렷한 글) t24-sound·t24-night / T25 글자 색종이 t25-letterpress·t25-hangeul / T26 틀을 깨는 글자(낱자마다 물결·동심원·망점·민색) t26-noise·t26-teul.
 - 배운 것: 크롬은 잔물결 잡음이면 대리석·얼룩무늬가 된다 → 굵고 느린 세로 띠 + 위 밝음·가운데 깊음 + 흐림 + 가장자리 빛 테. 한글 굵은 고딕(검은고딕)은 가로획이 많은 글자(톱·볼트·출)에 낡은 효과를 세게 주면 뭉개진다 → 글꼴을 바꾸거나 가로로 늘림을 줄인다.
 - GPU 비면 할 것: 웨딩 모노그램, CONTACT HIGH·AFTER IMAGE(인물 사진), COLOR RIOT(그림), LASSO ME THE MOON·POLYGON BLOCK(금속·수정 입체), Ёлки-палки(스프레이 흘림 손글씨), THE BEAUTIFUL DISORDER(구겨진 종이), CLOCKYN(인물 그림).
