@@ -16,6 +16,7 @@ def sparkles(cv, n, seed, area=(0, 0, W, H), c='#ffffff'):
         m = star4(x, y, s); glow(cv, m, c, s * .8, .6); paint(cv, m, c)
 
 # ---------- T123 유리 손글씨 ----------
+KO_GLASS_FONT = 'Jua-Regular'
 def t123(lang):
     cv = canvas('#0d2a36'); yy = np.linspace(0, 1, H, dtype=np.float32)[:, None]
     cv[:] = cv * (1 - yy[..., None] * .4) + hexc('#04121a') * yy[..., None] * .4
@@ -23,16 +24,15 @@ def t123(lang):
     for _ in range(40):  # 흐린 빛망울
         x, y, rr = r.uniform(0, W), r.uniform(0, H), r.uniform(10, 50); paint(cv, cv2.GaussianBlur(disc(x, y, rr), (0, 0), rr * .5) * r.uniform(.05, .2), '#bfe8ff')
     if lang == 'en': words = [('Snow', (120, 330, 960, 360)), ('Day', (300, 700, 720, 360))]; font = 'Lobster-Regular'
-    else: words = [('눈 오는', (50, 250, 1100, 480)), ('날', (320, 760, 560, 500))]; font = 'Dokdo-Regular'
+    else: words = [('눈 오는', (150, 340, 900, 360)), ('날', (440, 760, 320, 380))]; font = KO_GLASS_FONT
     m = np.zeros((H, W), np.float32)
     for w, box in words: m = np.maximum(m, tm(w, font, box, 1.8))
-    m = cv2.dilate(m, np.ones((9, 9), np.uint8)) if lang == 'ko' else m
     for _ in range(3): glass(cv, m, 30)
     paint(cv, np.clip(cv2.GaussianBlur(m, (0, 0), 1) - cv2.GaussianBlur(cv2.erode(m, np.ones((5, 5), np.uint8)), (0, 0), 1), 0, 1) * .9, '#e9f8ff')
     glow(cv, m, '#9fdcff', 20, .25); sparkles(cv, 22, 4, (100, 300, 1100, 1150))
     T(cv, 'SCHOOL IS CLOSED · STAY WARM' if lang == 'en' else '오늘은 쉬어 가요 · 따뜻하게', 600, 150, 30, '#d9f1ff', 'CormorantGaramond-W700' if lang == 'en' else 'GowunBatang-Bold', 'mm', .12)
     T(cv, 'hot cocoa at the library, 3pm' if lang == 'en' else '도서관 코코아 나눔 · 오후 3시', 600, 1300 if lang == 'en' else 1400, 40, '#ffffff', 'CormorantGaramond-W700' if lang == 'en' else 'GowunBatang-Bold', 'mm')
-    save(cv, f't123-glass-script-{lang}')
+    save(cv, f't123-glass-script-{lang}' + ('' if lang == 'en' or KO_GLASS_FONT == 'Jua-Regular' else '-b'))
 
 # ---------- T124 크롬 스티커 손글씨 ----------
 def t124(lang):
