@@ -2,6 +2,13 @@
 
 
 
+
+## 12/17 오전: 운영자 핀 12장 → GPU 없이 되는 5가지 × 새 주제 2장 (`scripts/lettering/fonts12.py`)
+- 학교 PC 그래픽카드가 다른 작업(젬마 모델, 사용률 88%, 남은 메모리 약 7GB)으로 바빠 FLUX 재료 뽑기는 미룸. txt2img.mjs에 `--flux`·여러 tag 추가, 재료 프롬프트(m-portrait·m-sky·m-city·m-earth·m-hoops·m-runner) 준비.
+- 분류: 지금(코드) = 그루비 겹테 글자, 굵기 사다리, 어반(고딕 + 손글씨 + 별 터짐), 아르데코 금빛 격자, 테크노 조각 글자 / 나중(GPU) = 필름·책상 사진, 네온 받침대 장면, 인물이 글자 앞, 명함 목업, 사진 카드 광고, 가시 메탈 로고, 불꽃 그래피티 + 어제 3·4번.
+- T11 그루비(겹겹 외곽선: 그림자→굵은 테→얇은 테→면, 무지개 띠, 꽃, 글꼴 제각각 라벨 상자) 'SUNNY 빈티지 벼룩시장', '여름밤 레트로 야시장' / T12 굵기 사다리(IBM Plex Sans KR 7굵기, 비율 유지·왼쪽 맞춤, 사진 자리는 사선 건물 도형) 'SOLACE', '고요' / T13 어반(DelaGothicOne·Black Han Sans + Sedgwick Ave Display·나눔손글씨 붓 + 별 터짐 + 종이 주름) 'NIGHT RIDERS', '서울 야행 밤산책' / T14 아르데코(두 줄 테두리·모서리 부채, 칸마다 다른 글꼴 금빛) 'SEASON'S GREETINGS', '새해 인사말' / T15 테크노(5×7 칸으로 글자를 직접 짬 + 빈 모서리 자동 비스듬 + 가로 칼집 + 강조색 칸) 'SIGNAL LOST', 'DATA RUSH'.
+- 글꼴 추가(OFL): Shrikhand, Righteous, Pacifico, Lobster, Sedgwick Ave Display, Gaegu, Yeon Sung, Nanum Pen Script, IBM Plex Sans KR 전 굵기, Limelight, Poiret One, Great Vibes, Italiana, Marcellus, Gowun Batang, Cinzel Decorative, Bungee. 판정 대기.
+
 ## 12/16 (5) 글자 = 디자인: 참고 시안 5장의 기법 × 새 주제 2장 = 10장 (`scripts/lettering/`)
 - 운영자: "핀 2일은 얻은 게 거의 없다, 글자를 디자인처럼 못 쓰는 것 아니냐" → Claude 판단: 핀2(붓 칠 그래피티)는 일러스트라 코드로 가장 어려운 종류였고, 운영자가 보여 준 5장 중 3~4장은 글자를 '조립'하는 기법이라 코드로 된다 → 바로 시험.
 - `lib.mjs`: 글자를 전부 opentype.js 윤곽선으로(크기·폭 정확히 맞추기 `fit`: fill=가로세로 따로 꽉, 입체 뽑기 `extrude`, 종이 결). `designs.mjs`: T1 모듈 블록 + 필기체 리본(PLAY PARK, BEAT DROP) / T2 입체로 쌓은 세리프(READ more BOOKS, BUILD the CITY) / T3 잘린 거대 세리프 + 정보 격자(SLOW PIANO, PAPER CUTS) / T4 사물을 채운 글자(유리잔 '여름을 마시자', 열기구 '어디든 떠나자') / T5 줄마다 꽉 맞춘 빈티지(GOOD THINGS TAKE TIME, 오늘도 수고했어). 원본 글·그림은 쓰지 않고 구성 원리만.
