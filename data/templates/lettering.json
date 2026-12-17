@@ -219,7 +219,8 @@
    "code": "scripts/lettering/fonts17.py (t16)",
    "examples": [
     "t16-codecamp",
-    "t16-miro"
+    "t16-miro",
+    "t16-spacecamp"
    ],
    "colors": "바탕·잉크·강조색은 바꿀 수 있는 값",
    "variations": [
@@ -478,6 +479,39 @@
    "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
    "examples": [
     "t35-tidy"
+   ]
+  },
+  {
+   "id": "lt-t36-spray-drip",
+   "name": "스프레이 흘림 글자(검정 + 형광 + 분홍 포인트: 왕관·화살표·흰 반짝이)",
+   "grade": "템플릿(운영자 12/17 12:42)",
+   "code": "scripts/lettering/photo1217b.py (t36_en, t36_ko)",
+   "photos": "workspace/comfy/gen (FLUX schnell)",
+   "examples": [
+    "t36-wildstyle",
+    "t36-bamsae"
+   ]
+  },
+  {
+   "id": "lt-t37-crystal-specimen",
+   "name": "수정 입체 글꼴 견본(제목 사이 입체 + 글자표 + 작은 포스터 시안)",
+   "grade": "템플릿(운영자 12/17 12:42)",
+   "code": "scripts/lettering/photo1217b.py (t37)",
+   "photos": "workspace/comfy/gen (FLUX schnell)",
+   "examples": [
+    "t37-prism"
+   ]
+  },
+  {
+   "id": "lt-t38-roller-pop",
+   "name": "페인트 롤러 팝 포스터(그림 + 붓 글씨 제목 + 둥근 스티커 + 망점)",
+   "grade": "템플릿(운영자 12/17 12:42)",
+   "code": "scripts/lettering/photo1217b.py (t38, t38b)",
+   "photos": "workspace/comfy/gen (FLUX schnell)",
+   "examples": [
+    "t38-paintparty-v1",
+    "t38-paintparty",
+    "t38-byeokhwa"
    ]
   }
  ],
