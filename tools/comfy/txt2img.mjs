@@ -2,6 +2,7 @@
 // 실행(학교 PC, ComfyUI 켠 뒤):
 //   node tools/comfy/txt2img.mjs --tag pin2 --seeds 1,2,3,4 [--ref 참고.jpg --ipw 0.6 --iptype composition] [--cn 윤곽선.png --cnw 0.7 --cnend 0.85]
 //   프롬프트는 data/comfy/prompts.json 의 tag 항목(prompt, negative, w, h)
+//   12/17: --flux 면 FLUX.1 schnell(4단계, 사진 재료용), --tag 는 쉼표로 여러 개: node tools/comfy/txt2img.mjs --flux --tag m-portrait,m-sky --seeds 1,2,3
 // 결과: workspace/comfy/out/gen/<tag>[-ref]-s<시드>.png
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,9 +13,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 let URL0 = process.env.COMFY_URL || 'http://127.0.0.1:8188';
 if (!process.env.COMFY_URL) for (const u of ['http://127.0.0.1:8188', 'http://127.0.0.1:8000']) { try { const r = await fetch(u + '/system_stats', { signal: AbortSignal.timeout(2000) }); if (r.ok) { URL0 = u; break; } } catch {} }
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
-const TAG = arg('tag', 'pin2');
-const P = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/prompts.json'), 'utf8'))[TAG];
-if (!P) { console.log(`✗ data/comfy/prompts.json 에 "${TAG}" 가 없습니다`); process.exit(1); }
+const TAGS = arg('tag', 'pin2').split(','); const ALL = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/prompts.json'), 'utf8'));
+for (const t of TAGS) if (!ALL[t]) { console.log(`✗ data/comfy/prompts.json 에 "${t}" 가 없습니다`); process.exit(1); }
+let TAG = TAGS[0], P = ALL[TAG]; const FLUX = process.argv.includes('--flux');
 const SEEDS = arg('seeds', '1,2,3,4').split(',').map(Number);
 const CN = arg('cn', ''); const CNT = arg('cntype', 'canny/lineart/anime_lineart/mlsd'); const CNW = Number(arg('cnw', '0.7')); const CNE = Number(arg('cnend', '0.85'));
 const REF = arg('ref', ''); const IPW = Number(arg('ipw', '0.6')); const IPT = arg('iptype', 'composition');
@@ -22,6 +23,15 @@ const OUT = path.join(ROOT, 'workspace/comfy/out/gen'); fs.mkdirSync(OUT, { recu
 const j = async (p, o) => { const r = await fetch(URL0 + p, o); if (!r.ok) throw new Error(`${p} ${r.status} ${(await r.text()).slice(0, 400)}`); return r.json(); };
 
 function graph(seed, prefix, refImg, cnImg) {
+  if (FLUX) return { // FLUX.1 schnell: 4단계, cfg 1, 부정어 없음(letters.mjs와 같은 노드)
+    1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: 'flux1-schnell-fp8.safetensors' } },
+    2: { class_type: 'CLIPTextEncode', inputs: { text: P.prompt, clip: ['1', 1] } },
+    3: { class_type: 'ConditioningZeroOut', inputs: { conditioning: ['2', 0] } },
+    4: { class_type: 'EmptySD3LatentImage', inputs: { width: P.w || 832, height: P.h || 1216, batch_size: 1 } },
+    5: { class_type: 'KSampler', inputs: { model: ['1', 0], seed, steps: 4, cfg: 1, sampler_name: 'euler', scheduler: 'simple', positive: ['2', 0], negative: ['3', 0], latent_image: ['4', 0], denoise: 1 } },
+    6: { class_type: 'VAEDecode', inputs: { samples: ['5', 0], vae: ['1', 2] } },
+    7: { class_type: 'SaveImage', inputs: { images: ['6', 0], filename_prefix: prefix } },
+  };
   const g = {
     1: { class_type: 'CheckpointLoaderSimple', inputs: { ckpt_name: MODELS.ckpt } },
     2: { class_type: 'CLIPTextEncode', inputs: { text: P.prompt, clip: ['1', 1] } },
@@ -55,7 +65,8 @@ if (CN) { const cp = path.resolve(ROOT, CN); if (!fs.existsSync(cp)) { console.l
 if (REF) { const rp = path.resolve(ROOT, REF); if (!fs.existsSync(rp)) { console.log(`✗ 참고 그림이 없습니다: ${rp}`); process.exit(1); }
   const fd = new FormData(); fd.append('image', new Blob([fs.readFileSync(rp)]), 'canag-ref-' + path.basename(rp)); fd.append('overwrite', 'true');
   up = (await j('/upload/image', { method: 'POST', body: fd })).name; console.log(`참고 그림(IP-Adapter ${IPT} ${IPW}): ${rp}`); }
-console.log(`${TAG}: 시드 ${SEEDS.join(', ')} (장당 약 30~60초, 처음엔 모델 불러오느라 더 걸림)`);
+for (const tg of TAGS) { TAG = tg; P = ALL[tg];
+console.log(`${TAG}: 시드 ${SEEDS.join(', ')} (${FLUX ? 'FLUX 장당 약 6~15초' : '장당 약 30~60초'}, 처음엔 모델 불러오느라 더 걸림)`);
 for (const s of SEEDS) {
   const name = `${TAG}${CN ? '-cn' : ''}${REF ? '-ref' : ''}-s${s}`;
   const { prompt_id } = await j('/prompt', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: graph(s, 'canag-gen/' + name, up, upCn), client_id: 'canag' }) });
@@ -69,5 +80,6 @@ for (const s of SEEDS) {
       fs.writeFileSync(path.join(OUT, name + '.png'), Buffer.from(await r.arrayBuffer())); console.log(`✓ ${name}.png (${Math.round((Date.now() - t0) / 1000)}초)`); break; }
     if ((Date.now() - t0) / 1000 > 60 * 60) { console.log(`✗ ${name}: 60분 넘게 끝나지 않음 — ComfyUI가 끝까지 그리면 output\\canag-gen 에 저장됩니다`); break; }
   }
+}
 }
 console.log(`끝. 결과 폴더: ${OUT}`);
