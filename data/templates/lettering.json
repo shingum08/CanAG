@@ -275,7 +275,9 @@
    "code": "scripts/lettering/fonts17.py (t20)",
    "examples": [
     "t20-sundaybake",
-    "t20-jelly"
+    "t20-jelly",
+    "t20-sundaybake-photo",
+    "t20-jelly-photo"
    ],
    "colors": "바탕·잉크·강조색은 바꿀 수 있는 값",
    "variations": [
@@ -366,6 +368,116 @@
    "colors": "바탕·잉크·강조색은 바꿀 수 있는 값",
    "variations": [
     "t26-artclub"
+   ]
+  },
+  {
+   "id": "lt-t9-retro-halftone",
+   "name": "레트로 망점 콜라주(하늘·지구·도시 사진 + 점무늬 인물)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t9)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t9-made2007"
+   ]
+  },
+  {
+   "id": "lt-t10-sport-perspective",
+   "name": "스포츠 원근 글자(두 색 선수 사진 + 바닥에 누운 글자)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t10)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t10-fullcourt"
+   ]
+  },
+  {
+   "id": "lt-t27-person-over-type",
+   "name": "인물 앞 거대 글자(오려 낸 인물 + 두 색)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t27)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t27-afterhours"
+   ]
+  },
+  {
+   "id": "lt-t28-popart",
+   "name": "팝아트(그림 + 만화식 제목 + 망점)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t28)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t28-loudvoice"
+   ]
+  },
+  {
+   "id": "lt-t29-bw-neon",
+   "name": "흑백 사진 + 형광 거대 글자 + 찢은 사진 띠",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t29)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t29-onair"
+   ]
+  },
+  {
+   "id": "lt-t30-stair-type",
+   "name": "계단 위 글자(고급 글꼴 계단 쌓기)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t30)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t30-hotelfonts"
+   ]
+  },
+  {
+   "id": "lt-t31-gold-glamour",
+   "name": "금빛 글래머(디스코볼 + 금속 글자 + 손글씨)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t31)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t31-newyearparty"
+   ]
+  },
+  {
+   "id": "lt-t32-chrome-editorial",
+   "name": "크롬 에디토리얼(입체 + 굵은 글자·손글씨 섞기)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t32)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t32-ribbon"
+   ]
+  },
+  {
+   "id": "lt-t33-future-bands",
+   "name": "미래 글꼴 사진 띠",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t33)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t33-fastlane"
+   ]
+  },
+  {
+   "id": "lt-t34-wedding",
+   "name": "웨딩 청첩장(사진 + 큰 손글씨 이름)",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t34)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t34-wedding"
+   ]
+  },
+  {
+   "id": "lt-t35-crumpled-paper",
+   "name": "구겨진 종이 + 좁고 긴 글자 + 원색 도형",
+   "grade": "템플릿(운영자 12/17 12:18 \"다 좋아\")",
+   "code": "scripts/lettering/photo1217.py (t35)",
+   "photos": "workspace/comfy/gen (FLUX schnell, data/comfy/prompts.json)",
+   "examples": [
+    "t35-tidy"
    ]
   }
  ],
