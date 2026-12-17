@@ -23,7 +23,7 @@ def t123(lang):
     for _ in range(40):  # 흐린 빛망울
         x, y, rr = r.uniform(0, W), r.uniform(0, H), r.uniform(10, 50); paint(cv, cv2.GaussianBlur(disc(x, y, rr), (0, 0), rr * .5) * r.uniform(.05, .2), '#bfe8ff')
     if lang == 'en': words = [('Snow', (120, 330, 960, 360)), ('Day', (300, 700, 720, 360))]; font = 'Lobster-Regular'
-    else: words = [('눈 오는', (130, 330, 940, 360)), ('날', (380, 720, 440, 380))]; font = 'Dokdo-Regular'
+    else: words = [('눈 오는', (50, 250, 1100, 480)), ('날', (320, 760, 560, 500))]; font = 'Dokdo-Regular'
     m = np.zeros((H, W), np.float32)
     for w, box in words: m = np.maximum(m, tm(w, font, box, 1.8))
     m = cv2.dilate(m, np.ones((9, 9), np.uint8)) if lang == 'ko' else m
@@ -31,7 +31,7 @@ def t123(lang):
     paint(cv, np.clip(cv2.GaussianBlur(m, (0, 0), 1) - cv2.GaussianBlur(cv2.erode(m, np.ones((5, 5), np.uint8)), (0, 0), 1), 0, 1) * .9, '#e9f8ff')
     glow(cv, m, '#9fdcff', 20, .25); sparkles(cv, 22, 4, (100, 300, 1100, 1150))
     T(cv, 'SCHOOL IS CLOSED · STAY WARM' if lang == 'en' else '오늘은 쉬어 가요 · 따뜻하게', 600, 150, 30, '#d9f1ff', 'CormorantGaramond-W700' if lang == 'en' else 'GowunBatang-Bold', 'mm', .12)
-    T(cv, 'hot cocoa at the library, 3pm' if lang == 'en' else '도서관 코코아 나눔 · 오후 3시', 600, 1300, 40, '#ffffff', 'CormorantGaramond-W700' if lang == 'en' else 'GowunBatang-Bold', 'mm')
+    T(cv, 'hot cocoa at the library, 3pm' if lang == 'en' else '도서관 코코아 나눔 · 오후 3시', 600, 1300 if lang == 'en' else 1400, 40, '#ffffff', 'CormorantGaramond-W700' if lang == 'en' else 'GowunBatang-Bold', 'mm')
     save(cv, f't123-glass-script-{lang}')
 
 # ---------- T124 크롬 스티커 손글씨 ----------
@@ -39,7 +39,7 @@ def t124(lang):
     cv = canvas('#eef0f4'); n = cv2.GaussianBlur(noise(400, 2, 6), (0, 0), 30); g = cv2.Sobel(n, cv2.CV_32F, 1, 0, ksize=5); g = g / (np.abs(g).max() + 1e-6)
     cv[:] = np.clip(cv * (1 + g[..., None] * .07), 0, 255)
     paint(cv, cv2.GaussianBlur(poly([(0, 1350), (W, 1150), (W, H), (0, H)]), (0, 0), 4), '#1b3fae')
-    if lang == 'en': words = [('On', (200, 260, 600, 420)), ('Air', (330, 660, 700, 460))]; font = 'Pacifico-Regular'
+    if lang == 'en': words = [('On', (110, 150, 760, 560)), ('Air', (260, 640, 860, 560))]; font = 'Pacifico-Regular'
     else: words = [('파도', (180, 280, 820, 430)), ('위로', (300, 700, 760, 430))]; font = 'Jua-Regular'
     m = np.zeros((H, W), np.float32)
     for w, box in words: m = np.maximum(m, tm(w, font, box, 1.8))

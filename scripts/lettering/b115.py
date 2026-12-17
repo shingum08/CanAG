@@ -125,8 +125,8 @@ def t118(lang):
         paint(cv, rect(0, 1525, W, H), bg); T(cv, 'A LECTURE SERIES ON CHANGING YOUR MIND', 60, 1560, 22, c1, 'Montserrat-W800', 'la')
     else:
         tt = [('밖으로', 80, 250), ('나가자', 560, 1200)]
-        for t_, y, w_ in [('밖으로', 80, 1060), ('나가자', 1170, 1060)]:
-            m = swirl(tm(t_, 'BlackHanSans-Regular', (70, y, w_, 340), 2.6), cx, cy, 1.0, 600); paint(cv, cv2.dilate(m, np.ones((25, 25), np.uint8)), bg); paint(cv, m, c1)
+        for t_, x_, y, w_ in [('밖으로', 380, 250, 780), ('나가자', 40, 1100, 820)]:
+            m = swirl(tm(t_, 'BlackHanSans-Regular', (x_, y, w_, 300), 2.6), cx, cy, 1.45, 750); paint(cv, cv2.dilate(m, np.ones((25, 25), np.uint8)), bg); paint(cv, m, c1)
         paint(cv, disc(cx, cy, 150), bg); paint(cv, ring(0, cx, cy, 150, 8), c1)
         T(cv, '전파 없는 주말', cx, cy - 20, 38, c1, 'BlackHanSans-Regular', 'mm'); T(cv, '캠핑 · 라디오 · 별', cx, cy + 30, 24, c1, 'GothicA1-Bold', 'mm')
     grain(cv, 9); save(cv, f't118-spiral-{lang}')
