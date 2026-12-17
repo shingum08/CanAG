@@ -1,0 +1,350 @@
+{
+ "A:R1-cover": {
+  "name": "카드뉴스 표지 · 하루 2리터의 거짓말",
+  "size": "1080x1350",
+  "fonts": "Bagel Fat One, Instrument Serif, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "표지·속지 공통 틀(상단 모노 라벨+물결선+하단 룰)을 먼저 정하고, 표지만 한 단어(거짓말)를 232px 핑크로 터뜨린다"
+ },
+ "A:R1-p2": {
+  "name": "카드뉴스 속지 1 · 오해 01",
+  "size": "1080x1350",
+  "fonts": "Bagel Fat One, Instrument Serif, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "속지는 배경만 종이색으로 반전하고 틀은 그대로 — 380px 이탤릭 번호가 페이지의 앵커, 오해 문장은 핑크 취소선"
+ },
+ "A:R2": {
+  "name": "숫자 통계 인포그래픽 · 페달 위의 도시",
+  "size": "1080x1350",
+  "fonts": "Big Shoulders Display, Gasoek One, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "숫자 크기 4단계(340→132→50→23px)를 엄격히 지키고 단위는 숫자보다 1/3~1/4로, 강조색은 라임·오렌지 두 개만"
+ },
+ "A:R3": {
+  "name": "단계 안내 · 죽이지 않는 첫 화분",
+  "size": "1080x1350",
+  "fonts": "Gowun Batang, DM Serif Display, Gowun Dodum",
+  "point": "세 블록을 계단처럼 대각선으로 내려 배치해 순서 자체를 구도로 — 300px 세리프 숫자가 각 계단 위에 걸터앉음"
+ },
+ "A:R4": {
+  "name": "A vs B 비교 · 부먹 vs 찍먹",
+  "size": "1080x1080",
+  "fonts": "Black Han Sans, Bungee",
+  "point": "격투게임 선택창 문법: 사선 분할 + 위쪽 HP바로 투표율 + 가운데 별폭발 VS, 두 이름은 대각선 반대 모서리에 배치"
+ },
+ "A:R5": {
+  "name": "연혁 타임라인 · 여름밤 노선도",
+  "size": "1080x1350",
+  "fonts": "Hahmlet, Space Mono",
+  "point": "연혁을 지하철 노선으로 — 굵은 선(22px)이 ㄱ자로 꺾이며 화면을 가로지르고, 사업 전환점은 환승역 링으로 강조"
+ },
+ "A:R6": {
+  "name": "유튜브 썸네일 · 3만원 캠핑 풀세팅",
+  "size": "1280x720",
+  "fonts": "Black Han Sans",
+  "point": "숫자 한 덩어리(312px)를 18px 검정 외곽선+그림자로 띄우고 사물 사진은 흰 테두리 스티커처럼 기울여 글자 뒤에 깔기"
+ },
+ "A:R7": {
+  "name": "인스타 스토리 · 한강 피크닉 마켓",
+  "size": "1080x1920",
+  "fonts": "Jua, Caveat, Gowun Dodum",
+  "point": "세로 화면을 깅엄 담요(위)→아치 사진(가운데)→레터링 제목→정보표→투표 스티커로 5단 배분, 상하 150px 안전영역 확보"
+ },
+ "A:R15-a": {
+  "name": "마라톤 · 한강 하프 마라톤 (사선 띠)",
+  "size": "1080x1350",
+  "fonts": "Anton, Black Han Sans, IBM Plex Sans KR",
+  "point": "그룹 전체를 -12° 회전 + 글자는 다시 skewX(-12°)로 이중 기울임, 거리 숫자 470px가 화면 밖까지 — 줄무늬 띠로 속도선"
+ },
+ "A:R15-b": {
+  "name": "러닝 · 달빛 10K 나이트런 (배번표)",
+  "size": "1080x1350",
+  "fonts": "Gothic A1, Saira Extra Condensed",
+  "point": "배번표 오브젝트를 기울여 중앙에 — 380px 번호가 주인공, 트랙 곡선 SVG가 배경에서 바깥으로 휘어나가며 운동감"
+ },
+ "A:R15-c": {
+  "name": "러닝 · 산너머 트레일런 (잔상+고도표)",
+  "size": "1080x1350",
+  "fonts": "Archivo, Do Hyeon, IBM Plex Sans KR",
+  "point": "영문 제목을 외곽선 복사본 3겹으로 왼쪽에 남겨 잔상(motion trail), 하단은 고도 그래프 SVG로 코스 데이터를 그래픽화"
+ },
+ "A:R16": {
+  "name": "농구 · 항구 돌핀스 vs 산맥 베어스",
+  "size": "1080x1350",
+  "fonts": "Black Han Sans, Graduate, Alfa Slab One",
+  "point": "화면을 사선으로 3분할(팀A·중립·팀B), 두 팀명을 같은 각도로 대각 반대편에 — 거대한 외곽선 등번호가 배경 질감"
+ },
+ "A:R17-a": {
+  "name": "해커톤 · 48시간 해커톤",
+  "size": "1080x1350",
+  "fonts": "JetBrains Mono, Unbounded, Gothic A1",
+  "point": "사진 없이 테크 느낌: 점 격자 위에 SVG 사각 픽셀로 숫자 ‘48’을 직접 조립 + 깜빡이는 커서 블록, 코드 주석 형식의 정보"
+ },
+ "A:R17-b": {
+  "name": "IT 컨퍼런스 · 레이어 27",
+  "size": "1080x1350",
+  "fonts": "Sora, Gothic A1",
+  "point": "CSS 3D(rotateX+rotateZ)로 반투명 판 4장을 쌓아 ‘레이어’를 은유, 각 판에서 뻗은 선 끝에 트랙명 — 사진 없이 깊이감"
+ },
+ "A:R19-b": {
+  "name": "전자음악 파티 · 새벽 다섯시 (해돋이 셋)",
+  "size": "1080x1350",
+  "fonts": "Italiana, Nanum Myeongjo",
+  "point": "일출 색 띠 6단을 하드 엣지로 쌓고 반원 해를 겹침, 가는 디도네 숫자 05:00(300px)와 넓은 자간 명조로 앰비언트 파티의 고요함"
+ },
+ "A:R20-a": {
+  "name": "여름 바다 여행 · 여름, 바다로 (수평선 제목)",
+  "size": "1080x1350",
+  "fonts": "Black Han Sans, Yellowtail, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "사진과 모래색 경계선에 제목을 걸치고 clip-path로 위는 흰색·아래는 바다색 — 한 단어가 두 배경을 동시에 읽히게"
+ },
+ "A:R20-b": {
+  "name": "여름 바다 여행 · 섬으로 가는 배표",
+  "size": "1080x1350",
+  "fonts": "Sunflower, Archivo",
+  "point": "여행 상품을 탑승권 오브젝트로 — 출발·도착 코드(120px 확장 산세리프)가 제목급, 위쪽 둥근 선창(포트홀) 사진 칸과 햇살 패턴"
+ },
+ "A:R21": {
+  "name": "붓글씨 제목 · 동네 빵집 보리밭 오픈",
+  "size": "1080x1350",
+  "fonts": "Nanum Brush Script, Gowun Batang",
+  "point": "읽히는 붓글씨: 음절마다 위아래·기울기를 조금씩 흔들고(±4°, ±40px) 마지막 글자만 더 크게 — 빨간 낙관과 ‘오픈’ 붓터치로 리듬"
+ },
+ "A:R22": {
+  "name": "한글 레터링 · 단풍 장터 가을 축제",
+  "size": "1080x1350",
+  "fonts": "Gasoek One, Gothic A1, Caveat",
+  "point": "음절을 하나씩 떼어 크기(250~300px)·각도·색을 다르게 배치하고 12겹 text-shadow로 입체 블록, 사이사이 SVG 단풍잎이 획처럼 끼어듦"
+ },
+ "A:R23": {
+  "name": "글자 안에 사진 · 바다영화제",
+  "size": "1080x1350",
+  "fonts": "Black Han Sans, Anton, Gothic A1, IBM Plex Mono",
+  "point": "560px 두 글자를 background-clip:text로 사진 창처럼 — 실제 사용 시 그라데이션 자리에 background-image로 바다 사진, 나머지 정보는 작게 물러남"
+ },
+ "A:R24": {
+  "name": "곡선을 따라 흐르는 글자 · 동네 커피 스탬프",
+  "size": "1080x1080",
+  "fonts": "Young Serif, Gowun Dodum, IBM Plex Mono",
+  "point": "SVG textPath로 바깥 원에는 영문 세리프, 안쪽 원에는 한글을 반대 방향으로 흘려 뱃지 완성 — 원 사이 별 점 장식, 가운데 사진 원"
+ },
+ "A:R25": {
+  "name": "앞뒤 겹침 · 서머 컬렉션 룩북",
+  "size": "1080x1350",
+  "fonts": "Bodoni Moda, Gothic A1, IBM Plex Mono",
+  "point": "3층 레이어: ①배경 사진 → ②400px 이탤릭 세리프 SUMMER(z:2) → ③누끼 인물 칸(z:3)이 글자 가운데를 가림 → ④한글 카피(z:4)"
+ },
+ "A:R26": {
+  "name": "세로쓰기 · 옻칠 공예전 ‘검고 붉은’",
+  "size": "1080x1350",
+  "fonts": "Song Myung, Nanum Myeongjo, IBM Plex Mono",
+  "point": "writing-mode:vertical-rl + text-orientation:upright로 210px 제목을 세로로, 부제·본문도 세로 단을 오른쪽→왼쪽으로 3단 배치 — 금색 세로선이 사진과 글을 분리"
+ },
+ "A:R27": {
+  "name": "한영 로고형 제목 · 빵빵 팝업",
+  "size": "1080x1080",
+  "fonts": "Black Han Sans, Unbounded, Gothic A1",
+  "point": "한글(300px)과 영문(120px 외곽선)을 한 박스 안에 폭을 맞춰 쌓고 받침 ‘ㅇ’을 노란 원으로 치환, 하단 바에 날짜·장소까지 넣어 로고 락업처럼"
+ },
+ "A:R28": {
+  "name": "70년대 레트로 · 동네 레코드 페어",
+  "size": "1080x1350",
+  "fonts": "Shrikhand, Jua, Gothic A1",
+  "point": "갈색·주황·겨자 4색 동심원 아치 + 3겹 계단 그림자의 굵은 스크립트 — 한글은 둥근 고딕에 넓은 자간으로 70s 톤 맞춤"
+ },
+ "A:R29": {
+  "name": "Y2K · 사이버 걸즈 나이트",
+  "size": "1080x1350",
+  "fonts": "Climate Crisis, Orbitron, Gothic A1, IBM Plex Mono",
+  "point": "크롬 그라데이션을 글자에 클립 + 굵은 외곽선, 정보는 옛 OS 창(그라데이션 타이틀바·진행바) UI에 담아 Y2K 문법"
+ },
+ "A:R30": {
+  "name": "스위스 스타일 · 건축 강연 시리즈",
+  "size": "1080x1350",
+  "fonts": "Archivo, Gothic A1",
+  "point": "화면을 2단×2단 격자로 나눠 빨강 사각+검정 원 기하만으로 시각 요소, 정보는 4열 표로 플러시레프트 — 장식 없이 크기와 정렬만"
+ },
+ "A:R31": {
+  "name": "큰 숫자 하나 · 국밥집 개업 10주년",
+  "size": "1080x1080",
+  "fonts": "Gasoek One, Gothic A1, IBM Plex Mono",
+  "point": "1000px 숫자 ‘10’이 화면 밖으로 넘쳐 배경 자체가 되고, 0의 구멍에 사진 원을 끼워 숫자와 사진을 하나로"
+ },
+ "A:R33": {
+  "name": "누끼 사물 + 큰 글자 · 수제버거",
+  "size": "1080x1350",
+  "fonts": "Black Han Sans, Permanent Marker, IBM Plex Sans KR",
+  "point": "두 줄 380px 제목 사이에 누끼 버거 칸을 끼워 위 줄은 뒤, 아래 줄은 앞이 가려지게 — 그림자로 떠 있는 느낌"
+ },
+ "A:R35": {
+  "name": "사진 없이 글자와 도형만 · 소리 실험 워크숍",
+  "size": "1080x1350",
+  "fonts": "Syne, Gothic A1, IBM Plex Mono",
+  "point": "원·반원·사각 세 도형을 음파처럼 배치하고 제목을 mix-blend-mode:difference로 겹쳐 도형 위에서 색이 반전 — 사진 0장"
+ },
+ "A:R9": {
+  "name": "세일 · 연말 창고 대방출",
+  "size": "1080x1080",
+  "fonts": "Anton, Do Hyeon, IBM Plex Mono, IBM Plex Sans KR",
+  "point": "영수증 오브젝트에 가격(정가 취소선→할인가)을 모노스페이스로 정렬하고, 그 뒤에 560px 콘덴스드 ‘70%’를 겹쳐 숫자가 주인공"
+ },
+ "A:R10": {
+  "name": "메뉴판 · 비스트로 토마토 골목",
+  "size": "1240x1754",
+  "fonts": "Playfair Display, Noto Serif KR, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "2단 그리드 + 점선 리더로 가격을 오른쪽 끝 정렬(탭 숫자), 카테고리는 한글 세리프+영문 이탤릭 짝, 사진은 하단 3칸에 모양을 달리해서"
+ },
+ "A:R12-front": {
+  "name": "명함 앞면 · 오목 스튜디오",
+  "size": "1050x600",
+  "fonts": "Syne, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "앞면은 정보 0 — 로고타입의 O를 오목한 원(그림자 있는 라임 원)으로 바꿔 이름 자체가 그래픽, 한글명은 넓은 자간으로 받침"
+ },
+ "A:R13": {
+  "name": "수료증 · 시민 목공학교",
+  "size": "1754x1240",
+  "fonts": "Noto Serif KR, Cinzel",
+  "point": "SVG 기요셰(겹친 사인 곡선) 테두리 + 이중 선, 제목은 900 굵기 명조에 자간 .5em, 이름 밑에만 금색 선 — 격식은 대칭과 자간에서"
+ },
+ "A:R14": {
+  "name": "공연 라인업 포스터 · 소리섬 페스티벌",
+  "size": "1080x1350",
+  "fonts": "Gothic A1, Rubik Mono One, IBM Plex Sans KR, IBM Plex Mono",
+  "point": "출연진 16팀을 날짜별 2블록 × 크기 3단계(98/52/30px)로, 같은 단계 안은 · 구분자로 한 줄 흐름 — 배경은 섬 등고선 SVG"
+ },
+ "B:R1-B-cover": {
+  "name": "카드뉴스 표지 · 느린 아침 레시피",
+  "size": "1080x1350",
+  "fonts": "Instrument Serif, Gaegu, Homemade Apple, IBM Plex Mono",
+  "point": "영문 이탤릭 세리프 ‘slow’(430px)를 배경 그래픽으로, 한글 손글씨 제목을 그 위에 얹어 세리프+손글씨 두 결을 섞는다"
+ },
+ "B:R3-B": {
+  "name": "단계 안내 · 손편지 쓰는 법",
+  "size": "1080x1350",
+  "fonts": "Nanum Pen Script, Homemade Apple, Caveat, Gaegu",
+  "point": "줄노트 배경 위에 번호를 펜으로 대충 그린 동그라미(SVG 손그림)로 감싸고, 단계 사이를 지그재그 손그림 화살표로 연결"
+ },
+ "B:R9-B": {
+  "name": "세일 · 봄맞이 꽃 세일",
+  "size": "1080x1080",
+  "fonts": "Yellowtail, Instrument Serif, Caveat, Gaegu",
+  "point": "숫자를 굵은 고딕 대신 620px 이탤릭 세리프로 — 우아한 할인, 스크립트 ‘Spring Sale’을 -7° 기울여 숫자 위에 걸침"
+ },
+ "B:R10-B": {
+  "name": "메뉴판 · 카페 오후 세시 (칠판)",
+  "size": "1240x1754",
+  "fonts": "Kaushan Script, Nanum Pen Script, Caveat",
+  "point": "분필 질감은 text-shadow 두 겹(1px 선명 + 6px 번짐)으로, 헤더는 붓 스크립트, 메뉴는 손글씨 + 점선 리더로 가격 정렬"
+ },
+ "B:R14-B": {
+  "name": "공연 라인업 · 골목 음악회",
+  "size": "1080x1350",
+  "fonts": "Rampart One, Yeon Sung, Gamja Flower, Caveat, IBM Plex Sans KR",
+  "point": "리소 2도(핑크+블루) 겹침 도형 위에 손글씨 이름 3단계(112/64/34px), 헤드라이너 사이 색 교차 — 입체 외곽선 영문 레터링 헤더"
+ },
+ "B:R15-B": {
+  "name": "러닝 · 새벽 크루런 (마커 그라피티)",
+  "size": "1080x1350",
+  "fonts": "Permanent Marker, Dokdo, Gaegu, IBM Plex Mono",
+  "point": "영문은 마커 서체 300px -9°+핑크 오프셋, 한글은 붓 서체로 다른 각도(-6°) — 두 손글씨의 각도 차로 속도감, 코스는 손그림 지도"
+ },
+ "B:R17-B": {
+  "name": "해커톤 · 코드 & 낙서 (화이트보드)",
+  "size": "1080x1350",
+  "fonts": "Rock Salt, Nanum Pen Script, JetBrains Mono",
+  "point": "테크인데 일부러 화이트보드 마커 손글씨 — 영문 Rock Salt 230px, 한글 펜글씨에 손그림 동그라미, 포스트잇 2장으로 정보 분리"
+ },
+ "B:R19-B": {
+  "name": "파티 · 롤러장 디스코 나이트",
+  "size": "1080x1350",
+  "fonts": "Lobster, Kirang Haerang, Pacifico, Gaegu, IBM Plex Mono",
+  "point": "네온 대신 레트로 스크립트(Lobster 220px)에 3단 오프셋 그림자로 간판 입체감, 아래는 원근 체크 바닥 — 한글은 장식 레터링 서체"
+ },
+ "B:R20-B": {
+  "name": "여름 바다 · 제주 서핑 캠프",
+  "size": "1080x1350",
+  "fonts": "Pacifico, Gugi, Gaegu, IBM Plex Mono",
+  "point": "서프 스크립트(Pacifico 200px)를 큰 해 위에 -8° 기울여 얹고, 한글은 동글한 장식체 오렌지로 대비 — 아치 사진과 SVG 파도 띠"
+ },
+ "B:R22-B": {
+  "name": "한글 레터링 · 여름밤 별빛 극장",
+  "size": "1080x1350",
+  "fonts": "Bagel Fat One, Instrument Serif, Hi Melody, Gaegu",
+  "point": "한글 제목을 줄무늬 그라데이션으로 채우고(background-clip) 크림 외곽선+핑크 드롭섀도로 간판 레터링, SVG 별·달 장식을 획 끝에 붙임"
+ },
+ "B:R24-B": {
+  "name": "곡선 글자 · 비건 베이커리 라벨",
+  "size": "1080x1080",
+  "fonts": "Lobster, Gaegu, IBM Plex Mono",
+  "point": "SVG textPath를 원이 아닌 꽃잎형 물결 경로에 흘려 손글씨가 춤추듯, 안쪽은 정원 위쪽 호(영문 스크립트)·아래쪽 호(한글)를 반대로 배치"
+ },
+ "B:R26-B": {
+  "name": "세로쓰기 · 손글씨 시집 낭독회",
+  "size": "1080x1350",
+  "fonts": "Nanum Pen Script, Gowun Batang, Instrument Serif, Homemade Apple, Mrs Saint Delafield",
+  "point": "원고지 칸(130×125) 위에 펜글씨를 세로로 한 칸에 한 글자씩 맞춰 쓰기 — line-height=칸 폭, letter-spacing으로 칸 높이 맞춤"
+ },
+ "B:R27-B": {
+  "name": "한영 로고형 · 말랑 젤리 팝업",
+  "size": "1080x1080",
+  "fonts": "Cherry Bomb One, Yeon Sung, Gaegu",
+  "point": "찌그러진 젤리 모양 판 위에 버블 영문(168px)과 손글씨형 한글(190px)을 같은 외곽선·그림자로 쌓아 한 덩어리 로고, 리본 바로 마무리"
+ },
+ "B:R31-B": {
+  "name": "큰 숫자 · D-7 첫 개인전",
+  "size": "1080x1080",
+  "fonts": "Nanum Brush Script, Instrument Serif, Gowun Batang",
+  "point": "숫자 7을 붓글씨 1040px로 크게 휘갈겨 화면을 가르고, ‘D–’는 빨강 이탤릭 세리프로 — 붓의 거침과 세리프의 정제를 대비"
+ },
+ "B:R35-B": {
+  "name": "글자와 도형만 · 괜찮아 캠페인",
+  "size": "1080x1350",
+  "fonts": "Nanum Brush Script, Fraunces, Nanum Pen Script, Gamja Flower, Gaegu",
+  "point": "사진 없이 붓글씨 세 음절이 춤추듯(각도·높낮이·색 교차) 화면 대부분을 차지, 배경 도형은 손으로 그린 듯한 원·물결 선 두 개뿐"
+ },
+ "C:R5-C": {
+  "name": "연혁 타임라인 · 로스터리 10년 (줄자)",
+  "size": "1080x1350",
+  "fonts": "Diphylleia, Michroma",
+  "point": "왼쪽에 노란 줄자 띠(눈금 repeating-gradient)를 세우고 연도별 사건을 줄자 눈금에서 가로선으로 뽑아냄 — 시간 = 길이 메타포"
+ },
+ "C:R12-C": {
+  "name": "명함 · 소목장 (톤온톤 엠보싱)",
+  "size": "1050x600",
+  "fonts": "Noto Serif KR, Noto Sans KR, Michroma",
+  "point": "글자를 배경과 같은 색으로 두고 밝은/어두운 text-shadow 두 겹만으로 눌러 찍은 엠보싱 — 색 없이 질감으로 위계, 구리색 점 하나"
+ },
+ "C:R16-C": {
+  "name": "스포츠 · 볼더링 대회 (홀드 루트)",
+  "size": "1080x1350",
+  "fonts": "Noto Sans KR, Rubik Moonrocks",
+  "point": "제목 음절을 색색의 클라이밍 홀드 위에 하나씩 얹어 아래→위로 오르는 루트처럼 배치, 점선 경로로 연결 — 글자 배치 자체가 운동 동선"
+ },
+ "C:R19-C": {
+  "name": "파티 · 녹턴 고딕 레이브",
+  "size": "1080x1350",
+  "fonts": "Jacquard 12, Stylish, Syncopate",
+  "point": "픽셀 블랙레터(Jacquard 12) 제목에 SVG feTurbulence+feDisplacementMap 필터로 살짝 녹아내린 질감, 성당 창 같은 3중 아치 선 — 네온 없이 옥스블러드 단색"
+ },
+ "C:R23-C": {
+  "name": "글자 구멍 · 빛의 정원 야간 식물원",
+  "size": "1080x1350",
+  "fonts": "Noto Sans KR, Michroma",
+  "point": "background-clip 대신 SVG mask로 연두색 판에서 글자 모양을 뚫어 아래 사진이 글자 속으로 비침 — 판 자체가 정보 영역을 겸함"
+ },
+ "C:R28-C": {
+  "name": "리소 미스레지스트레이션 · 작은 책 장터",
+  "size": "1080x1350",
+  "fonts": "Noto Sans KR, Syncopate, IBM Plex Mono",
+  "point": "같은 제목·도형을 핑크/청록 두 판으로 겹쳐 multiply, 청록 판만 (9px,7px) 어긋나게 — 리소 인쇄의 판 어긋남을 CSS로 재현"
+ },
+ "C:R33-C": {
+  "name": "누끼 + 글자 흐름 · 젤라또",
+  "size": "1080x1350",
+  "fonts": "Noto Sans KR, Tilt Warp, Diphylleia",
+  "point": "원형 누끼 칸에 float + shape-outside:circle()을 줘 본문이 사물 윤곽을 따라 휘어 흐름, 오른쪽엔 세로로 압축한 900 굵기 제목 기둥"
+ },
+ "C:R35-C": {
+  "name": "글자와 도형만 · 문구점 다시 열어요",
+  "size": "1080x1350",
+  "fonts": "Nabla, Dongle",
+  "point": "컬러 폰트(Nabla)가 자체 입체·색을 가진 ‘OPEN’, 나머지는 연필·자·지우개·클립을 CSS/SVG 도형으로만 — 사진 없이 사물 아이콘이 구도"
+ }
+}
