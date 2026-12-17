@@ -105,6 +105,11 @@ def t117(lang):
     grain(cv, 9); save(cv, f't117-liquid-{lang}')
 
 # ---------- T118 최면 소용돌이 ----------
+def swirl(m, cx, cy, strength, radius):
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); dx, dy = xx - cx, yy - cy; r = np.sqrt(dx * dx + dy * dy) + 1e-3
+    a = strength * np.exp(-r / radius); c, s_ = np.cos(a), np.sin(a)
+    return cv2.remap(m, cx + dx * c - dy * s_, cy + dx * s_ + dy * c, cv2.INTER_LINEAR)
+
 def t118(lang):
     if lang == 'en': bg, c1, c2, acc, cx, cy = '#efe6d6', '#121212', '#efe6d6', '#d3281e', 700, 1150
     else: bg, c1, c2, acc, cx, cy = '#d9e6c4', '#1f5a2c', '#d9e6c4', '#1f5a2c', 600, 1000
@@ -114,13 +119,14 @@ def t118(lang):
     paint(cv, band * fade, c1)
     if lang == 'en':
         red = ((np.sin(k * ph + 9 * np.log(r) + 1.3) > .92) & (ph > -.2) & (ph < 2.2)).astype(np.float32); paint(cv, cv2.GaussianBlur(red, (0, 0), 1) * fade, acc)
-        paint(cv, rect(0, 0, W, 640), bg); paint(cv, tm('THINK', 'Anton-Regular', (60, 120, 760, 240), 2.4), c1); paint(cv, tm('AGAIN', 'Anton-Regular', (60, 380, 1080, 240), 2.4), acc)
+        t1 = swirl(tm('THINK', 'Anton-Regular', (200, 150, 860, 280), 2.4), cx, cy, .8, 700); t2 = swirl(tm('AGAIN', 'Anton-Regular', (200, 450, 940, 280), 2.4), cx, cy, .8, 700)
+        both = np.maximum(t1, t2); paint(cv, cv2.dilate(both, np.ones((31, 31), np.uint8)), bg); paint(cv, t1, c1); paint(cv, t2, acc)
         T(cv, 'STILL.', 60, 60, 30, c1, 'Montserrat-W900', 'la'); paint(cv, rect(150, 72, 190, 80), acc)
-        T(cv, 'A LECTURE SERIES ON CHANGING YOUR MIND', 60, 1560, 22, c1, 'Montserrat-W800', 'la')
+        paint(cv, rect(0, 1525, W, H), bg); T(cv, 'A LECTURE SERIES ON CHANGING YOUR MIND', 60, 1560, 22, c1, 'Montserrat-W800', 'la')
     else:
         tt = [('밖으로', 80, 250), ('나가자', 560, 1200)]
-        for t_, y, w_ in [('밖으로', 70, 1060), ('나가자', 1180, 1060)]:
-            m = tm(t_, 'BlackHanSans-Regular', (70, y, w_, 330), 2.6); paint(cv, cv2.dilate(m, np.ones((25, 25), np.uint8)), bg); paint(cv, m, c1)
+        for t_, y, w_ in [('밖으로', 80, 1060), ('나가자', 1170, 1060)]:
+            m = swirl(tm(t_, 'BlackHanSans-Regular', (70, y, w_, 340), 2.6), cx, cy, 1.0, 600); paint(cv, cv2.dilate(m, np.ones((25, 25), np.uint8)), bg); paint(cv, m, c1)
         paint(cv, disc(cx, cy, 150), bg); paint(cv, ring(0, cx, cy, 150, 8), c1)
         T(cv, '전파 없는 주말', cx, cy - 20, 38, c1, 'BlackHanSans-Regular', 'mm'); T(cv, '캠핑 · 라디오 · 별', cx, cy + 30, 24, c1, 'GothicA1-Bold', 'mm')
     grain(cv, 9); save(cv, f't118-spiral-{lang}')
@@ -172,9 +178,10 @@ def t121(lang):
     m2 = tm('TOUR 2027' if lang == 'en' else '투어 2027', 'Anton-Regular' if lang == 'en' else 'BlackHanSans-Regular', (30, 310, 1140, 200), 3.0); paint(cv, m2, B)
     for row in range(2):
         for i in range(5):
-            x = 80 + i * 210; y = 600 + row * 260; t = i / 4
-            col = (hexc(G) * (1 - t) + hexc(B) * t); tri = poly([(x, y), (x + 200, y + 110), (x, y + 220)])
-            cv[:] = cv * (1 - tri[..., None]) + col * tri[..., None]
+            x = 70 + i * 212; y = 600 + row * 260; t = i / 4
+            col = (hexc(G) * (1 - t) + hexc(B) * t); w_, cyy = 210, y + 110
+            top = [(x + u * w_, cyy - 110 * (1 - u) ** 2.2) for u in np.linspace(0, 1, 40)]; bot = [(x + u * w_, cyy + 110 * (1 - u) ** 2.2) for u in np.linspace(1, 0, 40)]
+            tri = poly(top + bot); cv[:] = cv * (1 - tri[..., None]) + col * tri[..., None]
     T(cv, 'NORTHLIGHTS' if lang == 'en' else '북쪽빛 밴드', 60, 1180, 70, G, 'Anton-Regular' if lang == 'en' else 'BlackHanSans-Regular', 'la')
     T(cv, 'LIVE IN CONCERT · JAN — FEB' if lang == 'en' else '단독 공연 · 1월 — 2월', 60, 1260, 40, G, 'Anton-Regular' if lang == 'en' else 'BlackHanSans-Regular', 'la')
     for i, c in enumerate(['SEOUL', 'BUSAN', 'DAEGU'] if lang == 'en' else ['서울', '부산', '대구']):
