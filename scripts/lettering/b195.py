@@ -132,7 +132,7 @@ def t205(lang, seed=2):
     T(cv, KO(lang, 'and ask them loud', '크게 물어보기'), 1140, 1215, 34, '#ffffff', KO(lang, 'DMSerifDisplay-Italic', 'NanumMyeongjo-ExtraBold'), 'ra')
     grain(cv, 16); save(cv, f't205-acid-star-{lang}')
 
-def t205b(lang, seed=1):
+def t205b(lang, seed=1, mat='e-mouth-pop', suf='b'):
     """원본 핀(NEVER STOP COMPLAINING) 구성에 더 가깝게: 꽉 찬 길쭉한 분홍 제목 + 연기 바탕 + 부푼 크롬 별 + 두 색 입."""
     M = '#ff3cdc'; cv = canvas('#0a0309')
     smoke = cv2.GaussianBlur(noise(160, 4, 7), (0, 0), 10); paint(cv, np.clip(smoke - .35, 0, 1) * 1.1, '#6b0f5e'); paint(cv, np.clip(smoke - .7, 0, 1) * 1.6, '#b8209f')
@@ -151,14 +151,15 @@ def t205b(lang, seed=1):
     paint(cv, cv2.GaussianBlur(dil(star, 8), (0, 0), 22) * .7, M); paint(cv, dil(star, 6), '#ffffff')
     col = hexc('#ff5ae0') * (.35 + .85 * L[..., None]); a = rim[..., None]; cv[:] = cv * (1 - a) + np.clip(col, 0, 255) * a
     inner = cv2.erode(star, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (71, 71)))
-    ph = cover(P('e-mouth-pop', seed), 860, 860, .5, .5); d = duotone(ph, '#14020f', '#ff8be9', 1.0, 1.5)
+    ph = cover(P(mat, seed), 860, 860, .5, .55); d = duotone(ph, '#14020f', '#ff8be9', 1.0, 1.5)
     img = np.zeros((H, W, 3), np.float32); img[380:1240, 170:1030] = d; a = inner[..., None]; cv[:] = cv * (1 - a) + img * a
     paint(cv, np.clip(L - .82, 0, 1) * 5 * rim, '#ffffff')
     T(cv, KO(lang, 'Know your questions', '궁금한 건'), 60, 450, 36, '#ffffff', KO(lang, 'DMSerifDisplay-Italic', 'NanumMyeongjo-ExtraBold'))
     T(cv, KO(lang, 'and ask them loud', '크게 물어보기'), 1180, 1120, 30, '#ffffff', KO(lang, 'DMSerifDisplay-Italic', 'NanumMyeongjo-ExtraBold'), 'ra')
-    grain(cv, 18); save(cv, f't205-acid-star-{lang}-b')
+    grain(cv, 18); save(cv, f't205-acid-star-{lang}-{suf}')
 
 JOBS = {f'{k}{l}': (lambda k=k, l=l: globals()[k](l)) for k in [f't{i}' for i in range(195, 206)] for l in ['en', 'ko']}
 JOBS.update({f't205{l}b': (lambda l=l: t205b(l)) for l in ['en', 'ko']})
+JOBS.update({f't205{l}c': (lambda l=l: t205b(l, 2, 'e-teeth-star', 'c')) for l in ['en', 'ko']})  # 원본 괴물 입(운영자 17:43 궁금)
 if __name__ == '__main__':
     for k in (sys.argv[1:] or list(JOBS)): JOBS[k]()
