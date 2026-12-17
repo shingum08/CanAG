@@ -141,8 +141,9 @@ def pattern(w, h, lang, seed=0, text=True):
             elif k == 1: d.pieslice([x - step + 10, y + 10, x + step - 10, y + 2 * step - 10], 270, 360, fill=c)
             else: d.rectangle([x + 10, y + 10, x + step - 10, y + step - 10], fill=c)
     if not text: return np.asarray(p).astype(np.float32)
-    f = ImageFont.truetype(ff(KO(lang, 'Unbounded-W900', 'BlackHanSans-Regular')), int(h * .18)); d.text((w * .06, h * .62), KO(lang, 'ORBIT', '궤도'), font=f, fill='#111111')
-    f2 = ImageFont.truetype(ff(KO(lang, 'Montserrat-W800', 'GothicA1-Bold')), int(h * .05)); d.text((w * .07, h * .86), KO(lang, 'BOOKS · 2027', '책방 · 2027'), font=f2, fill='#111111')
+    d.rectangle([w * .04, h * .58, w * .96, h * .95], fill='#111111')
+    f = ImageFont.truetype(ff(KO(lang, 'Unbounded-W900', 'BlackHanSans-Regular')), int(h * .18)); d.text((w * .08, h * .61), KO(lang, 'ORBIT', '궤도'), font=f, fill='#f5f1e8')
+    f2 = ImageFont.truetype(ff(KO(lang, 'Montserrat-W800', 'GothicA1-Bold')), int(h * .05)); d.text((w * .09, h * .85), KO(lang, 'BOOKS · 2027', '책방 · 2027'), font=f2, fill='#ffc21a')
     return np.asarray(p).astype(np.float32)
 
 def put(cv, img, quad, dark=1.0):
