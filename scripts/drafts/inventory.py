@@ -55,10 +55,7 @@ S.append(('템플릿 자유 주제 변형', len(var), 'data/drafts/drafts.json (
 # 4 10차에서 고른 것
 pv = sorted(glob.glob('workspace/prev/10차 템플릿 고르기/*.png')) + sorted(glob.glob('workspace/prev/채널B*/*.png'))
 S.append(('앞단 CanvaAG 10차에서 고른 시안', len(pv), 'data/templates/v10-approved-1214.json', grid([(os.path.basename(p)[:-4], p, '') for p in pv])))
-# 5 포트폴리오
-pf = sorted(glob.glob('workspace/portfolio/png/*.png')); liked = json.load(open('data/portfolio/picks-1217.json'))
-S.append(('포트폴리오 시안(이장훈)', len(pf), 'scripts/portfolio/ · 받은 사람이 고른 5장은 data/portfolio/picks-1217.json', grid([(os.path.basename(p)[:-4], p, '') for p in pf])))
-
+# 포트폴리오(이장훈)는 시안이 아니라 발표 자료로만 둔다(운영자 12/17 16:21) → workspace/발표자료/포트폴리오-이장훈
 # 6 분위기 카드: 카테고리마다 배색 띠
 moods = [json.load(open(f)) for f in sorted(glob.glob('library/moods/*.json'))]; mc = collections.defaultdict(list)
 for m in moods: mc[(m.get('category'), m.get('categoryName', m.get('category')))].append(m)
