@@ -3,6 +3,12 @@
 
 
 
+## 2026-12-17 오전 (3차) — 핀 20장: GPU 없이 6가지 기법 × 영·한 2장 (T21~T26, 판정 대기)
+- `scripts/lettering/fonts17b.py`: T21 꿈꾸는 손글씨 카드 t21-lovenotes·t21-goodnight / T22 공구판 글자(긁힌 금속판·노란 판·나사못·경고 띠, 낡은 페인트) t22-toolsale·t22-gongu / T23 액체 크롬 긴 글자(세로로 굽이치는 금속빛 띠 + 깊이 + 빛 테) t23-liquidsilver·t23-mulbit / T24 글자 터널(겹겹이 줄인 낱말 + 줌 번짐 + 가운데 또렷한 글) t24-sound·t24-night / T25 글자 색종이 t25-letterpress·t25-hangeul / T26 틀을 깨는 글자(낱자마다 물결·동심원·망점·민색) t26-noise·t26-teul.
+- 배운 것: 크롬은 잔물결 잡음이면 대리석·얼룩무늬가 된다 → 굵고 느린 세로 띠 + 위 밝음·가운데 깊음 + 흐림 + 가장자리 빛 테. 한글 굵은 고딕(검은고딕)은 가로획이 많은 글자(톱·볼트·출)에 낡은 효과를 세게 주면 뭉개진다 → 글꼴을 바꾸거나 가로로 늘림을 줄인다.
+- GPU 비면 할 것: 웨딩 모노그램, CONTACT HIGH·AFTER IMAGE(인물 사진), COLOR RIOT(그림), LASSO ME THE MOON·POLYGON BLOCK(금속·수정 입체), Ёлки-палки(스프레이 흘림 손글씨), THE BEAUTIFUL DISORDER(구겨진 종이), CLOCKYN(인물 그림).
+- 기존 템플릿의 변형 후보: 45 font pairings → T17, 25 BOLD FONTS → T18 어두운 판, 14 Luxury → T14 빅토리아풍.
+
 ## 2026-12-17 오전 (2차) — 핀 12장: GPU 없이 5가지 기법 × 영·한 2장 (T16~T20, 운영자 11:06 "아주 좋아" → 템플릿 등록)
 - `scripts/lettering/fonts17.py`: T16 미로 글자(4×5 칸 중심선으로 영문·숫자·한글 6자를 직접 짬, 긴 선 중간을 끊는 틈, 속줄 버전, 사선 띠) t16-codecamp·t16-miro / T17 글꼴 짝 카드 t17-pairs·t17-pairs-ko / T18 스크롤 멈춤 견본표(칸마다 다른 글꼴·색, 비스듬한 띠, 이음매 별) t18-burger·t18-bunsik / T19 목록 + 코드로 그린 행성 구슬·행성 지평선 t19-jovian·t19-planetday / T20 둥근 글꼴 견본 포스터(사진 칸은 `photos` 인자로 나중에 끼움) t20-sundaybake·t20-jelly.
 - `data/templates/font-pairs.json`: 브랜드 성격별 제목+본문 글꼴 짝 영 12·한 12(실제로 깔린 글꼴만).
