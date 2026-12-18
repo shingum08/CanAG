@@ -27,6 +27,10 @@ export function toDoc(raw, source = {}) {
     const fams = [l.style?.fontFamily, ...(l.runs || []).map((r) => r.style?.fontFamily)].filter(Boolean);
     for (const f of fams) fweight.set(f, (fweight.get(f) || 0) + w);
   }
+  // 벡터 묶음(svg) 속 색도 토큰으로(빛살 · 발자국 · 장식이 배색 바꾸기를 따라오게): fill · stroke · stop-color 의 #hex
+  const SVGC = /(fill|stroke|stop-color)="(#[0-9a-fA-F]{6}|#[0-9a-fA-F]{3})"/g;
+  const full = (h) => h.length === 4 ? '#' + [...h.slice(1)].map((c) => c + c).join('') : h.toLowerCase();
+  for (const l of raw.layers) if (l.markup) for (const m of l.markup.matchAll(SVGC)) { const h = full(m[2]); weight.set(h, (weight.get(h) || 0) + area(l) / 20); }
   const ctok = {}; const cmap = new Map();
   [...weight.entries()].sort((a, b) => b[1] - a[1]).forEach(([h], i) => { ctok['c' + (i + 1)] = h; cmap.set(h, 'c' + (i + 1)); });
   const ftok = {}; const fmap = new Map();
@@ -43,7 +47,7 @@ export function toDoc(raw, source = {}) {
     if (l.runs) o.runs = l.runs.map((r) => r.style && Object.keys(r.style).length ? { text: r.text, style: ts(r.style) } : { text: r.text });
     if (l.type === 'text') o.text = l.runs.map((r) => r.text).join('');
     if (l.src) { o.src = l.src.replace(/^file:\/\//, ''); o.fit = l.fit; if (l.pos && l.pos !== '50% 50%') o.pos = l.pos; if (l.alt) o.alt = l.alt; }
-    if (l.markup) { o.markup = l.markup; o.color = tc(l.color); }
+    if (l.markup) { o.markup = l.markup.replace(SVGC, (m, a, h) => cmap.has(full(h)) ? `${a}="var(--${cmap.get(full(h))})"` : m); o.color = tc(l.color); }
     return o;
   });
   return { format: FORMAT, source, canvas: { w: raw.W, h: raw.H }, tokens: { color: ctok, font: ftok }, fonts: raw.fonts, layers };
@@ -64,7 +68,7 @@ function placed(l, inner, extra = '') {
   return `<div style="position:absolute;left:${c.x}px;top:${c.y}px;width:${c.w}px;height:${c.h}px;overflow:hidden;border-radius:${c.radius || 0};${c.clipPath ? 'clip-path:' + c.clipPath : ''}">${inside}</div>`;
 }
 // 문서 → HTML(한 장). tokens를 덮어쓰면(override) 그 값으로 그린다.
-export function toHtml(doc, override = {}) {
+export function toHtml(doc, override = {}, opt = {}) {
   const tok = { ...doc.tokens.color, ...(override.color || {}) }; const ft = { ...doc.tokens.font, ...(override.font || {}) };
   const vars = Object.entries(tok).map(([k, v]) => `--${k}:${v}`).concat(Object.entries(ft).map(([k, v]) => `--${k}:${v}`)).join(';');
   const { w, h } = doc.canvas; let body = '';
@@ -73,7 +77,7 @@ export function toHtml(doc, override = {}) {
     if (l.type === 'shape') body += placed(l, '', css(l.style));
     else if (l.type === 'image') body += placed(l, `<img src="${fileUrl(l.src)}" style="width:100%;height:100%;display:block;object-fit:${l.fit || 'fill'};${l.pos ? 'object-position:' + l.pos + ';' : ''}${css(l.style)}">`);
     else if (l.type === 'svg') body += placed(l, l.markup.replace(/^<svg/, `<svg style="position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible"`), `color:${l.color || 'inherit'}`);
-    else if (l.type === 'text' && l.placed === false) continue; // 자리 모르는 글(flat 문서): 그림에 이미 들어 있음
+    else if (l.type === 'text' && (l.placed === false || opt.hideText)) continue; // 자리 모르는 글(flat 문서): 그림에 이미 들어 있음
     else if (l.type === 'text' && l.cut && !l.live) body += placed(l, `<img src="${fileUrl(l.cut)}" style="width:100%;height:100%;display:block">`); // 반 레이어: 효과까지 든 오린 글 그림
     else if (l.type === 'text') {
       const inner = (l.runs || [{ text: l.text }]).map((r) => r.text === '\n' ? '<br>' : `<span${r.style ? ` style="${css(r.style)}"` : ''}>${esc(r.text)}</span>`).join('');
@@ -91,9 +95,9 @@ document.fonts.ready.then(() => { for (const el of document.querySelectorAll('[d
   while ((el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 2) && fs > 8) { fs *= 0.94; for (const e of all) e.style.fontSize = fs + 'px'; } } document.body.dataset.ready = '1'; });
 </script></body></html>`);
 }
-export async function renderDoc(browser, doc, png, override) {
+export async function renderDoc(browser, doc, png, override, opt) {
   const pg = await browser.newPage({ viewport: { width: doc.canvas.w, height: doc.canvas.h } });
-  const f = path.resolve(png.replace(/\.png$/, '.html')); fs.writeFileSync(f, toHtml(doc, override));
+  const f = path.resolve(png.replace(/\.png$/, '.html')); fs.writeFileSync(f, toHtml(doc, override, opt));
   await pg.goto('file://' + f); await pg.waitForFunction(() => document.body.dataset.ready === '1', null, { timeout: 15000 }).catch(() => {}); await pg.waitForTimeout(100);
   await pg.screenshot({ path: path.resolve(png) }); await pg.close(); return png;
 }

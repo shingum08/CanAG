@@ -1,0 +1,124 @@
+{
+ "id": "mood-swing-20",
+ "category": "swing",
+ "categoryName": "스윙·빅밴드(1930~40년대)",
+ "from": "rule",
+ "name": "스윙·빅밴드(1930~40년대) 20 · 스텝 발자국 + 물방울 무늬",
+ "palette": {
+  "tone": "dark",
+  "bg": "#161c3d",
+  "ink": "#fafaf8",
+  "accent": "#dc3221",
+  "support": "#c89041",
+  "third": "#2fa1a4",
+  "inkContrast": 15.9,
+  "accentContrast": 3.6,
+  "colors": [
+   {
+    "hex": "#161c3d",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#dc3221",
+    "share": 0.067
+   },
+   {
+    "hex": "#c89041",
+    "share": 0.067
+   },
+   {
+    "hex": "#2fa1a4",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.76,
+  "query": "스윙·빅밴드(1930~40년대)",
+  "source": {
+   "title": "규칙으로 만든 색 — 스윙·빅밴드(1930~40년대)",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"스윙·빅밴드(1930~40년대)\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Shrikhand",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/shrikhand/OFL.txt"
+  },
+  "body": {
+   "family": "Josefin Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/josefinsans/OFL.txt"
+  },
+  "korean": {
+   "family": "Song Myung",
+   "group": "modern",
+   "category": "Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/songmyung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": []
+ },
+ "effects": [
+  {
+   "id": "footprints",
+   "desc": "스텝 발자국 — 춤 순서를 발자국 + 박자 숫자로 그린 그림"
+  },
+  {
+   "id": "polka",
+   "desc": "물방울 무늬 — 같은 간격 점을 엇갈려 깐 바탕(1940~50년대 옷감)"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

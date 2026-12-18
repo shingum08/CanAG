@@ -1,0 +1,122 @@
+{
+ "id": "mood-swing-18",
+ "category": "swing",
+ "categoryName": "스윙·빅밴드(1930~40년대)",
+ "from": "rule",
+ "name": "스윙·빅밴드(1930~40년대) 18 · 스텝 발자국 + 레코드판",
+ "palette": {
+  "tone": "dark",
+  "bg": "#2e645d",
+  "ink": "#fafaf8",
+  "accent": "#c78f31",
+  "support": "#2bb0a9",
+  "third": null,
+  "inkContrast": 6.5,
+  "accentContrast": 2.4,
+  "colors": [
+   {
+    "hex": "#2e645d",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#c78f31",
+    "share": 0.1
+   },
+   {
+    "hex": "#2bb0a9",
+    "share": 0.1
+   }
+  ],
+  "meanSat": 0.75,
+  "query": "스윙·빅밴드(1930~40년대)",
+  "source": {
+   "title": "규칙으로 만든 색 — 스윙·빅밴드(1930~40년대)",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"스윙·빅밴드(1930~40년대)\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Abril Fatface",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/abrilfatface/OFL.txt"
+  },
+  "body": {
+   "family": "Montserrat",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/montserrat/OFL.txt"
+  },
+  "korean": {
+   "family": "Do Hyeon",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/dohyeon/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "halftonePhoto"
+  ]
+ },
+ "effects": [
+  {
+   "id": "footprints",
+   "desc": "스텝 발자국 — 춤 순서를 발자국 + 박자 숫자로 그린 그림"
+  },
+  {
+   "id": "record",
+   "desc": "레코드판 — 홈이 파인 검은 원판 + 가운데 색 라벨"
+  }
+ ],
+ "shape": {
+  "corners": "둥글게(6px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

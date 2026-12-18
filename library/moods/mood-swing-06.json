@@ -1,0 +1,128 @@
+{
+ "id": "mood-swing-06",
+ "category": "swing",
+ "categoryName": "스윙·빅밴드(1930~40년대)",
+ "from": "rule",
+ "name": "스윙·빅밴드(1930~40년대) 06 · 빛살 무대 + 물방울 무늬",
+ "palette": {
+  "tone": "dark",
+  "bg": "#2a6762",
+  "ink": "#fafaf8",
+  "accent": "#e07328",
+  "support": "#b28826",
+  "third": "#27ceae",
+  "inkContrast": 6.3,
+  "accentContrast": 2.1,
+  "colors": [
+   {
+    "hex": "#2a6762",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#e07328",
+    "share": 0.067
+   },
+   {
+    "hex": "#b28826",
+    "share": 0.067
+   },
+   {
+    "hex": "#27ceae",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.81,
+  "query": "스윙·빅밴드(1930~40년대)",
+  "source": {
+   "title": "규칙으로 만든 색 — 스윙·빅밴드(1930~40년대)",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"스윙·빅밴드(1930~40년대)\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Abril Fatface",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/abrilfatface/OFL.txt"
+  },
+  "body": {
+   "family": "Montserrat",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/montserrat/OFL.txt"
+  },
+  "korean": {
+   "family": "Black Han Sans",
+   "group": "modern",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/blackhansans/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": []
+ },
+ "effects": [
+  {
+   "id": "sunburst",
+   "desc": "빛살 무대 — 한 점(보통 아래 가운데)에서 퍼지는 줄무늬 빛살 + 반원 무대"
+  },
+  {
+   "id": "polka",
+   "desc": "물방울 무늬 — 같은 간격 점을 엇갈려 깐 바탕(1940~50년대 옷감)"
+  },
+  {
+   "id": "halftone",
+   "desc": "하프톤 점 무늬"
+  }
+ ],
+ "shape": {
+  "corners": "둥글게(6px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

@@ -1,0 +1,127 @@
+{
+ "id": "mood-swing-33",
+ "category": "swing",
+ "categoryName": "스윙·빅밴드(1930~40년대)",
+ "from": "rule",
+ "name": "스윙·빅밴드(1930~40년대) 33 · 별·반짝이 장식 + 스텝 발자국",
+ "palette": {
+  "tone": "light",
+  "bg": "#f4ead2",
+  "ink": "#1d263f",
+  "accent": "#d09c34",
+  "support": "#b33134",
+  "third": "#c16d2d",
+  "inkContrast": 12.5,
+  "accentContrast": 2.1,
+  "colors": [
+   {
+    "hex": "#f4ead2",
+    "share": 0.6
+   },
+   {
+    "hex": "#1d263f",
+    "share": 0.2
+   },
+   {
+    "hex": "#d09c34",
+    "share": 0.067
+   },
+   {
+    "hex": "#b33134",
+    "share": 0.067
+   },
+   {
+    "hex": "#c16d2d",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.75,
+  "query": "스윙·빅밴드(1930~40년대)",
+  "source": {
+   "title": "규칙으로 만든 색 — 스윙·빅밴드(1930~40년대)",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"스윙·빅밴드(1930~40년대)\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Monoton",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/monoton/OFL.txt"
+  },
+  "body": {
+   "family": "Oswald",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/oswald/OFL.txt"
+  },
+  "korean": {
+   "family": "Yeon Sung",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/yeonsung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": [
+   "circle",
+   "halftonePhoto"
+  ]
+ },
+ "effects": [
+  {
+   "id": "starSparkle",
+   "desc": "별·반짝이 장식"
+  },
+  {
+   "id": "footprints",
+   "desc": "스텝 발자국 — 춤 순서를 발자국 + 박자 숫자로 그린 그림"
+  }
+ ],
+ "shape": {
+  "corners": "둥글게(6px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

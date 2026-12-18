@@ -1,0 +1,138 @@
+{
+ "_설명": "엔진이 고르는 구조(템플릿 카드). fits = 어울리는 분위기 카테고리(styles.json id), \"*\"는 모두. slots = 글 자리 이름 → 레이어 id.",
+ "cards": [
+  {
+   "id": "swing-poster",
+   "kind": "poster",
+   "size": {
+    "w": 1080,
+    "h": 1620
+   },
+   "doc": "data/layers/designs/swing-poster.json",
+   "fits": [
+    "swing"
+   ],
+   "energy": "dynamic",
+   "motifs": [
+    "sunburst",
+    "footprints",
+    "stars"
+   ],
+   "made": "12/19 스윙 시험(손으로 짠 첫 판)",
+   "slots": {
+    "kicker": "L4",
+    "script": "L6",
+    "title_en": "L8",
+    "title_en2": "L10",
+    "title": "L12",
+    "lineup": "L14",
+    "date": "L17",
+    "time": "L19",
+    "place": "L21",
+    "note": "L23"
+   }
+  },
+  {
+   "id": "swing-leaflet",
+   "kind": "leaflet",
+   "size": {
+    "w": 1240,
+    "h": 1754
+   },
+   "doc": "data/layers/designs/swing-leaflet.json",
+   "fits": [
+    "swing"
+   ],
+   "energy": "calm-grid",
+   "motifs": [
+    "polka",
+    "footprints"
+   ],
+   "made": "12/19 스윙 시험",
+   "slots": {
+    "kicker": "L6",
+    "title": "L8",
+    "sub": "L10",
+    "section": "L12",
+    "side": "L46",
+    "items.0.no": "L14",
+    "items.0.title": "L16",
+    "items.0.text": "L18",
+    "items.1.no": "L22",
+    "items.1.title": "L24",
+    "items.1.text": "L26",
+    "items.2.no": "L30",
+    "items.2.title": "L32",
+    "items.2.text": "L34",
+    "items.3.no": "L38",
+    "items.3.title": "L40",
+    "items.3.text": "L42",
+    "info.0.k": "L49",
+    "info.0.v": "L51",
+    "info.0.s": "L53",
+    "info.1.k": "L56",
+    "info.1.v": "L58",
+    "info.1.s": "L60",
+    "info.2.k": "L63",
+    "info.2.v": "L65",
+    "info.2.s": "L67",
+    "info.3.k": "L70",
+    "info.3.v": "L72",
+    "info.3.s": "L74",
+    "info.4.k": "L77",
+    "info.4.v": "L79",
+    "info.4.s": "L81",
+    "foot_label": "L84",
+    "foot_date": "L86",
+    "contact": "L88"
+   }
+  },
+  {
+   "id": "swing-cardnews",
+   "kind": "cardnews",
+   "size": {
+    "w": 1080,
+    "h": 1350
+   },
+   "doc": "data/layers/designs/swing-cardnews.json",
+   "fits": [
+    "swing"
+   ],
+   "energy": "bold-centered",
+   "motifs": [
+    "record",
+    "polka"
+   ],
+   "made": "12/19 스윙 시험",
+   "slots": {
+    "kicker": "L10",
+    "title": "L12",
+    "title2": "L14",
+    "sub": "L16",
+    "label_top": "L4",
+    "big": "L6",
+    "label": "L8",
+    "page": "L18"
+   },
+   "keep": [
+    "#141418",
+    "#2f2f35",
+    "#0f1a1a"
+   ]
+  },
+  {
+   "id": "pt-kit",
+   "kind": "ppt",
+   "size": {
+    "w": 1920,
+    "h": 1080
+   },
+   "engine": "ptkit",
+   "fits": [
+    "*"
+   ],
+   "pageTypes": "scripts/pt/ptkit.mjs PAGE_TYPES",
+   "made": "PT 콘셉트 c01에서 배운 쪽 구조"
+  }
+ ]
+}

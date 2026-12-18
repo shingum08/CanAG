@@ -29,7 +29,9 @@ const EFFECTS = existsSync(STYLES_FILE) ? JSON.parse(readFileSync(STYLES_FILE, '
 // 의뢰 글(브리프)에 든 낱말로 어울리는 카테고리를 고른다. 맞는 낱말이 없으면 빈 배열.
 export function categoriesForBrief(brief = '') {
   const t = brief.toLowerCase();
-  return MOOD_CATEGORIES.map((c) => ({ id: c.id, hits: c.keywords.filter((k) => t.includes(k.toLowerCase())).length })).filter((c) => c.hits).sort((a, b) => b.hits - a.hits).map((c) => c.id);
+  // 12/19: 낱말 길이만큼 점수(구체적인 낱말이 이긴다 — '스윙댄스 파티'는 스윙이지 네온이 아니다), 1등의 절반이 안 되는 카테고리는 뺀다
+  const sc = MOOD_CATEGORIES.map((c) => ({ id: c.id, hits: c.keywords.filter((k) => t.includes(k.toLowerCase())).reduce((a, k) => a + k.length, 0) })).filter((c) => c.hits).sort((a, b) => b.hits - a.hits);
+  return sc.filter((c) => c.hits >= sc[0].hits / 2).map((c) => c.id);
 }
 
 const toRgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));

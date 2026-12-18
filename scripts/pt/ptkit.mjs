@@ -6,10 +6,12 @@ import path from 'path';
 import { chromium } from 'playwright-core';
 
 const FONT_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../assets/fonts');
-const FONTS = {
+export const FONTS = {
   'Noto Sans KR': 'NotoSansKR_wght_.ttf', 'IBM Plex Sans KR': ['IBMPlexSansKR-Regular.ttf', 'IBMPlexSansKR-Bold.ttf'], 'Gothic A1': ['GothicA1-Regular.ttf', 'GothicA1-Bold.ttf'],
   Hahmlet: 'Hahmlet_wght_.ttf', 'Black Han Sans': 'BlackHanSans-Regular.ttf', Montserrat: 'Montserrat_wght_.ttf', Unbounded: 'Unbounded_wght_.ttf',
   'DM Serif Display': 'DMSerifDisplay-Regular.ttf', 'Space Grotesk': 'SpaceGrotesk_wght_.ttf', 'Gowun Dodum': 'GowunDodum-Regular.ttf', 'Nanum Myeongjo': 'NanumMyeongjo-Regular.ttf', Poppins: ['Poppins-Regular.ttf', 'Poppins-SemiBold.ttf'], 'Do Hyeon': 'DoHyeon-Regular.ttf', Jua: 'Jua-Regular.ttf', Gloock: 'Gloock-Regular.ttf', Italiana: 'Italiana-Regular.ttf', Marcellus: 'Marcellus-Regular.ttf', Limelight: 'Limelight-Regular.ttf', 'Instrument Serif': 'InstrumentSerif-Regular.ttf', 'Bodoni Moda': 'BodoniModa_opsz_wght_.ttf', Lato: 'Lato-Regular.ttf', Galmuri11: 'Galmuri11.ttf', 'Galmuri11 Bold': 'Galmuri11-Bold.ttf', Galmuri14: 'Galmuri14.ttf', 'Great Vibes': 'GreatVibes-Regular.ttf', Archivo: 'Archivo_wdth_wght_.ttf', 'Instrument Serif Italic': 'InstrumentSerif-Italic.ttf', 'Cormorant Garamond': 'CormorantGaramond-W500.ttf', 'Playfair Display': 'PlayfairDisplay-W400.ttf', 'Gowun Batang': ['GowunBatang-Regular.ttf', 'GowunBatang-Bold.ttf'], 'Source Sans 3': 'SourceSans3_wght_.ttf', 'Nanum Gothic': ['NanumGothic-Regular.ttf', 'NanumGothic-ExtraBold.ttf'],
+  // 12/19 엔진: 분위기 카드(스윙 등) 글꼴도 PT에서 쓰게
+  'Yeon Sung': 'YeonSung-Regular.ttf', 'Song Myung': 'SongMyung-Regular.ttf', 'Abril Fatface': 'AbrilFatface-Regular.ttf', Lobster: 'Lobster-Regular.ttf', Shrikhand: 'Shrikhand-Regular.ttf', 'Poiret One': 'PoiretOne-Regular.ttf', 'Bebas Neue': 'BebasNeue-Regular.ttf', 'Josefin Sans': 'JosefinSans_wght_.ttf', Oswald: 'Oswald_wght_.ttf', Monoton: 'Monoton-Regular.ttf',
 };
 export function fontFaces() {
   let css = '';

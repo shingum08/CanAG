@@ -1,0 +1,124 @@
+{
+ "id": "mood-swing-23",
+ "category": "swing",
+ "categoryName": "스윙·빅밴드(1930~40년대)",
+ "from": "rule",
+ "name": "스윙·빅밴드(1930~40년대) 23 · 빛살 무대 + 스텝 발자국",
+ "palette": {
+  "tone": "dark",
+  "bg": "#1d2a52",
+  "ink": "#fafaf8",
+  "accent": "#db6325",
+  "support": "#bc8d1f",
+  "third": "#cb3e2f",
+  "inkContrast": 13.3,
+  "accentContrast": 3.9,
+  "colors": [
+   {
+    "hex": "#1d2a52",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#db6325",
+    "share": 0.067
+   },
+   {
+    "hex": "#bc8d1f",
+    "share": 0.067
+   },
+   {
+    "hex": "#cb3e2f",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.82,
+  "query": "스윙·빅밴드(1930~40년대)",
+  "source": {
+   "title": "규칙으로 만든 색 — 스윙·빅밴드(1930~40년대)",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"스윙·빅밴드(1930~40년대)\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Abril Fatface",
+   "category": "Display",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/abrilfatface/OFL.txt"
+  },
+  "body": {
+   "family": "Josefin Sans",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/josefinsans/OFL.txt"
+  },
+  "korean": {
+   "family": "Yeon Sung",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/yeonsung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": []
+ },
+ "effects": [
+  {
+   "id": "sunburst",
+   "desc": "빛살 무대 — 한 점(보통 아래 가운데)에서 퍼지는 줄무늬 빛살 + 반원 무대"
+  },
+  {
+   "id": "footprints",
+   "desc": "스텝 발자국 — 춤 순서를 발자국 + 박자 숫자로 그린 그림"
+  }
+ ],
+ "shape": {
+  "corners": "직각(0px)",
+  "rules": "굵은 가로줄(3px 이상)"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}

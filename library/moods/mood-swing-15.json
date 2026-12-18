@@ -1,0 +1,128 @@
+{
+ "id": "mood-swing-15",
+ "category": "swing",
+ "categoryName": "스윙·빅밴드(1930~40년대)",
+ "from": "rule",
+ "name": "스윙·빅밴드(1930~40년대) 15 · 자간을 아주 넓게 + 하프톤 점 무늬",
+ "palette": {
+  "tone": "dark",
+  "bg": "#192243",
+  "ink": "#fafaf8",
+  "accent": "#ab8d27",
+  "support": "#c33339",
+  "third": "#29aaaa",
+  "inkContrast": 14.9,
+  "accentContrast": 4.9,
+  "colors": [
+   {
+    "hex": "#192243",
+    "share": 0.6
+   },
+   {
+    "hex": "#fafaf8",
+    "share": 0.2
+   },
+   {
+    "hex": "#ab8d27",
+    "share": 0.067
+   },
+   {
+    "hex": "#c33339",
+    "share": 0.067
+   },
+   {
+    "hex": "#29aaaa",
+    "share": 0.067
+   }
+  ],
+  "meanSat": 0.78,
+  "query": "스윙·빅밴드(1930~40년대)",
+  "source": {
+   "title": "규칙으로 만든 색 — 스윙·빅밴드(1930~40년대)",
+   "artist": "CanAG",
+   "date": "2026",
+   "url": "https://github.com/shingum08/CanAG/blob/main/data/moods/styles.json",
+   "license": "직접 만듦 (CanAG 스타일 규칙)",
+   "credit": "CanAG 스타일 규칙 \"스윙·빅밴드(1930~40년대)\"으로 계산한 색"
+  }
+ },
+ "fonts": {
+  "display": {
+   "family": "Bebas Neue",
+   "category": "Sans Serif",
+   "weight": 400,
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/bebasneue/OFL.txt"
+  },
+  "body": {
+   "family": "Montserrat",
+   "category": "Sans Serif",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/montserrat/OFL.txt"
+  },
+  "korean": {
+   "family": "Yeon Sung",
+   "group": "modern",
+   "category": "Display",
+   "license": "OFL-1.1",
+   "license_url": "https://github.com/google/fonts/blob/main/ofl/yeonsung/OFL.txt"
+  }
+ },
+ "image": {
+  "tags": []
+ },
+ "effects": [
+  {
+   "id": "wideType",
+   "desc": "자간을 아주 넓게"
+  },
+  {
+   "id": "halftone",
+   "desc": "하프톤 점 무늬"
+  },
+  {
+   "id": "starSparkle",
+   "desc": "별·반짝이 장식"
+  }
+ ],
+ "shape": {
+  "corners": "둥글게(6px)",
+  "rules": "색면으로 구역 나누기"
+ },
+ "avoidFonts": [
+  "Poppins",
+  "Roboto",
+  "Open Sans",
+  "Montserrat",
+  "Lato",
+  "Raleway",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Inter",
+  "Inter Tight",
+  "Nunito",
+  "Nunito Sans",
+  "Work Sans",
+  "DM Sans",
+  "Space Grotesk",
+  "Playfair Display",
+  "Manrope",
+  "Plus Jakarta Sans",
+  "Outfit",
+  "Bricolage Grotesque",
+  "Noto Sans",
+  "Ubuntu",
+  "PT Sans",
+  "Oswald",
+  "Roboto Condensed",
+  "Roboto Slab",
+  "Merriweather",
+  "Mulish",
+  "Rubik",
+  "Quicksand",
+  "Sen",
+  "Josefin Sans"
+ ],
+ "noImage": true,
+ "chosen": false
+}
