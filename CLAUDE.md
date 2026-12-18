@@ -15,6 +15,7 @@ CanAG = Team AG 디자이너가 쓸 **자유 라이선스 템플릿 "뼈대" 창
 - 나중에 TEAMAG가 붙을 곳은 `src/starter.mjs`(`starterPrompt` — 한 번에 쓰는 입구), 그 안에서 쓰는 `src/skeleton.mjs`(`pickSkeletons`, `skeletonToPrompt`), `src/mood.mjs`(`pickMoods`, `moodToPrompt`), `src/credits.mjs`(`creditLines`)이다. 연결 안내는 `docs/TEAMAG-연결.md`. 함수 모양을 바꾸면 CHANGELOG에 적는다.
 - 쓰는 법: 뼈대 카드 3장(구조) × 분위기 카드 3장(색·글꼴·사진 처리·효과)을 짝지어 컨셉 카드 3장을 만든다. 분위기는 의뢰 글로 카테고리를 고를 수 있다(`pickMoods({brief})`). 클래식·빈티지는 10개 카테고리 중 하나일 뿐이다(운영자 결정 12/10).
 - 재즈 앱(jazz-solo-Clu) 관련 내용은 여기에 넣지 않는다.
+- **목적(운영자, 12/19)**: 캔바를 유료로 쓰지 않고도 비슷한 품질의 디자인을 여러 종류에 걸쳐 얻는 것. 무료가 먼저다(오픈소스 도구 · 자유 라이선스 재료 · 학교 PC 로컬 그림 모델). 유료 그림 서비스(나노바나나 API · 힉스필드 등)는 기본 경로에 넣지 않는다. 설계 문서: https://claude.ai/artifact/XDBASuLYhNVjhjNa6gLLsy
 
 ## 1-1. 실험에서 배운 것 (1차, 12/10)
 - 다르다 ≠ 좋다. 카드는 의뢰 성격에 맞는 것만, 선택지로 준다(`src/traits.mjs`). 포스터·SNS는 웹 뼈대 대신 한 장 구성 카드.
