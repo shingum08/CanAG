@@ -11,6 +11,7 @@ const fonts = JSON.parse(readFileSync(join(ROOT, 'data/moods/fonts.json'), 'utf8
 const pals = [
   ...JSON.parse(readFileSync(join(ROOT, 'data/moods/palettes.json'), 'utf8')).map((p) => ({ ...p, from: 'museum' })),
   ...(existsSync(join(ROOT, 'data/moods/palettes-wada.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/moods/palettes-wada.json'), 'utf8')).map((p) => ({ ...p, from: 'wada' })) : []),
+  ...(existsSync(join(ROOT, 'data/moods/palettes-pt.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/moods/palettes-pt.json'), 'utf8')).map((p) => ({ ...p, from: 'pt' })) : []), // 12/18 PT 레퍼런스 배색(창고에 없던 조합만)
 ];
 const chosen = new Set(existsSync(join(ROOT, 'data/moods/chosen.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/moods/chosen.json'), 'utf8')).ids : []);
 
@@ -48,7 +49,7 @@ const wpick = (r, items, w) => { const s = items.reduce((a, x) => a + w(x), 0); 
 const pickOne = (r, list) => list[Math.floor(r() * list.length)];
 
 mkdirSync(MOOD_DIR, { recursive: true });
-for (const f of readdirSync(MOOD_DIR)) if (/^mood-(aic|wada)-/.test(f)) rmSync(join(MOOD_DIR, f)); // 클래식 카드만 다시 만든다
+for (const f of readdirSync(MOOD_DIR)) if (/^mood-(aic|wada|pt)-/.test(f)) rmSync(join(MOOD_DIR, f)); // 클래식 카드만 다시 만든다
 const usedDisplay = new Map();
 let n = 0;
 for (const p of pals) {
@@ -82,8 +83,8 @@ for (const p of pals) {
   const shortTitle = (a.title || '').replace(/\s*\(.*?\)\s*/g, ' ').trim().split(/\s+/).slice(0, 5).join(' ');
   const card = {
     id: `mood-${p.id}`,
-    name: p.from === 'wada' ? `와다 배색 ${a.id} · ${p.colors.map((c) => c.name).slice(0, 2).join(' + ')}` : `${shortTitle} · ${a.artist?.split(' ').slice(-1)[0] || ''}`.replace(/ · $/, ''),
-    category: 'classic', categoryName: '클래식·빈티지', effects: [],
+    name: p.from === 'wada' ? `와다 배색 ${a.id} · ${p.colors.map((c) => c.name).slice(0, 2).join(' + ')}` : p.from === 'pt' ? `발표 배색 ${a.id} · ${a.title.split(' · ').slice(1).join(' · ')}` : `${shortTitle} · ${a.artist?.split(' ').slice(-1)[0] || ''}`.replace(/ · $/, ''),
+    category: p.from === 'pt' ? 'presentation' : 'classic', categoryName: p.from === 'pt' ? '발표·비즈니스 배색' : '클래식·빈티지', effects: [],
     from: p.from, noImage: !!p.noImage,
     palette: { ...safeRoles(p.roles), colors: p.colors, meanSat: p.meanSat, query: p.query,
       source: { title: a.title, artist: a.artist, date: a.date, url: a.url, license: a.license, credit: a.credit } },

@@ -66,7 +66,7 @@ for (c, nm), ms in sorted(mc.items(), key=lambda kv: -len(kv[1])):
         cols = [q['hex'] for q in m['palette']['colors']]
         sw += '<div class="pal">' + ''.join(f'<i style="background:{E(h)};flex:{q["share"]}"></i>' for h, q in zip(cols, m['palette']['colors'])) + '</div>'
     mb += f'<h3>{E(str(nm))} <small>{len(ms)}장</small></h3><div class="pals">{sw}</div>'
-S.append(('분위기 카드(색·글꼴·효과)', len(moods), 'library/moods/ · 색 출처 data/moods/', mb))
+S.append(('분위기 카드(색·글꼴·효과)', len(moods), 'library/moods/ · 색 출처 data/moods/ (발표 배색: data/moods/palettes-pt.json)', mb))
 
 # 7 숫자만 있는 것들(그림 없음)
 sk = [json.load(open(f)) for f in glob.glob('library/skeletons/*.json')]; kinds = collections.Counter(s.get('kind') for s in sk)
