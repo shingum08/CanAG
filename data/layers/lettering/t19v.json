@@ -1,0 +1,474 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t19v",
+  "template": "lt-t19-list-planets",
+  "name": "목록 + 행성 구슬 + 행성 지평선"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t19v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "SHOW",
+   "cx": 144,
+   "cy": 408,
+   "w": 56,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-18.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 13,
+    "color": "#73717d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "SHOW"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "RUNTIME",
+   "cx": 519,
+   "cy": 408,
+   "w": 86,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-19.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 13,
+    "color": "#83808d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "RUNTIME"
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "AGES",
+   "cx": 862,
+   "cy": 408,
+   "w": 52,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-20.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 13,
+    "color": "#7e7a87"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "AGES"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "PLANET",
+   "cx": 95.5,
+   "cy": 509,
+   "w": 79,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-15.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 14,
+    "color": "#868593"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "PLANET"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "DISTANCE FROM THE SUN",
+   "cx": 1014.5,
+   "cy": 509,
+   "w": 257,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-16.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 14,
+    "color": "#848391"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "DISTANCE FROM THE SUN"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "SPACE SCIENCE NIGHT · CITY PLANETARIUM",
+   "cx": 599.5,
+   "cy": 1555,
+   "w": 441,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-17.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 14,
+    "color": "#faf6f4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "SPACE SCIENCE NIGHT · CITY PLANETARIUM"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "SPACE SCIENCE NIGHT",
+   "cx": 600,
+   "cy": 77.5,
+   "w": 320,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-14.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 17,
+    "color": "#888694"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "SPACE SCIENCE NIGHT"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "OCT 2027",
+   "cx": 166,
+   "cy": 435.5,
+   "w": 100,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-11.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 18,
+    "color": "#bab4ac"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "OCT 2027"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "35 MIN",
+   "cx": 512.5,
+   "cy": 435.5,
+   "w": 73,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-12.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 18,
+    "color": "#bcb4ab"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "35 MIN"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "8+",
+   "cx": 851.5,
+   "cy": 435.5,
+   "w": 31,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-13.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 18,
+    "color": "#9e958f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "8+"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "One astronomical unit (AU) is the average distance\nbetween the Earth and the Sun, about 150 million kilometres.\nAll four rocky planets sit within about one and a half AU.",
+   "cx": 598,
+   "cy": 1385.5,
+   "w": 654,
+   "h": 129,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-10.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400.ttf",
+    "fontSize": 21,
+    "color": "#5f2211"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "One astronomical unit (AU) is the average distance\nbetween the Earth and the Sun, about 150 million kilometres.\nAll four rocky planets sit within about one and a half AU."
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "THE FOUR INNER PLANETS",
+   "cx": 599.5,
+   "cy": 339.5,
+   "w": 471,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-09.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 24,
+    "color": "#f17346"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "THE FOUR INNER PLANETS"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "0.39 AU",
+   "cx": 965,
+   "cy": 609.5,
+   "w": 350,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-05.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "0.39 AU"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "0.72 AU",
+   "cx": 965,
+   "cy": 727.5,
+   "w": 350,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-06.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "0.72 AU"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "1.00 AU",
+   "cx": 969,
+   "cy": 845.5,
+   "w": 342,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-07.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "1.00 AU"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "1.52 AU",
+   "cx": 969,
+   "cy": 963.5,
+   "w": 342,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-08.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "1.52 AU"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "MERCURY",
+   "cx": 351,
+   "cy": 609.5,
+   "w": 576,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-01.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "MERCURY"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "VENUS",
+   "cx": 257,
+   "cy": 727.5,
+   "w": 398,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-02.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "VENUS"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "EARTH",
+   "cx": 253.5,
+   "cy": 845.5,
+   "w": 381,
+   "h": 67,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-03.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "EARTH"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "MARS",
+   "cx": 236.5,
+   "cy": 963.5,
+   "w": 347,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-04.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "MARS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "ROCKY",
+   "cx": 600,
+   "cy": 713,
+   "w": 1028,
+   "h": 1214,
+   "cut": "@root/workspace/layer/lettering/t19v/cut-00.png",
+   "style": {
+    "fontFile": "Orbitron-W900",
+    "fontSize": 247,
+    "color": "#ebe5d9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19v",
+    "key": "ROCKY"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

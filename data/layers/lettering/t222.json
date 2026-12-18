@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t222",
+  "template": "t222-halftone-blob",
+  "name": "흑백 망점 구슬 + 주황 점"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t222/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "1월 22일 · 저녁 7시 · 스튜디오 하프톤",
+   "cx": 311.5,
+   "cy": 1488,
+   "w": 507,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t222/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t222",
+    "key": "1월 22일 · 저녁 7시 · 스튜디오 하프톤"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "모양과 무게에 관한 이야기",
+   "cx": 287.5,
+   "cy": 1433.5,
+   "w": 461,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t222/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 32,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t222",
+    "key": "모양과 무게에 관한 이야기"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "3회",
+   "cx": 1111,
+   "cy": 1493,
+   "w": 60,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t222/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#fe5b20"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t222",
+    "key": "3회"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "부드러운 물질",
+   "cx": 600,
+   "cy": 1280,
+   "w": 1088,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t222/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 260,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t222",
+    "key": "부드러운 물질"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

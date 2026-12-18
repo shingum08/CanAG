@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t106",
+  "template": "t106-glass",
+  "name": "유리 방울·튜브(뒤 글자 굴절)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t106/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "12월 17일 목요일",
+   "cx": 600,
+   "cy": 151.5,
+   "w": 182,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t106/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 24,
+    "color": "#1e1e23"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t106",
+    "key": "12월 17일 목요일"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "07:42",
+   "cx": 599.5,
+   "cy": 90,
+   "w": 175,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t106/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 64,
+    "color": "#1d1d22"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t106",
+    "key": "07:42"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "오늘도",
+   "cx": 600,
+   "cy": 541.5,
+   "w": 1128,
+   "h": 571,
+   "cut": "@root/workspace/layer/lettering/t106/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#0d0d0f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t106",
+    "key": "오늘도"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "충분히",
+   "cx": 600,
+   "cy": 837.5,
+   "w": 1128,
+   "h": 641,
+   "cut": "@root/workspace/layer/lettering/t106/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#0d0d0f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t106",
+    "key": "충분히"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "잘했어",
+   "cx": 582,
+   "cy": 1100,
+   "w": 1164,
+   "h": 688,
+   "cut": "@root/workspace/layer/lettering/t106/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#0d0d0f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t106",
+    "key": "잘했어"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

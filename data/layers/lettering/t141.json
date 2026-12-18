@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t141",
+  "template": "t141-multiline",
+  "name": "여러 겹 윤곽선 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t141/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "열대 과일 글자",
+   "cx": 600.5,
+   "cy": 1457.5,
+   "w": 229,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t141/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#f1eee5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t141",
+    "key": "열대 과일 글자"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "망고",
+   "cx": 600,
+   "cy": 275,
+   "w": 1124,
+   "h": 334,
+   "cut": "@root/workspace/layer/lettering/t141/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 325,
+    "color": "#3e3d3b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t141",
+    "key": "망고"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "파파야",
+   "cx": 600,
+   "cy": 565,
+   "w": 1122,
+   "h": 334,
+   "cut": "@root/workspace/layer/lettering/t141/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 325,
+    "color": "#4f4e4b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t141",
+    "key": "파파야"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "구아바",
+   "cx": 600,
+   "cy": 855,
+   "w": 1124,
+   "h": 334,
+   "cut": "@root/workspace/layer/lettering/t141/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 325,
+    "color": "#504f4d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t141",
+    "key": "구아바"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "라임",
+   "cx": 599.5,
+   "cy": 1145,
+   "w": 1123,
+   "h": 334,
+   "cut": "@root/workspace/layer/lettering/t141/cut-03.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 325,
+    "color": "#4c4b49"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t141",
+    "key": "라임"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

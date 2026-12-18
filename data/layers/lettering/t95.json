@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t95",
+  "template": "lt-t95-jersey",
+  "name": "등번호 유니폼 포스터"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t95/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "FAREWELL MATCH · SUN 3PM · TOWN STADIUM",
+   "cx": 600.5,
+   "cy": 1440.5,
+   "w": 883,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t95/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 30,
+    "color": "#f1c04d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t95",
+    "key": "FAREWELL MATCH · SUN 3PM · TOWN STADIUM"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "CAPTAIN",
+   "cx": 599.5,
+   "cy": 420,
+   "w": 273,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t95/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 40,
+    "color": "#0b3d2e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t95",
+    "key": "CAPTAIN"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "THANK YOU, NO.10",
+   "cx": 600,
+   "cy": 1354,
+   "w": 494,
+   "h": 78,
+   "cut": "@root/workspace/layer/lettering/t95/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 70,
+    "color": "#f4f0e5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t95",
+    "key": "THANK YOU, NO.10"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "10",
+   "cx": 600.5,
+   "cy": 789.5,
+   "w": 443,
+   "h": 579,
+   "cut": "@root/workspace/layer/lettering/t95/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 832,
+    "color": "#d52828"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t95",
+    "key": "10"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

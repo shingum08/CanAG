@@ -1,0 +1,285 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t22en",
+  "template": "lt-t22-tool-plates",
+  "name": "공구판 글자(금속판·노란 판·나사못·낡은 페인트)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t22en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "GARAGE WAREHOUSE · NOV 27–29 · UP TO 60% OFF",
+   "cx": 599.5,
+   "cy": 1494.5,
+   "w": 477,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-11.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 18,
+    "color": "#e0e0e0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "GARAGE WAREHOUSE · NOV 27–29 · UP TO 60% OFF"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "GRAB THE WORKSHOP DEALS",
+   "cx": 600,
+   "cy": 1385.5,
+   "w": 596,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-10.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 34,
+    "color": "#111110"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "GRAB THE WORKSHOP DEALS"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "DRILL",
+   "cx": 332,
+   "cy": 568,
+   "w": 418,
+   "h": 138,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#c7241b"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "DRILL"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "WRENCH",
+   "cx": 873,
+   "cy": 568,
+   "w": 414,
+   "h": 136,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-03.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#1b1b1b"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "WRENCH"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "HAMMER",
+   "cx": 332,
+   "cy": 783.5,
+   "w": 416,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-04.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#c7241c"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "HAMMER"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "SAW",
+   "cx": 872.5,
+   "cy": 782,
+   "w": 429,
+   "h": 132,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-05.png",
+   "style": {
+    "fontFile": "BebasNeue-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#f1c100"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "SAW"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "TORQUE",
+   "cx": 333,
+   "cy": 998.5,
+   "w": 414,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-06.png",
+   "style": {
+    "fontFile": "Oswald-W700.ttf",
+    "fontSize": 153.4,
+    "color": "#1b1b19"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "TORQUE"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "CLAMP",
+   "cx": 872,
+   "cy": 999,
+   "w": 414,
+   "h": 134,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-07.png",
+   "style": {
+    "fontFile": "RubikMonoOne-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#1a1a1a"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "CLAMP"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "GRIND",
+   "cx": 332,
+   "cy": 1215,
+   "w": 416,
+   "h": 134,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-08.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#f3f3f3"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "GRIND"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "BOLT",
+   "cx": 871,
+   "cy": 1214.5,
+   "w": 436,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-09.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 153.4,
+    "color": "#f1c100"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "BOLT"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "CLEARANCE",
+   "cx": 600,
+   "cy": 354.5,
+   "w": 1092,
+   "h": 181,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 221,
+    "color": "#f3f3f3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "CLEARANCE"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "TOOL",
+   "cx": 320,
+   "cy": 175,
+   "w": 532,
+   "h": 204,
+   "cut": "@root/workspace/layer/lettering/t22en/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 247,
+    "color": "#f1c100"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t22en",
+    "key": "TOOL"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

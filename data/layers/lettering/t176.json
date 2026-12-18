@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t176",
+  "template": "t176-wrapped-ribbons",
+  "name": "결산 카드(모서리 빛 물결)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t176/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "손공방",
+   "cx": 604.5,
+   "cy": 606.5,
+   "w": 377,
+   "h": 123,
+   "cut": "@root/workspace/layer/lettering/t176/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#f4f4f4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t176",
+    "key": "손공방"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "한 해 결산",
+   "cx": 605,
+   "cy": 775.5,
+   "w": 596,
+   "h": 125,
+   "cut": "@root/workspace/layer/lettering/t176/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#f3f3f3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t176",
+    "key": "한 해 결산"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "2027",
+   "cx": 599,
+   "cy": 985.5,
+   "w": 472,
+   "h": 139,
+   "cut": "@root/workspace/layer/lettering/t176/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 200,
+    "color": "#3ff2a0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t176",
+    "key": "2027"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

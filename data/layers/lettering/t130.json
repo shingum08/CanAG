@@ -1,0 +1,390 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t130",
+  "template": "t130-nine-cards",
+  "name": "9칸 문구 카드(부푼 글자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t130/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "천천히",
+   "cx": 205,
+   "cy": 155,
+   "w": 380,
+   "h": 218,
+   "cut": "@root/workspace/layer/lettering/t130/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#f0e9da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "천천히"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "가도 돼",
+   "cx": 200.5,
+   "cy": 375,
+   "w": 389,
+   "h": 198,
+   "cut": "@root/workspace/layer/lettering/t130/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#f0e9da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "가도 돼"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "오늘은",
+   "cx": 598.5,
+   "cy": 154.5,
+   "w": 385,
+   "h": 215,
+   "cut": "@root/workspace/layer/lettering/t130/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#fe8fb1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "오늘은"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "쉬기",
+   "cx": 605.5,
+   "cy": 375,
+   "w": 377,
+   "h": 218,
+   "cut": "@root/workspace/layer/lettering/t130/cut-03.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#fe8fb1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "쉬기"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "궁금하면",
+   "cx": 1003,
+   "cy": 149,
+   "w": 382,
+   "h": 180,
+   "cut": "@root/workspace/layer/lettering/t130/cut-04.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#2b40d4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "궁금하면"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "물어봐",
+   "cx": 999.5,
+   "cy": 376,
+   "w": 375,
+   "h": 220,
+   "cut": "@root/workspace/layer/lettering/t130/cut-05.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#2a3fd4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "물어봐"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "엉망도",
+   "cx": 204,
+   "cy": 688,
+   "w": 380,
+   "h": 216,
+   "cut": "@root/workspace/layer/lettering/t130/cut-06.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "엉망도"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "괜찮아",
+   "cx": 199,
+   "cy": 910,
+   "w": 378,
+   "h": 220,
+   "cut": "@root/workspace/layer/lettering/t130/cut-07.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#121212"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "괜찮아"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "한 걸음",
+   "cx": 604,
+   "cy": 690,
+   "w": 374,
+   "h": 202,
+   "cut": "@root/workspace/layer/lettering/t130/cut-08.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#f0e9da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "한 걸음"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "더",
+   "cx": 599.5,
+   "cy": 1064,
+   "w": 359,
+   "h": 530,
+   "cut": "@root/workspace/layer/lettering/t130/cut-09.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#936c77"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "더"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "놀아도",
+   "cx": 1000.5,
+   "cy": 687.5,
+   "w": 387,
+   "h": 217,
+   "cut": "@root/workspace/layer/lettering/t130/cut-10.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#f0e9da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "놀아도"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "돼",
+   "cx": 1006.5,
+   "cy": 907.5,
+   "w": 377,
+   "h": 217,
+   "cut": "@root/workspace/layer/lettering/t130/cut-11.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#f0e9da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "돼"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "숨",
+   "cx": 199.5,
+   "cy": 1219,
+   "w": 371,
+   "h": 218,
+   "cut": "@root/workspace/layer/lettering/t130/cut-12.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#2a3fd4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "숨"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "크게",
+   "cx": 204,
+   "cy": 1438,
+   "w": 382,
+   "h": 212,
+   "cut": "@root/workspace/layer/lettering/t130/cut-13.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#2a3fd4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "크게"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "궁금해",
+   "cx": 602.5,
+   "cy": 1442.5,
+   "w": 385,
+   "h": 221,
+   "cut": "@root/workspace/layer/lettering/t130/cut-14.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "궁금해"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "증명할",
+   "cx": 998,
+   "cy": 1222.5,
+   "w": 376,
+   "h": 213,
+   "cut": "@root/workspace/layer/lettering/t130/cut-15.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "증명할"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "건 없어",
+   "cx": 1000,
+   "cy": 1443.5,
+   "w": 390,
+   "h": 211,
+   "cut": "@root/workspace/layer/lettering/t130/cut-16.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#121211"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t130",
+    "key": "건 없어"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

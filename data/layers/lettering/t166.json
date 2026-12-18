@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t166",
+  "template": "t166-wobbly-hand",
+  "name": "손으로 그린 흔들리는 굵은 글자(속 선)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t166/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "세 벌 가져오고 세 벌 가져가요 · 토요일 도서관",
+   "cx": 599.5,
+   "cy": 1318,
+   "w": 711,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t166/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t166",
+    "key": "세 벌 가져오고 세 벌 가져가요 · 토요일 도서관"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "옷교환.kr",
+   "cx": 602,
+   "cy": 1394.5,
+   "w": 238,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t166/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 60,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t166",
+    "key": "옷교환.kr"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "입장 무료",
+   "cx": 599.5,
+   "cy": 1201.5,
+   "w": 971,
+   "h": 135,
+   "cut": "@root/workspace/layer/lettering/t166/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 156,
+    "color": "#151515"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t166",
+    "key": "입장 무료"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "봄맞이",
+   "cx": 599,
+   "cy": 262.5,
+   "w": 1054,
+   "h": 289,
+   "cut": "@root/workspace/layer/lettering/t166/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325,
+    "color": "#151515"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t166",
+    "key": "봄맞이"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "옷 교환",
+   "cx": 599,
+   "cy": 517.5,
+   "w": 926,
+   "h": 281,
+   "cut": "@root/workspace/layer/lettering/t166/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#151515"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t166",
+    "key": "옷 교환"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "3벌",
+   "cx": 604,
+   "cy": 943,
+   "w": 988,
+   "h": 342,
+   "cut": "@root/workspace/layer/lettering/t166/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#151515"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t166",
+    "key": "3벌"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

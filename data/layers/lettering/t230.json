@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t230",
+  "template": "t230-stitch-heart",
+  "name": "수놓은 하트 패치 + 바느질 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t230/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "실·수틀 모두 드려요",
+   "cx": 599.5,
+   "cy": 1518.5,
+   "w": 253,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t230/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#fedfed"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t230",
+    "key": "실·수틀 모두 드려요"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "자수 패치 만들기 수업",
+   "cx": 598.5,
+   "cy": 377,
+   "w": 419,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t230/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 36,
+    "color": "#d4126f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t230",
+    "key": "자수 패치 만들기 수업"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "2월 7일 · 실방 공방",
+   "cx": 600,
+   "cy": 1451.5,
+   "w": 388,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t230/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 44,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t230",
+    "key": "2월 7일 · 실방 공방"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "한 땀 한 땀",
+   "cx": 600,
+   "cy": 200.5,
+   "w": 1012,
+   "h": 253,
+   "cut": "@root/workspace/layer/lettering/t230/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 312,
+    "color": "#d4126f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t230",
+    "key": "한 땀 한 땀"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,384 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t21nko",
+  "template": null,
+  "name": null
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t21nko/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "잘자요",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "잘자요"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "보고싶어",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "보고싶어"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "토닥토닥",
+   "style": {
+    "fontFile": "Gaegu-Bold",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "토닥토닥"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "고마워",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "고마워"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "좋은꿈",
+   "style": {
+    "fontFile": "EastSeaDokdo-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "좋은꿈"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "내일 봐",
+   "style": {
+    "fontFile": "Dokdo-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "내일 봐"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "감성 손글씨 6종",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 117
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "감성 손글씨 6종"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "밤 인사 카드용",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 104
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "밤 인사 카드용"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "카드 만들기",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 65
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "카드 만들기"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "01",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "01"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "02",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "02"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "03",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "03"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "04",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "04"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "05",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "05"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "06",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "06"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "나눔손글씨 펜",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "나눔손글씨 펜"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "나눔손글씨 붓",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "나눔손글씨 붓"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "개구",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "개구"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "연성",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "연성"
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "동해 독도",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "동해 독도"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "독도",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "독도"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "상업용 무료 · SIL 오픈 폰트 라이선스 1.1",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21nko",
+    "key": "상업용 무료 · SIL 오픈 폰트 라이선스 1.1"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

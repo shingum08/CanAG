@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t177",
+  "template": "t177-ui-cards",
+  "name": "떠 있는 앱 화면 카드 + 큰 기울인 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t177/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "앱 디자인",
+   "cx": 780.5,
+   "cy": 1488.5,
+   "w": 91,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t177/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#efe9fc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t177",
+    "key": "앱 디자인"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "연결 중...",
+   "cx": 460.5,
+   "cy": 756.5,
+   "w": 739,
+   "h": 951,
+   "cut": "@root/workspace/layer/lettering/t177/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#f0eafd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t177",
+    "key": "연결 중..."
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "서버",
+   "cx": 486.5,
+   "cy": 752.5,
+   "w": 693,
+   "h": 801,
+   "cut": "@root/workspace/layer/lettering/t177/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#efe9fc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t177",
+    "key": "서버"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "할덴 스튜디오",
+   "cx": 551,
+   "cy": 1488,
+   "w": 168,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t177/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#f0eafd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t177",
+    "key": "할덴 스튜디오"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "VPN",
+   "cx": 859,
+   "cy": 970,
+   "w": 70,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t177/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 44,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t177",
+    "key": "VPN"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "노바",
+   "cx": 584.5,
+   "cy": 760,
+   "w": 873,
+   "h": 550,
+   "cut": "@root/workspace/layer/lettering/t177/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 624,
+    "color": "#e0d7fe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t177",
+    "key": "노바"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

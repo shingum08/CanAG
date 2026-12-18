@@ -1,0 +1,873 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t17v",
+  "template": "lt-t17-font-pair-cards",
+  "name": "글꼴 짝 카드(제목+본문, 브랜드 성격별)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t17v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "검은고딕  +  나눔고딕",
+   "cx": 230,
+   "cy": 582,
+   "w": 136,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-29.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6c6c61"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "검은고딕  +  나눔고딕"
+   }
+  },
+  {
+   "id": "T30",
+   "type": "text",
+   "text": "송명  +  고운돋움",
+   "cx": 599.5,
+   "cy": 582,
+   "w": 111,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-30.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6c6c61"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "송명  +  고운돋움"
+   }
+  },
+  {
+   "id": "T31",
+   "type": "text",
+   "text": "주아  +  고운돋움",
+   "cx": 969.5,
+   "cy": 582,
+   "w": 111,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-31.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6c6c61"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "주아  +  고운돋움"
+   }
+  },
+  {
+   "id": "T32",
+   "type": "text",
+   "text": "도현  +  Gothic A1",
+   "cx": 230,
+   "cy": 840,
+   "w": 126,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-32.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6f6f64"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "도현  +  Gothic A1"
+   }
+  },
+  {
+   "id": "T33",
+   "type": "text",
+   "text": "개구 Bold  +  나눔고딕",
+   "cx": 599.5,
+   "cy": 840,
+   "w": 145,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-33.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6d6d62"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "개구 Bold  +  나눔고딕"
+   }
+  },
+  {
+   "id": "T34",
+   "type": "text",
+   "text": "함렛 ExtraBold  +  고운돋움",
+   "cx": 229.5,
+   "cy": 1098,
+   "w": 183,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-34.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6d6d62"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "함렛 ExtraBold  +  고운돋움"
+   }
+  },
+  {
+   "id": "T35",
+   "type": "text",
+   "text": "나눔명조 ExtraBold  +  나눔고딕",
+   "cx": 599.5,
+   "cy": 1098,
+   "w": 209,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-35.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6d6d62"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "나눔명조 ExtraBold  +  나눔고딕"
+   }
+  },
+  {
+   "id": "T36",
+   "type": "text",
+   "text": "연성  +  고운돋움",
+   "cx": 969.5,
+   "cy": 1098,
+   "w": 111,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-36.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6d6d62"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "연성  +  고운돋움"
+   }
+  },
+  {
+   "id": "T37",
+   "type": "text",
+   "text": "Gothic A1 Black  +  IBM Plex Sans KR",
+   "cx": 229.5,
+   "cy": 1355.5,
+   "w": 265,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-37.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#78786d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "Gothic A1 Black  +  IBM Plex Sans KR"
+   }
+  },
+  {
+   "id": "T38",
+   "type": "text",
+   "text": "구기  +  나눔고딕",
+   "cx": 599,
+   "cy": 1356,
+   "w": 110,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-38.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#6c6c61"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "구기  +  나눔고딕"
+   }
+  },
+  {
+   "id": "T39",
+   "type": "text",
+   "text": "Noto Serif KR Black  +  고운바탕",
+   "cx": 971,
+   "cy": 1356,
+   "w": 220,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-39.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#707065"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "Noto Serif KR Black  +  고운바탕"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "1",
+   "cx": 88,
+   "cy": 428,
+   "w": 14,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-17.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fcf2eb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "1"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "2",
+   "cx": 458,
+   "cy": 428,
+   "w": 18,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-18.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "2"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "3",
+   "cx": 828,
+   "cy": 428.5,
+   "w": 18,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-19.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fcfcfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "3"
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "4",
+   "cx": 88,
+   "cy": 686,
+   "w": 20,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-20.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fdfaf4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "4"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "5",
+   "cx": 458,
+   "cy": 686.5,
+   "w": 18,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-21.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fcfcfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "5"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "6",
+   "cx": 828.5,
+   "cy": 686.5,
+   "w": 19,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-22.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "6"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "7",
+   "cx": 88,
+   "cy": 944,
+   "w": 18,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-23.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "7"
+   }
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "8",
+   "cx": 458.5,
+   "cy": 944.5,
+   "w": 19,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-24.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "8"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "9",
+   "cx": 828,
+   "cy": 944.5,
+   "w": 18,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-25.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fbf8f5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "9"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "10",
+   "cx": 87.5,
+   "cy": 1202.5,
+   "w": 25,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-26.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fcfbfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "10"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "11",
+   "cx": 458,
+   "cy": 1202,
+   "w": 20,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-27.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fcf3eb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "11"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "12",
+   "cx": 828,
+   "cy": 1202,
+   "w": 24,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-28.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 16,
+    "color": "#fbfbfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "12"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "오늘의 메뉴 9,000원",
+   "cx": 598,
+   "cy": 997.5,
+   "w": 896,
+   "h": 801,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-16.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 17,
+    "color": "#85857b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "오늘의 메뉴 9,000원"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "가게 종류별 제목 + 본문 조합",
+   "cx": 600,
+   "cy": 346,
+   "w": 358,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-14.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 26,
+    "color": "#ced7ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "가게 종류별 제목 + 본문 조합"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "내 메뉴판 만들기",
+   "cx": 600,
+   "cy": 1472.5,
+   "w": 206,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-15.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "내 메뉴판 만들기"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "커피 로스터리",
+   "cx": 229,
+   "cy": 1269.5,
+   "w": 286,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-13.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 45,
+    "color": "#1f2a24"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "커피 로스터리"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "분식집",
+   "cx": 230,
+   "cy": 496,
+   "w": 126,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 50,
+    "color": "#1f2a24"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "분식집"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "이자카야",
+   "cx": 601,
+   "cy": 499.5,
+   "w": 182,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-03.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "이자카야"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "브런치 카페",
+   "cx": 969.5,
+   "cy": 495.5,
+   "w": 223,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-04.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 50,
+    "color": "#1f2a24"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "브런치 카페"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "바비큐",
+   "cx": 230.5,
+   "cy": 754.5,
+   "w": 119,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-05.png",
+   "style": {
+    "fontFile": "DoHyeon-Regular",
+    "fontSize": 50,
+    "color": "#1f2a24"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "바비큐"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "동네 빵집",
+   "cx": 598,
+   "cy": 758,
+   "w": 180,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-06.png",
+   "style": {
+    "fontFile": "Gaegu-Bold",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "동네 빵집"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "비건 식당",
+   "cx": 972,
+   "cy": 759,
+   "w": 196,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "비건 식당"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "칵테일 바",
+   "cx": 231,
+   "cy": 1021,
+   "w": 206,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-08.png",
+   "style": {
+    "fontFile": "Hahmlet-W800",
+    "fontSize": 50,
+    "color": "#1f2a24"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "칵테일 바"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "국밥집",
+   "cx": 597.5,
+   "cy": 1013.5,
+   "w": 145,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-09.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "국밥집"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "디저트 가게",
+   "cx": 968.5,
+   "cy": 1016,
+   "w": 193,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-10.png",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "디저트 가게"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "피자 가게",
+   "cx": 598,
+   "cy": 1272,
+   "w": 210,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-11.png",
+   "style": {
+    "fontFile": "Gugi-Regular",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "피자 가게"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "한정식",
+   "cx": 968,
+   "cy": 1278,
+   "w": 148,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-12.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 50,
+    "color": "#202b25"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "한정식"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "메뉴판",
+   "cx": 601,
+   "cy": 116.5,
+   "w": 136,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-01.png",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 64,
+    "color": "#d57f29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "메뉴판"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "글꼴 짝 12",
+   "cx": 600,
+   "cy": 230,
+   "w": 988,
+   "h": 148,
+   "cut": "@root/workspace/layer/lettering/t17v/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 182,
+    "color": "#fcf9f2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t17v",
+    "key": "글꼴 짝 12"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

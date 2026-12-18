@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t180",
+  "template": "t180-sticker-card",
+  "name": "형광 바탕 + 검은 모눈 카드 + 스티커"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t180/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "포스틀리",
+   "cx": 981,
+   "cy": 1534,
+   "w": 100,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t180/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#121211"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "포스틀리"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "팔리는 콘텐츠 · 팔리는 콘텐츠 · 팔리는 콘텐츠 · 팔리는 콘텐츠 · ",
+   "cx": 542,
+   "cy": 799.5,
+   "w": 1082,
+   "h": 1599,
+   "cut": "@root/workspace/layer/lettering/t180/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 40,
+    "color": "#b4dd22"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "팔리는 콘텐츠 · 팔리는 콘텐츠 · 팔리는 콘텐츠 · 팔리는 콘텐츠 · "
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "P",
+   "cx": 1100.5,
+   "cy": 1534.5,
+   "w": 35,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t180/cut-05.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 44,
+    "color": "#c8f42a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "P"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2027년에도",
+   "cx": 423.5,
+   "cy": 942.5,
+   "w": 349,
+   "h": 85,
+   "cut": "@root/workspace/layer/lettering/t180/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 70,
+    "color": "#c8f42a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "2027년에도"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "통하는 것",
+   "cx": 385,
+   "cy": 1025,
+   "w": 258,
+   "h": 78,
+   "cut": "@root/workspace/layer/lettering/t180/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 70,
+    "color": "#c8f42a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "통하는 것"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "9",
+   "cx": 190,
+   "cy": 327,
+   "w": 88,
+   "h": 106,
+   "cut": "@root/workspace/layer/lettering/t180/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#c9f52b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "9"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "디자인",
+   "cx": 594.5,
+   "cy": 556.5,
+   "w": 779,
+   "h": 235,
+   "cut": "@root/workspace/layer/lettering/t180/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 234,
+    "color": "#c8f42a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "디자인"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "습관",
+   "cx": 607.5,
+   "cy": 760,
+   "w": 767,
+   "h": 238,
+   "cut": "@root/workspace/layer/lettering/t180/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 234,
+    "color": "#c8f42a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t180",
+    "key": "습관"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

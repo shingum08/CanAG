@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t204",
+  "template": "t204-ice-newyear",
+  "name": "얼음 조각 + 새해 큰 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t204/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "정리 상품 20% 추가 할인",
+   "cx": 951,
+   "cy": 1483.5,
+   "w": 362,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t204/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t204",
+    "key": "정리 상품 20% 추가 할인"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "추위 대비 특가",
+   "cx": 199.5,
+   "cy": 1487,
+   "w": 265,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t204/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 40,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t204",
+    "key": "추위 대비 특가"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "안녕,",
+   "cx": 600,
+   "cy": 410,
+   "w": 1088,
+   "h": 228,
+   "cut": "@root/workspace/layer/lettering/t204/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 286,
+    "color": "#0b1f3a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t204",
+    "key": "안녕,"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "겨울",
+   "cx": 600,
+   "cy": 630,
+   "w": 1100,
+   "h": 240,
+   "cut": "@root/workspace/layer/lettering/t204/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 286,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t204",
+    "key": "겨울"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "2027",
+   "cx": 600.5,
+   "cy": 170,
+   "w": 1087,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t204/cut-00.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 338,
+    "color": "#0b1f3a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t204",
+    "key": "2027"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

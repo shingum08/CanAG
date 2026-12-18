@@ -1,0 +1,474 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t41",
+  "template": "lt-t41-brutal",
+  "name": "브루탈리즘(굵은 테 상자·고정폭 글꼴·파란 밑줄)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t41/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "OPEN_STUDIO/2027 — 14 ROOMS — 3 FLOORS — FREE",
+   "cx": 417.5,
+   "cy": 451,
+   "w": 721,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t41/cut-20.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 26,
+    "color": "#010101"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "OPEN_STUDIO/2027 — 14 ROOMS — 3 FLOORS — FREE"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "11:00-21:00 // SEONGSU WAREHOUSE // NO RSVP",
+   "cx": 448.5,
+   "cy": 1422,
+   "w": 743,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t41/cut-19.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 28,
+    "color": "#f6f6f6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "11:00-21:00 // SEONGSU WAREHOUSE // NO RSVP"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "[ENTER]",
+   "cx": 1015.5,
+   "cy": 1502,
+   "w": 123,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t41/cut-18.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 30,
+    "color": "#020200"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "[ENTER]"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "001",
+   "cx": 101.5,
+   "cy": 556.5,
+   "w": 67,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t41/cut-12.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 34,
+    "color": "#040404"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "001"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "002",
+   "cx": 101.5,
+   "cy": 666.5,
+   "w": 67,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t41/cut-13.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 34,
+    "color": "#060606"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "002"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "003",
+   "cx": 101.5,
+   "cy": 776.5,
+   "w": 67,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t41/cut-14.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 34,
+    "color": "#050505"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "003"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "004",
+   "cx": 102,
+   "cy": 886.5,
+   "w": 68,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t41/cut-15.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 34,
+    "color": "#050505"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "004"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "005",
+   "cx": 102,
+   "cy": 996.5,
+   "w": 68,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t41/cut-16.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 34,
+    "color": "#040404"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "005"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "006",
+   "cx": 101.5,
+   "cy": 1106.5,
+   "w": 67,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t41/cut-17.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 34,
+    "color": "#080808"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "006"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "B1",
+   "cx": 1095,
+   "cy": 555.5,
+   "w": 54,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t41/cut-08.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 40,
+    "color": "#000000"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "B1"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "1F",
+   "cx": 1095,
+   "cy": 720.5,
+   "w": 52,
+   "h": 147,
+   "cut": "@root/workspace/layer/lettering/t41/cut-09.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 40,
+    "color": "#010101"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "1F"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "2F",
+   "cx": 1095,
+   "cy": 940,
+   "w": 52,
+   "h": 148,
+   "cut": "@root/workspace/layer/lettering/t41/cut-10.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 40,
+    "color": "#000000"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "2F"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "RF",
+   "cx": 1095,
+   "cy": 1105.5,
+   "w": 52,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t41/cut-11.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 40,
+    "color": "#010101"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "RF"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Ceramics Lab",
+   "cx": 441,
+   "cy": 556,
+   "w": 386,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t41/cut-02.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 52,
+    "color": "#0000ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "Ceramics Lab"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "Risograph Room",
+   "cx": 473.5,
+   "cy": 669,
+   "w": 449,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t41/cut-03.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 52,
+    "color": "#0000ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "Risograph Room"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Sound Booth",
+   "cx": 424,
+   "cy": 776.5,
+   "w": 354,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t41/cut-04.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 52,
+    "color": "#0000ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "Sound Booth"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Type Foundry",
+   "cx": 440.5,
+   "cy": 890,
+   "w": 385,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t41/cut-05.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 52,
+    "color": "#0000ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "Type Foundry"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "Bookbinding",
+   "cx": 424.5,
+   "cy": 1000.5,
+   "w": 353,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t41/cut-06.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 52,
+    "color": "#0000ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "Bookbinding"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "Rooftop Kiln",
+   "cx": 441,
+   "cy": 1109,
+   "w": 384,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t41/cut-07.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 52,
+    "color": "#0101ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "Rooftop Kiln"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SAT 05.15",
+   "cx": 328.5,
+   "cy": 1319.5,
+   "w": 499,
+   "h": 73,
+   "cut": "@root/workspace/layer/lettering/t41/cut-01.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 90,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "SAT 05.15"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "INDEX",
+   "cx": 600,
+   "cy": 235,
+   "w": 1068,
+   "h": 338,
+   "cut": "@root/workspace/layer/lettering/t41/cut-00.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 429,
+    "color": "#000000"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t41",
+    "key": "INDEX"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

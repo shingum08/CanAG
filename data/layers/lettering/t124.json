@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t124",
+  "template": "t124-chrome-sticker",
+  "name": "크롬 스티커 손글씨(흰 오린 테 + 파란 테)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t124/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "파도",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 559
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t124",
+    "key": "파도"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "위로",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 559
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t124",
+    "key": "위로"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "서핑 클럽 · 여름 회원 모집",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t124",
+    "key": "서핑 클럽 · 여름 회원 모집"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "흐르는 크롬 글자 · 스티커 판",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t124",
+    "key": "흐르는 크롬 글자 · 스티커 판"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

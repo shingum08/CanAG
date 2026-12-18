@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t207",
+  "template": "t207-speaker-ring",
+  "name": "스피커 우퍼를 도는 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t207/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · ",
+   "cx": 578,
+   "cy": 759,
+   "w": 1086,
+   "h": 960,
+   "cut": "@root/workspace/layer/lettering/t207/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#fdfdfd"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t207",
+    "key": "크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · 크게 틀어 · "
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "음반 한 장 들고 오기",
+   "cx": 1005,
+   "cy": 1520.5,
+   "w": 272,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t207/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#feb389"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t207",
+    "key": "음반 한 장 들고 오기"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "음악 감상회 3회",
+   "cx": 199,
+   "cy": 75,
+   "w": 284,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t207/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t207",
+    "key": "음악 감상회 3회"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "금 밤 9시 · 404호",
+   "cx": 213,
+   "cy": 1516,
+   "w": 312,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t207/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 40,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t207",
+    "key": "금 밤 9시 · 404호"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "큰 소리 방",
+   "cx": 600,
+   "cy": 1365,
+   "w": 1108,
+   "h": 218,
+   "cut": "@root/workspace/layer/lettering/t207/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 273,
+    "color": "#fe6a1a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t207",
+    "key": "큰 소리 방"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t63",
+  "template": "lt-t63-aurora",
+  "name": "오로라 그라데이션 + 가는 큰 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t63/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "JOIN THE WAITLIST",
+   "cx": 599.5,
+   "cy": 1455.5,
+   "w": 273,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t63/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#f4f1fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t63",
+    "key": "JOIN THE WAITLIST"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Coming soon · iOS & Android",
+   "cx": 599.5,
+   "cy": 1043,
+   "w": 449,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t63/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W400",
+    "fontSize": 26,
+    "color": "#6f3c99"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t63",
+    "key": "Coming soon · iOS & Android"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "A FIVE MINUTE BREATHING APP",
+   "cx": 599.5,
+   "cy": 980.5,
+   "w": 745,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t63/cut-01.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 30,
+    "color": "#2f1166"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t63",
+    "key": "A FIVE MINUTE BREATHING APP"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "calm",
+   "cx": 600,
+   "cy": 730,
+   "w": 1008,
+   "h": 428,
+   "cut": "@root/workspace/layer/lettering/t63/cut-00.png",
+   "style": {
+    "fontFile": "Raleway-W300",
+    "fontSize": 546,
+    "color": "#2e1065"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t63",
+    "key": "calm"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

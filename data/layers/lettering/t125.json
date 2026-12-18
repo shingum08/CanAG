@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t125",
+  "template": "t125-wavy-italic",
+  "name": "물결치는 기울인 굵은 글자 + 궤도"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t125/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "느린 음악과 칵테일 · 목—토",
+   "cx": 1002.5,
+   "cy": 1546,
+   "w": 301,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t125/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#2c23ca"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t125",
+    "key": "느린 음악과 칵테일 · 목—토"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "둥둥",
+   "cx": 686,
+   "cy": 287,
+   "w": 1028,
+   "h": 574,
+   "cut": "@root/workspace/layer/lettering/t125/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 546,
+    "color": "#2b22c9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t125",
+    "key": "둥둥"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "밤",
+   "cx": 506.5,
+   "cy": 1224,
+   "w": 567,
+   "h": 530,
+   "cut": "@root/workspace/layer/lettering/t125/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 546,
+    "color": "#2b22c9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t125",
+    "key": "밤"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "떠다니는",
+   "cx": 604,
+   "cy": 740.5,
+   "w": 1160,
+   "h": 527,
+   "cut": "@root/workspace/layer/lettering/t125/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 572,
+    "color": "#2b22c9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t125",
+    "key": "떠다니는"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

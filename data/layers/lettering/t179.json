@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t179",
+  "template": "t179-icon-tiles",
+  "name": "글자·아이콘 타일 격자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t179/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "멋진가게",
+   "cx": 1140,
+   "cy": 1562.5,
+   "w": 84,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t179/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#171717"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "멋진가게"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "멋진가게 · 늦게까지",
+   "cx": 600,
+   "cy": 48.5,
+   "w": 258,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t179/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "멋진가게 · 늦게까지"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "새 가게 오픈 · 늦게까지 열어요",
+   "cx": 283.5,
+   "cy": 1397,
+   "w": 433,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t179/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 34,
+    "color": "#f2e8d7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "새 가게 오픈 · 늦게까지 열어요"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "여기",
+   "cx": 400,
+   "cy": 250,
+   "w": 768,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t179/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "여기"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "좀",
+   "cx": 600,
+   "cy": 550,
+   "w": 368,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t179/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "좀"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "봐요",
+   "cx": 400,
+   "cy": 850,
+   "w": 768,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t179/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#f2e8d7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "봐요"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "지금",
+   "cx": 900,
+   "cy": 1150,
+   "w": 568,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t179/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#ff3d8b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t179",
+    "key": "지금"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

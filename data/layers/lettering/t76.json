@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t76",
+  "template": "lt-t76-bizcard",
+  "name": "명함 앞뒤 시안"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t76/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "명함 앞 · 뒤",
+   "cx": 600,
+   "cy": 1538.5,
+   "w": 134,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t76/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#cdc4b6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "명함 앞 · 뒤"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "ONGI CERAMICS STUDIO",
+   "cx": 613,
+   "cy": 561.5,
+   "w": 354,
+   "h": 55,
+   "cut": "@root/workspace/layer/lettering/t76/cut-02.png",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 30,
+    "color": "#f1ddcd"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "ONGI CERAMICS STUDIO"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "대표 · 도예가",
+   "cx": 314.5,
+   "cy": 1091,
+   "w": 177,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t76/cut-03.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold.ttf",
+    "fontSize": 30,
+    "color": "#c98563"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "대표 · 도예가"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "010-0000-0000",
+   "cx": 337,
+   "cy": 1220.5,
+   "w": 210,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t76/cut-04.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular.ttf",
+    "fontSize": 30,
+    "color": "#786b63"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "010-0000-0000"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "hello@ongi.studio",
+   "cx": 356,
+   "cy": 1270,
+   "w": 242,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t76/cut-05.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular.ttf",
+    "fontSize": 30,
+    "color": "#70635b"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "hello@ongi.studio"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "서울 성북구 동네길 12, 1층",
+   "cx": 409.5,
+   "cy": 1317,
+   "w": 345,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t76/cut-06.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular.ttf",
+    "fontSize": 30,
+    "color": "#74675f"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "서울 성북구 동네길 12, 1층"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "이름을 넣는 자리",
+   "cx": 432,
+   "cy": 1027,
+   "w": 412,
+   "h": 84,
+   "cut": "@root/workspace/layer/lettering/t76/cut-01.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900.ttf",
+    "fontSize": 56,
+    "color": "#3c2c24"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "이름을 넣는 자리"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "온기 도예",
+   "cx": 617,
+   "cy": 472.5,
+   "w": 460,
+   "h": 139,
+   "cut": "@root/workspace/layer/lettering/t76/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900.ttf",
+    "fontSize": 110,
+    "color": "#f9efe3"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t76",
+    "key": "온기 도예"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

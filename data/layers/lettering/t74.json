@@ -1,0 +1,684 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t74",
+  "template": "lt-t74-menu",
+  "name": "메뉴판(두 단·점선 이끌기·가격)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t74/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T30",
+   "type": "text",
+   "text": "모든 반찬은 다시 담아 드려요 · 포장 가능",
+   "cx": 599,
+   "cy": 1521,
+   "w": 490,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t74/cut-30.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 28,
+    "color": "#4b4842"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "모든 반찬은 다시 담아 드려요 · 포장 가능"
+   }
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "저녁 메뉴  ·  오후 5시 — 10시",
+   "cx": 598.5,
+   "cy": 211,
+   "w": 387,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t74/cut-29.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 30,
+    "color": "#a9412e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "저녁 메뉴  ·  오후 5시 — 10시"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "제육덮밥",
+   "cx": 162.5,
+   "cy": 437,
+   "w": 133,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-05.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "제육덮밥"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "9,000",
+   "cx": 775,
+   "cy": 438.5,
+   "w": 616,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-06.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "9,000"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "김치볶음밥",
+   "cx": 178,
+   "cy": 509,
+   "w": 162,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-07.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "김치볶음밥"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "8,500",
+   "cx": 515.5,
+   "cy": 510.5,
+   "w": 95,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-08.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "8,500"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "버섯솥밥",
+   "cx": 162.5,
+   "cy": 581,
+   "w": 129,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-09.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "버섯솥밥"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "11,000",
+   "cx": 508,
+   "cy": 582.5,
+   "w": 110,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-10.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "11,000"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "계란말이 정식",
+   "cx": 195.5,
+   "cy": 653,
+   "w": 195,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-11.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "계란말이 정식"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "9,500",
+   "cx": 515.5,
+   "cy": 654.5,
+   "w": 95,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-12.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "9,500"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "들기름 막국수",
+   "cx": 720,
+   "cy": 437,
+   "w": 208,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-13.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "들기름 막국수"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "잔치국수",
+   "cx": 683,
+   "cy": 509,
+   "w": 132,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-14.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "잔치국수"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "7,000",
+   "cx": 1035,
+   "cy": 510.5,
+   "w": 96,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-15.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "7,000"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "비빔국수",
+   "cx": 682.5,
+   "cy": 581,
+   "w": 129,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-16.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2e2b27"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "비빔국수"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "8,000",
+   "cx": 775,
+   "cy": 770.5,
+   "w": 616,
+   "h": 415,
+   "cut": "@root/workspace/layer/lettering/t74/cut-17.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "8,000"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "감자전",
+   "cx": 146,
+   "cy": 956.5,
+   "w": 98,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t74/cut-18.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2e2b27"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "감자전"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "두부김치",
+   "cx": 160.5,
+   "cy": 1028.5,
+   "w": 129,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t74/cut-19.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "두부김치"
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "12,000",
+   "cx": 507,
+   "cy": 1030.5,
+   "w": 112,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-20.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "12,000"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "계란찜",
+   "cx": 145.5,
+   "cy": 1101,
+   "w": 95,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-21.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "계란찜"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "4,000",
+   "cx": 514.5,
+   "cy": 1102.5,
+   "w": 97,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-22.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "4,000"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "식혜",
+   "cx": 649,
+   "cy": 957,
+   "w": 66,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-23.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#312e29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "식혜"
+   }
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "3,000",
+   "cx": 1035,
+   "cy": 958.5,
+   "w": 96,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-24.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "3,000"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "보리차",
+   "cx": 666,
+   "cy": 1027.5,
+   "w": 100,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-25.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2e2b27"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "보리차"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "무료",
+   "cx": 1048.5,
+   "cy": 1029,
+   "w": 71,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t74/cut-26.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "무료"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "막걸리 한 병",
+   "cx": 705.5,
+   "cy": 1101,
+   "w": 177,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t74/cut-27.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#2f2c28"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "막걸리 한 병"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "6,000",
+   "cx": 1035,
+   "cy": 1102.5,
+   "w": 96,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t74/cut-28.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 34,
+    "color": "#302d29"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "6,000"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "밥",
+   "cx": 124.5,
+   "cy": 368,
+   "w": 55,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t74/cut-01.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 48,
+    "color": "#a73e2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "밥"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "면",
+   "cx": 642.5,
+   "cy": 367.5,
+   "w": 49,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t74/cut-02.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 48,
+    "color": "#a63d2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "면"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "곁들임",
+   "cx": 168.5,
+   "cy": 888,
+   "w": 139,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t74/cut-03.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 48,
+    "color": "#a73e2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "곁들임"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "마실 것",
+   "cx": 695.5,
+   "cy": 888.5,
+   "w": 157,
+   "h": 55,
+   "cut": "@root/workspace/layer/lettering/t74/cut-04.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 48,
+    "color": "#a73e2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "마실 것"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "골목 식당",
+   "cx": 601,
+   "cy": 126.5,
+   "w": 408,
+   "h": 103,
+   "cut": "@root/workspace/layer/lettering/t74/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 96,
+    "color": "#2d2a26"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t74",
+    "key": "골목 식당"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

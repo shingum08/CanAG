@@ -1,0 +1,384 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t21en",
+  "template": "lt-t21-script-cards",
+  "name": "꿈꾸는 손글씨 카드(밤하늘·하트·반짝이) + 네온판"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t21en/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "Sweetheart",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "Sweetheart"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "forever",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "forever"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "adore",
+   "style": {
+    "fontFile": "PinyonScript-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "adore"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "kisses",
+   "style": {
+    "fontFile": "DancingScript-W700",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "kisses"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "honey",
+   "style": {
+    "fontFile": "Lobster-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "honey"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "cherish",
+   "style": {
+    "fontFile": "Italianno-Regular",
+    "fontSize": 195
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "cherish"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "6 SWEET SCRIPT FONTS",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 70
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "6 SWEET SCRIPT FONTS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "FOR VALENTINE CARDS",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 54
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "FOR VALENTINE CARDS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Pick Your Script",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 32
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "Pick Your Script"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "01",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "01"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "02",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "02"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "03",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "03"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "04",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "04"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "05",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "05"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "06",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "06"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "great vibes",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "great vibes"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "pacifico",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "pacifico"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "pinyon script",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "pinyon script"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "dancing script",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "dancing script"
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "lobster",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "lobster"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "italianno",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "italianno"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "Free for commercial use · SIL Open Font License 1.1",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t21en",
+    "key": "Free for commercial use · SIL Open Font License 1.1"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

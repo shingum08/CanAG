@@ -1,0 +1,327 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t175",
+  "template": "t175-deco-card",
+  "name": "글꼴 소개 카드(야자수 노을 + 정보 카드)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t175/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "어울리는 곳",
+   "cx": 360.5,
+   "cy": 1129,
+   "w": 137,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t175/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#f5c4a1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "어울리는 곳"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "시대 · 분위기",
+   "cx": 838.5,
+   "cy": 1128.5,
+   "w": 157,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t175/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#f3c3a0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "시대 · 분위기"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "자주 쓰는 글꼴",
+   "cx": 251,
+   "cy": 1510,
+   "w": 148,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t175/cut-13.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#c8b7e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "자주 쓰는 글꼴"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "상업용 무료",
+   "cx": 259,
+   "cy": 89,
+   "w": 132,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t175/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#fdf2e4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "상업용 무료"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "루멘 데코체",
+   "cx": 599.5,
+   "cy": 1038,
+   "w": 157,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t175/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fef3e5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "루멘 데코체"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "06 / 08",
+   "cx": 1094,
+   "cy": 90.5,
+   "w": 98,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t175/cut-08.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 26,
+    "color": "#fcf1e3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "06 / 08"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "나중에 보기",
+   "cx": 980,
+   "cy": 1478.5,
+   "w": 138,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t175/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#1d1339"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "나중에 보기"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "@type_by_mira",
+   "cx": 293,
+   "cy": 1484.5,
+   "w": 232,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t175/cut-06.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 28,
+    "color": "#fdf2e4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "@type_by_mira"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "호텔 브랜드와",
+   "cx": 360,
+   "cy": 1203.5,
+   "w": 206,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t175/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fdf2e4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "호텔 브랜드와"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "고급 초대장",
+   "cx": 359.5,
+   "cy": 1245.5,
+   "w": 173,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t175/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fdf2e4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "고급 초대장"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "바닷가",
+   "cx": 841,
+   "cy": 1204.5,
+   "w": 100,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t175/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fdf2e5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "바닷가"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "아르데코",
+   "cx": 840.5,
+   "cy": 1245.5,
+   "w": 133,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t175/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fdf2e4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "아르데코"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "아르데코 호텔",
+   "cx": 600.5,
+   "cy": 642,
+   "w": 349,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t175/cut-01.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 56,
+    "color": "#fdf2e4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "아르데코 호텔"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "산호 해변",
+   "cx": 597,
+   "cy": 524.5,
+   "w": 584,
+   "h": 145,
+   "cut": "@root/workspace/layer/lettering/t175/cut-00.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 150,
+    "color": "#fef3e5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t175",
+    "key": "산호 해변"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

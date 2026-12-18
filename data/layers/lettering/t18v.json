@@ -1,0 +1,747 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t18v",
+  "template": "lt-t18-specimen-grid",
+  "name": "스크롤 멈춤 견본표(칸마다 다른 글꼴·색 + 비스듬한 띠)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t18v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "PORK",
+   "cx": 561,
+   "cy": 511,
+   "w": 46,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-24.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#dfb91c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "PORK"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "CHICKEN",
+   "cx": 1098,
+   "cy": 511,
+   "w": 70,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-25.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#342d13"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "CHICKEN"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "BEEF",
+   "cx": 562.5,
+   "cy": 693,
+   "w": 43,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-26.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#f1f1f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "BEEF"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "BAJA",
+   "cx": 1111,
+   "cy": 693,
+   "w": 46,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-27.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#2a1614"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "BAJA"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "GREEN",
+   "cx": 556,
+   "cy": 875,
+   "w": 54,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-28.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#e1ba1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "GREEN"
+   }
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "SIDE",
+   "cx": 1114,
+   "cy": 875,
+   "w": 40,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-29.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#343434"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "SIDE"
+   }
+  },
+  {
+   "id": "T30",
+   "type": "text",
+   "text": "HOT",
+   "cx": 566,
+   "cy": 1057,
+   "w": 36,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-30.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#2d2713"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "HOT"
+   }
+  },
+  {
+   "id": "T31",
+   "type": "text",
+   "text": "ADD-ON",
+   "cx": 1100.5,
+   "cy": 1057,
+   "w": 65,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-31.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#e5472b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "ADD-ON"
+   }
+  },
+  {
+   "id": "T32",
+   "type": "text",
+   "text": "SWEET",
+   "cx": 556,
+   "cy": 1239,
+   "w": 56,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-32.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#cecece"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "SWEET"
+   }
+  },
+  {
+   "id": "T33",
+   "type": "text",
+   "text": "DRINK",
+   "cx": 1108,
+   "cy": 1239,
+   "w": 52,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-33.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 13,
+    "color": "#2e2812"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "DRINK"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "Every Tuesday · Itaewon Taco Bar · 10 menus, 10 typefaces",
+   "cx": 600,
+   "cy": 1549,
+   "w": 474,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-23.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 17,
+    "color": "#f0c61c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "Every Tuesday · Itaewon Taco Bar · 10 menus, 10 typefaces"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "01.",
+   "cx": 82.5,
+   "cy": 513,
+   "w": 31,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-13.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#face1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "01."
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "02.",
+   "cx": 633.5,
+   "cy": 513,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-14.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#181711"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "02."
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "03.",
+   "cx": 84,
+   "cy": 695,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-15.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "03."
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "04.",
+   "cx": 634,
+   "cy": 695,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-16.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#141313"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "04."
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "05.",
+   "cx": 83.5,
+   "cy": 877,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-17.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f8cc1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "05."
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "06.",
+   "cx": 634,
+   "cy": 877,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-18.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#191919"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "06."
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "07.",
+   "cx": 82.5,
+   "cy": 1059,
+   "w": 31,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-19.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#161512"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "07."
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "08.",
+   "cx": 633.5,
+   "cy": 1059,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-20.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f8492b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "08."
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "09.",
+   "cx": 84,
+   "cy": 1241,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-21.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f0f0f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "09."
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "10.",
+   "cx": 632,
+   "cy": 1241,
+   "w": 32,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-22.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#171612"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "10."
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "ORDER NOW  ·  5PM - 11PM",
+   "cx": 599.5,
+   "cy": 1465,
+   "w": 449,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#fefdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "ORDER NOW  ·  5PM - 11PM"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "TWO FOR ONE ALL NIGHT",
+   "cx": 616,
+   "cy": 378,
+   "w": 894,
+   "h": 130,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-11.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular.ttf",
+    "fontSize": 124.8,
+    "color": "#121211"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "TWO FOR ONE ALL NIGHT"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "CARNITAS",
+   "cx": 325,
+   "cy": 585,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 145.6,
+    "color": "#fed11e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "CARNITAS"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "POLLO",
+   "cx": 875,
+   "cy": 585,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-02.png",
+   "style": {
+    "fontFile": "RubikMonoOne-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "POLLO"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "BIRRIA",
+   "cx": 325,
+   "cy": 767,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-03.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 145.6,
+    "color": "#f4f4f4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "BIRRIA"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "FISH",
+   "cx": 875,
+   "cy": 767,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-04.png",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "FISH"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "VEGGIE",
+   "cx": 325,
+   "cy": 949,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-05.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 145.6,
+    "color": "#fed11d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "VEGGIE"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "NACHOS",
+   "cx": 875,
+   "cy": 949,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-06.png",
+   "style": {
+    "fontFile": "BebasNeue-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "NACHOS"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "SALSA",
+   "cx": 325,
+   "cy": 1131,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-07.png",
+   "style": {
+    "fontFile": "AbrilFatface-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "SALSA"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "GUAC",
+   "cx": 875,
+   "cy": 1131,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-08.png",
+   "style": {
+    "fontFile": "Bungee-Regular",
+    "fontSize": 145.6,
+    "color": "#fe4c2e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "GUAC"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "CHURROS",
+   "cx": 325,
+   "cy": 1313,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-09.png",
+   "style": {
+    "fontFile": "Righteous-Regular",
+    "fontSize": 145.6,
+    "color": "#f4f4f4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "CHURROS"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "HORCHATA",
+   "cx": 875,
+   "cy": 1313,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-10.png",
+   "style": {
+    "fontFile": "DelaGothicOne-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "HORCHATA"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "TACO TUESDAY",
+   "cx": 600,
+   "cy": 175,
+   "w": 1108,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t18v/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 325,
+    "color": "#fed11d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18v",
+    "key": "TACO TUESDAY"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

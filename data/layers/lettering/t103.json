@@ -1,0 +1,453 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t103",
+  "template": "lt-t103-label",
+  "name": "성분표 라벨 틀"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t103/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "동네 문구점 다이어리 2027 · 첫 장에 붙여 쓰는 스티커",
+   "cx": 599,
+   "cy": 1537.5,
+   "w": 638,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t103/cut-19.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "동네 문구점 다이어리 2027 · 첫 장에 붙여 쓰는 스티커"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "* 하루 권장량은 사람마다 달라요. 오늘은 조금 덜 일하고 조금 더 웃으세요.",
+   "cx": 592.5,
+   "cy": 1044,
+   "w": 713,
+   "h": 76,
+   "cut": "@root/workspace/layer/lettering/t103/cut-18.png",
+   "style": {
+    "fontFile": "GothicA1-Regular",
+    "fontSize": 28,
+    "color": "#131313"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "* 하루 권장량은 사람마다 달라요. 오늘은 조금 덜 일하고 조금 더 웃으세요."
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "1일 제공량 · 하루 24시간",
+   "cx": 406.5,
+   "cy": 413,
+   "w": 337,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t103/cut-17.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "1일 제공량 · 하루 24시간"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "8시간",
+   "cx": 626.5,
+   "cy": 545,
+   "w": 99,
+   "h": 122,
+   "cut": "@root/workspace/layer/lettering/t103/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 36,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "8시간"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "3끼",
+   "cx": 607,
+   "cy": 665,
+   "w": 60,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t103/cut-13.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 36,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "3끼"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "30분",
+   "cx": 619,
+   "cy": 745,
+   "w": 84,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t103/cut-14.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 36,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "30분"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "1시간",
+   "cx": 627.5,
+   "cy": 825,
+   "w": 97,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t103/cut-15.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 36,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "1시간"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "무제한",
+   "cx": 634,
+   "cy": 905.5,
+   "w": 114,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t103/cut-16.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 36,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "무제한"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "잠",
+   "cx": 257.5,
+   "cy": 507,
+   "w": 41,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t103/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "잠"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "33%",
+   "cx": 919.5,
+   "cy": 549.5,
+   "w": 89,
+   "h": 115,
+   "cut": "@root/workspace/layer/lettering/t103/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "33%"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "일",
+   "cx": 256.5,
+   "cy": 587,
+   "w": 37,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t103/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "일"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "밥",
+   "cx": 258,
+   "cy": 667,
+   "w": 40,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t103/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "밥"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "13%",
+   "cx": 920,
+   "cy": 669.5,
+   "w": 88,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t103/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "13%"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "산책",
+   "cx": 273.5,
+   "cy": 746.5,
+   "w": 73,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t103/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "산책"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "2%",
+   "cx": 931.5,
+   "cy": 749.5,
+   "w": 65,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t103/cut-07.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "2%"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "멍때리기",
+   "cx": 306.5,
+   "cy": 827,
+   "w": 137,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t103/cut-08.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "멍때리기"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "4%",
+   "cx": 931,
+   "cy": 829.5,
+   "w": 66,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t103/cut-09.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "4%"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "웃음",
+   "cx": 274,
+   "cy": 907,
+   "w": 72,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t103/cut-10.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "웃음"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "100%",
+   "cx": 908,
+   "cy": 909.5,
+   "w": 112,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t103/cut-11.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "100%"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "인생 성분표",
+   "cx": 428,
+   "cy": 285,
+   "w": 374,
+   "h": 72,
+   "cut": "@root/workspace/layer/lettering/t103/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 84,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t103",
+    "key": "인생 성분표"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,348 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t77",
+  "template": "lt-t77-planner",
+  "name": "주간 계획표(요일 칸·체크·습관)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t77/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "Water",
+   "cx": 677.5,
+   "cy": 1176,
+   "w": 83,
+   "h": 26,
+   "cut": "@root/workspace/layer/lettering/t77/cut-12.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 24,
+    "color": "#324149"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "Water"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "Walk",
+   "cx": 672,
+   "cy": 1220.5,
+   "w": 72,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t77/cut-13.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 24,
+    "color": "#314048"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "Walk"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "Read",
+   "cx": 672,
+   "cy": 1265.5,
+   "w": 68,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t77/cut-14.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 24,
+    "color": "#33424a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "Read"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "MON",
+   "cx": 140,
+   "cy": 346,
+   "w": 74,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "MON"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "TUE",
+   "cx": 670,
+   "cy": 346,
+   "w": 62,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "TUE"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "WED",
+   "cx": 139.5,
+   "cy": 595.5,
+   "w": 77,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t77/cut-05.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "WED"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "THU",
+   "cx": 669,
+   "cy": 596,
+   "w": 64,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-06.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "THU"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "FRI",
+   "cx": 140,
+   "cy": 845.5,
+   "w": 50,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t77/cut-07.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fdfefd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "FRI"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "SAT",
+   "cx": 670.5,
+   "cy": 846,
+   "w": 61,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-08.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "SAT"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "SUN",
+   "cx": 139.5,
+   "cy": 1096,
+   "w": 65,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-09.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "SUN"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "HABITS",
+   "cx": 692.5,
+   "cy": 1117,
+   "w": 111,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-10.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#85a98c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "HABITS"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "NOTES",
+   "cx": 127.5,
+   "cy": 1367,
+   "w": 101,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t77/cut-11.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#85aa8d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "NOTES"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "WEEK OF ____ / ____",
+   "cx": 253.5,
+   "cy": 274,
+   "w": 355,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t77/cut-02.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 30,
+    "color": "#303f47"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "WEEK OF ____ / ____"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "planner",
+   "cx": 802.5,
+   "cy": 218,
+   "w": 251,
+   "h": 88,
+   "cut": "@root/workspace/layer/lettering/t77/cut-01.png",
+   "style": {
+    "fontFile": "Caveat-W700",
+    "fontSize": 90,
+    "color": "#84a98c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "planner"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "WEEKLY",
+   "cx": 332.5,
+   "cy": 158.5,
+   "w": 511,
+   "h": 85,
+   "cut": "@root/workspace/layer/lettering/t77/cut-00.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 110,
+    "color": "#2f3e46"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t77",
+    "key": "WEEKLY"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

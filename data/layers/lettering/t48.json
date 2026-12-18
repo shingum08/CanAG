@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t48",
+  "template": "lt-t48-magazine",
+  "name": "잡지 표지(제호·인물·표지 문구)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t48/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "VOL.27  ·  2027 봄호  ·  12,000원",
+   "cx": 240,
+   "cy": 381.5,
+   "w": 368,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t48/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "VOL.27  ·  2027 봄호  ·  12,000원"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "특집",
+   "cx": 83.5,
+   "cy": 910.5,
+   "w": 53,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t48/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#fed74a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "특집"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "인터뷰",
+   "cx": 97.5,
+   "cy": 1030,
+   "w": 79,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t48/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#fed74a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "인터뷰"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "여행",
+   "cx": 84.5,
+   "cy": 1151,
+   "w": 53,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t48/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#fed74b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "여행"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "책",
+   "cx": 71.5,
+   "cy": 1271,
+   "w": 29,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t48/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#fdd648"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "책"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "스무 살의 도시",
+   "cx": 199,
+   "cy": 969,
+   "w": 286,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t48/cut-01.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 44,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "스무 살의 도시"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "밤을 걷는 사람들",
+   "cx": 222.5,
+   "cy": 1089,
+   "w": 331,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t48/cut-02.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 44,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "밤을 걷는 사람들"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "바다 끝 작은 마을",
+   "cx": 229.5,
+   "cy": 1208.5,
+   "w": 345,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t48/cut-03.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 44,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "바다 끝 작은 마을"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "봄에 읽는 열 권",
+   "cx": 206.5,
+   "cy": 1328.5,
+   "w": 301,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t48/cut-04.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 44,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "봄에 읽는 열 권"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "오늘",
+   "cx": 600,
+   "cy": 190,
+   "w": 1128,
+   "h": 328,
+   "cut": "@root/workspace/layer/lettering/t48/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 416,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t48",
+    "key": "오늘"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

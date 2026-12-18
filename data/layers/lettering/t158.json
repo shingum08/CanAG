@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t158",
+  "template": "t158-isometric",
+  "name": "등각으로 누운 글자 덩어리 + 두께"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t158/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "쉼표_낙서",
+   "cx": 118.5,
+   "cy": 1539,
+   "w": 103,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t158/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#888888"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "쉼표_낙서"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "10 / 10",
+   "cx": 1094.5,
+   "cy": 1539.5,
+   "w": 77,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t158/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#898989"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "10 / 10"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "하나씩 따라 하기",
+   "cx": 599,
+   "cy": 118.5,
+   "w": 198,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t158/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#cdcdcd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "하나씩 따라 하기"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "쉬어요.kr",
+   "cx": 601,
+   "cy": 1408.5,
+   "w": 120,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t158/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#9e9e9e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "쉬어요.kr"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "저녁 10분 쉬는 법",
+   "cx": 599.5,
+   "cy": 1357.5,
+   "w": 241,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t158/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#f0f0f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "저녁 10분 쉬는 법"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "천천히",
+   "cx": 521,
+   "cy": 716.5,
+   "w": 712,
+   "h": 533,
+   "cut": "@root/workspace/layer/lettering/t158/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#c9a19d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "천천히"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "쉬어요",
+   "cx": 701,
+   "cy": 916.5,
+   "w": 686,
+   "h": 499,
+   "cut": "@root/workspace/layer/lettering/t158/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#c9a8a4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t158",
+    "key": "쉬어요"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

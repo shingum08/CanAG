@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t203",
+  "template": "t203-fur-tape",
+  "name": "털 카세트 + 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t203/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "블로 랩",
+   "cx": 108.5,
+   "cy": 60.5,
+   "w": 83,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t203/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#fee049"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t203",
+    "key": "블로 랩"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "말랑한 노란 플레이어와 폭신한 이어폰, 느린 저녁을 위한 믹스테이프. 200개 한정.",
+   "cx": 560,
+   "cy": 1416.5,
+   "w": 944,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t203/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fde7ee"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t203",
+    "key": "말랑한 노란 플레이어와 폭신한 이어폰, 느린 저녁을 위한 믹스테이프. 200개 한정."
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "포근한 테이프",
+   "cx": 600,
+   "cy": 220,
+   "w": 1068,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t203/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#fee049"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t203",
+    "key": "포근한 테이프"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

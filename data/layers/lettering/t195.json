@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t195",
+  "template": "t195-cup-bubble",
+  "name": "손에 든 컵 뒤 부푼 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t195/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "새 메뉴: 진한 딸기 셰이크. 긴 밤을 버틸 만큼 달콤해요.",
+   "cx": 524,
+   "cy": 918,
+   "w": 896,
+   "h": 1308,
+   "cut": "@root/workspace/layer/lettering/t195/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fec9d3"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t195",
+    "key": "새 메뉴: 진한 딸기 셰이크. 긴 밤을 버틸 만큼 달콤해요."
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "플랜비 카페",
+   "cx": 611.5,
+   "cy": 810,
+   "w": 711,
+   "h": 1524,
+   "cut": "@root/workspace/layer/lettering/t195/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#fd7091"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t195",
+    "key": "플랜비 카페"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "딸기",
+   "cx": 600,
+   "cy": 834.5,
+   "w": 1166,
+   "h": 1475,
+   "cut": "@root/workspace/layer/lettering/t195/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 832,
+    "color": "#c05562"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t195",
+    "key": "딸기"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "우유",
+   "cx": 600,
+   "cy": 837.5,
+   "w": 1166,
+   "h": 1469,
+   "cut": "@root/workspace/layer/lettering/t195/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 832,
+    "color": "#bf5662"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t195",
+    "key": "우유"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

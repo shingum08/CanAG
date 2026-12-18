@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t16ko",
+  "template": "lt-t16-maze-letters",
+  "name": "미로 글자(칸 위 선으로 짠 글자 + 끊긴 틈 + 속줄)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t16ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "성수동 전시장 · 매일 11–20시",
+   "cx": 927.5,
+   "cy": 1565.5,
+   "w": 177,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 14,
+    "color": "#3a2e34"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "성수동 전시장 · 매일 11–20시"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "체험전",
+   "cx": 83,
+   "cy": 693,
+   "w": 54,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 15,
+    "color": "#8d82a6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "체험전"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "기간",
+   "cx": 435.5,
+   "cy": 693,
+   "w": 37,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 15,
+    "color": "#8e83a6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "기간"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "입장",
+   "cx": 795,
+   "cy": 693,
+   "w": 38,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 15,
+    "color": "#8d82a6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "입장"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "//  MAZE LETTER / 미로 탈출",
+   "cx": 223.5,
+   "cy": 62.5,
+   "w": 335,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 18,
+    "color": "#fd8d3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "//  MAZE LETTER / 미로 탈출"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "미로 탈출 체험",
+   "cx": 129.5,
+   "cy": 724.5,
+   "w": 145,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-00.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 24,
+    "color": "#e6ebf0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "미로 탈출 체험"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "2027.04 – 06",
+   "cx": 494,
+   "cy": 723.5,
+   "w": 154,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-01.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 24,
+    "color": "#e5eaef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "2027.04 – 06"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "15,000원",
+   "cx": 830,
+   "cy": 724.5,
+   "w": 106,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t16ko/cut-02.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 24,
+    "color": "#e4e9ef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16ko",
+    "key": "15,000원"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

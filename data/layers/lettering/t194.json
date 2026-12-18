@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t194",
+  "template": "t194-eye-dancer",
+  "name": "흑백 눈·무용수 콜라주 + 빨간 면"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t194/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "시립 무대 · B홀",
+   "cx": 147.5,
+   "cy": 1551.5,
+   "w": 183,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t194/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t194",
+    "key": "시립 무대 · B홀"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "현대 무용 · 사흘 밤",
+   "cx": 177,
+   "cy": 72.5,
+   "w": 238,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t194/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t194",
+    "key": "현대 무용 · 사흘 밤"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "몸으로",
+   "cx": 249,
+   "cy": 622.5,
+   "w": 368,
+   "h": 121,
+   "cut": "@root/workspace/layer/lettering/t194/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t194",
+    "key": "몸으로"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "말하는",
+   "cx": 248.5,
+   "cy": 790.5,
+   "w": 367,
+   "h": 125,
+   "cut": "@root/workspace/layer/lettering/t194/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t194",
+    "key": "말하는"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "저녁",
+   "cx": 181.5,
+   "cy": 962,
+   "w": 239,
+   "h": 122,
+   "cut": "@root/workspace/layer/lettering/t194/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t194",
+    "key": "저녁"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

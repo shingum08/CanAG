@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t93",
+  "template": "lt-t93-movie",
+  "name": "영화 포스터 크레딧 블록"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t93/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "NORTH ROAD PICTURES PRESENTS · A JUNE PARK FILM · \"CLOUD ATLAS OF A SMALL TOWN\" · STARRING MINA KO · DAVID LEE · HANA SEO · MUSIC BY SOFT ENGINE · EDITED BY KAI OH · PRODUCED BY RIVERSIDE FILMS",
+   "cx": 597,
+   "cy": 1425,
+   "w": 962,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t93/cut-04.png",
+   "style": {
+    "fontFile": "BebasNeue-Regular",
+    "fontSize": 22,
+    "color": "#c6d3e0"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t93",
+    "key": "NORTH ROAD PICTURES PRESENTS · A JUNE PARK FILM · \"CLOUD ATLAS OF A SMALL TOWN\" · STARRING MINA KO · DAVID LEE · HANA SEO · MUSIC BY SOFT ENGINE · EDITED BY KAI OH · PRODUCED BY RIVERSIDE FILMS"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "A FILM BY JUNE PARK",
+   "cx": 600,
+   "cy": 81,
+   "w": 542,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t93/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 26,
+    "color": "#fbfbfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t93",
+    "key": "A FILM BY JUNE PARK"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "IN THEATERS SUMMER 2027",
+   "cx": 600,
+   "cy": 1538.5,
+   "w": 454,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t93/cut-02.png",
+   "style": {
+    "fontFile": "BebasNeue-Regular",
+    "fontSize": 30,
+    "color": "#fcfcfc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t93",
+    "key": "IN THEATERS SUMMER 2027"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "ATLAS",
+   "cx": 600.5,
+   "cy": 1250,
+   "w": 1007,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t93/cut-01.png",
+   "style": {
+    "fontFile": "BebasNeue-Regular",
+    "fontSize": 260,
+    "color": "#feb603"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t93",
+    "key": "ATLAS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "CLOUD",
+   "cx": 600,
+   "cy": 1030,
+   "w": 1008,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t93/cut-00.png",
+   "style": {
+    "fontFile": "BebasNeue-Regular",
+    "fontSize": 338,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t93",
+    "key": "CLOUD"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

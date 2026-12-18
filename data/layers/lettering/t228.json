@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t228",
+  "template": "t228-empty-frame",
+  "name": "빈 금 액자 속 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t228/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "올드홀 도서관 · 12월 30일 · 밤 10시 · 촛불만",
+   "cx": 600.5,
+   "cy": 1512.5,
+   "w": 599,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t228/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#f0e5c7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t228",
+    "key": "올드홀 도서관 · 12월 30일 · 밤 10시 · 촛불만"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "괴담의 밤",
+   "cx": 600.5,
+   "cy": 79,
+   "w": 183,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t228/cut-02.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 40,
+    "color": "#e6c167"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t228",
+    "key": "괴담의 밤"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "빈",
+   "cx": 722,
+   "cy": 648.5,
+   "w": 310,
+   "h": 233,
+   "cut": "@root/workspace/layer/lettering/t228/cut-00.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 252.2,
+    "color": "#e7c269"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t228",
+    "key": "빈"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "초상화",
+   "cx": 720.5,
+   "cy": 907,
+   "w": 315,
+   "h": 216,
+   "cut": "@root/workspace/layer/lettering/t228/cut-01.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 252.2,
+    "color": "#e4c069"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t228",
+    "key": "초상화"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

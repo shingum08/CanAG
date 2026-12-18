@@ -1,0 +1,873 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t51",
+  "template": "lt-t51-calendar",
+  "name": "한 달 달력(큰 달 이름·행사 동그라미)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t51/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T35",
+   "type": "text",
+   "text": "MON",
+   "cx": 137,
+   "cy": 440.5,
+   "w": 68,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t51/cut-35.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "MON"
+   }
+  },
+  {
+   "id": "T36",
+   "type": "text",
+   "text": "TUE",
+   "cx": 290.5,
+   "cy": 440.5,
+   "w": 57,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t51/cut-36.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "TUE"
+   }
+  },
+  {
+   "id": "T37",
+   "type": "text",
+   "text": "WED",
+   "cx": 445,
+   "cy": 440,
+   "w": 72,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t51/cut-37.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "WED"
+   }
+  },
+  {
+   "id": "T38",
+   "type": "text",
+   "text": "THU",
+   "cx": 598,
+   "cy": 440.5,
+   "w": 60,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t51/cut-38.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "THU"
+   }
+  },
+  {
+   "id": "T39",
+   "type": "text",
+   "text": "FRI",
+   "cx": 753,
+   "cy": 440,
+   "w": 48,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t51/cut-39.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#2c2c2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "FRI"
+   }
+  },
+  {
+   "id": "T34",
+   "type": "text",
+   "text": "Every Saturday 2PM · Neighborhood Library",
+   "cx": 601.5,
+   "cy": 1543.5,
+   "w": 595,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t51/cut-34.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 28,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "Every Saturday 2PM · Neighborhood Library"
+   }
+  },
+  {
+   "id": "T33",
+   "type": "text",
+   "text": "Summer reading club · events this month",
+   "cx": 357,
+   "cy": 384,
+   "w": 578,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t51/cut-33.png",
+   "style": {
+    "fontFile": "Lora-W400",
+    "fontSize": 30,
+    "color": "#2c2c2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "Summer reading club · events this month"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "1",
+   "cx": 599.5,
+   "cy": 526.5,
+   "w": 21,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t51/cut-02.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "1"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2",
+   "cx": 753.5,
+   "cy": 526.5,
+   "w": 27,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t51/cut-03.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "2"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "3",
+   "cx": 906.5,
+   "cy": 529.5,
+   "w": 25,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-04.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#fdfbfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "3"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "4",
+   "cx": 1061,
+   "cy": 529.5,
+   "w": 28,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-05.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#292929"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "4"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "5",
+   "cx": 137.5,
+   "cy": 688,
+   "w": 25,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t51/cut-06.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "5"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "6",
+   "cx": 292,
+   "cy": 683,
+   "w": 28,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t51/cut-07.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "6"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "7",
+   "cx": 446,
+   "cy": 689.5,
+   "w": 26,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-08.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "7"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "8",
+   "cx": 599.5,
+   "cy": 683,
+   "w": 27,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t51/cut-09.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "8"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "9",
+   "cx": 753,
+   "cy": 689.5,
+   "w": 28,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-10.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "9"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "10",
+   "cx": 907,
+   "cy": 687,
+   "w": 46,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t51/cut-11.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#fffefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "10"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "11",
+   "cx": 1062,
+   "cy": 686.5,
+   "w": 36,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t51/cut-12.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "11"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "12",
+   "cx": 137.5,
+   "cy": 846.5,
+   "w": 41,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t51/cut-13.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "12"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "13",
+   "cx": 291.5,
+   "cy": 849.5,
+   "w": 39,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-14.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "13"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "14",
+   "cx": 446,
+   "cy": 849.5,
+   "w": 42,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-15.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "14"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "15",
+   "cx": 599.5,
+   "cy": 848,
+   "w": 39,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t51/cut-16.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "15"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "16",
+   "cx": 753.5,
+   "cy": 843,
+   "w": 43,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t51/cut-17.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "16"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "17",
+   "cx": 908,
+   "cy": 849.5,
+   "w": 40,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-18.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "17"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "18",
+   "cx": 1061,
+   "cy": 843,
+   "w": 42,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t51/cut-19.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "18"
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "19",
+   "cx": 137,
+   "cy": 1009.5,
+   "w": 42,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-20.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "19"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "20",
+   "cx": 291.5,
+   "cy": 1007,
+   "w": 53,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t51/cut-21.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "20"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "21",
+   "cx": 445.5,
+   "cy": 1006.5,
+   "w": 43,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t51/cut-22.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "21"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "22",
+   "cx": 599,
+   "cy": 1006.5,
+   "w": 48,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t51/cut-23.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "22"
+   }
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "23",
+   "cx": 753,
+   "cy": 1009.5,
+   "w": 46,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-24.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2a2a2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "23"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "24",
+   "cx": 907.5,
+   "cy": 1009.5,
+   "w": 49,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-25.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#fefdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "24"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "25",
+   "cx": 1061,
+   "cy": 1008,
+   "w": 46,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t51/cut-26.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2c2c2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "25"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "26",
+   "cx": 137,
+   "cy": 1163,
+   "w": 50,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t51/cut-27.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "26"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "27",
+   "cx": 291.5,
+   "cy": 1169.5,
+   "w": 47,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-28.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "27"
+   }
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "28",
+   "cx": 444.5,
+   "cy": 1163,
+   "w": 49,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t51/cut-29.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "28"
+   }
+  },
+  {
+   "id": "T30",
+   "type": "text",
+   "text": "29",
+   "cx": 598.5,
+   "cy": 1169.5,
+   "w": 49,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-30.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2b2b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "29"
+   }
+  },
+  {
+   "id": "T31",
+   "type": "text",
+   "text": "30",
+   "cx": 753,
+   "cy": 1169.5,
+   "w": 52,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-31.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#2c2c2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "30"
+   }
+  },
+  {
+   "id": "T32",
+   "type": "text",
+   "text": "31",
+   "cx": 908,
+   "cy": 1169.5,
+   "w": 42,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t51/cut-32.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 40,
+    "color": "#fffefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "31"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "2027",
+   "cx": 1046.5,
+   "cy": 183,
+   "w": 155,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t51/cut-01.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 70,
+    "color": "#fe6b4a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "2027"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "JULY",
+   "cx": 440,
+   "cy": 190,
+   "w": 768,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t51/cut-00.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W900",
+    "fontSize": 338,
+    "color": "#2a2a2a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t51",
+    "key": "JULY"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t162",
+  "template": "t162-glow-rings",
+  "name": "번지는 동심원 빛 + 기울인 숫자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t162/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "한 해 동안 돌려 들은 노래",
+   "cx": 599.5,
+   "cy": 859,
+   "w": 313,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t162/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#b7c7fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t162",
+    "key": "한 해 동안 돌려 들은 노래"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "2027 결산",
+   "cx": 600.5,
+   "cy": 88,
+   "w": 147,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t162/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#8c8cb5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t162",
+    "key": "2027 결산"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "1/10",
+   "cx": 95,
+   "cy": 76.5,
+   "w": 58,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t162/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#cccce5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t162",
+    "key": "1/10"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "아홉째",
+   "cx": 599.5,
+   "cy": 1488,
+   "w": 129,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t162/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#e7e4fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t162",
+    "key": "아홉째"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "2027",
+   "cx": 603.5,
+   "cy": 725,
+   "w": 527,
+   "h": 226,
+   "cut": "@root/workspace/layer/lettering/t162/cut-00.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 221,
+    "color": "#9ac2fd"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t162",
+    "key": "2027"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

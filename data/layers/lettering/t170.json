@@ -1,0 +1,144 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t170",
+  "template": "t170-folded-poster",
+  "name": "접힌 포스터(접힌 자국 명암 + 라벨 띠)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t170/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "종이",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 806
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "종이"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "장터!",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 806
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "장터!"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "접고",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 120
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "접고"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "찍고",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 120
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "찍고"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "인생은 짧으니",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 60
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "인생은 짧으니"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "종이책을 더 만들자",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 60
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "종이책을 더 만들자"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "12월 6일 토 · 옛 인쇄소",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t170",
+    "key": "12월 6일 토 · 옛 인쇄소"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t44",
+  "template": "lt-t44-circle-type",
+  "name": "원 위의 글자(동심원 띠)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t44/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "함께 타요 · 함께 웃어요 · 함께 타요 · 함께 웃어요 · ",
+   "cx": 599,
+   "cy": 699.5,
+   "w": 692,
+   "h": 689,
+   "cut": "@root/workspace/layer/lettering/t44/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 21.6,
+    "color": "#fdd64b"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t44",
+    "key": "함께 타요 · 함께 웃어요 · 함께 타요 · 함께 웃어요 · "
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "밤 9시까지 불이 켜져요 · 반짝반짝 · 밤 9시까지 불이 켜져요 · 반짝반짝 · ",
+   "cx": 599.5,
+   "cy": 699,
+   "w": 885,
+   "h": 884,
+   "cut": "@root/workspace/layer/lettering/t44/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 24,
+    "color": "#fdd64b"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t44",
+    "key": "밤 9시까지 불이 켜져요 · 반짝반짝 · 밤 9시까지 불이 켜져요 · 반짝반짝 · "
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "입장 무료 · 탑승 2,000원",
+   "cx": 600.5,
+   "cy": 1418.5,
+   "w": 291,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t44/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t44",
+    "key": "입장 무료 · 탑승 2,000원"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "돌고 돌아 다시 만나요 · 회전목마 야간 개장 · 돌고 돌아 다시 만나요 · 회전목마 야간 개장 · ",
+   "cx": 600,
+   "cy": 700,
+   "w": 1082,
+   "h": 1090,
+   "cut": "@root/workspace/layer/lettering/t44/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 27.6,
+    "color": "#fdd64b"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t44",
+    "key": "돌고 돌아 다시 만나요 · 회전목마 야간 개장 · 돌고 돌아 다시 만나요 · 회전목마 야간 개장 · "
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "어린이대공원 회전목마 · 7월 매주 금·토",
+   "cx": 601.5,
+   "cy": 1358,
+   "w": 613,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t44/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#fed74a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t44",
+    "key": "어린이대공원 회전목마 · 7월 매주 금·토"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "빙글",
+   "cx": 599.5,
+   "cy": 700,
+   "w": 447,
+   "h": 288,
+   "cut": "@root/workspace/layer/lettering/t44/cut-00.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 364,
+    "color": "#fe6a99"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t44",
+    "key": "빙글"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

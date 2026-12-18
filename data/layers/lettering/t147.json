@@ -1,0 +1,264 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t147",
+  "template": "t147-diagonal",
+  "name": "대각선 + 선을 따라 누운 작은 글"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t147/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "천천히 쓰는 사람을 위한 종이",
+   "cx": 227,
+   "cy": 1531,
+   "w": 340,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t147/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#25412f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "천천히 쓰는 사람을 위한 종이"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "종이의집.kr",
+   "cx": 1072,
+   "cy": 1531.5,
+   "w": 146,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t147/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#264230"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "종이의집.kr"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "손으로 만든 문구",
+   "cx": 263.5,
+   "cy": 827,
+   "w": 227,
+   "h": 122,
+   "cut": "@root/workspace/layer/lettering/t147/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#2e4836"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "손으로 만든 문구"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "종이 무게 세 가지",
+   "cx": 283,
+   "cy": 857.5,
+   "w": 240,
+   "h": 127,
+   "cut": "@root/workspace/layer/lettering/t147/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#344d3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "종이 무게 세 가지"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "끝없는 공책",
+   "cx": 259,
+   "cy": 907,
+   "w": 166,
+   "h": 96,
+   "cut": "@root/workspace/layer/lettering/t147/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#314b3a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "끝없는 공책"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "종이 견본",
+   "cx": 944,
+   "cy": 689.5,
+   "w": 134,
+   "h": 83,
+   "cut": "@root/workspace/layer/lettering/t147/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#334c3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "종이 견본"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "면과 펄프",
+   "cx": 958.5,
+   "cy": 724,
+   "w": 137,
+   "h": 80,
+   "cut": "@root/workspace/layer/lettering/t147/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#2d4836"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "면과 펄프"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "2027",
+   "cx": 942,
+   "cy": 768,
+   "w": 76,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t147/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#364f3d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "2027"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "의",
+   "cx": 737.5,
+   "cy": 724,
+   "w": 281,
+   "h": 296,
+   "cut": "@root/workspace/layer/lettering/t147/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 300,
+    "color": "#24402e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "의"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "종이",
+   "cx": 450,
+   "cy": 385.5,
+   "w": 684,
+   "h": 373,
+   "cut": "@root/workspace/layer/lettering/t147/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 380,
+    "color": "#24402e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "종이"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "집",
+   "cx": 747,
+   "cy": 1089.5,
+   "w": 330,
+   "h": 407,
+   "cut": "@root/workspace/layer/lettering/t147/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 420,
+    "color": "#24402e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t147",
+    "key": "집"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

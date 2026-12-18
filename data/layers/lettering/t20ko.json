@@ -1,0 +1,453 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t20ko",
+  "template": "lt-t20-round-specimen",
+  "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t20ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "둥근 글꼴 견본",
+   "cx": 107.5,
+   "cy": 1027.5,
+   "w": 103,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-16.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 13,
+    "color": "#fca6cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "둥근 글꼴 견본"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "NO.03",
+   "cx": 1129.5,
+   "cy": 1030,
+   "w": 51,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-17.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#fea9ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "NO.03"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "오늘의 맛",
+   "cx": 224,
+   "cy": 1252,
+   "w": 68,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-18.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 13,
+    "color": "#fda6cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "오늘의 맛"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "MALLANG",
+   "cx": 665.5,
+   "cy": 1548,
+   "w": 81,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-19.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#4f225d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "MALLANG"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "MALLANG JELLY",
+   "cx": 114.5,
+   "cy": 54,
+   "w": 139,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-11.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fca6cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "MALLANG JELLY"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "말랑 젤리샵",
+   "cx": 600.5,
+   "cy": 50,
+   "w": 89,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#fda7cd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "말랑 젤리샵"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "SINCE 2027",
+   "cx": 1106,
+   "cy": 54,
+   "w": 102,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-13.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fca6cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "SINCE 2027"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "매일 11시",
+   "cx": 82.5,
+   "cy": 604,
+   "w": 75,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-14.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#fda6cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "매일 11시"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "연남동",
+   "cx": 1130,
+   "cy": 603.5,
+   "w": 52,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-15.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#fea6cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "연남동"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "하루 한 봉지 말랑하게",
+   "cx": 889.5,
+   "cy": 955,
+   "w": 259,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#4b1f5b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "하루 한 봉지 말랑하게"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "가나다라마",
+   "cx": 200,
+   "cy": 748,
+   "w": 286,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-06.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 64,
+    "color": "#fea8ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "가나다라마"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "바사아자차",
+   "cx": 199.5,
+   "cy": 822.5,
+   "w": 287,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-07.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 64,
+    "color": "#fea8ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "바사아자차"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "카타파하",
+   "cx": 171.5,
+   "cy": 897.5,
+   "w": 231,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-08.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 64,
+    "color": "#fea8ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "카타파하"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "0123456789",
+   "cx": 251.5,
+   "cy": 972,
+   "w": 389,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-09.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 64,
+    "color": "#fea8ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "0123456789"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "포도젤리",
+   "cx": 305.5,
+   "cy": 1262.5,
+   "w": 511,
+   "h": 321,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-04.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 122.2,
+    "color": "#fea8ce"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "포도젤리"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "복숭아젤리",
+   "cx": 306,
+   "cy": 1483.5,
+   "w": 512,
+   "h": 101,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-05.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 122.2,
+    "color": "#fea8ce"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "복숭아젤리"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "곰젤리",
+   "cx": 890,
+   "cy": 816,
+   "w": 432,
+   "h": 144,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-03.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 176.8,
+    "color": "#fea8ce"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "곰젤리"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "말랑",
+   "cx": 600,
+   "cy": 215,
+   "w": 1036,
+   "h": 266,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-01.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 299,
+    "color": "#fea8ce"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "말랑"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "젤리샵",
+   "cx": 600,
+   "cy": 455,
+   "w": 1010,
+   "h": 266,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-02.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 299,
+    "color": "#fea8ce"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "젤리샵"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "말",
+   "cx": 889,
+   "cy": 1328.5,
+   "w": 534,
+   "h": 463,
+   "cut": "@root/workspace/layer/lettering/t20ko/cut-00.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 546,
+    "color": "#fea8ce"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20ko",
+    "key": "말"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

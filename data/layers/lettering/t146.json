@@ -1,0 +1,288 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t146",
+  "template": "t146-split-names",
+  "name": "쪼갠 거대 단어 + 글자 틈에 이름"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t146/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "강릉바다",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "강릉바다"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "여수밤바다",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 156
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "여수밤바다"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "강릉_여수:",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "강릉_여수:"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "두 바다",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "두 바다"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "2027. 3. 20 – 5. 11",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "2027. 3. 20 – 5. 11"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "여는 날 3. 19 저녁 6시",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "여는 날 3. 19 저녁 6시"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "기획",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "기획"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "윤바다",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "윤바다"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "갤러리 북쪽",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "갤러리 북쪽"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "북쪽.kr",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "북쪽.kr"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "한소율",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "한소율"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "도진우",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "도진우"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "류하은",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "류하은"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "백시온",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "백시온"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "문이담",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "문이담"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "고은채",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t146",
+    "key": "고은채"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

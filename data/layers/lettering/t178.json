@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t178",
+  "template": "t178-confetti-swirl",
+  "name": "소용돌이 색종이 + 굵은 숫자 + 띠 손글씨"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t178/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "축하해요!",
+   "cx": 605,
+   "cy": 845,
+   "w": 718,
+   "h": 222,
+   "cut": "@root/workspace/layer/lettering/t178/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 200,
+    "color": "#7c2d91"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t178",
+    "key": "축하해요!"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "새해 첫날",
+   "cx": 600,
+   "cy": 1210,
+   "w": 868,
+   "h": 288,
+   "cut": "@root/workspace/layer/lettering/t178/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#f9e1c2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t178",
+    "key": "새해 첫날"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "2027",
+   "cx": 608,
+   "cy": 459,
+   "w": 944,
+   "h": 426,
+   "cut": "@root/workspace/layer/lettering/t178/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#f9e1c2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t178",
+    "key": "2027"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

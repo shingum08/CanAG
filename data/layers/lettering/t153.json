@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t153",
+  "template": "t153-tile-list",
+  "name": "세리프 목록 + 흩뿌린 색 조각"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t153/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "화분-돌보기-모음.kr",
+   "cx": 601,
+   "cy": 1528.5,
+   "w": 216,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t153/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "화분-돌보기-모음.kr"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "I",
+   "cx": 1116.5,
+   "cy": 167,
+   "w": 21,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t153/cut-05.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 40,
+    "color": "#161616"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "I"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "II",
+   "cx": 83,
+   "cy": 427,
+   "w": 34,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t153/cut-06.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 40,
+    "color": "#161616"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "II"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "III",
+   "cx": 1139.5,
+   "cy": 927,
+   "w": 47,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t153/cut-07.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 40,
+    "color": "#171717"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "III"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "IV",
+   "cx": 101.5,
+   "cy": 1167.5,
+   "w": 51,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t153/cut-08.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 40,
+    "color": "#171616"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "IV"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "겨울에도 화분을",
+   "cx": 604,
+   "cy": 224.5,
+   "w": 1058,
+   "h": 157,
+   "cut": "@root/workspace/layer/lettering/t153/cut-04.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 153,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "겨울에도 화분을"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "살려 두는",
+   "cx": 599.5,
+   "cy": 501,
+   "w": 863,
+   "h": 210,
+   "cut": "@root/workspace/layer/lettering/t153/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 210,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "살려 두는"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "작고 확실한",
+   "cx": 601.5,
+   "cy": 751,
+   "w": 1063,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t153/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 210,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "작고 확실한"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "방법",
+   "cx": 590.5,
+   "cy": 1000,
+   "w": 377,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t153/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 210,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "방법"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "열두 가지",
+   "cx": 598,
+   "cy": 1251.5,
+   "w": 818,
+   "h": 211,
+   "cut": "@root/workspace/layer/lettering/t153/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 210,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t153",
+    "key": "열두 가지"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

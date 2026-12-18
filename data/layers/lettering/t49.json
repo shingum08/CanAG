@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t49",
+  "template": "lt-t49-split",
+  "name": "반반 두 색 사진 + 가로지르는 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t49/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "SUNRISE 6AM · BEACH ROAD",
+   "cx": 299.5,
+   "cy": 1540.5,
+   "w": 433,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t49/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#0b1b49"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t49",
+    "key": "SUNRISE 6AM · BEACH ROAD"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "MOONRISE 9PM · CITY TRACK",
+   "cx": 901,
+   "cy": 60.5,
+   "w": 442,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t49/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#fdefd4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t49",
+    "key": "MOONRISE 9PM · CITY TRACK"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "RUN CLUB",
+   "cx": 600,
+   "cy": 800,
+   "w": 1088,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t49/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 260,
+    "color": "#bcb5ba"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t49",
+    "key": "RUN CLUB"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "DAY",
+   "cx": 300,
+   "cy": 330,
+   "w": 528,
+   "h": 428,
+   "cut": "@root/workspace/layer/lettering/t49/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 546,
+    "color": "#0a1a4a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t49",
+    "key": "DAY"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "NIGHT",
+   "cx": 900,
+   "cy": 1270,
+   "w": 528,
+   "h": 362,
+   "cut": "@root/workspace/layer/lettering/t49/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 546,
+    "color": "#fef0d5"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t49",
+    "key": "NIGHT"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

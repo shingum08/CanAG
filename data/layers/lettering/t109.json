@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t109",
+  "template": "t109-glowstack",
+  "name": "빛 번지는 글자 + 세로 반복 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t109/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "심야 클럽 · 토요일 밤 11시",
+   "cx": 599,
+   "cy": 1501,
+   "w": 286,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t109/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 26,
+    "color": "#fd887b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t109",
+    "key": "심야 클럽 · 토요일 밤 11시"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "멈추지않는 멈추지않는 ",
+   "cx": 589,
+   "cy": 984.5,
+   "w": 1178,
+   "h": 1231,
+   "cut": "@root/workspace/layer/lettering/t109/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 190,
+    "color": "#191780"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t109",
+    "key": "멈추지않는 멈추지않는 "
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "지금이",
+   "cx": 612.5,
+   "cy": 613,
+   "w": 937,
+   "h": 424,
+   "cut": "@root/workspace/layer/lettering/t109/cut-00.png",
+   "style": {
+    "fontFile": "NotoSansKR-W900",
+    "fontSize": 364,
+    "color": "#e03332"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t109",
+    "key": "지금이"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "시작이야",
+   "cx": 605.5,
+   "cy": 917.5,
+   "w": 931,
+   "h": 405,
+   "cut": "@root/workspace/layer/lettering/t109/cut-01.png",
+   "style": {
+    "fontFile": "NotoSansKR-W900",
+    "fontSize": 364,
+    "color": "#e7342f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t109",
+    "key": "시작이야"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

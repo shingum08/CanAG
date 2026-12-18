@@ -1,0 +1,80 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t129",
+  "template": "t129-chrome-lens",
+  "name": "물결 렌즈 크롬"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t129/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "가까이",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 676
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t129",
+    "key": "가까이"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "더",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 468
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t129",
+    "key": "더"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "광학 실험실 · 열린 작업실",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t129",
+    "key": "광학 실험실 · 열린 작업실"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

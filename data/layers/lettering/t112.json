@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t112",
+  "template": "t112-vanish",
+  "name": "소실점 압출(글자 옆면이 가운데로 깊어짐)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t112/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "천문대 별빛 투어 · 7호",
+   "cx": 150.5,
+   "cy": 55.5,
+   "w": 189,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t112/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 20,
+    "color": "#6c4cd6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t112",
+    "key": "천문대 별빛 투어 · 7호"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "매주 토요일 밤 9시",
+   "cx": 1064,
+   "cy": 55.5,
+   "w": 156,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t112/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 20,
+    "color": "#6c4cd7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t112",
+    "key": "매주 토요일 밤 9시"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "망원경으로 보는 토성의 고리",
+   "cx": 599,
+   "cy": 1565,
+   "w": 256,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t112/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 22,
+    "color": "#6d4dd8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t112",
+    "key": "망원경으로 보는 토성의 고리"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "더 넓은",
+   "cx": 599.5,
+   "cy": 347.5,
+   "w": 1159,
+   "h": 613,
+   "cut": "@root/workspace/layer/lettering/t112/cut-00.png",
+   "style": {
+    "fontFile": "NotoSansKR-W900",
+    "fontSize": 598,
+    "color": "#b5acec"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t112",
+    "key": "더 넓은"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "우주로",
+   "cx": 600,
+   "cy": 771.5,
+   "w": 1174,
+   "h": 621,
+   "cut": "@root/workspace/layer/lettering/t112/cut-01.png",
+   "style": {
+    "fontFile": "NotoSansKR-W900",
+    "fontSize": 598,
+    "color": "#e4e5fb"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t112",
+    "key": "우주로"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "가 보자",
+   "cx": 602,
+   "cy": 1178.5,
+   "w": 1158,
+   "h": 641,
+   "cut": "@root/workspace/layer/lettering/t112/cut-02.png",
+   "style": {
+    "fontFile": "NotoSansKR-W900",
+    "fontSize": 598,
+    "color": "#ac9de9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t112",
+    "key": "가 보자"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

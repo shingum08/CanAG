@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t173",
+  "template": "t173-brand-kit",
+  "name": "브랜드 굿즈 세트 목업(상자·공책·가방)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t173/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "상자 · 공책 · 가방",
+   "cx": 169.5,
+   "cy": 181,
+   "w": 207,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t173/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#b7b7b7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t173",
+    "key": "상자 · 공책 · 가방"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "책방 · 2027",
+   "cx": 455,
+   "cy": 1016.5,
+   "w": 744,
+   "h": 977,
+   "cut": "@root/workspace/layer/lettering/t173/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold.ttf",
+    "fontSize": 36,
+    "color": "#f3b918"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t173",
+    "key": "책방 · 2027"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "궤도 책방 — 브랜드 세트",
+   "cx": 268,
+   "cy": 126.5,
+   "w": 400,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t173/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#f4f0e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t173",
+    "key": "궤도 책방 — 브랜드 세트"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "궤도",
+   "cx": 464,
+   "cy": 940,
+   "w": 756,
+   "h": 972,
+   "cut": "@root/workspace/layer/lettering/t173/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 129,
+    "color": "#f4f0e7"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t173",
+    "key": "궤도"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t83",
+  "template": "lt-t83-map",
+  "name": "산책 지도(점선 길·번호 핀)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t83/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "1",
+   "cx": 159.5,
+   "cy": 1264,
+   "w": 17,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#efebe0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "1"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "출발 · 시장 입구",
+   "cx": 301.5,
+   "cy": 1262,
+   "w": 209,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t83/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#1d3557"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "출발 · 시장 입구"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "2",
+   "cx": 300,
+   "cy": 1064,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-05.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#f0ece1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "2"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "붕어빵 노점",
+   "cx": 414,
+   "cy": 1061.5,
+   "w": 154,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t83/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#1d3557"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "붕어빵 노점"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "3",
+   "cx": 520,
+   "cy": 1124,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-07.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#efebe0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "3"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "오래된 책방",
+   "cx": 635,
+   "cy": 1122,
+   "w": 156,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t83/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#1e3658"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "오래된 책방"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "4",
+   "cx": 640,
+   "cy": 884,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-09.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#efebe0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "4"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "돌다리",
+   "cx": 722,
+   "cy": 882,
+   "w": 90,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t83/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#1e3657"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "돌다리"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "5",
+   "cx": 460,
+   "cy": 664,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-11.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#efebe0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "5"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "벽화 골목",
+   "cx": 561.5,
+   "cy": 662,
+   "w": 125,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t83/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#1d3557"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "벽화 골목"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "6",
+   "cx": 700,
+   "cy": 464,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-13.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#efebe0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "6"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "작은 공원",
+   "cx": 800,
+   "cy": 462,
+   "w": 126,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t83/cut-14.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#1e3658"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "작은 공원"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "7",
+   "cx": 980,
+   "cy": 544,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t83/cut-15.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#efebe0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "7"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "천천히 걸어서 약 1시간 · 2.4km",
+   "cx": 272,
+   "cy": 232.5,
+   "w": 428,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t83/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#e63a47"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "천천히 걸어서 약 1시간 · 2.4km"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "N",
+   "cx": 1080,
+   "cy": 1339.5,
+   "w": 26,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t83/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#1d3557"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "N"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "골목 산책 지도",
+   "cx": 510,
+   "cy": 120,
+   "w": 908,
+   "h": 148,
+   "cut": "@root/workspace/layer/lettering/t83/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 182,
+    "color": "#1d3557"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t83",
+    "key": "골목 산책 지도"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t174",
+  "template": "t174-light-string",
+  "name": "꼬마전구 줄 + 무지개 손글씨"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t174/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "@반짝_글씨",
+   "cx": 1094.5,
+   "cy": 1583.5,
+   "w": 77,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t174/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 18,
+    "color": "#747474"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t174",
+    "key": "@반짝_글씨"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "반짝반짝",
+   "cx": 599.5,
+   "cy": 413,
+   "w": 787,
+   "h": 266,
+   "cut": "@root/workspace/layer/lettering/t174/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 230,
+    "color": "#7a7fa4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t174",
+    "key": "반짝반짝"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "겨울밤",
+   "cx": 595,
+   "cy": 966.5,
+   "w": 666,
+   "h": 269,
+   "cut": "@root/workspace/layer/lettering/t174/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#cc4359"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t174",
+    "key": "겨울밤"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "빛나는",
+   "cx": 603.5,
+   "cy": 715.5,
+   "w": 557,
+   "h": 277,
+   "cut": "@root/workspace/layer/lettering/t174/cut-00.png",
+   "style": {
+    "fontFile": "EastSeaDokdo-Regular",
+    "fontSize": 340,
+    "color": "#9b46c8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t174",
+    "key": "빛나는"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

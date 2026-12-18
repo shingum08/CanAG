@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t24v",
+  "template": "lt-t24-type-tunnel",
+  "name": "글자 터널(겹겹 + 줌 번짐)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t24v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "CAVE CONCERT SERIES",
+   "cx": 153.5,
+   "cy": 43.5,
+   "w": 233,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-04.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#dcd7ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "CAVE CONCERT SERIES"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "SEPT 03–05",
+   "cx": 1100.5,
+   "cy": 46,
+   "w": 127,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#bbb9cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "SEPT 03–05"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "ACOUSTIC · UNDERGROUND",
+   "cx": 179.5,
+   "cy": 1558,
+   "w": 287,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#c1bed3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "ACOUSTIC · UNDERGROUND"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "GWANGMYEONG CAVE",
+   "cx": 1055,
+   "cy": 1559.5,
+   "w": 218,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-07.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#d7d2e9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "GWANGMYEONG CAVE"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "HEAR",
+   "cx": 599,
+   "cy": 645,
+   "w": 478,
+   "h": 132,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-01.png",
+   "style": {
+    "fontFile": "Gloock-Regular",
+    "fontSize": 119.6,
+    "color": "#f2edfa"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "HEAR"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "THE",
+   "cx": 600,
+   "cy": 748,
+   "w": 488,
+   "h": 136,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-02.png",
+   "style": {
+    "fontFile": "Gloock-Regular",
+    "fontSize": 119.6,
+    "color": "#f2edfa"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "THE"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "LIVE",
+   "cx": 602,
+   "cy": 954.5,
+   "w": 478,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-03.png",
+   "style": {
+    "fontFile": "Gloock-Regular",
+    "fontSize": 119.6,
+    "color": "#f3edfb"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "LIVE"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "ECHO",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "cut": "@root/workspace/layer/lettering/t24v/cut-00.png",
+   "style": {
+    "fontFile": "Gloock-Regular",
+    "fontSize": 676,
+    "color": "#175147"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24v",
+    "key": "ECHO"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

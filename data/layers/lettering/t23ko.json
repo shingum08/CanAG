@@ -1,0 +1,128 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t23ko",
+  "template": "lt-t23-liquid-chrome",
+  "name": "액체 크롬 긴 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t23ko/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "물빛",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 962
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t23ko",
+    "key": "물빛"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "바다",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 962
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t23ko",
+    "key": "바다"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "여름 바다 사진전 · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t23ko",
+    "key": "여름 바다 사진전 · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "부산 수영구",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t23ko",
+    "key": "부산 수영구"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "파도 · 윤슬 · 깊이",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t23ko",
+    "key": "파도 · 윤슬 · 깊이"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "7.1 — 8.31",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t23ko",
+    "key": "7.1 — 8.31"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

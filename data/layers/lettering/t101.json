@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t101",
+  "template": "lt-t101-pattern",
+  "name": "반복 로고 벽지 + 가운데 배지"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t101/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "GREEN THINGS FOR SMALL ROOMS · EST. 2027 · ",
+   "cx": 598,
+   "cy": 759,
+   "w": 542,
+   "h": 544,
+   "cut": "@root/workspace/layer/lettering/t101/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 15.6,
+    "color": "#113f40"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t101",
+    "key": "GREEN THINGS FOR SMALL ROOMS · EST. 2027 · "
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "PLANT SHOP",
+   "cx": 600,
+   "cy": 880.5,
+   "w": 320,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t101/cut-01.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 30,
+    "color": "#103e3f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t101",
+    "key": "PLANT SHOP"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "mossy",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "cut": "@root/workspace/layer/lettering/t101/cut-00.png",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 56,
+    "color": "#0f3d3e"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t101",
+    "key": "mossy"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

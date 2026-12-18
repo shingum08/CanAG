@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t117",
+  "template": "t117-liquid",
+  "name": "반짝이는 검은 액체 흘림(광택 줄 + 붉은 테)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t117/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "완벽주의자를 위한 내려놓기 모임",
+   "cx": 858,
+   "cy": 1551.5,
+   "w": 48,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t117/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#0d0d0e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t117",
+    "key": "완벽주의자를 위한 내려놓기 모임"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "녹아",
+   "cx": 430,
+   "cy": 228.5,
+   "w": 798,
+   "h": 369,
+   "cut": "@root/workspace/layer/lettering/t117/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#0e0e0f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t117",
+    "key": "녹아"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "내려",
+   "cx": 330,
+   "cy": 578,
+   "w": 598,
+   "h": 368,
+   "cut": "@root/workspace/layer/lettering/t117/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#0e0d0e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t117",
+    "key": "내려"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

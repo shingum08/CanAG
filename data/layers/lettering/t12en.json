@@ -1,0 +1,464 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t12en",
+  "template": "lt-t12-weight-ladder",
+  "name": "굵기 사다리 브랜드 가이드"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t12en/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "SOLACE",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 273
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "SOLACE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "Quiet\nTea\nHouse.",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 40
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Quiet\nTea\nHouse."
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "THIN",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "THIN"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "EXTRA LIGHT",
+   "style": {
+    "fontFile": "IBMPlexSansKR-ExtraLight.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "EXTRA LIGHT"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "LIGHT",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "LIGHT"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "REGULAR",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "REGULAR"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "MEDIUM",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "MEDIUM"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "SEMI BOLD",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "SEMI BOLD"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "BOLD",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "BOLD"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "BRAND IDENTITY GUIDE · TEA HOUSE · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 22
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "BRAND IDENTITY GUIDE · TEA HOUSE · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Aa 가",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Aa 가"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "Thin",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Thin"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "ExtraLight",
+   "style": {
+    "fontFile": "IBMPlexSansKR-ExtraLight.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "ExtraLight"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "Light",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Light"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "Regular",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Regular"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "Medium",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Medium"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "SemiBold",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "SemiBold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "Bold",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Bold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "Solace is a quiet tea house brand.\nOne typeface, seven weights, from a whisper\nto a clear voice. Calm, honest, modern.",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "Solace is a quiet tea house brand.\nOne typeface, seven weights, from a whisper\nto a clear voice. Calm, honest, modern."
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "SOLACE TEA HOUSE · BRAND GUIDE V1.0 · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "SOLACE TEA HOUSE · BRAND GUIDE V1.0 · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "굵기 WEIGHTS",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 14
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "굵기 WEIGHTS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "굵기 대비 WEIGHT CONTRAST",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 14
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "굵기 대비 WEIGHT CONTRAST"
+   },
+   "placed": false
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라마바사 ABC",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라마바사 ABC"
+   },
+   "placed": false
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": " ABCDEFG abcdefg 0123456789 가나다라마바사 ABCDEFG ab",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": " ABCDEFG abcdefg 0123456789 가나다라마바사 ABCDEFG ab"
+   },
+   "placed": false
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "G abcdefg 0123456789 가나다라마바사 ABCDEFG abcdefg 0",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "G abcdefg 0123456789 가나다라마바사 ABCDEFG abcdefg 0"
+   },
+   "placed": false
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "fg 0123456789 가나다라마바사 ABCDEFG abcdefg 01234567",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "fg 0123456789 가나다라마바사 ABCDEFG abcdefg 01234567"
+   },
+   "placed": false
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "456789 가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12en",
+    "key": "456789 가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

@@ -1,0 +1,224 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t11en",
+  "template": "lt-t11-groovy",
+  "name": "그루비 겹겹 외곽선 + 라벨 상자 격자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t11en/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "SUNNY",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 325
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "SUNNY"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "Good Finds",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "Good Finds"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Vinyl",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "Vinyl"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "RETRO CLUB",
+   "style": {
+    "fontFile": "Righteous-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "RETRO CLUB"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "LOVE",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "LOVE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Golden Hour",
+   "style": {
+    "fontFile": "Lobster-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "Golden Hour"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "THRIFT",
+   "style": {
+    "fontFile": "AlfaSlabOne-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "THRIFT"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "Stay Cool",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "Stay Cool"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Free Spirit",
+   "style": {
+    "fontFile": "Lobster-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "Free Spirit"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "VINTAGE FLEA",
+   "style": {
+    "fontFile": "AlfaSlabOne-Regular",
+    "fontSize": 104
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "VINTAGE FLEA"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "MARKET DAYS",
+   "style": {
+    "fontFile": "AlfaSlabOne-Regular",
+    "fontSize": 91
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "MARKET DAYS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "SAT & SUN · 10AM–6PM · 망원 한강공원",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 30
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11en",
+    "key": "SAT & SUN · 10AM–6PM · 망원 한강공원"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

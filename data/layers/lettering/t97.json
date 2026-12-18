@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t97",
+  "template": "lt-t97-gradient-type",
+  "name": "그라데이션 글자(글자 속만 노을색)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t97/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "반포 달빛광장 출발 · 5km",
+   "cx": 601,
+   "cy": 1488,
+   "w": 300,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t97/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fe7b5d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t97",
+    "key": "반포 달빛광장 출발 · 5km"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "해 질 녘 한강 걷기 · 매주 금요일 오후 6시 반",
+   "cx": 600.5,
+   "cy": 1427.5,
+   "w": 637,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t97/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 32,
+    "color": "#7a4b6a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t97",
+    "key": "해 질 녘 한강 걷기 · 매주 금요일 오후 6시 반"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "노을",
+   "cx": 600,
+   "cy": 480,
+   "w": 968,
+   "h": 568,
+   "cut": "@root/workspace/layer/lettering/t97/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728,
+    "color": "#e9954e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t97",
+    "key": "노을"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "산책",
+   "cx": 600,
+   "cy": 1060,
+   "w": 968,
+   "h": 568,
+   "cut": "@root/workspace/layer/lettering/t97/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728,
+    "color": "#d66681"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t97",
+    "key": "산책"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

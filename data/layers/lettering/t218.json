@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t218",
+  "template": "t218-rubber-press",
+  "name": "검은 고무에 눌러 찍은 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t218/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "러닝 밑창 02",
+   "cx": 1056.5,
+   "cy": 90.5,
+   "w": 173,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t218/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#989898"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t218",
+    "key": "러닝 밑창 02"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "1월 5일 매장 출시",
+   "cx": 213,
+   "cy": 1495,
+   "w": 310,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t218/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#fe592a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t218",
+    "key": "1월 5일 매장 출시"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "블랙 폼",
+   "cx": 140.5,
+   "cy": 87,
+   "w": 167,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t218/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#f2f2f2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t218",
+    "key": "블랙 폼"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "찍어 낸, 인쇄하지 않은.",
+   "cx": 317.5,
+   "cy": 1414.5,
+   "w": 519,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t218/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 52,
+    "color": "#f0f0f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t218",
+    "key": "찍어 낸, 인쇄하지 않은."
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "밑창",
+   "cx": 599,
+   "cy": 1029,
+   "w": 1116,
+   "h": 456,
+   "cut": "@root/workspace/layer/lettering/t218/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 546,
+    "color": "#010101"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t218",
+    "key": "밑창"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "날것",
+   "cx": 599,
+   "cy": 519,
+   "w": 1116,
+   "h": 556,
+   "cut": "@root/workspace/layer/lettering/t218/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 676,
+    "color": "#010101"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t218",
+    "key": "날것"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

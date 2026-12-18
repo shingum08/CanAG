@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t122",
+  "template": "t122-burst",
+  "name": "별 폭발 도형 + 어긋난 그림자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t122/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "단편 영화",
+   "cx": 107.5,
+   "cy": 1549.5,
+   "w": 99,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t122/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "단편 영화"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "자정 대화",
+   "cx": 600,
+   "cy": 1550,
+   "w": 100,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t122/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "자정 대화"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "다시 보기",
+   "cx": 1093,
+   "cy": 1549.5,
+   "w": 96,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t122/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#f0f0f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "다시 보기"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "독립 영화 주간",
+   "cx": 599.5,
+   "cy": 858.5,
+   "w": 187,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t122/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "독립 영화 주간"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "11월 11일 — 15일",
+   "cx": 599,
+   "cy": 925,
+   "w": 440,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t122/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 52,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "11월 11일 — 15일"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "심야",
+   "cx": 600,
+   "cy": 580,
+   "w": 548,
+   "h": 128,
+   "cut": "@root/workspace/layer/lettering/t122/cut-00.png",
+   "style": {
+    "fontFile": "Gugi-Regular",
+    "fontSize": 156,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "심야"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "상영",
+   "cx": 599.5,
+   "cy": 730,
+   "w": 543,
+   "h": 128,
+   "cut": "@root/workspace/layer/lettering/t122/cut-01.png",
+   "style": {
+    "fontFile": "Gugi-Regular",
+    "fontSize": 156,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t122",
+    "key": "상영"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

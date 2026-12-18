@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t81",
+  "template": "lt-t81-dot-letters",
+  "name": "점으로 만든 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t81/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "MAY 9-10 · TYPE GARAGE",
+   "cx": 930,
+   "cy": 1338.5,
+   "w": 426,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t81/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 28,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t81",
+    "key": "MAY 9-10 · TYPE GARAGE"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "RISO & SCREEN PRINT FAIR",
+   "cx": 835,
+   "cy": 1282.5,
+   "w": 618,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t81/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 36,
+    "color": "#f1f1f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t81",
+    "key": "RISO & SCREEN PRINT FAIR"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "& LINES",
+   "cx": 598.5,
+   "cy": 932.5,
+   "w": 1127,
+   "h": 409,
+   "cut": "@root/workspace/layer/lettering/t81/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 468,
+    "color": "#ff4f79"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t81",
+    "key": "& LINES"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "DOTS",
+   "cx": 598.5,
+   "cy": 447,
+   "w": 1127,
+   "h": 624,
+   "cut": "@root/workspace/layer/lettering/t81/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 728,
+    "color": "#ffd23f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t81",
+    "key": "DOTS"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t229",
+  "template": "t229-ram-newyear",
+  "name": "빛나는 양 새해 엽서"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t229/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "작은북쪽 출판사 드림",
+   "cx": 599.5,
+   "cy": 1448.5,
+   "w": 269,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t229/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f2d38c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t229",
+    "key": "작은북쪽 출판사 드림"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "부드럽고 환한 한 해 되세요",
+   "cx": 600,
+   "cy": 1378,
+   "w": 470,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t229/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 40,
+    "color": "#e5ecfa"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t229",
+    "key": "부드럽고 환한 한 해 되세요"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "2 0 2 7",
+   "cx": 600,
+   "cy": 1298,
+   "w": 242,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t229/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#f2d38c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t229",
+    "key": "2 0 2 7"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "새해 복 많이",
+   "cx": 605.5,
+   "cy": 249.5,
+   "w": 1005,
+   "h": 271,
+   "cut": "@root/workspace/layer/lettering/t229/cut-00.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 286,
+    "color": "#858a77"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t229",
+    "key": "새해 복 많이"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

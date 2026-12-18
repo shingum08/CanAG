@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t68",
+  "template": "lt-t68-stencil",
+  "name": "스텐실 스프레이(콘크리트 + 분사 번짐)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t68/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "UNDER THE BRIDGE · 11-19",
+   "cx": 599,
+   "cy": 1205.5,
+   "w": 920,
+   "h": 109,
+   "cut": "@root/workspace/layer/lettering/t68/cut-03.png",
+   "style": {
+    "fontFile": "AllertaStencil-Regular",
+    "fontSize": 91,
+    "color": "#1d1d1d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t68",
+    "key": "UNDER THE BRIDGE · 11-19"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "No.07 · SAT & SUN",
+   "cx": 600.5,
+   "cy": 1085,
+   "w": 921,
+   "h": 130,
+   "cut": "@root/workspace/layer/lettering/t68/cut-02.png",
+   "style": {
+    "fontFile": "AllertaStencil-Regular",
+    "fontSize": 117,
+    "color": "#1b1b1b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t68",
+    "key": "No.07 · SAT & SUN"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "STREET",
+   "cx": 600,
+   "cy": 426,
+   "w": 1122,
+   "h": 368,
+   "cut": "@root/workspace/layer/lettering/t68/cut-00.png",
+   "style": {
+    "fontFile": "StardosStencil-Bold",
+    "fontSize": 429,
+    "color": "#1a1a1a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t68",
+    "key": "STREET"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "MARKET",
+   "cx": 600.5,
+   "cy": 785.5,
+   "w": 1119,
+   "h": 363,
+   "cut": "@root/workspace/layer/lettering/t68/cut-01.png",
+   "style": {
+    "fontFile": "StardosStencil-Bold",
+    "fontSize": 429,
+    "color": "#bf392b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t68",
+    "key": "MARKET"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

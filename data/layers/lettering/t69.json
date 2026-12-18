@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t69",
+  "template": "lt-t69-neon-silhouette",
+  "name": "형광 인물 실루엣 + 스프레이 글자(운영자 아이디어)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t69/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "NEON BLOCK · DJ SET · 23:00 · CLUB B2",
+   "cx": 600.5,
+   "cy": 1029.5,
+   "w": 659,
+   "h": 1087,
+   "cut": "@root/workspace/layer/lettering/t69/cut-02.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 26,
+    "color": "#f2f1f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t69",
+    "key": "NEON BLOCK · DJ SET · 23:00 · CLUB B2"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "TONIGHT",
+   "cx": 728.5,
+   "cy": 1038.5,
+   "w": 943,
+   "h": 1107,
+   "cut": "@root/workspace/layer/lettering/t69/cut-01.png",
+   "style": {
+    "fontFile": "PermanentMarker-Regular.ttf",
+    "fontSize": 312,
+    "color": "#b1f926"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t69",
+    "key": "TONIGHT"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "LIVE",
+   "cx": 461,
+   "cy": 537.5,
+   "w": 922,
+   "h": 1071,
+   "cut": "@root/workspace/layer/lettering/t69/cut-00.png",
+   "style": {
+    "fontFile": "PermanentMarker-Regular.ttf",
+    "fontSize": 390,
+    "color": "#b2fb27"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t69",
+    "key": "LIVE"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

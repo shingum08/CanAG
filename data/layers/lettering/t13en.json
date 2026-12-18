@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t13en",
+  "template": "lt-t13-urban",
+  "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t13en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "ride the night",
+   "cx": 1099,
+   "cy": 1465.5,
+   "w": 116,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t13en/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 18,
+    "color": "#2c2429"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13en",
+    "key": "ride the night"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "CITY RIDE CLUB / FIXED GEAR",
+   "cx": 206,
+   "cy": 327.5,
+   "w": 326,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t13en/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22,
+    "color": "#151515"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13en",
+    "key": "CITY RIDE CLUB / FIXED GEAR"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "EVERY FRIDAY 10PM / HAN RIVER",
+   "cx": 225,
+   "cy": 1467.5,
+   "w": 364,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t13en/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22,
+    "color": "#151515"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13en",
+    "key": "EVERY FRIDAY 10PM / HAN RIVER"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "NIGHT",
+   "cx": 600,
+   "cy": 164.5,
+   "w": 1128,
+   "h": 257,
+   "cut": "@root/workspace/layer/lettering/t13en/cut-01.png",
+   "style": {
+    "fontFile": "DelaGothicOne-Regular.ttf",
+    "fontSize": 325,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13en",
+    "key": "NIGHT"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "RIDERS",
+   "cx": 600,
+   "cy": 1305,
+   "w": 1128,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t13en/cut-02.png",
+   "style": {
+    "fontFile": "DelaGothicOne-Regular.ttf",
+    "fontSize": 325,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13en",
+    "key": "RIDERS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "fixed gear",
+   "cx": 597,
+   "cy": 738,
+   "w": 1042,
+   "h": 406,
+   "cut": "@root/workspace/layer/lettering/t13en/cut-00.png",
+   "style": {
+    "fontFile": "SedgwickAveDisplay-Regular.ttf",
+    "fontSize": 429,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13en",
+    "key": "fixed gear"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

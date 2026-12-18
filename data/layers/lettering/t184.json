@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t184",
+  "template": "t184-font-promo",
+  "name": "글꼴 앱 홍보(모눈 + 형광 강조 상자 + 책상 소품)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t184/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "타입민트 디자인",
+   "cx": 600.5,
+   "cy": 58.5,
+   "w": 163,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t184/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#d7cefd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "타입민트 디자인"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "1/9",
+   "cx": 87.5,
+   "cy": 1555,
+   "w": 43,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t184/cut-05.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#fcfcfc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "1/9"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "25",
+   "cx": 999.5,
+   "cy": 1420.5,
+   "w": 63,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t184/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 44,
+    "color": "#4b2bd5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "25"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "재미있고 귀여운",
+   "cx": 362,
+   "cy": 588,
+   "w": 390,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t184/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 64,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "재미있고 귀여운"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "꼭 써 보세요!",
+   "cx": 598,
+   "cy": 1206.5,
+   "w": 320,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t184/cut-03.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 64,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "꼭 써 보세요!"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "타입민트",
+   "cx": 587.5,
+   "cy": 690,
+   "w": 863,
+   "h": 346,
+   "cut": "@root/workspace/layer/lettering/t184/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "타입민트"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "글꼴",
+   "cx": 570,
+   "cy": 1009.5,
+   "w": 828,
+   "h": 227,
+   "cut": "@root/workspace/layer/lettering/t184/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 286,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t184",
+    "key": "글꼴"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

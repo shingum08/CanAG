@@ -1,0 +1,288 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t160",
+  "template": "t160-quote-brackets",
+  "name": "거대 따옴표·괄호 + 형광 상자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t160/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "“",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 900
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "“"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "”",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 900
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "”"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "작가",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 832
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "작가"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "모집",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 832
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "모집"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "(",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 380
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "("
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": ")",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 380
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": ")"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "기계는 강을 어떻게 볼까?",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "기계는 강을 어떻게 볼까?"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "How do machines see the river?",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 30
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "How do machines see the river?"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "작가 모집",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 26
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "작가 모집"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "27.03.2027",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 26
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "27.03.2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "강가 작업실",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "강가 작업실"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "입주 작가",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "입주 작가"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "마감",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "마감"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "3월 27일",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "3월 27일"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "주최: 강가 연구소",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "주최: 강가 연구소"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "강가.kr",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t160",
+    "key": "강가.kr"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

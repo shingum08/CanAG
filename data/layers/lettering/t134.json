@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t134",
+  "template": "t134-wall-poster",
+  "name": "벽에 건 꽉 맞춘 단어 포스터"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t134/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "다",
+   "cx": 670,
+   "cy": 369,
+   "w": 430,
+   "h": 146,
+   "cut": "@root/workspace/layer/lettering/t134/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 179.4,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t134",
+    "key": "다"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "마음",
+   "cx": 669.5,
+   "cy": 1179,
+   "w": 667,
+   "h": 146,
+   "cut": "@root/workspace/layer/lettering/t134/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 179.4,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t134",
+    "key": "마음"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "있어",
+   "cx": 669.5,
+   "cy": 759,
+   "w": 667,
+   "h": 166,
+   "cut": "@root/workspace/layer/lettering/t134/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 205.4,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t134",
+    "key": "있어"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "알고",
+   "cx": 670,
+   "cy": 559,
+   "w": 668,
+   "h": 226,
+   "cut": "@root/workspace/layer/lettering/t134/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 283.4,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t134",
+    "key": "알고"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "네",
+   "cx": 670,
+   "cy": 974,
+   "w": 668,
+   "h": 256,
+   "cut": "@root/workspace/layer/lettering/t134/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 322.4,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t134",
+    "key": "네"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

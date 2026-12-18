@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t190",
+  "template": "t190-vinyl-ring",
+  "name": "레코드 라벨 둘레 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t190/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "A면 · 늦은 밤 테이프 · A면 · 늦은 밤 테이프 · ",
+   "cx": 840.5,
+   "cy": 760.5,
+   "w": 289,
+   "h": 501,
+   "cut": "@root/workspace/layer/lettering/t190/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20.4,
+    "color": "#f1ece3"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t190",
+    "key": "A면 · 늦은 밤 테이프 · A면 · 늦은 밤 테이프 · "
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "새 음반 · 금요일 발매",
+   "cx": 599.5,
+   "cy": 1558,
+   "w": 295,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t190/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#1c1c1c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t190",
+    "key": "새 음반 · 금요일 발매"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "A면",
+   "cx": 600,
+   "cy": 1380,
+   "w": 1048,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t190/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#1b1b1b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t190",
+    "key": "A면"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

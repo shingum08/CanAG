@@ -1,0 +1,176 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t151",
+  "template": "t151-varsity",
+  "name": "아치 슬랩 + 꼬리 손글씨(야구단 문장)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t151/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "남해등대",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "남해등대"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "야구클럽",
+   "style": {
+    "fontFile": "EastSeaDokdo-Regular",
+    "fontSize": 338
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "야구클럽"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "창단",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "창단"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "1987",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "1987"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "등번호",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "등번호"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "24",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "24"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "자랑스럽게 소개합니다",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "자랑스럽게 소개합니다"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "— 바닷가 동네 야구단 —",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "— 바닷가 동네 야구단 —"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "토요일마다 홈 경기",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t151",
+    "key": "토요일마다 홈 경기"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t213",
+  "template": "t213-tape-zine",
+  "name": "흑백 인물 + 종이테이프 글 + 스텐실 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t213/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "목소리 12개, 48쪽",
+   "cx": 329.5,
+   "cy": 1119,
+   "w": 261,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t213/cut-05.png",
+   "style": {
+    "fontFile": "NanumGothicCoding-Bold",
+    "fontSize": 30,
+    "color": "#373635"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t213",
+    "key": "목소리 12개, 48쪽"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "도시는 누가 짓나?",
+   "cx": 899.5,
+   "cy": 1010,
+   "w": 279,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t213/cut-03.png",
+   "style": {
+    "fontFile": "NanumGothicCoding-Bold",
+    "fontSize": 32,
+    "color": "#292827"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t213",
+    "key": "도시는 누가 짓나?"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "5천원 · 12.21 잡지 장터",
+   "cx": 968.5,
+   "cy": 1513.5,
+   "w": 343,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t213/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fdd019"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t213",
+    "key": "5천원 · 12.21 잡지 장터"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "7호 / 밤 근무",
+   "cx": 299,
+   "cy": 148,
+   "w": 228,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t213/cut-02.png",
+   "style": {
+    "fontFile": "NanumGothicCoding-Bold",
+    "fontSize": 34,
+    "color": "#1e1d1d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t213",
+    "key": "7호 / 밤 근무"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "잡지",
+   "cx": 340,
+   "cy": 1500,
+   "w": 620,
+   "h": 160,
+   "cut": "@root/workspace/layer/lettering/t213/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 182,
+    "color": "#fed11a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t213",
+    "key": "잡지"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "이름 없는",
+   "cx": 600,
+   "cy": 1319.5,
+   "w": 1140,
+   "h": 219,
+   "cut": "@root/workspace/layer/lettering/t213/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 260,
+    "color": "#fed11a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t213",
+    "key": "이름 없는"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

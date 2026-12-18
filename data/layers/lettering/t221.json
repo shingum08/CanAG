@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t221",
+  "template": "t221-slime-drip",
+  "name": "슬라임 + 흘러내리는 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t221/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "구이 과학 클럽",
+   "cx": 1048.5,
+   "cy": 1542.5,
+   "w": 185,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t221/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t221",
+    "key": "구이 과학 클럽"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "6~12세 · 10월 31일 · 오후 3시",
+   "cx": 325.5,
+   "cy": 1476,
+   "w": 537,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t221/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 38,
+    "color": "#9afe2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t221",
+    "key": "6~12세 · 10월 31일 · 오후 3시"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "할로윈 슬라임 실험실",
+   "cx": 283,
+   "cy": 86,
+   "w": 450,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t221/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t221",
+    "key": "할로윈 슬라임 실험실"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "끈적",
+   "cx": 603,
+   "cy": 1201,
+   "w": 1150,
+   "h": 484,
+   "cut": "@root/workspace/layer/lettering/t221/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#9afe2a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t221",
+    "key": "끈적"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

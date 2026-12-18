@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t67",
+  "template": "lt-t67-letterpress",
+  "name": "활판 눌림(종이 결 + 눌린 자국)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t67/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "HAND & PAPER STUDIO",
+   "cx": 600,
+   "cy": 1182.5,
+   "w": 612,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t67/cut-03.png",
+   "style": {
+    "fontFile": "Marcellus-Regular",
+    "fontSize": 57.2,
+    "color": "#3e3a36"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t67",
+    "key": "HAND & PAPER STUDIO"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "FOR COMING TO OUR LITTLE SHOP",
+   "cx": 600,
+   "cy": 1036,
+   "w": 854,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t67/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 65,
+    "color": "#38332e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t67",
+    "key": "FOR COMING TO OUR LITTLE SHOP"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "you",
+   "cx": 599.5,
+   "cy": 790.5,
+   "w": 553,
+   "h": 313,
+   "cut": "@root/workspace/layer/lettering/t67/cut-01.png",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 390,
+    "color": "#b2493b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t67",
+    "key": "you"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "Thank",
+   "cx": 600,
+   "cy": 525.5,
+   "w": 892,
+   "h": 343,
+   "cut": "@root/workspace/layer/lettering/t67/cut-00.png",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 429,
+    "color": "#b1483a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t67",
+    "key": "Thank"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

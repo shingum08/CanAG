@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t107",
+  "template": "t107-inkblot",
+  "name": "잉크 번짐 대칭 장식 목록"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t107/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "향 조향 클래스 · 토요일 오후 2시",
+   "cx": 599.5,
+   "cy": 1463.5,
+   "w": 407,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t107/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f2ede4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "향 조향 클래스 · 토요일 오후 2시"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "이번 겨울에 입는 향",
+   "cx": 601,
+   "cy": 202.5,
+   "w": 332,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t107/cut-07.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 40,
+    "color": "#2d2527"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "이번 겨울에 입는 향"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "삼나무",
+   "cx": 600,
+   "cy": 358.5,
+   "w": 140,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t107/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#f4ece3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "삼나무"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "호박",
+   "cx": 600.5,
+   "cy": 538,
+   "w": 91,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t107/cut-02.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 44,
+    "color": "#f5ede4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "호박"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "베티버",
+   "cx": 598.5,
+   "cy": 709,
+   "w": 133,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t107/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#f5ede4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "베티버"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "장미목",
+   "cx": 600,
+   "cy": 888,
+   "w": 134,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t107/cut-04.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 44,
+    "color": "#f5ece3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "장미목"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "아이리스",
+   "cx": 600.5,
+   "cy": 1058,
+   "w": 183,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t107/cut-05.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#f5ede4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "아이리스"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "네롤리",
+   "cx": 599,
+   "cy": 1237,
+   "w": 128,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t107/cut-06.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 44,
+    "color": "#f4ece3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "네롤리"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "여섯 가지 향",
+   "cx": 603,
+   "cy": 107,
+   "w": 396,
+   "h": 80,
+   "cut": "@root/workspace/layer/lettering/t107/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 74,
+    "color": "#7d2334"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t107",
+    "key": "여섯 가지 향"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

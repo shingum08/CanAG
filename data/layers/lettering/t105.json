@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t105",
+  "template": "t105-overlap",
+  "name": "겹친 소문자(겹친 곳만 진하게)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t105/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "매주 일요일 아침 · 한강 반포",
+   "cx": 1002.5,
+   "cy": 1499,
+   "w": 281,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t105/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#b94530"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t105",
+    "key": "매주 일요일 아침 · 한강 반포"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "봄날산책 클럽",
+   "cx": 1051,
+   "cy": 1455,
+   "w": 182,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t105/cut-04.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 34,
+    "color": "#b8442f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t105",
+    "key": "봄날산책 클럽"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "봄",
+   "cx": 292.5,
+   "cy": 360,
+   "w": 533,
+   "h": 568,
+   "cut": "@root/workspace/layer/lettering/t105/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 728,
+    "color": "#b1402a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t105",
+    "key": "봄"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "날",
+   "cx": 801.5,
+   "cy": 390,
+   "w": 533,
+   "h": 568,
+   "cut": "@root/workspace/layer/lettering/t105/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 728,
+    "color": "#db8154"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t105",
+    "key": "날"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "산",
+   "cx": 337.5,
+   "cy": 881,
+   "w": 503,
+   "h": 566,
+   "cut": "@root/workspace/layer/lettering/t105/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 728,
+    "color": "#e9b78c"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t105",
+    "key": "산"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "책",
+   "cx": 818,
+   "cy": 910,
+   "w": 502,
+   "h": 568,
+   "cut": "@root/workspace/layer/lettering/t105/cut-03.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 728,
+    "color": "#b1402a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t105",
+    "key": "책"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

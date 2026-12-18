@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t70",
+  "template": "lt-t70-launch",
+  "name": "신제품 출시(둥근 제품 사진 + 별 터짐 가격)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t70/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "레몬 · 자몽 · 청포도 세 가지 맛",
+   "cx": 601,
+   "cy": 1358,
+   "w": 406,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t70/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#d6346d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t70",
+    "key": "레몬 · 자몽 · 청포도 세 가지 맛"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "단돈",
+   "cx": 961,
+   "cy": 1057.5,
+   "w": 74,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t70/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#5f0f3f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t70",
+    "key": "단돈"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "편의점 · 문구점 · 학교 매점에서 만나요",
+   "cx": 599.5,
+   "cy": 1297,
+   "w": 635,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t70/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 36,
+    "color": "#5f0f40"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t70",
+    "key": "편의점 · 문구점 · 학교 매점에서 만나요"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "1,500원",
+   "cx": 960,
+   "cy": 1117,
+   "w": 170,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t70/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 48,
+    "color": "#5f0f3f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t70",
+    "key": "1,500원"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "새로 나온",
+   "cx": 400,
+   "cy": 90,
+   "w": 568,
+   "h": 108,
+   "cut": "@root/workspace/layer/lettering/t70/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 130,
+    "color": "#d6336c"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t70",
+    "key": "새로 나온"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "신맛 곰젤리",
+   "cx": 599.5,
+   "cy": 225,
+   "w": 967,
+   "h": 138,
+   "cut": "@root/workspace/layer/lettering/t70/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 169,
+    "color": "#5f0f40"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t70",
+    "key": "신맛 곰젤리"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

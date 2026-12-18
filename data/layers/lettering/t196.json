@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t196",
+  "template": "t196-room-duo",
+  "name": "원근 방 벽에 글자 + 가운데 두 사람"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t196/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "장르: 인디 팝",
+   "cx": 696,
+   "cy": 1410.5,
+   "w": 158,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t196/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#131312"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "장르: 인디 팝"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "문 열림: 밤 9시",
+   "cx": 706,
+   "cy": 1450.5,
+   "w": 178,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t196/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "문 열림: 밤 9시"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "예매: 소개 링크",
+   "cx": 709.5,
+   "cy": 1491,
+   "w": 183,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t196/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "예매: 소개 링크"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "4월 19일 일",
+   "cx": 235.5,
+   "cy": 1527,
+   "w": 317,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t196/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "4월 19일 일"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "여운의 밤",
+   "cx": 610.5,
+   "cy": 203,
+   "w": 1009,
+   "h": 344,
+   "cut": "@root/workspace/layer/lettering/t196/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 468,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "여운의 밤"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "1",
+   "cx": 152,
+   "cy": 858.5,
+   "w": 304,
+   "h": 1383,
+   "cut": "@root/workspace/layer/lettering/t196/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 2080,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "1"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "9",
+   "cx": 1048,
+   "cy": 793.5,
+   "w": 304,
+   "h": 1121,
+   "cut": "@root/workspace/layer/lettering/t196/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 2080,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t196",
+    "key": "9"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t167",
+  "template": "t167-pixel-3d",
+  "name": "픽셀 입체 글자(계단 옆면)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t167/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "픽셀 게임의 밤",
+   "cx": 601,
+   "cy": 178,
+   "w": 176,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t167/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 30,
+    "color": "#dee7fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t167",
+    "key": "픽셀 게임의 밤"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "금 밤 8시 · 오락실 바",
+   "cx": 601.5,
+   "cy": 1297.5,
+   "w": 277,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t167/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 30,
+    "color": "#dee7fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t167",
+    "key": "금 밤 8시 · 오락실 바"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "*",
+   "cx": 627.5,
+   "cy": 738,
+   "w": 1055,
+   "h": 1420,
+   "cut": "@root/workspace/layer/lettering/t167/cut-02.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 70,
+    "color": "#dee7fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t167",
+    "key": "*"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "레벨",
+   "cx": 615.5,
+   "cy": 511.5,
+   "w": 921,
+   "h": 361,
+   "cut": "@root/workspace/layer/lettering/t167/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#fddd52"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t167",
+    "key": "레벨"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "업!",
+   "cx": 615.5,
+   "cy": 895.5,
+   "w": 729,
+   "h": 393,
+   "cut": "@root/workspace/layer/lettering/t167/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#fdb919"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t167",
+    "key": "업!"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

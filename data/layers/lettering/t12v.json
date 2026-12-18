@@ -1,0 +1,464 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t12v",
+  "template": "lt-t12-weight-ladder",
+  "name": "굵기 사다리 브랜드 가이드"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t12v/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "숨결",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 273
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "숨결"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "천천히\n들이쉬고\n내쉬기.",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 40
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "천천히\n들이쉬고\n내쉬기."
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "아주 가늘게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "아주 가늘게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "가늘게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-ExtraLight.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "가늘게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "얇게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "얇게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "보통",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "보통"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "중간",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "중간"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "조금 굵게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "조금 굵게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "굵게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "굵게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "숨결 요가 · 브랜드 가이드 · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 22
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "숨결 요가 · 브랜드 가이드 · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Aa 가",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "Aa 가"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "Thin",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "Thin"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "ExtraLight",
+   "style": {
+    "fontFile": "IBMPlexSansKR-ExtraLight.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "ExtraLight"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "Light",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "Light"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "Regular",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "Regular"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "Medium",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "Medium"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "SemiBold",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "SemiBold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "Bold",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "Bold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "숨결은 동네 요가원의 이름입니다.\n한 글꼴, 일곱 굵기로 들숨과 날숨을\n가볍게부터 단단하게까지 담습니다.",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "숨결은 동네 요가원의 이름입니다.\n한 글꼴, 일곱 굵기로 들숨과 날숨을\n가볍게부터 단단하게까지 담습니다."
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "숨결 요가 · 브랜드 가이드 1.0 · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "숨결 요가 · 브랜드 가이드 1.0 · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "굵기 WEIGHTS",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 14
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "굵기 WEIGHTS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "굵기 대비 WEIGHT CONTRAST",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 14
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "굵기 대비 WEIGHT CONTRAST"
+   },
+   "placed": false
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라마바사 ABC",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라마바사 ABC"
+   },
+   "placed": false
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": " ABCDEFG abcdefg 0123456789 가나다라마바사 ABCDEFG ab",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": " ABCDEFG abcdefg 0123456789 가나다라마바사 ABCDEFG ab"
+   },
+   "placed": false
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "G abcdefg 0123456789 가나다라마바사 ABCDEFG abcdefg 0",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "G abcdefg 0123456789 가나다라마바사 ABCDEFG abcdefg 0"
+   },
+   "placed": false
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "fg 0123456789 가나다라마바사 ABCDEFG abcdefg 01234567",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "fg 0123456789 가나다라마바사 ABCDEFG abcdefg 01234567"
+   },
+   "placed": false
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "456789 가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12v",
+    "key": "456789 가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

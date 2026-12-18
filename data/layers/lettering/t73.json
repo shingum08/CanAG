@@ -1,0 +1,327 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t73",
+  "template": "lt-t73-album",
+  "name": "음반 표지 + 곡 목록"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t73/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "THE QUIET COMPANY · LP · 2027",
+   "cx": 904.5,
+   "cy": 1559.5,
+   "w": 397,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t73/cut-13.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 22,
+    "color": "#18181c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "THE QUIET COMPANY · LP · 2027"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "SIDE A",
+   "cx": 155.5,
+   "cy": 1193.5,
+   "w": 117,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-03.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 30,
+    "color": "#17171b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "SIDE A"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "SIDE B",
+   "cx": 675,
+   "cy": 1193.5,
+   "w": 116,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-04.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 30,
+    "color": "#17171b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "SIDE B"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "01 Warm Static",
+   "cx": 228.5,
+   "cy": 1243.5,
+   "w": 263,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-05.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1c1c1f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "01 Warm Static"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "02 Late Bus",
+   "cx": 200.5,
+   "cy": 1293.5,
+   "w": 207,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-06.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#19191d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "02 Late Bus"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "03 Paper Moon",
+   "cx": 218.5,
+   "cy": 1346.5,
+   "w": 243,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t73/cut-07.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1e1e21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "03 Paper Moon"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "04 Soft Machine",
+   "cx": 237.5,
+   "cy": 1393.5,
+   "w": 281,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-08.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1e1e21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "04 Soft Machine"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "05 Neon Rain",
+   "cx": 729.5,
+   "cy": 1243.5,
+   "w": 225,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-09.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1e1e21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "05 Neon Rain"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "06 Small Hours",
+   "cx": 748,
+   "cy": 1293.5,
+   "w": 262,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-10.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1c1c1f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "06 Small Hours"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "07 Echo Park",
+   "cx": 729.5,
+   "cy": 1343.5,
+   "w": 225,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t73/cut-11.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1a1a1d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "07 Echo Park"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "08 Goodnight",
+   "cx": 729,
+   "cy": 1396.5,
+   "w": 224,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t73/cut-12.png",
+   "style": {
+    "fontFile": "SpaceMono-Regular",
+    "fontSize": 30,
+    "color": "#1e1e21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "08 Goodnight"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "SOFT",
+   "cx": 600,
+   "cy": 280,
+   "w": 948,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t73/cut-00.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 390,
+    "color": "#16161a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "SOFT"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "MACH",
+   "cx": 600,
+   "cy": 590,
+   "w": 948,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t73/cut-01.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 390,
+    "color": "#e8e3d9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "MACH"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "INE",
+   "cx": 600,
+   "cy": 900,
+   "w": 948,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t73/cut-02.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 390,
+    "color": "#16161a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t73",
+    "key": "INE"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,224 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t11v",
+  "template": "lt-t11-groovy",
+  "name": "그루비 겹겹 외곽선 + 라벨 상자 격자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t11v/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "ROLLER",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 325
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "ROLLER"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "Boogie",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "Boogie"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "SKATE",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "SKATE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "NEON",
+   "style": {
+    "fontFile": "Righteous-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "NEON"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "GROOVE",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "GROOVE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Disco Ball",
+   "style": {
+    "fontFile": "Lobster-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "Disco Ball"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "FUNK",
+   "style": {
+    "fontFile": "AlfaSlabOne-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "FUNK"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "Roll On",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "Roll On"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Good Times",
+   "style": {
+    "fontFile": "Lobster-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "Good Times"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "DISCO NIGHT",
+   "style": {
+    "fontFile": "AlfaSlabOne-Regular",
+    "fontSize": 104
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "DISCO NIGHT"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "SKATE & DANCE",
+   "style": {
+    "fontFile": "AlfaSlabOne-Regular",
+    "fontSize": 91
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "SKATE & DANCE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "FRI NIGHTS · 8PM–1AM · 잠실 롤러장",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 30
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11v",
+    "key": "FRI NIGHTS · 8PM–1AM · 잠실 롤러장"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

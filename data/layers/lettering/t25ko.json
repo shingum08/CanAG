@@ -1,0 +1,54 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t25ko",
+  "template": "lt-t25-letter-confetti",
+  "name": "글자 색종이(흩뿌린 굵은 세리프)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t25ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "한글 놀이터 — 자음과 모음으로\n내 이름 찍어 보기, 10월 9일.",
+   "cx": 245,
+   "cy": 1458,
+   "w": 358,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t25ko/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold.ttf",
+    "fontSize": 26,
+    "color": "#102e5e"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t25ko",
+    "key": "한글 놀이터 — 자음과 모음으로\n내 이름 찍어 보기, 10월 9일."
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

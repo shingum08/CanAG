@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t193",
+  "template": "t193-snow-paper",
+  "name": "눈 덮인 신문 띠 + 굵은 제호"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t193/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "제27호 · 눈 오는 날 특별호",
+   "cx": 222.5,
+   "cy": 1551.5,
+   "w": 311,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t193/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fefdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t193",
+    "key": "제27호 · 눈 오는 날 특별호"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "아침 신문",
+   "cx": 390.5,
+   "cy": 489,
+   "w": 185,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t193/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#120f12"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t193",
+    "key": "아침 신문"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "겨울",
+   "cx": 603,
+   "cy": 708.5,
+   "w": 922,
+   "h": 469,
+   "cut": "@root/workspace/layer/lettering/t193/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t193",
+    "key": "겨울"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t79",
+  "template": "lt-t79-calligraphy",
+  "name": "붓글씨 한 글자 + 먹 튐 + 낙관"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t79/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "4월 매주 토요일 오전 10시 · 동네 문화센터 · 붓과 먹 드려요",
+   "cx": 600,
+   "cy": 1501,
+   "w": 710,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t79/cut-03.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 28,
+    "color": "#272421"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t79",
+    "key": "4월 매주 토요일 오전 10시 · 동네 문화센터 · 붓과 먹 드려요"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "꽃 피는 날 · 붓글씨 교실",
+   "cx": 138,
+   "cy": 1065.5,
+   "w": 48,
+   "h": 419,
+   "cut": "@root/workspace/layer/lettering/t79/cut-02.png",
+   "style": {
+    "fontFile": "SongMyung-Regular.ttf",
+    "fontSize": 44,
+    "color": "#1b1916"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t79",
+    "key": "꽃 피는 날 · 붓글씨 교실"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "봄날",
+   "cx": 999.5,
+   "cy": 1250,
+   "w": 97,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t79/cut-01.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 50,
+    "color": "#f2ede2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t79",
+    "key": "봄날"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "봄",
+   "cx": 600,
+   "cy": 660,
+   "w": 664,
+   "h": 1016,
+   "cut": "@root/workspace/layer/lettering/t79/cut-00.png",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 1300,
+    "color": "#191714"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t79",
+    "key": "봄"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,453 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t20en",
+  "template": "lt-t20-round-specimen",
+  "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t20en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "A ROUND DISPLAY SPECIMEN",
+   "cx": 174,
+   "cy": 1026,
+   "w": 236,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-17.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#f9cd58"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "A ROUND DISPLAY SPECIMEN"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "NO.02",
+   "cx": 1130,
+   "cy": 1030,
+   "w": 52,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-18.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#fdd35f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "NO.02"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "BUTTER BREAD",
+   "cx": 252,
+   "cy": 1255,
+   "w": 122,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-19.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#fdd15b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "BUTTER BREAD"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "SMALL BATCH BAKERY",
+   "cx": 143.5,
+   "cy": 54,
+   "w": 197,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-12.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fcd059"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "SMALL BATCH BAKERY"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "SUNDAY BAKE CO.",
+   "cx": 647.5,
+   "cy": 801,
+   "w": 255,
+   "h": 1512,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-13.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#a57751"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "SUNDAY BAKE CO."
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "EST. 2027",
+   "cx": 1112.5,
+   "cy": 54,
+   "w": 89,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-14.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fdd05b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "EST. 2027"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "OPEN 8AM",
+   "cx": 91.5,
+   "cy": 602,
+   "w": 93,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-15.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fed25c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "OPEN 8AM"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "SUNDAYS ONLY",
+   "cx": 1087,
+   "cy": 602,
+   "w": 136,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-16.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fccf5e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "SUNDAYS ONLY"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "FRESH EVERY MORNING",
+   "cx": 890,
+   "cy": 955.5,
+   "w": 318,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-11.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 24,
+    "color": "#4b2d1b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "FRESH EVERY MORNING"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "ABCDEFG",
+   "cx": 206.5,
+   "cy": 737,
+   "w": 299,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-06.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 51,
+    "color": "#fed25b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "ABCDEFG"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "HIJKLMN",
+   "cx": 205,
+   "cy": 797.5,
+   "w": 292,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-07.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 51,
+    "color": "#fed25b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "HIJKLMN"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "OPQRSTU",
+   "cx": 214,
+   "cy": 857,
+   "w": 314,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-08.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 51,
+    "color": "#fed25b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "OPQRSTU"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "VWXYZ",
+   "cx": 183,
+   "cy": 917.5,
+   "w": 254,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-09.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 51,
+    "color": "#fed25b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "VWXYZ"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "0123456789&",
+   "cx": 303.5,
+   "cy": 977,
+   "w": 493,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-10.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 51,
+    "color": "#fed25b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "0123456789&"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Butter",
+   "cx": 306,
+   "cy": 1263,
+   "w": 512,
+   "h": 322,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-04.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 122.2,
+    "color": "#fed25b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "Butter"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Bread",
+   "cx": 306,
+   "cy": 1483,
+   "w": 512,
+   "h": 102,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-05.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 122.2,
+    "color": "#fed25b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "Bread"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "croissant",
+   "cx": 889.5,
+   "cy": 816,
+   "w": 431,
+   "h": 144,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-03.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 176.8,
+    "color": "#fed25b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "croissant"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SUNDAY",
+   "cx": 597,
+   "cy": 215,
+   "w": 1088,
+   "h": 264,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-01.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 299,
+    "color": "#ffd35c"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "SUNDAY"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "BAKE",
+   "cx": 600,
+   "cy": 456,
+   "w": 1016,
+   "h": 264,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-02.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 299,
+    "color": "#fed25c"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "BAKE"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "&",
+   "cx": 888.5,
+   "cy": 1327.5,
+   "w": 531,
+   "h": 461,
+   "cut": "@root/workspace/layer/lettering/t20en/cut-00.png",
+   "style": {
+    "fontFile": "RammettoOne-Regular",
+    "fontSize": 546,
+    "color": "#fed25c"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20en",
+    "key": "&"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

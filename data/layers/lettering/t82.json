@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t82",
+  "template": "lt-t82-blocks",
+  "name": "입체 블록 글자(대각선으로 쌓은 옆면)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t82/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "SUNDAY 2PM · TOY LIBRARY · BRICKS PROVIDED",
+   "cx": 599.5,
+   "cy": 1330.5,
+   "w": 833,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t82/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 28,
+    "color": "#3f368d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t82",
+    "key": "SUNDAY 2PM · TOY LIBRARY · BRICKS PROVIDED"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "KIDS LEGO-STYLE BUILD DAY",
+   "cx": 602,
+   "cy": 1260.5,
+   "w": 756,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t82/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 44,
+    "color": "#3d348b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t82",
+    "key": "KIDS LEGO-STYLE BUILD DAY"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "BLOCKS",
+   "cx": 635,
+   "cy": 924.5,
+   "w": 958,
+   "h": 323,
+   "cut": "@root/workspace/layer/lettering/t82/cut-01.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 390,
+    "color": "#7875ea"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t82",
+    "key": "BLOCKS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "BUILD",
+   "cx": 600,
+   "cy": 498,
+   "w": 1048,
+   "h": 404,
+   "cut": "@root/workspace/layer/lettering/t82/cut-00.png",
+   "style": {
+    "fontFile": "ArchivoBlack-Regular",
+    "fontSize": 468,
+    "color": "#f4b503"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t82",
+    "key": "BUILD"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

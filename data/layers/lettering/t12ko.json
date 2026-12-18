@@ -1,0 +1,464 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t12ko",
+  "template": "lt-t12-weight-ladder",
+  "name": "굵기 사다리 브랜드 가이드"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t12ko/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "고요",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 273
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "고요"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "조용한\n책방의\n목소리.",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 40
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "조용한\n책방의\n목소리."
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "아주 가늘게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "아주 가늘게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "가늘게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-ExtraLight.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "가늘게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "얇게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "얇게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "보통",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "보통"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "중간",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "중간"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "조금 굵게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "조금 굵게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "굵게",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 32
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "굵게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "고요 서점 · 브랜드 가이드 · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 22
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "고요 서점 · 브랜드 가이드 · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Aa 가",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "Aa 가"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "Thin",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "Thin"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "ExtraLight",
+   "style": {
+    "fontFile": "IBMPlexSansKR-ExtraLight.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "ExtraLight"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "Light",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "Light"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "Regular",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "Regular"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "Medium",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "Medium"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "SemiBold",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "SemiBold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "Bold",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "Bold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "고요는 동네 작은 서점의 이름입니다.\n한 글꼴, 일곱 굵기로 속삭임부터\n또렷한 목소리까지 담습니다.",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "고요는 동네 작은 서점의 이름입니다.\n한 글꼴, 일곱 굵기로 속삭임부터\n또렷한 목소리까지 담습니다."
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "고요 서점 · 브랜드 가이드 1.0 · 2027",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "고요 서점 · 브랜드 가이드 1.0 · 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "굵기 WEIGHTS",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 14
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "굵기 WEIGHTS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "굵기 대비 WEIGHT CONTRAST",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 14
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "굵기 대비 WEIGHT CONTRAST"
+   },
+   "placed": false
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라마바사 ABC",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라마바사 ABC"
+   },
+   "placed": false
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": " ABCDEFG abcdefg 0123456789 가나다라마바사 ABCDEFG ab",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": " ABCDEFG abcdefg 0123456789 가나다라마바사 ABCDEFG ab"
+   },
+   "placed": false
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "G abcdefg 0123456789 가나다라마바사 ABCDEFG abcdefg 0",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "G abcdefg 0123456789 가나다라마바사 ABCDEFG abcdefg 0"
+   },
+   "placed": false
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "fg 0123456789 가나다라마바사 ABCDEFG abcdefg 01234567",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "fg 0123456789 가나다라마바사 ABCDEFG abcdefg 01234567"
+   },
+   "placed": false
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "456789 가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Light.ttf",
+    "fontSize": 12
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t12ko",
+    "key": "456789 가나다라마바사 ABCDEFG abcdefg 0123456789 가나다라"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

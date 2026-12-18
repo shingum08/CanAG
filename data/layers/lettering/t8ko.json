@@ -1,0 +1,264 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t8ko",
+  "template": "lt-t8-cropped-inverse",
+  "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t8ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "동네 책방 송년회",
+   "cx": 339.5,
+   "cy": 909.5,
+   "w": 107,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#1c3284"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "동네 책방 송년회"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "NO.12 LETTERS",
+   "cx": 345,
+   "cy": 927.5,
+   "w": 116,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#1d3282"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "NO.12 LETTERS"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "편지 쓰기 · 낭독",
+   "cx": 638,
+   "cy": 909.5,
+   "w": 104,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#1c3385"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "편지 쓰기 · 낭독"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "READ & WRITE",
+   "cx": 643,
+   "cy": 927.5,
+   "w": 112,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-08.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#1d3384"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "READ & WRITE"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "12.27 토 19:00",
+   "cx": 941,
+   "cy": 909,
+   "w": 110,
+   "h": 134,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-09.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#1b3181"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "12.27 토 19:00"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "SAT 7PM",
+   "cx": 920,
+   "cy": 927.5,
+   "w": 68,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-10.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#1c3284"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "SAT 7PM"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "동네 책방 「다정」 송년회 · 12.27 토 19:00",
+   "cx": 231,
+   "cy": 1581,
+   "w": 408,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 22,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "동네 책방 「다정」 송년회 · 12.27 토 19:00"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "THANKS",
+   "cx": 52,
+   "cy": 920,
+   "w": 104,
+   "h": 156,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 38,
+    "color": "#1d3385"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "THANKS"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "올해도 함께해서",
+   "cx": 521,
+   "cy": 570.5,
+   "w": 314,
+   "h": 117,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 101.4,
+    "color": "#0d0d0d"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "올해도 함께해서"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "고마워요",
+   "cx": 600,
+   "cy": 410,
+   "w": 1200,
+   "h": 368,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 468,
+    "color": "#2e5afe"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "고마워요"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "연말",
+   "cx": 600,
+   "cy": 1328,
+   "w": 1200,
+   "h": 544,
+   "cut": "@root/workspace/layer/lettering/t8ko/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 832,
+    "color": "#0b0b0b"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8ko",
+    "key": "연말"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

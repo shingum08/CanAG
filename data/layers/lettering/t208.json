@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t208",
+  "template": "t208-brush-street",
+  "name": "붓 띠 위 거리 인물 + 기운 손글씨"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t208/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "데님 4번째 출시",
+   "cx": 1033.5,
+   "cy": 91,
+   "w": 213,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t208/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#131313"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t208",
+    "key": "데님 4번째 출시"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "12월 22일 오전 10시 온라인",
+   "cx": 271.5,
+   "cy": 1535.5,
+   "w": 427,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t208/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t208",
+    "key": "12월 22일 오전 10시 온라인"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "룸 스튜디오",
+   "cx": 184,
+   "cy": 87,
+   "w": 254,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t208/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 40,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t208",
+    "key": "룸 스튜디오"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "쉬는 날",
+   "cx": 597.5,
+   "cy": 967,
+   "w": 1031,
+   "h": 560,
+   "cut": "@root/workspace/layer/lettering/t208/cut-00.png",
+   "style": {
+    "fontFile": "EastSeaDokdo-Regular",
+    "fontSize": 390,
+    "color": "#fdfdfe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t208",
+    "key": "쉬는 날"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

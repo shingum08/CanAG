@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t131",
+  "template": "t131-letter-grid",
+  "name": "꽉 찬 글자 격자(꽉 찬·속 빈·돌린 글자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t131/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "월요일 아침 9시 · 작업실로",
+   "cx": 599.5,
+   "cy": 1561.5,
+   "w": 267,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t131/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 24,
+    "color": "#f2a1b6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t131",
+    "key": "월요일 아침 9시 · 작업실로"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "다",
+   "cx": 317.5,
+   "cy": 280,
+   "w": 549,
+   "h": 392,
+   "cut": "@root/workspace/layer/lettering/t131/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#f3a3b7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t131",
+    "key": "다"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "시",
+   "cx": 594,
+   "cy": 485.5,
+   "w": 1096,
+   "h": 803,
+   "cut": "@root/workspace/layer/lettering/t131/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#f3a2b7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t131",
+    "key": "시"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "작",
+   "cx": 868,
+   "cy": 690,
+   "w": 392,
+   "h": 546,
+   "cut": "@root/workspace/layer/lettering/t131/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#f3a2b7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t131",
+    "key": "작"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "하",
+   "cx": 317,
+   "cy": 1099.5,
+   "w": 548,
+   "h": 393,
+   "cut": "@root/workspace/layer/lettering/t131/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#f3a2b7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t131",
+    "key": "하"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "자",
+   "cx": 868,
+   "cy": 1100,
+   "w": 548,
+   "h": 392,
+   "cut": "@root/workspace/layer/lettering/t131/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#f4a3b8"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t131",
+    "key": "자"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

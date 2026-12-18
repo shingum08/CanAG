@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t80",
+  "template": "lt-t80-jamo",
+  "name": "한글 자모 해체(자음·모음을 도형처럼)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t80/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "자음과 모음을 오리고 붙여 내 이름 만들기 · 10월 9일",
+   "cx": 382,
+   "cy": 1551,
+   "w": 610,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t80/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fdcf64"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "자음과 모음을 오리고 붙여 내 이름 만들기 · 10월 9일"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "한글날 글자 놀이터",
+   "cx": 283.5,
+   "cy": 1492.5,
+   "w": 409,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t80/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 56,
+    "color": "#f6f2e9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "한글날 글자 놀이터"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "ㅡ",
+   "cx": 600,
+   "cy": 1299.5,
+   "w": 308,
+   "h": 91,
+   "cut": "@root/workspace/layer/lettering/t80/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#e74365"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "ㅡ"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "ㅇ",
+   "cx": 250,
+   "cy": 1100,
+   "w": 388,
+   "h": 388,
+   "cut": "@root/workspace/layer/lettering/t80/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#1083a3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "ㅇ"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "ㄴ",
+   "cx": 900,
+   "cy": 326.5,
+   "w": 496,
+   "h": 443,
+   "cut": "@root/workspace/layer/lettering/t80/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 546,
+    "color": "#f7c75d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "ㄴ"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "ㅏ",
+   "cx": 970,
+   "cy": 1044,
+   "w": 302,
+   "h": 482,
+   "cut": "@root/workspace/layer/lettering/t80/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 598,
+    "color": "#063845"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "ㅏ"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "ㄱ",
+   "cx": 288.5,
+   "cy": 329.5,
+   "w": 539,
+   "h": 595,
+   "cut": "@root/workspace/layer/lettering/t80/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 676,
+    "color": "#e74365"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "ㄱ"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "ㅎ",
+   "cx": 600,
+   "cy": 760,
+   "w": 568,
+   "h": 568,
+   "cut": "@root/workspace/layer/lettering/t80/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728,
+    "color": "#05cb92"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t80",
+    "key": "ㅎ"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

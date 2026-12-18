@@ -1,0 +1,348 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t164",
+  "template": "t164-thin-serif-seal",
+  "name": "가늘고 긴 세리프 + 돌린 글자 + 밀랍 도장"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t164/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "견본",
+   "cx": 44.5,
+   "cy": 506.5,
+   "w": 35,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t164/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#78756e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "견본"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "제목용 세리프",
+   "cx": 73.5,
+   "cy": 657,
+   "w": 95,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t164/cut-13.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#7c7972"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "제목용 세리프"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "개인 사용 무료",
+   "cx": 76,
+   "cy": 806.5,
+   "w": 98,
+   "h": 23,
+   "cut": "@root/workspace/layer/lettering/t164/cut-14.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#7c7972"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "개인 사용 무료"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "항구의 불빛은 공연 포스터, 음반 표지, 조용한 책 표지를 위한 제목용 세리프입니다.",
+   "cx": 899,
+   "cy": 753.5,
+   "w": 506,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t164/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Regular",
+    "fontSize": 20,
+    "color": "#a9a69f"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "항구의 불빛은 공연 포스터, 음반 표지, 조용한 책 표지를 위한 제목용 세리프입니다."
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "S",
+   "cx": 1120.5,
+   "cy": 1520.5,
+   "w": 53,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t164/cut-10.png",
+   "style": {
+    "fontFile": "CormorantGaramond-W700",
+    "fontSize": 50,
+    "color": "#553c1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "S"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "H",
+   "cx": 1110.5,
+   "cy": 560,
+   "w": 65,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t164/cut-09.png",
+   "style": {
+    "fontFile": "CormorantGaramond-W700",
+    "fontSize": 55,
+    "color": "#5d4628"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "H"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "찰나",
+   "cx": 902,
+   "cy": 663.5,
+   "w": 132,
+   "h": 73,
+   "cut": "@root/workspace/layer/lettering/t164/cut-08.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 70,
+    "color": "#f0ede6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "찰나"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "달의",
+   "cx": 297.5,
+   "cy": 704.5,
+   "w": 153,
+   "h": 91,
+   "cut": "@root/workspace/layer/lettering/t164/cut-06.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 90,
+    "color": "#0c0c0c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "달의"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "울림",
+   "cx": 296.5,
+   "cy": 835,
+   "w": 157,
+   "h": 94,
+   "cut": "@root/workspace/layer/lettering/t164/cut-07.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 90,
+    "color": "#0c0c0c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "울림"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "북쪽",
+   "cx": 600,
+   "cy": 140,
+   "w": 1088,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t164/cut-03.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 208,
+    "color": "#f0ede6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "북쪽"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "항구의",
+   "cx": 600,
+   "cy": 310,
+   "w": 1088,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t164/cut-04.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 208,
+    "color": "#f1eee7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "항구의"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "불빛",
+   "cx": 586,
+   "cy": 480,
+   "w": 1060,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t164/cut-05.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 208,
+    "color": "#f0ede6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "불빛"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "바다",
+   "cx": 600.5,
+   "cy": 1092.5,
+   "w": 1087,
+   "h": 173,
+   "cut": "@root/workspace/layer/lettering/t164/cut-00.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 214.5,
+    "color": "#f1eee7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "바다"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "소금밭",
+   "cx": 600,
+   "cy": 1272.5,
+   "w": 1088,
+   "h": 173,
+   "cut": "@root/workspace/layer/lettering/t164/cut-01.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 214.5,
+    "color": "#f0ede6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "소금밭"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "등대지기",
+   "cx": 600,
+   "cy": 1452.5,
+   "w": 1088,
+   "h": 173,
+   "cut": "@root/workspace/layer/lettering/t164/cut-02.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 214.5,
+    "color": "#f0ede6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t164",
+    "key": "등대지기"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

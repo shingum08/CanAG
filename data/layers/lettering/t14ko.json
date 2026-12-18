@@ -1,0 +1,432 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t14ko",
+  "template": "lt-t14-deco-gold",
+  "name": "아르데코 금빛 격자(칸마다 다른 글꼴)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t14ko/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "새해",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 182
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "새해"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "인사말",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 182
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "인사말"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "복 많이 받으세요",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "복 많이 받으세요"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "건강하세요",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "건강하세요"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "늘 행복하게",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "늘 행복하게"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "새해 첫날",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "새해 첫날"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "함께해요",
+   "style": {
+    "fontFile": "Gaegu-Bold",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "함께해요"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "소원 성취",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "소원 성취"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "웃음 가득",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "웃음 가득"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "새 출발",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "새 출발"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "고마웠어요",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "고마웠어요"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "반짝반짝",
+   "style": {
+    "fontFile": "DoHyeon-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "반짝반짝"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "카드 보내기",
+   "style": {
+    "fontFile": "GowunBatang-Bold.ttf",
+    "fontSize": 26
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "카드 보내기"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "2027 정미년 새해 카드",
+   "style": {
+    "fontFile": "GowunBatang-Bold.ttf",
+    "fontSize": 24
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "2027 정미년 새해 카드"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "새해 인사 카드 10종 · 무료 글꼴",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 16
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "새해 인사 카드 10종 · 무료 글꼴"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "01",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "01"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "02",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "02"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "03",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "03"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "04",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "04"
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "05",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "05"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "06",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "06"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "07",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "07"
+   },
+   "placed": false
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "08",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "08"
+   },
+   "placed": false
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "09",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "09"
+   },
+   "placed": false
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "10",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14ko",
+    "key": "10"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

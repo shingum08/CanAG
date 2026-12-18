@@ -1,0 +1,80 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t191",
+  "template": "t191-crack-chrome",
+  "name": "금 간 벽 + 크롬 글자 + 형광 빛"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t191/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "세일",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 416
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t191",
+    "key": "세일"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "한밤",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t191",
+    "key": "한밤"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "최대 60% · 오늘 밤만",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 40
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t191",
+    "key": "최대 60% · 오늘 밤만"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

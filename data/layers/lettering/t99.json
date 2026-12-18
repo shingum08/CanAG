@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t99",
+  "template": "lt-t99-puffy",
+  "name": "부푼 글자(둥근 명암)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t99/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "WINTER PADDING POP-UP · DEC 1-14 · SEONGSU",
+   "cx": 599.5,
+   "cy": 1250,
+   "w": 933,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t99/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 32,
+    "color": "#7c306c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t99",
+    "key": "WINTER PADDING POP-UP · DEC 1-14 · SEONGSU"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "JACKETS",
+   "cx": 600,
+   "cy": 920,
+   "w": 728,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t99/cut-01.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 208,
+    "color": "#ff4fa0"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t99",
+    "key": "JACKETS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "PUFFY",
+   "cx": 597,
+   "cy": 593.5,
+   "w": 1092,
+   "h": 409,
+   "cut": "@root/workspace/layer/lettering/t99/cut-00.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 546,
+    "color": "#7b62f1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t99",
+    "key": "PUFFY"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

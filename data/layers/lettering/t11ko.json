@@ -1,0 +1,224 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t11ko",
+  "template": "lt-t11-groovy",
+  "name": "그루비 겹겹 외곽선 + 라벨 상자 격자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t11ko/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "여름밤",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "여름밤"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "수박",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "수박"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "평상",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "평상"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "선풍기",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "선풍기"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "사랑",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "사랑"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "별보기",
+   "style": {
+    "fontFile": "Gaegu-Bold",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "별보기"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "팥빙수",
+   "style": {
+    "fontFile": "DoHyeon-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "팥빙수"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "라디오",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "라디오"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "모기향",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 171.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "모기향"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "레트로 야시장",
+   "style": {
+    "fontFile": "DoHyeon-Regular",
+    "fontSize": 104
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "레트로 야시장"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "그때 그 여름",
+   "style": {
+    "fontFile": "DoHyeon-Regular",
+    "fontSize": 91
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "그때 그 여름"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "7월 매주 금·토 저녁 7시 · 성수 연무장길",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 30
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t11ko",
+    "key": "7월 매주 금·토 저녁 7시 · 성수 연무장길"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

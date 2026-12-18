@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t154",
+  "template": "t154-meadow",
+  "name": "세로로 긴 세리프 + 가로지르는 손글씨 + 풀 그림"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t154/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "디자인",
+   "cx": 100.5,
+   "cy": 78.5,
+   "w": 65,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t154/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#1f1f1f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "디자인"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "들판",
+   "cx": 90,
+   "cy": 106.5,
+   "w": 48,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t154/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#1e1e1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "들판"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "견본",
+   "cx": 600,
+   "cy": 77.5,
+   "w": 46,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t154/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#1e1e1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "견본"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "4번",
+   "cx": 599.5,
+   "cy": 106,
+   "w": 39,
+   "h": 26,
+   "cut": "@root/workspace/layer/lettering/t154/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#1f1f1f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "4번"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "아이콘",
+   "cx": 1100,
+   "cy": 78.5,
+   "w": 66,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t154/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#1f1f1f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "아이콘"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "스케치",
+   "cx": 1099,
+   "cy": 106.5,
+   "w": 66,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t154/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#202020"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "스케치"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "무료 들풀",
+   "cx": 600,
+   "cy": 819,
+   "w": 184,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t154/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#1d1d1d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "무료 들풀"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "그림 & 아이콘",
+   "cx": 600,
+   "cy": 868,
+   "w": 276,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t154/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#1e1e1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "그림 & 아이콘"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "채집 노트",
+   "cx": 599.5,
+   "cy": 625,
+   "w": 765,
+   "h": 256,
+   "cut": "@root/workspace/layer/lettering/t154/cut-01.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 300,
+    "color": "#c08552"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "채집 노트"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "들풀",
+   "cx": 599.5,
+   "cy": 435,
+   "w": 827,
+   "h": 498,
+   "cut": "@root/workspace/layer/lettering/t154/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 637,
+    "color": "#1d1d1d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t154",
+    "key": "들풀"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

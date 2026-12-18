@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t148",
+  "template": "t148-wall-poster",
+  "name": "벽에 집게로 건 포스터(잘린 거대 글자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t148/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "값 3,000원",
+   "cx": 773,
+   "cy": 1014.5,
+   "w": 76,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t148/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#71706d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "값 3,000원"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "골목의 소식과 오래된 가게, 늦게까지 불을 켜 두는 이웃의 이야기를 담는 작은 신문.",
+   "cx": 421.5,
+   "cy": 445,
+   "w": 239,
+   "h": 80,
+   "cut": "@root/workspace/layer/lettering/t148/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#605f5d"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "골목의 소식과 오래된 가게, 늦게까지 불을 켜 두는 이웃의 이야기를 담는 작은 신문."
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "마을신문 — 제3호",
+   "cx": 601,
+   "cy": 1488,
+   "w": 278,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t148/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#e6e6fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "마을신문 — 제3호"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "2027년 3월",
+   "cx": 384.5,
+   "cy": 601.5,
+   "w": 157,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t148/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 52,
+    "color": "#181818"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "2027년 3월"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "제3호",
+   "cx": 352,
+   "cy": 559,
+   "w": 92,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t148/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#131313"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "제3호"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "마",
+   "cx": 775,
+   "cy": 496.5,
+   "w": 370,
+   "h": 283,
+   "cut": "@root/workspace/layer/lettering/t148/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 611,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "마"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "을",
+   "cx": 438.5,
+   "cy": 800,
+   "w": 331,
+   "h": 294,
+   "cut": "@root/workspace/layer/lettering/t148/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 611,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "을"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "신",
+   "cx": 801.5,
+   "cy": 841,
+   "w": 367,
+   "h": 296,
+   "cut": "@root/workspace/layer/lettering/t148/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 611,
+    "color": "#101010"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "신"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "문",
+   "cx": 545.5,
+   "cy": 1155,
+   "w": 429,
+   "h": 312,
+   "cut": "@root/workspace/layer/lettering/t148/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 650,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t148",
+    "key": "문"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

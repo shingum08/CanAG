@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t212",
+  "template": "t212-hands-word",
+  "name": "파란 두 손 사이 한 단어"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t212/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "서로에게 닿는 방법에 관한 여섯 강연",
+   "cx": 598,
+   "cy": 228,
+   "w": 522,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t212/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#9db6fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t212",
+    "key": "서로에게 닿는 방법에 관한 여섯 강연"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "무료, 자리 예약 필요",
+   "cx": 600,
+   "cy": 1428.5,
+   "w": 296,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t212/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#9eb7fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t212",
+    "key": "무료, 자리 예약 필요"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "컨택트 토크 2027",
+   "cx": 600.5,
+   "cy": 147,
+   "w": 531,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t212/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 54,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t212",
+    "key": "컨택트 토크 2027"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "1월 16일 · C홀",
+   "cx": 601,
+   "cy": 1323,
+   "w": 484,
+   "h": 78,
+   "cut": "@root/workspace/layer/lettering/t212/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 72,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t212",
+    "key": "1월 16일 · C홀"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "가까이",
+   "cx": 595,
+   "cy": 773.5,
+   "w": 332,
+   "h": 125,
+   "cut": "@root/workspace/layer/lettering/t212/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 120,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t212",
+    "key": "가까이"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

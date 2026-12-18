@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t26v",
+  "template": "lt-t26-break-grid",
+  "name": "틀을 깨는 글자(낱자마다 다른 무늬)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t26v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "ART\nCLUB",
+   "cx": 1105.5,
+   "cy": 1015.5,
+   "w": 41,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-08.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700.ttf",
+    "fontSize": 17,
+    "color": "#f0ede4"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "ART\nCLUB"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "PAINT / PRINT / PLAY",
+   "cx": 125.5,
+   "cy": 1397,
+   "w": 169,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-09.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700.ttf",
+    "fontSize": 17,
+    "color": "#f0ede4"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "PAINT / PRINT / PLAY"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "JOIN THE ART CLUB  →",
+   "cx": 600,
+   "cy": 1505.5,
+   "w": 308,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-07.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 26,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "JOIN THE ART CLUB  →"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "L",
+   "cx": 420,
+   "cy": 1066.5,
+   "w": 306,
+   "h": 591,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-06.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 702,
+    "color": "#925c41"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "L"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "T",
+   "cx": 981,
+   "cy": 348,
+   "w": 410,
+   "h": 594,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-04.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 715,
+    "color": "#3460ef"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "T"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "B",
+   "cx": 1007,
+   "cy": 1057.5,
+   "w": 372,
+   "h": 587,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-05.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 715,
+    "color": "#e4e1d9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "B"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "A",
+   "cx": 216.5,
+   "cy": 351,
+   "w": 415,
+   "h": 614,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 728,
+    "color": "#ef5139"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "A"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "C",
+   "cx": 168,
+   "cy": 1046,
+   "w": 310,
+   "h": 584,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 728,
+    "color": "#38c888"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "C"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "U",
+   "cx": 700.5,
+   "cy": 1052,
+   "w": 329,
+   "h": 594,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 728,
+    "color": "#efc829"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "U"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "R",
+   "cx": 588.5,
+   "cy": 342,
+   "w": 437,
+   "h": 626,
+   "cut": "@root/workspace/layer/lettering/t26v/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 754,
+    "color": "#e4e1da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26v",
+    "key": "R"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

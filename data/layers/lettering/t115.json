@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t115",
+  "template": "t115-twist",
+  "name": "꼬인 띠 글자(앞·뒷면이 번갈아 보이는 리본)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t115/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "강변 주차장 · 먹거리 · 음반 · 등불",
+   "cx": 997.5,
+   "cy": 69.5,
+   "w": 331,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t115/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#131313"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t115",
+    "key": "강변 주차장 · 먹거리 · 음반 · 등불"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "저녁 6시—자정",
+   "cx": 371,
+   "cy": 86,
+   "w": 662,
+   "h": 94,
+   "cut": "@root/workspace/layer/lettering/t115/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 110,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t115",
+    "key": "저녁 6시—자정"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "금·토·일",
+   "cx": 909.5,
+   "cy": 1518,
+   "w": 497,
+   "h": 92,
+   "cut": "@root/workspace/layer/lettering/t115/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 110,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t115",
+    "key": "금·토·일"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "야시장 열려요 야시장 열려요 야시장 열려요 ",
+   "cx": 600,
+   "cy": 727.5,
+   "w": 1200,
+   "h": 1065,
+   "cut": "@root/workspace/layer/lettering/t115/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 270,
+    "color": "#272626"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t115",
+    "key": "야시장 열려요 야시장 열려요 야시장 열려요 "
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

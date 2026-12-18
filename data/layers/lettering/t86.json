@@ -1,0 +1,663 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t86",
+  "template": "lt-t86-trifold",
+  "name": "3단 접지 펼친 면"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t86/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "Baked daily from 6am",
+   "cx": 160.5,
+   "cy": 636.5,
+   "w": 227,
+   "h": 779,
+   "cut": "@root/workspace/layer/lettering/t86/cut-29.png",
+   "style": {
+    "fontFile": "Lora-W400",
+    "fontSize": 22,
+    "color": "#807065"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Baked daily from 6am"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "HOURS",
+   "cx": 505.5,
+   "cy": 215.5,
+   "w": 117,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-25.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#c66b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "HOURS"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "ADDRESS",
+   "cx": 525.5,
+   "cy": 475.5,
+   "w": 161,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-26.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#c66b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "ADDRESS"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "CLASSES",
+   "cx": 521,
+   "cy": 735.5,
+   "w": 150,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-27.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#c66b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "CLASSES"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "ORDER",
+   "cx": 505,
+   "cy": 995.5,
+   "w": 118,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-28.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#c66b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "ORDER"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "Bread baked before sunrise",
+   "cx": 1000.5,
+   "cy": 1259.5,
+   "w": 335,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t86/cut-12.png",
+   "style": {
+    "fontFile": "Lora-W400",
+    "fontSize": 26,
+    "color": "#eae4dd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Bread baked before sunrise"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "Country Sourdough",
+   "cx": 163,
+   "cy": 220.5,
+   "w": 252,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t86/cut-13.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#3d2c22"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Country Sourdough"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "6.5",
+   "cx": 352.5,
+   "cy": 251,
+   "w": 41,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t86/cut-14.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#c76d3d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "6.5"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "Butter Croissant",
+   "cx": 144.5,
+   "cy": 367,
+   "w": 215,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t86/cut-15.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#3d2c22"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Butter Croissant"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "3.8",
+   "cx": 352,
+   "cy": 401.5,
+   "w": 42,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-16.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#c86d3d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "3.8"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "Rye & Seeds",
+   "cx": 114.5,
+   "cy": 520.5,
+   "w": 155,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t86/cut-17.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#3d2c22"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Rye & Seeds"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "5.9",
+   "cx": 352.5,
+   "cy": 551,
+   "w": 41,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t86/cut-18.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#c66c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "5.9"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "Cinnamon Knot",
+   "cx": 139,
+   "cy": 667,
+   "w": 204,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t86/cut-19.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Cinnamon Knot"
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "4.2",
+   "cx": 353,
+   "cy": 701.5,
+   "w": 40,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-20.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#c76d3d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "4.2"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "Olive Fougasse",
+   "cx": 131.5,
+   "cy": 820.5,
+   "w": 189,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t86/cut-21.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#3d2c22"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Olive Fougasse"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "5.5",
+   "cx": 353,
+   "cy": 851,
+   "w": 40,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t86/cut-22.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#c66c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "5.5"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "Milk Bread",
+   "cx": 108.5,
+   "cy": 967,
+   "w": 143,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t86/cut-23.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Milk Bread"
+   }
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "4.8",
+   "cx": 352.5,
+   "cy": 1001.5,
+   "w": 41,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t86/cut-24.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 26,
+    "color": "#c76c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "4.8"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Tue–Sun",
+   "cx": 517,
+   "cy": 261.5,
+   "w": 140,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t86/cut-04.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Tue–Sun"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "7am – 3pm",
+   "cx": 531,
+   "cy": 309,
+   "w": 168,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t86/cut-05.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "7am – 3pm"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "21 Oak Lane",
+   "cx": 541,
+   "cy": 521,
+   "w": 188,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t86/cut-06.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "21 Oak Lane"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "Old Town",
+   "cx": 522.5,
+   "cy": 565,
+   "w": 151,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t86/cut-07.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Old Town"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Bread school",
+   "cx": 548,
+   "cy": 781,
+   "w": 202,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t86/cut-08.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Bread school"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "Saturdays 10am",
+   "cx": 570,
+   "cy": 829,
+   "w": 246,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t86/cut-09.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Saturdays 10am"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Whole loaves by",
+   "cx": 573,
+   "cy": 1045,
+   "w": 252,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t86/cut-10.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Whole loaves by"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "the day before",
+   "cx": 559.5,
+   "cy": 1089,
+   "w": 225,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t86/cut-11.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 32,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "the day before"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "BAKEHOUSE",
+   "cx": 1000.5,
+   "cy": 1190,
+   "w": 339,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t86/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 40,
+    "color": "#c46939"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "BAKEHOUSE"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "Our Breads",
+   "cx": 200,
+   "cy": 101.5,
+   "w": 268,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t86/cut-01.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Our Breads"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Visit Us",
+   "cx": 599,
+   "cy": 101.5,
+   "w": 178,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t86/cut-02.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#3c2b21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "Visit Us"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "OAK",
+   "cx": 1003,
+   "cy": 1087,
+   "w": 250,
+   "h": 90,
+   "cut": "@root/workspace/layer/lettering/t86/cut-00.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W900",
+    "fontSize": 110,
+    "color": "#f3eee7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t86",
+    "key": "OAK"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

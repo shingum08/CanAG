@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t64",
+  "template": "lt-t64-opart",
+  "name": "옵아트 줄무늬(글자 속 줄이 어긋나 떠 보임)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t64/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "2027. 9. 1 — 11. 30 · 시립미술관 2층",
+   "cx": 600,
+   "cy": 1518.5,
+   "w": 478,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t64/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#fd2c53"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t64",
+    "key": "2027. 9. 1 — 11. 30 · 시립미술관 2층"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "눈이 속는 미술관 · 옵아트 특별전",
+   "cx": 600,
+   "cy": 1446.5,
+   "w": 592,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t64/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 44,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t64",
+    "key": "눈이 속는 미술관 · 옵아트 특별전"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "착시",
+   "cx": 600,
+   "cy": 650,
+   "w": 1048,
+   "h": 708,
+   "cut": "@root/workspace/layer/lettering/t64/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 910,
+    "color": "#fe2e56"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t64",
+    "key": "착시"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

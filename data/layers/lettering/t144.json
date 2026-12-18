@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t144",
+  "template": "t144-line-overlay",
+  "name": "굵은 글자 위 손그림 선"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t144/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "작은 책방 · 강변로 12",
+   "cx": 600,
+   "cy": 1539,
+   "w": 258,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t144/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "작은 책방 · 강변로 12"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "2027. 6. 10",
+   "cx": 129,
+   "cy": 62.5,
+   "w": 146,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t144/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "2027. 6. 10"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "저녁 7시 — 11시",
+   "cx": 1049,
+   "cy": 61,
+   "w": 188,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t144/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "저녁 7시 — 11시"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "동네 책모임",
+   "cx": 600,
+   "cy": 229.5,
+   "w": 1048,
+   "h": 167,
+   "cut": "@root/workspace/layer/lettering/t144/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 208,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "동네 책모임"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "열 번째",
+   "cx": 600,
+   "cy": 410,
+   "w": 1048,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t144/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 208,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "열 번째"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "생일",
+   "cx": 600,
+   "cy": 1130,
+   "w": 804,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t144/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 208,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "생일"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "파티",
+   "cx": 600,
+   "cy": 1310,
+   "w": 782,
+   "h": 168,
+   "cut": "@root/workspace/layer/lettering/t144/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 208,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "파티"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "10주년",
+   "cx": 613,
+   "cy": 690,
+   "w": 462,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t144/cut-00.png",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 338,
+    "color": "#7dfe9a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t144",
+    "key": "10주년"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

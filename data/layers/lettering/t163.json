@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t163",
+  "template": "t163-synth-grid",
+  "name": "신스웨이브 격자 바닥 + 해 + 화면 틀"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t163/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "텅 빈 국도를 위한 신스 음악 목록. 열두 곡, 긴 길 하나, 해 뜰 때까지 목적지 없음.",
+   "cx": 489,
+   "cy": 1328,
+   "w": 604,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t163/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#e7dafd"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t163",
+    "key": "텅 빈 국도를 위한 신스 음악 목록. 열두 곡, 긴 길 하나, 해 뜰 때까지 목적지 없음."
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "미래로",
+   "cx": 117,
+   "cy": 132,
+   "w": 96,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t163/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#f3e8fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t163",
+    "key": "미래로"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "복고",
+   "cx": 1100,
+   "cy": 132.5,
+   "w": 68,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t163/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#f3e8fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t163",
+    "key": "복고"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "한밤 국도",
+   "cx": 1117.5,
+   "cy": 750,
+   "w": 61,
+   "h": 236,
+   "cut": "@root/workspace/layer/lettering/t163/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#ff2fa8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t163",
+    "key": "한밤 국도"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "밤 드라이브",
+   "cx": 599.5,
+   "cy": 235,
+   "w": 1099,
+   "h": 170,
+   "cut": "@root/workspace/layer/lettering/t163/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 169,
+    "color": "#f3fafe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t163",
+    "key": "밤 드라이브"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

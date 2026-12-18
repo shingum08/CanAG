@@ -1,0 +1,54 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t25v",
+  "template": "lt-t25-letter-confetti",
+  "name": "글자 색종이(흩뿌린 굵은 세리프)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t25v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "Math Camp — puzzles, games and a lot of pi,\nevery summer for curious kids.",
+   "cx": 321.5,
+   "cy": 1469,
+   "w": 511,
+   "h": 70,
+   "cut": "@root/workspace/layer/lettering/t25v/cut-00.png",
+   "style": {
+    "fontFile": "DMSerifDisplay-Regular.ttf",
+    "fontSize": 26,
+    "color": "#124031"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t25v",
+    "key": "Math Camp — puzzles, games and a lot of pi,\nevery summer for curious kids."
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t161",
+  "template": "t161-slime-puffy",
+  "name": "끈적 부푼 글자(흘러내림·방울 빛)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t161/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "말랑",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t161",
+    "key": "말랑"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "파티",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t161",
+    "key": "파티"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "10월 31일 · 슬라임 연구소",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 38
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t161",
+    "key": "10월 31일 · 슬라임 연구소"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "끈적한 핼러윈 파티",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 34
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t161",
+    "key": "끈적한 핼러윈 파티"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

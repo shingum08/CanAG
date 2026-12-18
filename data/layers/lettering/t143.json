@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t143",
+  "template": "t143-sliced",
+  "name": "잘라 어긋낸 글자 + 작은 반복 글자 바탕"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t143/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 ",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "cut": "@root/workspace/layer/lettering/t143/cut-08.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 16,
+    "color": "#343e13"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 혼돈 "
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "질서는 착각",
+   "cx": 812.5,
+   "cy": 127,
+   "w": 111,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t143/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 22,
+    "color": "#c4f230"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "질서는 착각"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "통제는 만든 것",
+   "cx": 848.5,
+   "cy": 161,
+   "w": 87,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t143/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 22,
+    "color": "#c4f230"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "통제는 만든 것"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "모르는 쪽으로",
+   "cx": 845.5,
+   "cy": 195,
+   "w": 81,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t143/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 22,
+    "color": "#c5f331"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "모르는 쪽으로"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "구조 너머",
+   "cx": 128.5,
+   "cy": 1381,
+   "w": 105,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t143/cut-02.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 26,
+    "color": "#c5f331"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "구조 너머"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "논리 너머",
+   "cx": 128.5,
+   "cy": 1421,
+   "w": 105,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t143/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 26,
+    "color": "#c5f331"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "논리 너머"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "통제 너머",
+   "cx": 128.5,
+   "cy": 1461,
+   "w": 105,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t143/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 26,
+    "color": "#c5f331"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "통제 너머"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "혼",
+   "cx": 473,
+   "cy": 445,
+   "w": 696,
+   "h": 712,
+   "cut": "@root/workspace/layer/lettering/t143/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 897,
+    "color": "#c5f331"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "혼"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "돈",
+   "cx": 783.5,
+   "cy": 1095,
+   "w": 761,
+   "h": 704,
+   "cut": "@root/workspace/layer/lettering/t143/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 897,
+    "color": "#c5f331"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t143",
+    "key": "돈"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

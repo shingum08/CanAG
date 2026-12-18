@@ -1,0 +1,240 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t140",
+  "template": "t140-cube-text",
+  "name": "정육면체 면 글자 + 스위스 일정"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t140/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "소리",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 234
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "소리"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "실험",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 234
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "실험"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "공연",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 234
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "공연"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "3월 6일",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 64
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "3월 6일"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "3월 13일",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 64
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "3월 13일"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "3월 20일",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 64
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "3월 20일"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "3월 27일",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 64
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "3월 27일"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "2027년 3월",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 56
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "2027년 3월"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "목요일 전자음악",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 50
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "목요일 전자음악"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "하우스와 베이스 · 주노",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "하우스와 베이스 · 주노"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "레이브 1990—2010 · 노바",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "레이브 1990—2010 · 노바"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "일렉트로와 테크노 · 유리 지도",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "일렉트로와 테크노 · 유리 지도"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "전자음악 모음 · 굴뚝새",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t140",
+    "key": "전자음악 모음 · 굴뚝새"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

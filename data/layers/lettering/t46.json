@@ -1,0 +1,285 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t46",
+  "template": "lt-t46-ticket",
+  "name": "티켓(떼는 부분·점선 구멍·바코드)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t46/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "날짜",
+   "cx": 205,
+   "cy": 951,
+   "w": 54,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t46/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#8b704b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "날짜"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "시간",
+   "cx": 544,
+   "cy": 950.5,
+   "w": 54,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t46/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#8b704b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "시간"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "장소",
+   "cx": 204,
+   "cy": 1080.5,
+   "w": 54,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t46/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#8b704b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "장소"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "좌석",
+   "cx": 543,
+   "cy": 1081,
+   "w": 52,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t46/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#8c714c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "좌석"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "한강 야간 영화제 2027 · 무료 입장 · 돗자리 지참",
+   "cx": 600,
+   "cy": 1448.5,
+   "w": 600,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t46/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f1e1c0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "한강 야간 영화제 2027 · 무료 입장 · 돗자리 지참"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2027.08.14 토",
+   "cx": 317.5,
+   "cy": 992,
+   "w": 281,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t46/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#101820"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "2027.08.14 토"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "밤 9시 30분",
+   "cx": 628,
+   "cy": 992,
+   "w": 218,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t46/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#111921"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "밤 9시 30분"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "한강 잔디 마당",
+   "cx": 312.5,
+   "cy": 1122,
+   "w": 269,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t46/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#101820"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "한강 잔디 마당"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "C열 12번",
+   "cx": 603.5,
+   "cy": 1121.5,
+   "w": 173,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t46/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#101820"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "C열 12번"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "ADMIT ONE · 입장권",
+   "cx": 956.5,
+   "cy": 992,
+   "w": 61,
+   "h": 584,
+   "cut": "@root/workspace/layer/lettering/t46/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 60,
+    "color": "#e6463a"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "ADMIT ONE · 입장권"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "야간",
+   "cx": 470,
+   "cy": 390,
+   "w": 608,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t46/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 260,
+    "color": "#f2e2c1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "야간"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "영화제",
+   "cx": 510,
+   "cy": 710,
+   "w": 688,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t46/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#101820"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t46",
+    "key": "영화제"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

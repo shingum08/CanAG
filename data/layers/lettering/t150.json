@@ -1,0 +1,264 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t150",
+  "template": "t150-build-up",
+  "name": "한 글자씩 쌓아 가기 + 위로 끌린 자국"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t150/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "30일 습관 모임",
+   "cx": 598.5,
+   "cy": 1538,
+   "w": 219,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t150/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#b9b9b9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "30일 습관 모임"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "결국엔",
+   "cx": 706,
+   "cy": 202,
+   "w": 194,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t150/cut-08.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 76,
+    "color": "#ffffff"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "결국엔"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "이깁니다.",
+   "cx": 746.5,
+   "cy": 286.5,
+   "w": 273,
+   "h": 67,
+   "cut": "@root/workspace/layer/lettering/t150/cut-09.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 76,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "이깁니다."
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "ㄲ",
+   "cx": 210,
+   "cy": 473.5,
+   "w": 110,
+   "h": 117,
+   "cut": "@root/workspace/layer/lettering/t150/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "ㄲ"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "꾸",
+   "cx": 213,
+   "cy": 599.5,
+   "w": 116,
+   "h": 121,
+   "cut": "@root/workspace/layer/lettering/t150/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "꾸ㅈ",
+   "cx": 274.5,
+   "cy": 723.5,
+   "w": 239,
+   "h": 121,
+   "cut": "@root/workspace/layer/lettering/t150/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸ㅈ"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "꾸주",
+   "cx": 276,
+   "cy": 847.5,
+   "w": 242,
+   "h": 121,
+   "cut": "@root/workspace/layer/lettering/t150/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸주"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "꾸준",
+   "cx": 276,
+   "cy": 971.5,
+   "w": 242,
+   "h": 121,
+   "cut": "@root/workspace/layer/lettering/t150/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸준"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "꾸준ㅎ",
+   "cx": 336,
+   "cy": 1092.5,
+   "w": 362,
+   "h": 127,
+   "cut": "@root/workspace/layer/lettering/t150/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸준ㅎ"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "꾸준하",
+   "cx": 343.5,
+   "cy": 1217.5,
+   "w": 377,
+   "h": 125,
+   "cut": "@root/workspace/layer/lettering/t150/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#2a0600"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸준하"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "꾸준함",
+   "cx": 343.5,
+   "cy": 777.5,
+   "w": 377,
+   "h": 1253,
+   "cut": "@root/workspace/layer/lettering/t150/cut-07.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#521204"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t150",
+    "key": "꾸준함"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

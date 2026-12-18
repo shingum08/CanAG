@@ -1,0 +1,75 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t197",
+  "template": "t197-torn-split",
+  "name": "찢은 종이로 나눈 흑백 점프 + 파란 인물"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t197/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "단편 영화 · 2027",
+   "cx": 149.5,
+   "cy": 1551,
+   "w": 183,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t197/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#ccd5fc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t197",
+    "key": "단편 영화 · 2027"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "틈새빛",
+   "cx": 274.5,
+   "cy": 126.5,
+   "w": 425,
+   "h": 143,
+   "cut": "@root/workspace/layer/lettering/t197/cut-00.png",
+   "style": {
+    "fontFile": "GothicA1-Regular",
+    "fontSize": 150,
+    "color": "#f1f1f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t197",
+    "key": "틈새빛"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

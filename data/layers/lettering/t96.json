@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t96",
+  "template": "lt-t96-tapes",
+  "name": "엇갈린 테이프 띠 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t96/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "FRI — SUN · 10AM — 9PM",
+   "cx": 600.5,
+   "cy": 1399.5,
+   "w": 453,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t96/cut-04.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#fed300"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t96",
+    "key": "FRI — SUN · 10AM — 9PM"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "NEIGHBORHOOD SHOE OUTLET",
+   "cx": 601,
+   "cy": 150,
+   "w": 630,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t96/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 54,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t96",
+    "key": "NEIGHBORHOOD SHOE OUTLET"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · ",
+   "cx": 542.5,
+   "cy": 459.5,
+   "w": 1085,
+   "h": 311,
+   "cut": "@root/workspace/layer/lettering/t96/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 72,
+    "color": "#111110"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t96",
+    "key": "BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · BIG SALE · "
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · ",
+   "cx": 601.5,
+   "cy": 747.5,
+   "w": 1197,
+   "h": 281,
+   "cut": "@root/workspace/layer/lettering/t96/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 72,
+    "color": "#fffefe"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t96",
+    "key": "LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · LAST 3 DAYS · "
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · ",
+   "cx": 600,
+   "cy": 1030,
+   "w": 1200,
+   "h": 224,
+   "cut": "@root/workspace/layer/lettering/t96/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 72,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t96",
+    "key": "EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · EVERYTHING 50% · "
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

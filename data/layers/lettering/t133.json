@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t133",
+  "template": "t133-crumpled",
+  "name": "구겨진 종이 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t133/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "토요 농부 장터 · 아침 8시",
+   "cx": 599,
+   "cy": 1518,
+   "w": 294,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t133/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#2b3b2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t133",
+    "key": "토요 농부 장터 · 아침 8시"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "갓",
+   "cx": 284,
+   "cy": 458,
+   "w": 384,
+   "h": 438,
+   "cut": "@root/workspace/layer/lettering/t133/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#2e7c49"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t133",
+    "key": "갓"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "따",
+   "cx": 730.5,
+   "cy": 458.5,
+   "w": 385,
+   "h": 423,
+   "cut": "@root/workspace/layer/lettering/t133/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#2b7545"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t133",
+    "key": "따"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "온",
+   "cx": 1036,
+   "cy": 465,
+   "w": 328,
+   "h": 438,
+   "cut": "@root/workspace/layer/lettering/t133/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#2f7e4b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t133",
+    "key": "온"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "채",
+   "cx": 365,
+   "cy": 878.5,
+   "w": 542,
+   "h": 459,
+   "cut": "@root/workspace/layer/lettering/t133/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 546,
+    "color": "#2e7b49"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t133",
+    "key": "채"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "소",
+   "cx": 860,
+   "cy": 882.5,
+   "w": 552,
+   "h": 475,
+   "cut": "@root/workspace/layer/lettering/t133/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 546,
+    "color": "#2e7a48"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t133",
+    "key": "소"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

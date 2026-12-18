@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t92",
+  "template": "lt-t92-before-after",
+  "name": "전후 비교(반은 흑백·반은 컬러)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t92/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "◀ ▶",
+   "cx": 599.5,
+   "cy": 800,
+   "w": 71,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t92/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t92",
+    "key": "◀ ▶"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "가게 정리 컨설팅 · 진열대 다시 짜기 · 무료 상담",
+   "cx": 600,
+   "cy": 1488,
+   "w": 632,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t92/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#b9b9b9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t92",
+    "key": "가게 정리 컨설팅 · 진열대 다시 짜기 · 무료 상담"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "정리 전",
+   "cx": 299.5,
+   "cy": 1337,
+   "w": 115,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t92/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t92",
+    "key": "정리 전"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "정리 후",
+   "cx": 900,
+   "cy": 1336,
+   "w": 116,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t92/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#fed13e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t92",
+    "key": "정리 후"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "빵집이 달라졌어요",
+   "cx": 600,
+   "cy": 110,
+   "w": 1048,
+   "h": 128,
+   "cut": "@root/workspace/layer/lettering/t92/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 156,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t92",
+    "key": "빵집이 달라졌어요"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

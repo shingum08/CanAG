@@ -1,0 +1,264 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t8en",
+  "template": "lt-t8-cropped-inverse",
+  "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t8en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "CLOSING PARTY",
+   "cx": 347.5,
+   "cy": 909.5,
+   "w": 123,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#843220"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "CLOSING PARTY"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "COLLECTION NO.27",
+   "cx": 359,
+   "cy": 927.5,
+   "w": 146,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#82311f"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "COLLECTION NO.27"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "ROOFTOP STAGE",
+   "cx": 649.5,
+   "cy": 909.5,
+   "w": 125,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#81301f"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "ROOFTOP STAGE"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "SEONGSU, SEOUL",
+   "cx": 652.5,
+   "cy": 928.5,
+   "w": 133,
+   "h": 135,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-08.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#803120"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "SEONGSU, SEOUL"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "ALL NIGHT",
+   "cx": 928.5,
+   "cy": 909.5,
+   "w": 85,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-09.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#863220"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "ALL NIGHT"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "12.31 FRI 21:00",
+   "cx": 946.5,
+   "cy": 927.5,
+   "w": 121,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-10.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#853220"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "12.31 FRI 21:00"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "YEAR END CLOSING PARTY · 성수 루프탑 · 12.31 21:00",
+   "cx": 303,
+   "cy": 1581,
+   "w": 548,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 22,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "YEAR END CLOSING PARTY · 성수 루프탑 · 12.31 21:00"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "YEAR END",
+   "cx": 64.5,
+   "cy": 920,
+   "w": 129,
+   "h": 156,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 38,
+    "color": "#843220"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "YEAR END"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "NEXT YEAR",
+   "cx": 519.5,
+   "cy": 570.5,
+   "w": 315,
+   "h": 117,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 101.4,
+    "color": "#0c0c0c"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "NEXT YEAR"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SEEYOU",
+   "cx": 600,
+   "cy": 409.5,
+   "w": 1200,
+   "h": 367,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 468,
+    "color": "#fe5935"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "SEEYOU"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "N°27",
+   "cx": 600,
+   "cy": 1328,
+   "w": 1200,
+   "h": 544,
+   "cut": "@root/workspace/layer/lettering/t8en/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 832,
+    "color": "#0b0b0b"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8en",
+    "key": "N°27"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

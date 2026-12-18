@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t40",
+  "template": "lt-t40-bauhaus",
+  "name": "바우하우스 도형(원·삼각·사분원·세로 글)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t40/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2027. 4. 1 — 6. 30  ·  국립 디자인관",
+   "cx": 387,
+   "cy": 1212.5,
+   "w": 460,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t40/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#131312"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t40",
+    "key": "2027. 4. 1 — 6. 30  ·  국립 디자인관"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "바우하우스 디자인 100년 · 특별전",
+   "cx": 1131,
+   "cy": 1105.5,
+   "w": 50,
+   "h": 709,
+   "cut": "@root/workspace/layer/lettering/t40/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 46,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t40",
+    "key": "바우하우스 디자인 100년 · 특별전"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "형태와",
+   "cx": 480,
+   "cy": 864.5,
+   "w": 648,
+   "h": 177,
+   "cut": "@root/workspace/layer/lettering/t40/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 221,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t40",
+    "key": "형태와"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "기능",
+   "cx": 369.5,
+   "cy": 1060,
+   "w": 427,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t40/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 260,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t40",
+    "key": "기능"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

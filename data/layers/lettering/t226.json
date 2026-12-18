@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t226",
+  "template": "t226-dune-lineup",
+  "name": "분홍 사막 라인업"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t226/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "예매 pastthedunes.example",
+   "cx": 600.5,
+   "cy": 1539.5,
+   "w": 349,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t226/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#5c2f83"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "예매 pastthedunes.example"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "사막 음악 축제 · 3월 14–15일",
+   "cx": 598.5,
+   "cy": 282.5,
+   "w": 473,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t226/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#5b2e83"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "사막 음악 축제 · 3월 14–15일"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "유리 동물 클럽 · 아이비앤러스트 · 헤일로 텐 · 준",
+   "cx": 600.5,
+   "cy": 1344.5,
+   "w": 659,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t226/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#5a2d82"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "유리 동물 클럽 · 아이비앤러스트 · 헤일로 텐 · 준"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "종이 늑대 · 듄 라디오 · 루멘",
+   "cx": 601,
+   "cy": 1280.5,
+   "w": 482,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t226/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 38,
+    "color": "#5a2d82"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "종이 늑대 · 듄 라디오 · 루멘"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "벨벳 타이드 · 김솔라",
+   "cx": 600,
+   "cy": 1198.5,
+   "w": 456,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t226/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 48,
+    "color": "#5a2d82"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "벨벳 타이드 · 김솔라"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "달빛 행진",
+   "cx": 599,
+   "cy": 1075,
+   "w": 318,
+   "h": 90,
+   "cut": "@root/workspace/layer/lettering/t226/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 72,
+    "color": "#5a2d82"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "달빛 행진"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "모래언덕 너머",
+   "cx": 600,
+   "cy": 154.5,
+   "w": 1098,
+   "h": 187,
+   "cut": "@root/workspace/layer/lettering/t226/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 221,
+    "color": "#805ca1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t226",
+    "key": "모래언덕 너머"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

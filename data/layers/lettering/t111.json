@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t111",
+  "template": "t111-columns",
+  "name": "반복 글자 기둥 + 가운데 본문"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t111/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "개막 강연: 콘크리트와 빛, 그리고 긴 오후. 사전 신청 시 무료 입장.",
+   "cx": 732.5,
+   "cy": 903,
+   "w": 431,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t111/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Regular",
+    "fontSize": 20,
+    "color": "#d1cec8"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "개막 강연: 콘크리트와 빛, 그리고 긴 오후. 사전 신청 시 무료 입장."
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "일주일 동안 설계 사무소가 문을 열고, 골목 걷기와 강연으로 도시가 지어지는 방식을 함께 봅니다.",
+   "cx": 734,
+   "cy": 269.5,
+   "w": 434,
+   "h": 89,
+   "cut": "@root/workspace/layer/lettering/t111/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 21,
+    "color": "#f0ede6"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "일주일 동안 설계 사무소가 문을 열고, 골목 걷기와 강연으로 도시가 지어지는 방식을 함께 봅니다."
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "서울건축주간.kr",
+   "cx": 600.5,
+   "cy": 1219,
+   "w": 169,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t111/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#e03629"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "서울건축주간.kr"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "5월 13일 목요일",
+   "cx": 667,
+   "cy": 1106,
+   "w": 300,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t111/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#f1eee7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "5월 13일 목요일"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "저녁 6시 · 성수 공장 3층",
+   "cx": 739.5,
+   "cy": 1161,
+   "w": 443,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t111/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#f1eee7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "저녁 6시 · 성수 공장 3층"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "건축 주간",
+   "cx": 620,
+   "cy": 109,
+   "w": 204,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t111/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 46,
+    "color": "#f1eee7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "건축 주간"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2027 서울",
+   "cx": 628,
+   "cy": 164.5,
+   "w": 222,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t111/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 46,
+    "color": "#f1eee7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "2027 서울"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "건",
+   "cx": 232,
+   "cy": 802.5,
+   "w": 464,
+   "h": 1573,
+   "cut": "@root/workspace/layer/lettering/t111/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#e2382b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "건"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "축",
+   "cx": 1098,
+   "cy": 789.5,
+   "w": 204,
+   "h": 1547,
+   "cut": "@root/workspace/layer/lettering/t111/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#e2382b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t111",
+    "key": "축"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

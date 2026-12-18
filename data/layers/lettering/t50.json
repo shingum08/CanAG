@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t50",
+  "template": "lt-t50-polaroid",
+  "name": "폴라로이드 겹치기 + 손글씨 + 테이프"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t50/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "2027 여름 · 사진 일기 모임 · 매주 일요일",
+   "cx": 599.5,
+   "cy": 1521,
+   "w": 519,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t50/cut-05.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 30,
+    "color": "#42425c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t50",
+    "key": "2027 여름 · 사진 일기 모임 · 매주 일요일"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "7월 첫 바다",
+   "cx": 336.5,
+   "cy": 752,
+   "w": 161,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t50/cut-01.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular.ttf",
+    "fontSize": 44,
+    "color": "#404051"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t50",
+    "key": "7월 첫 바다"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "처음 서핑한 날",
+   "cx": 888.5,
+   "cy": 688.5,
+   "w": 189,
+   "h": 55,
+   "cut": "@root/workspace/layer/lettering/t50/cut-02.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular.ttf",
+    "fontSize": 44,
+    "color": "#414153"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t50",
+    "key": "처음 서핑한 날"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "아침 빵집",
+   "cx": 410.5,
+   "cy": 1346,
+   "w": 143,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t50/cut-03.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular.ttf",
+    "fontSize": 44,
+    "color": "#434354"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t50",
+    "key": "아침 빵집"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "구름 구경",
+   "cx": 863.5,
+   "cy": 1306.5,
+   "w": 103,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t50/cut-04.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular.ttf",
+    "fontSize": 44,
+    "color": "#434354"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t50",
+    "key": "구름 구경"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "여름 기록",
+   "cx": 600,
+   "cy": 125,
+   "w": 808,
+   "h": 178,
+   "cut": "@root/workspace/layer/lettering/t50/cut-00.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 221,
+    "color": "#2b2b4a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t50",
+    "key": "여름 기록"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

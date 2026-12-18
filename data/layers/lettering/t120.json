@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t120",
+  "template": "t120-quarter-grid",
+  "name": "4분원 격자 + 반반 색 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t120/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "5월 20~24일 · 2관",
+   "cx": 170.5,
+   "cy": 1517.5,
+   "w": 227,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t120/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t120",
+    "key": "5월 20~24일 · 2관"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "디자인",
+   "cx": 600,
+   "cy": 475,
+   "w": 1088,
+   "h": 298,
+   "cut": "@root/workspace/layer/lettering/t120/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 377,
+    "color": "#c9ec35"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t120",
+    "key": "디자인"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "장터",
+   "cx": 600,
+   "cy": 795,
+   "w": 1088,
+   "h": 298,
+   "cut": "@root/workspace/layer/lettering/t120/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 377,
+    "color": "#c9ed35"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t120",
+    "key": "장터"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

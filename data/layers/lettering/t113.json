@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t113",
+  "template": "t113-ribbon",
+  "name": "접힌 리본 줄무늬(접힘마다 밝기 뒤집힘)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t113/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "소리를\n키워라",
+   "cx": 1129,
+   "cy": 84,
+   "w": 52,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t113/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 16,
+    "color": "#e1dfd6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "소리를\n키워라"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "소리\n모양\n공간",
+   "cx": 54.5,
+   "cy": 1485,
+   "w": 37,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t113/cut-08.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 16,
+    "color": "#e1ded6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "소리\n모양\n공간"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "크게 듣는 축제 · 8월 14~16일  →",
+   "cx": 599,
+   "cy": 1531.5,
+   "w": 334,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t113/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 24,
+    "color": "#141016"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "크게 듣는 축제 · 8월 14~16일  →"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "소",
+   "cx": 243.5,
+   "cy": 345,
+   "w": 417,
+   "h": 588,
+   "cut": "@root/workspace/layer/lettering/t113/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728,
+    "color": "#86485e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "소"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "리",
+   "cx": 604,
+   "cy": 339.5,
+   "w": 460,
+   "h": 599,
+   "cut": "@root/workspace/layer/lettering/t113/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728,
+    "color": "#c66245"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "리"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "를",
+   "cx": 982.5,
+   "cy": 337.5,
+   "w": 433,
+   "h": 599,
+   "cut": "@root/workspace/layer/lettering/t113/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 728,
+    "color": "#617b18"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "를"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "키",
+   "cx": 246,
+   "cy": 1065,
+   "w": 470,
+   "h": 814,
+   "cut": "@root/workspace/layer/lettering/t113/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 988,
+    "color": "#5062a3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "키"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "워",
+   "cx": 617,
+   "cy": 1048.5,
+   "w": 462,
+   "h": 801,
+   "cut": "@root/workspace/layer/lettering/t113/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 988,
+    "color": "#bf5864"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "워"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "라",
+   "cx": 976,
+   "cy": 1034,
+   "w": 438,
+   "h": 788,
+   "cut": "@root/workspace/layer/lettering/t113/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 988,
+    "color": "#5f5978"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t113",
+    "key": "라"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

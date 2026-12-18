@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t71",
+  "template": "lt-t71-postcard",
+  "name": "엽서(사진으로 채운 거대 글자 + 우표·소인)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t71/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "YANGYANG · 2027 · ",
+   "cx": 760,
+   "cy": 1299.5,
+   "w": 188,
+   "h": 187,
+   "cut": "@root/workspace/layer/lettering/t71/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 13.2,
+    "color": "#7d858f"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t71",
+    "key": "YANGYANG · 2027 · "
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "SURF · SUN · SALT",
+   "cx": 600.5,
+   "cy": 950.5,
+   "w": 693,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t71/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 50,
+    "color": "#1e3a8a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t71",
+    "key": "SURF · SUN · SALT"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Wish you were here!",
+   "cx": 275.5,
+   "cy": 1186.5,
+   "w": 365,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t71/cut-02.png",
+   "style": {
+    "fontFile": "Caveat-W700",
+    "fontSize": 52,
+    "color": "#1f3b8b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t71",
+    "key": "Wish you were here!"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "Greetings from",
+   "cx": 601.5,
+   "cy": 187,
+   "w": 565,
+   "h": 134,
+   "cut": "@root/workspace/layer/lettering/t71/cut-01.png",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 90,
+    "color": "#c2410c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t71",
+    "key": "Greetings from"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "YANGYANG",
+   "cx": 607.5,
+   "cy": 576.5,
+   "w": 1161,
+   "h": 407,
+   "cut": "@root/workspace/layer/lettering/t71/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 806,
+    "color": "#93c0dc"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t71",
+    "key": "YANGYANG"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

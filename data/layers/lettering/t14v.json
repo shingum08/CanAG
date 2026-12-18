@@ -1,0 +1,432 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t14v",
+  "template": "lt-t14-deco-gold",
+  "name": "아르데코 금빛 격자(칸마다 다른 글꼴)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t14v/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "GRAND",
+   "style": {
+    "fontFile": "Limelight-Regular",
+    "fontSize": 182
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "GRAND"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "OPENING",
+   "style": {
+    "fontFile": "Limelight-Regular",
+    "fontSize": 182
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "OPENING"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Cheers",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "Cheers"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "COCKTAILS",
+   "style": {
+    "fontFile": "Marcellus-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "COCKTAILS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Jazz",
+   "style": {
+    "fontFile": "Italiana-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "Jazz"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "VELVET",
+   "style": {
+    "fontFile": "CinzelDecorative-Bold",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "VELVET"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "Midnight",
+   "style": {
+    "fontFile": "PinyonScript-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "Midnight"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "LOUNGE",
+   "style": {
+    "fontFile": "Limelight-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "LOUNGE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Gold",
+   "style": {
+    "fontFile": "DMSerifDisplay-Italic",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "Gold"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "GLAMOUR",
+   "style": {
+    "fontFile": "PoiretOne-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "GLAMOUR"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Toast",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "Toast"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "RESERVED",
+   "style": {
+    "fontFile": "Marcellus-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "RESERVED"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "RESERVE A TABLE",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 26
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "RESERVE A TABLE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "THE GILDED ROOM · BAR & LOUNGE",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 24
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "THE GILDED ROOM · BAR & LOUNGE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "OPENING NIGHT · 03.03.2027 · 8PM · 청담",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 16
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "OPENING NIGHT · 03.03.2027 · 8PM · 청담"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "01",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "01"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "02",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "02"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "03",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "03"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "04",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "04"
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "05",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "05"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "06",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "06"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "07",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "07"
+   },
+   "placed": false
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "08",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "08"
+   },
+   "placed": false
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "09",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "09"
+   },
+   "placed": false
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "10",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14v",
+    "key": "10"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

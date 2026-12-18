@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t57",
+  "template": "lt-t57-icon-grid",
+  "name": "아이콘 9칸 안내판"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t57/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "라벨 떼고 납작하게",
+   "cx": 240.5,
+   "cy": 659,
+   "w": 207,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t57/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#567b64"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "라벨 떼고 납작하게"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "헹궈서 눌러 담기",
+   "cx": 598.5,
+   "cy": 659,
+   "w": 183,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t57/cut-13.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#567b64"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "헹궈서 눌러 담기"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "테이프 떼고 펴기",
+   "cx": 959,
+   "cy": 659,
+   "w": 182,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t57/cut-14.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#567b64"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "테이프 떼고 펴기"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "물기 없이 묶기",
+   "cx": 238.5,
+   "cy": 1029,
+   "w": 159,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t57/cut-15.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#567b64"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "물기 없이 묶기"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "배출 요일: 수·일 저녁 6시 ~ 밤 10시",
+   "cx": 600,
+   "cy": 1517,
+   "w": 526,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t57/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 32,
+    "color": "#203e2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "배출 요일: 수·일 저녁 6시 ~ 밤 10시"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "우리 아파트",
+   "cx": 600,
+   "cy": 97,
+   "w": 214,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t57/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 40,
+    "color": "#203e2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "우리 아파트"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "페트병",
+   "cx": 240.5,
+   "cy": 607,
+   "w": 105,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "페트병"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "캔",
+   "cx": 599.5,
+   "cy": 607,
+   "w": 39,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "캔"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "종이상자",
+   "cx": 961,
+   "cy": 607,
+   "w": 140,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "종이상자"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "종이",
+   "cx": 240.5,
+   "cy": 977,
+   "w": 71,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "종이"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "유리병",
+   "cx": 599.5,
+   "cy": 977,
+   "w": 103,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "유리병"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "비닐",
+   "cx": 960,
+   "cy": 977,
+   "w": 70,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-07.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "비닐"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "음식물",
+   "cx": 240,
+   "cy": 1347,
+   "w": 104,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-08.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "음식물"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "건전지",
+   "cx": 600.5,
+   "cy": 1347,
+   "w": 103,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t57/cut-09.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "건전지"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "대형 폐기물",
+   "cx": 960,
+   "cy": 1346.5,
+   "w": 184,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t57/cut-10.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#1f3d2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "대형 폐기물"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "분리수거 안내",
+   "cx": 600,
+   "cy": 224.5,
+   "w": 1008,
+   "h": 177,
+   "cut": "@root/workspace/layer/lettering/t57/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 221,
+    "color": "#1f3d2b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t57",
+    "key": "분리수거 안내"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

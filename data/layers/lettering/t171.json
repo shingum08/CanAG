@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t171",
+  "template": "t171-retro-sign",
+  "name": "바랜 옛 간판(손글씨 + 꼬리 + 별 터짐)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t171/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "매일 늦게까지 열어요",
+   "cx": 601,
+   "cy": 1257.5,
+   "w": 288,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t171/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#3b2b1b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t171",
+    "key": "매일 늦게까지 열어요"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "1968년부터 · 동네 다방",
+   "cx": 601.5,
+   "cy": 1177.5,
+   "w": 441,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t171/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#5b2a8c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t171",
+    "key": "1968년부터 · 동네 다방"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "청춘시절",
+   "cx": 609,
+   "cy": 702,
+   "w": 856,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t171/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 260,
+    "color": "#5e2d8a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t171",
+    "key": "청춘시절"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

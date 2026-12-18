@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t90",
+  "template": "lt-t90-stickers",
+  "name": "오려 낸 스티커 묶음"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t90/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "STICKER PACK VOL.1 · 6 DIE-CUT STICKERS · 3,000 KRW",
+   "cx": 600,
+   "cy": 1502.5,
+   "w": 904,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t90/cut-05.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 28,
+    "color": "#1e3658"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t90",
+    "key": "STICKER PACK VOL.1 · 6 DIE-CUT STICKERS · 3,000 KRW"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "WOW",
+   "cx": 600,
+   "cy": 805,
+   "w": 208,
+   "h": 98,
+   "cut": "@root/workspace/layer/lettering/t90/cut-04.png",
+   "style": {
+    "fontFile": "Bungee-Regular",
+    "fontSize": 117,
+    "color": "#fefeff"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t90",
+    "key": "WOW"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "HELLO",
+   "cx": 318.5,
+   "cy": 360,
+   "w": 317,
+   "h": 156,
+   "cut": "@root/workspace/layer/lettering/t90/cut-03.png",
+   "style": {
+    "fontFile": "Shrikhand-Regular",
+    "fontSize": 156,
+    "color": "#fffefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t90",
+    "key": "HELLO"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "NO.1",
+   "cx": 880,
+   "cy": 1150,
+   "w": 206,
+   "h": 170,
+   "cut": "@root/workspace/layer/lettering/t90/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 182,
+    "color": "#fffefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t90",
+    "key": "NO.1"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SUMMER",
+   "cx": 900.5,
+   "cy": 335.5,
+   "w": 341,
+   "h": 209,
+   "cut": "@root/workspace/layer/lettering/t90/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 195,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t90",
+    "key": "SUMMER"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "chill",
+   "cx": 342,
+   "cy": 1104.5,
+   "w": 342,
+   "h": 209,
+   "cut": "@root/workspace/layer/lettering/t90/cut-00.png",
+   "style": {
+    "fontFile": "Pacifico-Regular",
+    "fontSize": 221,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t90",
+    "key": "chill"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

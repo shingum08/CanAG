@@ -1,0 +1,747 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t18ko",
+  "template": "lt-t18-specimen-grid",
+  "name": "스크롤 멈춤 견본표(칸마다 다른 글꼴·색 + 비스듬한 띠)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t18ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "매콤",
+   "cx": 567.5,
+   "cy": 514,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-24.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#131312"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "매콤"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "든든",
+   "cx": 1117.5,
+   "cy": 514,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-25.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "든든"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "바삭",
+   "cx": 567.5,
+   "cy": 696,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-26.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#f7d4d0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "바삭"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "한 줄",
+   "cx": 1115,
+   "cy": 696,
+   "w": 38,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-27.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#f4f3f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "한 줄"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "뜨끈",
+   "cx": 567.5,
+   "cy": 878,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-28.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#141413"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "뜨끈"
+   }
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "꼬들",
+   "cx": 1117.5,
+   "cy": 878,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-29.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#131312"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "꼬들"
+   }
+  },
+  {
+   "id": "T30",
+   "type": "text",
+   "text": "쫄깃",
+   "cx": 567,
+   "cy": 1060,
+   "w": 32,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-30.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#343434"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "쫄깃"
+   }
+  },
+  {
+   "id": "T31",
+   "type": "text",
+   "text": "찐",
+   "cx": 1123.5,
+   "cy": 1060,
+   "w": 19,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-31.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#f7d6d2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "찐"
+   }
+  },
+  {
+   "id": "T32",
+   "type": "text",
+   "text": "달콤",
+   "cx": 567.5,
+   "cy": 1242,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-32.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#f8f7f4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "달콤"
+   }
+  },
+  {
+   "id": "T33",
+   "type": "text",
+   "text": "시원",
+   "cx": 1117,
+   "cy": 1242,
+   "w": 32,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-33.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 13,
+    "color": "#462615"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "시원"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "매일 · 학교 앞 분식집 · 메뉴 10개, 글꼴 10개",
+   "cx": 600,
+   "cy": 1549,
+   "w": 312,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-23.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 17,
+    "color": "#131313"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "매일 · 학교 앞 분식집 · 메뉴 10개, 글꼴 10개"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "01.",
+   "cx": 82.5,
+   "cy": 513,
+   "w": 31,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-13.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#171614"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "01."
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "02.",
+   "cx": 633.5,
+   "cy": 513,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-14.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#181818"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "02."
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "03.",
+   "cx": 84,
+   "cy": 695,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-15.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f8f4f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "03."
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "04.",
+   "cx": 634,
+   "cy": 695,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-16.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f6f5f2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "04."
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "05.",
+   "cx": 83.5,
+   "cy": 877,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-17.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#171413"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "05."
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "06.",
+   "cx": 634,
+   "cy": 877,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-18.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#191812"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "06."
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "07.",
+   "cx": 82.5,
+   "cy": 1059,
+   "w": 31,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-19.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#161616"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "07."
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "08.",
+   "cx": 633.5,
+   "cy": 1059,
+   "w": 33,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-20.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f8f3f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "08."
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "09.",
+   "cx": 84,
+   "cy": 1241,
+   "w": 34,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-21.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#f5f4f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "09."
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "10.",
+   "cx": 632,
+   "cy": 1241,
+   "w": 32,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-22.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#171412"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "10."
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "주문하기  ·  오후 2시 – 10시",
+   "cx": 599,
+   "cy": 1465.5,
+   "w": 404,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "주문하기  ·  오후 2시 – 10시"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "오늘은 내가 쏜다",
+   "cx": 607.5,
+   "cy": 375.5,
+   "w": 899,
+   "h": 127,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 124.8,
+    "color": "#121211"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "오늘은 내가 쏜다"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "떡볶이",
+   "cx": 325,
+   "cy": 585,
+   "w": 502,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "떡볶이"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "순대",
+   "cx": 874.5,
+   "cy": 584.5,
+   "w": 469,
+   "h": 119,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-02.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "순대"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "튀김",
+   "cx": 324.5,
+   "cy": 767,
+   "w": 481,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-03.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 145.6,
+    "color": "#faf9f6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "튀김"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "김밥",
+   "cx": 874.5,
+   "cy": 767,
+   "w": 491,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-04.png",
+   "style": {
+    "fontFile": "DoHyeon-Regular",
+    "fontSize": 145.6,
+    "color": "#faf9f6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "김밥"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "어묵",
+   "cx": 325,
+   "cy": 949,
+   "w": 478,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-05.png",
+   "style": {
+    "fontFile": "Gugi-Regular",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "어묵"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "라면",
+   "cx": 875,
+   "cy": 949,
+   "w": 482,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "라면"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "쫄면",
+   "cx": 325,
+   "cy": 1131,
+   "w": 356,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-07.png",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 145.6,
+    "color": "#121212"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "쫄면"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "만두",
+   "cx": 875,
+   "cy": 1131,
+   "w": 484,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-08.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 145.6,
+    "color": "#faf9f6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "만두"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "호떡",
+   "cx": 325,
+   "cy": 1312.5,
+   "w": 470,
+   "h": 119,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-09.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 145.6,
+    "color": "#faf9f6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "호떡"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "식혜",
+   "cx": 874.5,
+   "cy": 1313,
+   "w": 409,
+   "h": 120,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-10.png",
+   "style": {
+    "fontFile": "Sunflower-Bold",
+    "fontSize": 145.6,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "식혜"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "분식 대잔치",
+   "cx": 600,
+   "cy": 175,
+   "w": 1108,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t18ko/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t18ko",
+    "key": "분식 대잔치"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

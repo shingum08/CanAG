@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t42",
+  "template": "lt-t42-riso",
+  "name": "리소 두 색 겹침(곱하기·어긋난 판)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t42/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "리소 인쇄 동아리 · 매주 수요일 저녁 7시 · 을지로",
+   "cx": 400,
+   "cy": 1551,
+   "w": 562,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t42/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#333364"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t42",
+    "key": "리소 인쇄 동아리 · 매주 수요일 저녁 7시 · 을지로"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "인쇄해요",
+   "cx": 595.5,
+   "cy": 1353,
+   "w": 977,
+   "h": 234,
+   "cut": "@root/workspace/layer/lettering/t42/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 286,
+    "color": "#002075"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t42",
+    "key": "인쇄해요"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "같이",
+   "cx": 600,
+   "cy": 1110,
+   "w": 968,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t42/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#ec419a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t42",
+    "key": "같이"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

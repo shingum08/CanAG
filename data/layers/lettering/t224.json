@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t224",
+  "template": "t224-snow-quiet",
+  "name": "눈밭 사람 + 얇은 큰 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t224/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "새 패딩 · northfold.example",
+   "cx": 958.5,
+   "cy": 1474.5,
+   "w": 369,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t224/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#4c576a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t224",
+    "key": "새 패딩 · northfold.example"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "노스폴드 · 겨울 겹옷",
+   "cx": 237.5,
+   "cy": 482.5,
+   "w": 361,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t224/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#1c2534"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t224",
+    "key": "노스폴드 · 겨울 겹옷"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "가만히 서 있어도 따뜻하게.",
+   "cx": 873.5,
+   "cy": 1401,
+   "w": 535,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t224/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 46,
+    "color": "#1c2534"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t224",
+    "key": "가만히 서 있어도 따뜻하게."
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "고요",
+   "cx": 600,
+   "cy": 270,
+   "w": 1088,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t224/cut-00.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Thin",
+    "fontSize": 390,
+    "color": "#1c2534"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t224",
+    "key": "고요"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t85",
+  "template": "lt-t85-comic",
+  "name": "네 칸 만화 + 말풍선"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t85/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "벽에다 그려도 돼요?",
+   "cx": 215,
+   "cy": 219,
+   "w": 236,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t85/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t85",
+    "key": "벽에다 그려도 돼요?"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "안 돼애애!",
+   "cx": 738,
+   "cy": 218.5,
+   "w": 124,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t85/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 30,
+    "color": "#131313"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t85",
+    "key": "안 돼애애!"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "그럼 종이에 그릴래요",
+   "cx": 216.5,
+   "cy": 888.5,
+   "w": 241,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t85/cut-03.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t85",
+    "key": "그럼 종이에 그릴래요"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "이번 주 토요일, 같이 그려요!",
+   "cx": 840,
+   "cy": 889,
+   "w": 326,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t85/cut-04.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t85",
+    "key": "이번 주 토요일, 같이 그려요!"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "토요일 오후 2시, 어린이 도서관, 연필만 들고 오세요",
+   "cx": 599.5,
+   "cy": 1517.5,
+   "w": 589,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t85/cut-05.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 30,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t85",
+    "key": "토요일 오후 2시, 어린이 도서관, 연필만 들고 오세요"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "우리 동네 만화 교실",
+   "cx": 600,
+   "cy": 74.5,
+   "w": 426,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t85/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 56,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t85",
+    "key": "우리 동네 만화 교실"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

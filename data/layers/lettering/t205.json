@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t205",
+  "template": "t205-acid-star",
+  "name": "애시드 분홍 + 별 모양 팝아트 입(-b: 원본 구성처럼 꽉 찬 길쭉한 제목 + 연기 바탕 + 부푼 크롬 별)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t205/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "궁금한 건",
+   "cx": 128,
+   "cy": 436,
+   "w": 144,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t205/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 34,
+    "color": "#fbfbfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t205",
+    "key": "궁금한 건"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "크게 물어보기",
+   "cx": 1037,
+   "cy": 1231,
+   "w": 206,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t205/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 34,
+    "color": "#fbfbfb"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t205",
+    "key": "크게 물어보기"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "멈추지 말고",
+   "cx": 600,
+   "cy": 190,
+   "w": 1128,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t205/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#fe2bd6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t205",
+    "key": "멈추지 말고"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "질문하기",
+   "cx": 600,
+   "cy": 1410,
+   "w": 1128,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t205/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#ff2bd6"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t205",
+    "key": "질문하기"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

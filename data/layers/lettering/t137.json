@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t137",
+  "template": "t137-cloth",
+  "name": "천으로 감싼 글자(주름·빛)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t137/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "2019년부터",
+   "cx": 100,
+   "cy": 1553,
+   "w": 88,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t137/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 16,
+    "color": "#fce4d8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "2019년부터"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "동네 옷가게",
+   "cx": 599.5,
+   "cy": 1553,
+   "w": 83,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t137/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 16,
+    "color": "#fde6da"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "동네 옷가게"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "전국 배송",
+   "cx": 1109.5,
+   "cy": 1553,
+   "w": 69,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t137/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 16,
+    "color": "#fde6da"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "전국 배송"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "세일",
+   "cx": 879.5,
+   "cy": 1177.5,
+   "w": 57,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t137/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 30,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "세일"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "완료",
+   "cx": 583.5,
+   "cy": 1149.5,
+   "w": 1083,
+   "h": 403,
+   "cut": "@root/workspace/layer/lettering/t137/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#504e55"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "완료"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "새 시즌",
+   "cx": 606,
+   "cy": 448.5,
+   "w": 1076,
+   "h": 465,
+   "cut": "@root/workspace/layer/lettering/t137/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#454e55"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "새 시즌"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "입고",
+   "cx": 613,
+   "cy": 823,
+   "w": 1074,
+   "h": 502,
+   "cut": "@root/workspace/layer/lettering/t137/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 494,
+    "color": "#4a4f55"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t137",
+    "key": "입고"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

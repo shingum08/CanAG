@@ -1,0 +1,768 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t55",
+  "template": "lt-t55-vertical",
+  "name": "세로쓰기(오른쪽부터 세로 줄·붓 글자·낙관)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t55/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T34",
+   "type": "text",
+   "text": "가을 시 낭독회 · 10월 셋째 토요일 · 동네 책방",
+   "cx": 601,
+   "cy": 1521,
+   "w": 550,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t55/cut-34.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 28,
+    "color": "#37312c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "가을 시 낭독회 · 10월 셋째 토요일 · 동네 책방"
+   }
+  },
+  {
+   "id": "T33",
+   "type": "text",
+   "text": "낭독",
+   "cx": 240,
+   "cy": 1239.5,
+   "w": 86,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t55/cut-33.png",
+   "style": {
+    "fontFile": "SongMyung-Regular",
+    "fontSize": 44,
+    "color": "#f1eade"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "낭독"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "가",
+   "cx": 1001,
+   "cy": 257.5,
+   "w": 62,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "가"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "을",
+   "cx": 819.5,
+   "cy": 545,
+   "w": 423,
+   "h": 492,
+   "cut": "@root/workspace/layer/lettering/t55/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "을"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "저",
+   "cx": 998,
+   "cy": 435.5,
+   "w": 54,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "저"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "녁",
+   "cx": 997.5,
+   "cy": 510,
+   "w": 53,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-04.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2a2420"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "녁"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "에",
+   "cx": 879,
+   "cy": 724.5,
+   "w": 294,
+   "h": 347,
+   "cut": "@root/workspace/layer/lettering/t55/cut-05.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2a2420"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "에"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "는",
+   "cx": 879.5,
+   "cy": 635.5,
+   "w": 303,
+   "h": 103,
+   "cut": "@root/workspace/layer/lettering/t55/cut-06.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "는"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "창",
+   "cx": 880,
+   "cy": 257,
+   "w": 62,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-07.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "창"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "조",
+   "cx": 879.5,
+   "cy": 434,
+   "w": 61,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t55/cut-08.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "조"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "금",
+   "cx": 879.5,
+   "cy": 511,
+   "w": 63,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t55/cut-09.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "금"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "열",
+   "cx": 879.5,
+   "cy": 612.5,
+   "w": 53,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t55/cut-10.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "열"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "어",
+   "cx": 878.5,
+   "cy": 687.5,
+   "w": 53,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-11.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "어"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "두",
+   "cx": 879.5,
+   "cy": 793.5,
+   "w": 63,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t55/cut-12.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "두"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "고",
+   "cx": 879.5,
+   "cy": 864,
+   "w": 61,
+   "h": 50,
+   "cut": "@root/workspace/layer/lettering/t55/cut-13.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "고"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "먼",
+   "cx": 759.5,
+   "cy": 256,
+   "w": 55,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t55/cut-14.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "먼"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "데",
+   "cx": 758.5,
+   "cy": 361.5,
+   "w": 55,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-15.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "데"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "서",
+   "cx": 757,
+   "cy": 436,
+   "w": 54,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-16.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2a2420"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "서"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "오",
+   "cx": 699.5,
+   "cy": 395.5,
+   "w": 181,
+   "h": 335,
+   "cut": "@root/workspace/layer/lettering/t55/cut-17.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "오"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "바",
+   "cx": 760,
+   "cy": 718,
+   "w": 62,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-18.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "바"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "람",
+   "cx": 761.5,
+   "cy": 791,
+   "w": 61,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-19.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "람"
+   }
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "게",
+   "cx": 758.5,
+   "cy": 939.5,
+   "w": 55,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-20.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "게"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "늘",
+   "cx": 639.5,
+   "cy": 331,
+   "w": 63,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t55/cut-21.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2a2420"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "늘"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "읽",
+   "cx": 638.5,
+   "cy": 435.5,
+   "w": 51,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-22.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "읽"
+   }
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "은",
+   "cx": 639.5,
+   "cy": 508,
+   "w": 63,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t55/cut-23.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "은"
+   }
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "문",
+   "cx": 639.5,
+   "cy": 614,
+   "w": 63,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t55/cut-24.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "문"
+   }
+  },
+  {
+   "id": "T25",
+   "type": "text",
+   "text": "장",
+   "cx": 640,
+   "cy": 687,
+   "w": 64,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-25.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "장"
+   }
+  },
+  {
+   "id": "T26",
+   "type": "text",
+   "text": "한",
+   "cx": 520.5,
+   "cy": 256,
+   "w": 63,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t55/cut-26.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "한"
+   }
+  },
+  {
+   "id": "T27",
+   "type": "text",
+   "text": "줄",
+   "cx": 519.5,
+   "cy": 361.5,
+   "w": 63,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t55/cut-27.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "줄"
+   }
+  },
+  {
+   "id": "T28",
+   "type": "text",
+   "text": "들",
+   "cx": 519.5,
+   "cy": 465,
+   "w": 63,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t55/cut-28.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "들"
+   }
+  },
+  {
+   "id": "T29",
+   "type": "text",
+   "text": "려",
+   "cx": 518.5,
+   "cy": 539,
+   "w": 53,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-29.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "려"
+   }
+  },
+  {
+   "id": "T30",
+   "type": "text",
+   "text": "줍",
+   "cx": 519.5,
+   "cy": 614.5,
+   "w": 63,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t55/cut-30.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "줍"
+   }
+  },
+  {
+   "id": "T31",
+   "type": "text",
+   "text": "니",
+   "cx": 517,
+   "cy": 687,
+   "w": 52,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t55/cut-31.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2a2420"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "니"
+   }
+  },
+  {
+   "id": "T32",
+   "type": "text",
+   "text": "다",
+   "cx": 520.5,
+   "cy": 761.5,
+   "w": 61,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t55/cut-32.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 58,
+    "color": "#2b2521"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "다"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "가을",
+   "cx": 230,
+   "cy": 470,
+   "w": 348,
+   "h": 342,
+   "cut": "@root/workspace/layer/lettering/t55/cut-00.png",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 806,
+    "color": "#2a2420"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t55",
+    "key": "가을"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

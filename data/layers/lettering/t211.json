@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t211",
+  "template": "t211-teapot-ring",
+  "name": "노랑 바탕 찻주전자 + 둥근 배지"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t211/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "블루아워 · 천천히 따르기 · ",
+   "cx": 1064,
+   "cy": 549,
+   "w": 116,
+   "h": 204,
+   "cut": "@root/workspace/layer/lettering/t211/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 13.2,
+    "color": "#d9bc59"
+   },
+   "kind": "circle_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "블루아워 · 천천히 따르기 · "
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "린든길 14",
+   "cx": 1080,
+   "cy": 1508,
+   "w": 128,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t211/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "린든길 14"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "블루아워 찻집",
+   "cx": 1045.5,
+   "cy": 1461,
+   "w": 191,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t211/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "블루아워 찻집"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "일요일마다, 조용한 한 시간",
+   "cx": 602,
+   "cy": 378,
+   "w": 466,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t211/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 40,
+    "color": "#1d31a6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "일요일마다, 조용한 한 시간"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "차",
+   "cx": 1011,
+   "cy": 556,
+   "w": 46,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t211/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 46,
+    "color": "#fed74b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "차"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "일 오후 3-4시",
+   "cx": 263,
+   "cy": 1467,
+   "w": 404,
+   "h": 70,
+   "cut": "@root/workspace/layer/lettering/t211/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 64,
+    "color": "#fed74a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "일 오후 3-4시"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "느린 차",
+   "cx": 600,
+   "cy": 200,
+   "w": 1088,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t211/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 338,
+    "color": "#1b2fa7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t211",
+    "key": "느린 차"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

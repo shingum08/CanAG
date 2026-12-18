@@ -1,0 +1,144 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t6v",
+  "template": "lt-t6-grunge-collage",
+  "name": "거친 인쇄 콜라주 타이포(숫자 + 줄 쌓기 + 강조 낱말)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t6v/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "24",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 780
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "24"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SKATE",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 325
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "SKATE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "SESSION",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 312
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "SESSION"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "AFTER DARK",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 221
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "AFTER DARK"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "2027",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 208
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "BRING YOUR OWN BOARD",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 78
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "BRING YOUR OWN BOARD"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "NIGHT SKATE JAM · 뚝섬 · 반포 · 여의도",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 24
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t6v",
+    "key": "NIGHT SKATE JAM · 뚝섬 · 반포 · 여의도"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

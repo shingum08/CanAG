@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t54",
+  "template": "lt-t54-lineup",
+  "name": "공연 라인업(이름 크기 위계)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t54/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "FRI",
+   "cx": 600,
+   "cy": 280.5,
+   "w": 82,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t54/cut-10.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 30,
+    "color": "#fed19c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "FRI"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "little harbor · Soft Engine · MIRA",
+   "cx": 601.5,
+   "cy": 627,
+   "w": 501,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t54/cut-11.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 30,
+    "color": "#fdf4e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "little harbor · Soft Engine · MIRA"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "SAT",
+   "cx": 600,
+   "cy": 677.5,
+   "w": 96,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t54/cut-12.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 30,
+    "color": "#fdd09b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "SAT"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "blue saloon · KAI & THE MOON · deep end",
+   "cx": 600,
+   "cy": 1024.5,
+   "w": 644,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t54/cut-13.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 30,
+    "color": "#fdf4e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "blue saloon · KAI & THE MOON · deep end"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "SUN",
+   "cx": 599.5,
+   "cy": 1074.5,
+   "w": 99,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t54/cut-14.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 30,
+    "color": "#fed19c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "SUN"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "quiet storm · HANA LEE · the overpass",
+   "cx": 600,
+   "cy": 1421,
+   "w": 594,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t54/cut-15.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 30,
+    "color": "#fdf4e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "quiet storm · HANA LEE · the overpass"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "NOVA ROW",
+   "cx": 600.5,
+   "cy": 579.5,
+   "w": 205,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t54/cut-07.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 52,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "NOVA ROW"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "ORCHID 9",
+   "cx": 600.5,
+   "cy": 976.5,
+   "w": 183,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t54/cut-08.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 52,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "ORCHID 9"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "TIDE POOLS",
+   "cx": 599,
+   "cy": 1373.5,
+   "w": 218,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t54/cut-09.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 52,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "TIDE POOLS"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "RIVERSIDE SOUND 2027",
+   "cx": 600,
+   "cy": 109,
+   "w": 610,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t54/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 64,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "RIVERSIDE SOUND 2027"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Paper Kites Club",
+   "cx": 600.5,
+   "cy": 511,
+   "w": 419,
+   "h": 76,
+   "cut": "@root/workspace/layer/lettering/t54/cut-04.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 64,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "Paper Kites Club"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Velvet Static",
+   "cx": 600,
+   "cy": 904.5,
+   "w": 326,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t54/cut-05.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 64,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "Velvet Static"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "June Parade",
+   "cx": 599.5,
+   "cy": 1303.5,
+   "w": 323,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t54/cut-06.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 64,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "June Parade"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "THE LUMEN",
+   "cx": 598.5,
+   "cy": 413,
+   "w": 451,
+   "h": 104,
+   "cut": "@root/workspace/layer/lettering/t54/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 110,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "THE LUMEN"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "GOLDEN HOURS",
+   "cx": 601,
+   "cy": 809.5,
+   "w": 598,
+   "h": 105,
+   "cut": "@root/workspace/layer/lettering/t54/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 110,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "GOLDEN HOURS"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "SALT CITY",
+   "cx": 600.5,
+   "cy": 1206.5,
+   "w": 389,
+   "h": 105,
+   "cut": "@root/workspace/layer/lettering/t54/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 110,
+    "color": "#fef5e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t54",
+    "key": "SALT CITY"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

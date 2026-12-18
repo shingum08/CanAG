@@ -1,0 +1,453 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t20v",
+  "template": "lt-t20-round-specimen",
+  "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t20v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "A ROUND DISPLAY SPECIMEN",
+   "cx": 174,
+   "cy": 1026,
+   "w": 236,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-17.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#f7dd9f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "A ROUND DISPLAY SPECIMEN"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "NO.04",
+   "cx": 1129.5,
+   "cy": 1030,
+   "w": 51,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-18.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#fde1a4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "NO.04"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "GOLDEN HOUR",
+   "cx": 250,
+   "cy": 1255,
+   "w": 118,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-19.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 13,
+    "color": "#fae0a3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "GOLDEN HOUR"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "SURF CAMP",
+   "cx": 96.5,
+   "cy": 54,
+   "w": 103,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-12.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#f8dfa2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "SURF CAMP"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "SALTY WAVES CO.",
+   "cx": 647.5,
+   "cy": 801,
+   "w": 255,
+   "h": 1512,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-13.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#84c3a0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "SALTY WAVES CO."
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "EST. 2027",
+   "cx": 1112.5,
+   "cy": 54,
+   "w": 89,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-14.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#f8e0a5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "EST. 2027"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "JUNE–SEPT",
+   "cx": 95,
+   "cy": 603.5,
+   "w": 102,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-15.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 14,
+    "color": "#fae0a4"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "JUNE–SEPT"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "YANGYANG",
+   "cx": 1106,
+   "cy": 602,
+   "w": 100,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-16.png",
+   "style": {
+    "fontFile": "Nunito-W800",
+    "fontSize": 14,
+    "color": "#fae0a5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "YANGYANG"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "SURF CAMP · YANGYANG",
+   "cx": 890,
+   "cy": 954,
+   "w": 344,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#12555b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "SURF CAMP · YANGYANG"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "ABCDEFG",
+   "cx": 230,
+   "cy": 731,
+   "w": 344,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-06.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 54,
+    "color": "#fee2a2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "ABCDEFG"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "HIJKLMN",
+   "cx": 229.5,
+   "cy": 794.5,
+   "w": 341,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-07.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 54,
+    "color": "#fee2a2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "HIJKLMN"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "OPQRSTU",
+   "cx": 234,
+   "cy": 857,
+   "w": 352,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-08.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 54,
+    "color": "#fee2a2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "OPQRSTU"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "VWXYZ",
+   "cx": 201,
+   "cy": 920.5,
+   "w": 286,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-09.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 54,
+    "color": "#fee2a2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "VWXYZ"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "0123456789&",
+   "cx": 305.5,
+   "cy": 983.5,
+   "w": 495,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-10.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 54,
+    "color": "#fee2a2"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "0123456789&"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Surf",
+   "cx": 306,
+   "cy": 1263,
+   "w": 512,
+   "h": 322,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-04.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 122.2,
+    "color": "#fee2a2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "Surf"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Sunset",
+   "cx": 306,
+   "cy": 1483,
+   "w": 512,
+   "h": 102,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-05.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 122.2,
+    "color": "#fee2a2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "Sunset"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "longboard",
+   "cx": 889.5,
+   "cy": 816,
+   "w": 431,
+   "h": 144,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-03.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 176.8,
+    "color": "#fee2a2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "longboard"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SALTY",
+   "cx": 599,
+   "cy": 213,
+   "w": 1088,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-01.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 299,
+    "color": "#fee3a3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "SALTY"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "WAVES",
+   "cx": 600.5,
+   "cy": 455.5,
+   "w": 1013,
+   "h": 263,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-02.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 299,
+    "color": "#fee2a3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "WAVES"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "S",
+   "cx": 890.5,
+   "cy": 1327.5,
+   "w": 531,
+   "h": 463,
+   "cut": "@root/workspace/layer/lettering/t20v/cut-00.png",
+   "style": {
+    "fontFile": "Chango-Regular",
+    "fontSize": 546,
+    "color": "#ffe3a3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t20v",
+    "key": "S"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

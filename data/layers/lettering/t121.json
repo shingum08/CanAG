@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t121",
+  "template": "t121-arrows",
+  "name": "화살 반복 + 격자 + 도시 상자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t121/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "단독 공연 · 1월 — 2월",
+   "cx": 255,
+   "cy": 1277.5,
+   "w": 394,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t121/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#3cfe89"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "단독 공연 · 1월 — 2월"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "서울",
+   "cx": 219,
+   "cy": 1464.5,
+   "w": 108,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t121/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#0a0a0a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "서울"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "부산",
+   "cx": 601.5,
+   "cy": 1464.5,
+   "w": 113,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t121/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#090909"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "부산"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "대구",
+   "cx": 980,
+   "cy": 1464.5,
+   "w": 110,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t121/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#0a0a0a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "대구"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "북쪽빛 밴드",
+   "cx": 218,
+   "cy": 1209.5,
+   "w": 316,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t121/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 70,
+    "color": "#3cfe89"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "북쪽빛 밴드"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "투어 2027",
+   "cx": 600,
+   "cy": 410,
+   "w": 1148,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t121/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 260,
+    "color": "#1eb4c8"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "투어 2027"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "겨울",
+   "cx": 600,
+   "cy": 160,
+   "w": 1148,
+   "h": 268,
+   "cut": "@root/workspace/layer/lettering/t121/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#3bfd88"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t121",
+    "key": "겨울"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

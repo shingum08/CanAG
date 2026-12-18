@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t89",
+  "template": "lt-t89-chalkboard",
+  "name": "칠판 메뉴(분필 글씨)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t89/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "당근 케이크",
+   "cx": 229.5,
+   "cy": 1187.5,
+   "w": 187,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t89/cut-12.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 60,
+    "color": "#efefe8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "당근 케이크"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "6,500",
+   "cx": 1011,
+   "cy": 1189.5,
+   "w": 102,
+   "h": 55,
+   "cut": "@root/workspace/layer/lettering/t89/cut-13.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 60,
+    "color": "#fdde88"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "6,500"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "소금빵",
+   "cx": 197,
+   "cy": 1297.5,
+   "w": 120,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t89/cut-14.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 60,
+    "color": "#efefe8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "소금빵"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "3,500",
+   "cx": 1011,
+   "cy": 1301,
+   "w": 104,
+   "h": 52,
+   "cut": "@root/workspace/layer/lettering/t89/cut-15.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 60,
+    "color": "#fcdd87"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "3,500"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "아메리카노",
+   "cx": 235.5,
+   "cy": 396.5,
+   "w": 195,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t89/cut-02.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#efefe8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "아메리카노"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "4,000",
+   "cx": 1003.5,
+   "cy": 403,
+   "w": 119,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t89/cut-03.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#fdde88"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "4,000"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "카페라테",
+   "cx": 233.5,
+   "cy": 515.5,
+   "w": 193,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t89/cut-04.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#eeeee7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "카페라테"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "4,500",
+   "cx": 1002,
+   "cy": 522,
+   "w": 120,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t89/cut-05.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#fdde88"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "4,500"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "바닐라 라테",
+   "cx": 257.5,
+   "cy": 639,
+   "w": 239,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t89/cut-06.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#efefe8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "바닐라 라테"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "5,000",
+   "cx": 1006,
+   "cy": 642,
+   "w": 112,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t89/cut-07.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#fdde88"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "5,000"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "아인슈페너",
+   "cx": 240.5,
+   "cy": 759,
+   "w": 205,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t89/cut-08.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#efefe8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "아인슈페너"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "5,500",
+   "cx": 1005,
+   "cy": 762,
+   "w": 114,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t89/cut-09.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#fdde88"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "5,500"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "핸드드립",
+   "cx": 209,
+   "cy": 877.5,
+   "w": 144,
+   "h": 63,
+   "cut": "@root/workspace/layer/lettering/t89/cut-10.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#efefe8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "핸드드립"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "6,000",
+   "cx": 1008.5,
+   "cy": 880.5,
+   "w": 107,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t89/cut-11.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 64,
+    "color": "#fcdd87"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "6,000"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "디저트",
+   "cx": 340,
+   "cy": 1094.5,
+   "w": 408,
+   "h": 117,
+   "cut": "@root/workspace/layer/lettering/t89/cut-01.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 143,
+    "color": "#fdb1bf"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "디저트"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "오늘의 커피",
+   "cx": 600,
+   "cy": 180,
+   "w": 908,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t89/cut-00.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 260,
+    "color": "#efefe8"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t89",
+    "key": "오늘의 커피"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

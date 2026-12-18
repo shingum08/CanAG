@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t220",
+  "template": "t220-magazine-mock",
+  "name": "빈 잡지 펼침면 목업"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t220/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "펼침면 01 · 페이퍼 아워스 배치",
+   "cx": 265.5,
+   "cy": 148,
+   "w": 415,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t220/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#5b554d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t220",
+    "key": "펼침면 01 · 페이퍼 아워스 배치"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "지면만 바꿔 넣으면 그림자는 그대로.",
+   "cx": 325.5,
+   "cy": 1516,
+   "w": 535,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t220/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 34,
+    "color": "#1f1c19"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t220",
+    "key": "지면만 바꿔 넣으면 그림자는 그대로."
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "잡지 지면 목업",
+   "cx": 234,
+   "cy": 88.5,
+   "w": 354,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t220/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 44,
+    "color": "#1d1a17"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t220",
+    "key": "잡지 지면 목업"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "천천히",
+   "cx": 310.5,
+   "cy": 591.5,
+   "w": 469,
+   "h": 171,
+   "cut": "@root/workspace/layer/lettering/t220/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 211.9,
+    "color": "#1d1a17"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t220",
+    "key": "천천히"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "만들기",
+   "cx": 310.5,
+   "cy": 771.5,
+   "w": 469,
+   "h": 171,
+   "cut": "@root/workspace/layer/lettering/t220/cut-01.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 211.9,
+    "color": "#1d1a17"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t220",
+    "key": "만들기"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

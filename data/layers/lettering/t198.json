@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t198",
+  "template": "t198-engraved-ad",
+  "name": "흑백 판화 그림 + 굵은 손글씨 광고"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t198/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "안전한 충전",
+   "cx": 240.5,
+   "cy": 1317.5,
+   "w": 161,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t198/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#1c1c1c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t198",
+    "key": "안전한 충전"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "은행 정보 없이",
+   "cx": 599,
+   "cy": 1317.5,
+   "w": 198,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t198/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#1d1d1d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t198",
+    "key": "은행 정보 없이"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "예산 정하기",
+   "cx": 959.5,
+   "cy": 1318,
+   "w": 159,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t198/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#1d1d1d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t198",
+    "key": "예산 정하기"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "사용법 보기  →",
+   "cx": 598.5,
+   "cy": 1447.5,
+   "w": 261,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t198/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 38,
+    "color": "#e9e1d1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t198",
+    "key": "사용법 보기  →"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "선불 쇼핑",
+   "cx": 602,
+   "cy": 1176.5,
+   "w": 334,
+   "h": 107,
+   "cut": "@root/workspace/layer/lettering/t198/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 90,
+    "color": "#1d1d1d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t198",
+    "key": "선불 쇼핑"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "페이로",
+   "cx": 602,
+   "cy": 1029.5,
+   "w": 382,
+   "h": 151,
+   "cut": "@root/workspace/layer/lettering/t198/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 150,
+    "color": "#1c1c1c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t198",
+    "key": "페이로"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

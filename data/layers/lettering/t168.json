@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t168",
+  "template": "t168-box-wrap",
+  "name": "글자가 상자 두 면을 감싸는 원근"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t168/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "\"원근은 평평한 종이를 하나의 장소로 바꾼다: 깊이, 공간, 걸어갈 방향.\"",
+   "cx": 356,
+   "cy": 1528.5,
+   "w": 578,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t168/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 18,
+    "color": "#bababa"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "\"원근은 평평한 종이를 하나의 장소로 바꾼다: 깊이, 공간, 걸어갈 방향.\""
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "원근 / 1호",
+   "cx": 1090.5,
+   "cy": 67.5,
+   "w": 87,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t168/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 18,
+    "color": "#888888"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "원근 / 1호"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "언제나",
+   "cx": 609,
+   "cy": 553,
+   "w": 852,
+   "h": 306,
+   "cut": "@root/workspace/layer/lettering/t168/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#b5c22f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "언제나"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "한 걸음",
+   "cx": 608.5,
+   "cy": 685.5,
+   "w": 851,
+   "h": 307,
+   "cut": "@root/workspace/layer/lettering/t168/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#d4e333"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "한 걸음"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "더 멀리",
+   "cx": 551.5,
+   "cy": 1070.5,
+   "w": 967,
+   "h": 865,
+   "cut": "@root/workspace/layer/lettering/t168/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#d4e333"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "더 멀리"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "포기는",
+   "cx": 609,
+   "cy": 925,
+   "w": 852,
+   "h": 290,
+   "cut": "@root/workspace/layer/lettering/t168/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#b6c330"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "포기는"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "없다",
+   "cx": 609,
+   "cy": 1060,
+   "w": 852,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t168/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#b5c22f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "없다"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "끝까지",
+   "cx": 609,
+   "cy": 1177.5,
+   "w": 852,
+   "h": 331,
+   "cut": "@root/workspace/layer/lettering/t168/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#b5c230"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t168",
+    "key": "끝까지"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

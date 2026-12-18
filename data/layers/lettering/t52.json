@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t52",
+  "template": "lt-t52-infographic",
+  "name": "인포그래픽(큰 숫자·막대·도넛)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t52/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "소설",
+   "cx": 97.5,
+   "cy": 623,
+   "w": 61,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t52/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f2efe6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "소설"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "9권",
+   "cx": 802,
+   "cy": 622.5,
+   "w": 52,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t52/cut-12.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#f2efe6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "9권"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "에세이",
+   "cx": 111.5,
+   "cy": 703.5,
+   "w": 87,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t52/cut-13.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f1eee5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "에세이"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "6권",
+   "cx": 615.5,
+   "cy": 702.5,
+   "w": 51,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t52/cut-14.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#f2efe6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "6권"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "과학",
+   "cx": 98,
+   "cy": 783.5,
+   "w": 62,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t52/cut-15.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f3f0e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "과학"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "장르별로 읽은 책",
+   "cx": 183.5,
+   "cy": 552.5,
+   "w": 233,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t52/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#f3f0e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "장르별로 읽은 책"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "가장 많이 나온 말",
+   "cx": 188.5,
+   "cy": 1072.5,
+   "w": 243,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t52/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 30,
+    "color": "#f2efe6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "가장 많이 나온 말"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "한 해를 숫자로 돌아보기",
+   "cx": 239.5,
+   "cy": 194,
+   "w": 345,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t52/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fed065"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "한 해를 숫자로 돌아보기"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "\"다음엔 뭐 읽지?\"",
+   "cx": 203.5,
+   "cy": 1136,
+   "w": 273,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t52/cut-05.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 36,
+    "color": "#fcce63"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "\"다음엔 뭐 읽지?\""
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "\"이 문장 좋다\"",
+   "cx": 177,
+   "cy": 1206.5,
+   "w": 220,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t52/cut-06.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 36,
+    "color": "#07d39d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "\"이 문장 좋다\""
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "\"벌써 끝났어?\"",
+   "cx": 181.5,
+   "cy": 1276,
+   "w": 229,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t52/cut-07.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 36,
+    "color": "#ec456d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "\"벌써 끝났어?\""
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "24권",
+   "cx": 898.5,
+   "cy": 1216,
+   "w": 105,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t52/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 50,
+    "color": "#f3f0e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "24권"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "우리 책모임 2027",
+   "cx": 322,
+   "cy": 119,
+   "w": 504,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t52/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 70,
+    "color": "#f3f0e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "우리 책모임 2027"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "24",
+   "cx": 145.5,
+   "cy": 372.5,
+   "w": 151,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t52/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 150,
+    "color": "#ffd166"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "24"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "48",
+   "cx": 503,
+   "cy": 372.5,
+   "w": 152,
+   "h": 139,
+   "cut": "@root/workspace/layer/lettering/t52/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 150,
+    "color": "#06d59f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "48"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "312",
+   "cx": 889.5,
+   "cy": 373,
+   "w": 203,
+   "h": 138,
+   "cut": "@root/workspace/layer/lettering/t52/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 150,
+    "color": "#ee466e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t52",
+    "key": "312"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

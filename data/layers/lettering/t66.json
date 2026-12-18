@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t66",
+  "template": "lt-t66-longshadow",
+  "name": "긴 그림자(45도 납작 그림자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t66/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "10.1 — 10.15 · 동네 문구점 전 품목",
+   "cx": 357.5,
+   "cy": 1515,
+   "w": 559,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t66/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#fef6df"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t66",
+    "key": "10.1 — 10.15 · 동네 문구점 전 품목"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "최대",
+   "cx": 980.5,
+   "cy": 1247,
+   "w": 65,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t66/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 36,
+    "color": "#fef5de"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t66",
+    "key": "최대"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "40%",
+   "cx": 979,
+   "cy": 1319.5,
+   "w": 170,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t66/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 80,
+    "color": "#fef6df"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t66",
+    "key": "40%"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "가을",
+   "cx": 668,
+   "cy": 549.5,
+   "w": 1064,
+   "h": 647,
+   "cut": "@root/workspace/layer/lettering/t66/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 624,
+    "color": "#fcf4dd"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t66",
+    "key": "가을"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "세일",
+   "cx": 668,
+   "cy": 1089.5,
+   "w": 1064,
+   "h": 747,
+   "cut": "@root/workspace/layer/lettering/t66/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 624,
+    "color": "#fbcb4d"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t66",
+    "key": "세일"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

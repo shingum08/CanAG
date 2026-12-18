@@ -1,0 +1,75 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t188",
+  "template": "t188-mountain-behind",
+  "name": "산 뒤로 들어간 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t188/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "산악회 · 2027 겨울 등반",
+   "cx": 599.5,
+   "cy": 1477.5,
+   "w": 395,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t188/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t188",
+    "key": "산악회 · 2027 겨울 등반"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "더 높이",
+   "cx": 600,
+   "cy": 340,
+   "w": 1128,
+   "h": 448,
+   "cut": "@root/workspace/layer/lettering/t188/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 429,
+    "color": "#ffffff"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t188",
+    "key": "더 높이"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

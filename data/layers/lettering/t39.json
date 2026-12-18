@@ -1,0 +1,306 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t39",
+  "template": "lt-t39-swiss",
+  "name": "스위스 격자(거대 숫자·빨간 원·왼쪽 맞춤)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t39/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "01",
+   "cx": 709,
+   "cy": 1352,
+   "w": 26,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t39/cut-09.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 18,
+    "color": "#e6342f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "01"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "02",
+   "cx": 971.5,
+   "cy": 1352,
+   "w": 31,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t39/cut-10.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 18,
+    "color": "#e63530"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "02"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "03",
+   "cx": 711.5,
+   "cy": 1442,
+   "w": 31,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t39/cut-11.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 18,
+    "color": "#e5332e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "03"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "04",
+   "cx": 972.5,
+   "cy": 1442,
+   "w": 33,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t39/cut-12.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 18,
+    "color": "#e73530"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "04"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "Grid & Rhythm",
+   "cx": 775,
+   "cy": 1380,
+   "w": 158,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t39/cut-05.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 20,
+    "color": "#141414"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "Grid & Rhythm"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "The Neutral Letter",
+   "cx": 1053.5,
+   "cy": 1379,
+   "w": 195,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t39/cut-06.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 20,
+    "color": "#151515"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "The Neutral Letter"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "Asymmetric Balance",
+   "cx": 807,
+   "cy": 1470,
+   "w": 222,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t39/cut-07.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 20,
+    "color": "#181818"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "Asymmetric Balance"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Print to Screen",
+   "cx": 1037,
+   "cy": 1468.5,
+   "w": 160,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t39/cut-08.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 20,
+    "color": "#161616"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "Print to Screen"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "Lecture series on modern typography",
+   "cx": 314,
+   "cy": 1376,
+   "w": 432,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t39/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 22,
+    "color": "#1b1b1a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "Lecture series on modern typography"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Thursdays 19:00\nDesign Library 3F",
+   "cx": 195.5,
+   "cy": 1429,
+   "w": 199,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t39/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W400",
+    "fontSize": 22,
+    "color": "#4a4948"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "Thursdays 19:00\nDesign Library 3F"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "TYPE",
+   "cx": 303.5,
+   "cy": 1093.5,
+   "w": 415,
+   "h": 113,
+   "cut": "@root/workspace/layer/lettering/t39/cut-01.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 150,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "TYPE"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "TALKS",
+   "cx": 358,
+   "cy": 1243.5,
+   "w": 524,
+   "h": 119,
+   "cut": "@root/workspace/layer/lettering/t39/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 150,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "TALKS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "27",
+   "cx": 540.5,
+   "cy": 539.5,
+   "w": 907,
+   "h": 631,
+   "cut": "@root/workspace/layer/lettering/t39/cut-00.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 988,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t39",
+    "key": "27"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t209",
+  "template": "t209-mode-cover",
+  "name": "잡지 표지: 큰 세리프 제목 앞 모델"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t209/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "12호  겨울호",
+   "cx": 413.5,
+   "cy": 446.5,
+   "w": 711,
+   "h": 107,
+   "cut": "@root/workspace/layer/lettering/t209/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#1b1613"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "12호  겨울호"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "24쪽",
+   "cx": 413,
+   "cy": 857.5,
+   "w": 712,
+   "h": 929,
+   "cut": "@root/workspace/layer/lettering/t209/cut-07.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 28,
+    "color": "#201b19"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "24쪽"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "58쪽",
+   "cx": 752.5,
+   "cy": 717.5,
+   "w": 783,
+   "h": 649,
+   "cut": "@root/workspace/layer/lettering/t209/cut-08.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 28,
+    "color": "#241f1c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "58쪽"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "아틀리에 노르",
+   "cx": 623.5,
+   "cy": 982.5,
+   "w": 291,
+   "h": 1149,
+   "cut": "@root/workspace/layer/lettering/t209/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#1b1613"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "아틀리에 노르"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "긴 코트의",
+   "cx": 413.5,
+   "cy": 809.5,
+   "w": 711,
+   "h": 833,
+   "cut": "@root/workspace/layer/lettering/t209/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#1c1714"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "긴 코트의"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "귀환",
+   "cx": 413.5,
+   "cy": 838,
+   "w": 711,
+   "h": 890,
+   "cut": "@root/workspace/layer/lettering/t209/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#1c1714"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "귀환"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "시끄러운 날의",
+   "cx": 750.5,
+   "cy": 661.5,
+   "w": 779,
+   "h": 571,
+   "cut": "@root/workspace/layer/lettering/t209/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#1b1613"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "시끄러운 날의"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "조용한 색",
+   "cx": 750.5,
+   "cy": 697.5,
+   "w": 779,
+   "h": 609,
+   "cut": "@root/workspace/layer/lettering/t209/cut-04.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 44,
+    "color": "#1c1714"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "조용한 색"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "모드",
+   "cx": 600,
+   "cy": 249.5,
+   "w": 1128,
+   "h": 387,
+   "cut": "@root/workspace/layer/lettering/t209/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 494,
+    "color": "#1a1512"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t209",
+    "key": "모드"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

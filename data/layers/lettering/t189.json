@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t189",
+  "template": "t189-ufo-retro",
+  "name": "두 색 UFO 레트로 콜라주"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t189/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "여섯 편의 라디오 드라마",
+   "cx": 601,
+   "cy": 1488,
+   "w": 398,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t189/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#f0a459"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t189",
+    "key": "여섯 편의 라디오 드라마"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "해질녘의",
+   "cx": 600,
+   "cy": 169.5,
+   "w": 1028,
+   "h": 207,
+   "cut": "@root/workspace/layer/lettering/t189/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 260,
+    "color": "#f5e6c7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t189",
+    "key": "해질녘의"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "방문자",
+   "cx": 600,
+   "cy": 379.5,
+   "w": 1028,
+   "h": 207,
+   "cut": "@root/workspace/layer/lettering/t189/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 260,
+    "color": "#f5e6c7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t189",
+    "key": "방문자"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

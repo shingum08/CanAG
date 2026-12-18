@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t43",
+  "template": "lt-t43-repeat",
+  "name": "반복 줄(속 빈 글자·찬 글자 번갈아)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t43/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "LISTENING BAR",
+   "cx": 985,
+   "cy": 725.5,
+   "w": 236,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t43/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 28,
+    "color": "#0e0e0e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t43",
+    "key": "LISTENING BAR"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "MORE",
+   "cx": 600,
+   "cy": 337.5,
+   "w": 1200,
+   "h": 667,
+   "cut": "@root/workspace/layer/lettering/t43/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 275.6,
+    "color": "#f2f2f2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t43",
+    "key": "MORE"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "MUSIC",
+   "cx": 600,
+   "cy": 782,
+   "w": 1200,
+   "h": 220,
+   "cut": "@root/workspace/layer/lettering/t43/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 275.6,
+    "color": "#fe3a1e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t43",
+    "key": "MUSIC"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "LESS",
+   "cx": 600,
+   "cy": 1114.5,
+   "w": 1200,
+   "h": 445,
+   "cut": "@root/workspace/layer/lettering/t43/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 275.6,
+    "color": "#f2f2f2"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t43",
+    "key": "LESS"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "NOISE",
+   "cx": 600,
+   "cy": 1448,
+   "w": 1200,
+   "h": 220,
+   "cut": "@root/workspace/layer/lettering/t43/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 275.6,
+    "color": "#f1f1f1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t43",
+    "key": "NOISE"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

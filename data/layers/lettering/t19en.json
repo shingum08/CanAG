@@ -1,0 +1,516 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t19en",
+  "template": "lt-t19-list-planets",
+  "name": "목록 + 행성 구슬 + 행성 지평선"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t19en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "SHOW",
+   "cx": 144,
+   "cy": 408,
+   "w": 56,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-20.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 13,
+    "color": "#73717d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "SHOW"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "RUNTIME",
+   "cx": 519,
+   "cy": 408,
+   "w": 86,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-21.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 13,
+    "color": "#83818d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "RUNTIME"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "SEATS",
+   "cx": 867.5,
+   "cy": 408,
+   "w": 63,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-22.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 13,
+    "color": "#7c7a86"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "SEATS"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "BODY",
+   "cx": 84.5,
+   "cy": 509,
+   "w": 57,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-17.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 14,
+    "color": "#82818e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "BODY"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "DIAMETER",
+   "cx": 1091.5,
+   "cy": 509,
+   "w": 103,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-18.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 14,
+    "color": "#858492"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "DIAMETER"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "CITY PLANETARIUM · DOME THEATRE",
+   "cx": 599.5,
+   "cy": 1555,
+   "w": 369,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-19.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 14,
+    "color": "#322418"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "CITY PLANETARIUM · DOME THEATRE"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "CITY PLANETARIUM PRESENTS",
+   "cx": 600,
+   "cy": 77.5,
+   "w": 430,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-16.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 17,
+    "color": "#888795"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "CITY PLANETARIUM PRESENTS"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "MARCH 2027",
+   "cx": 181.5,
+   "cy": 435.5,
+   "w": 129,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-13.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 18,
+    "color": "#b8b3aa"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "MARCH 2027"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "40 MIN",
+   "cx": 513.5,
+   "cy": 435.5,
+   "w": 75,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-14.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 18,
+    "color": "#c2bbb1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "40 MIN"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "DOME THEATRE",
+   "cx": 913,
+   "cy": 435.5,
+   "w": 154,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-15.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 18,
+    "color": "#c1bbb1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "DOME THEATRE"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "Four great moons circle the largest planet of our solar system.\nGanymede is even larger than the planet Mercury.\nSit back and cross the dark in forty minutes.",
+   "cx": 601,
+   "cy": 1386.5,
+   "w": 638,
+   "h": 89,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-12.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400.ttf",
+    "fontSize": 21,
+    "color": "#4b3929"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "Four great moons circle the largest planet of our solar system.\nGanymede is even larger than the planet Mercury.\nSit back and cross the dark in forty minutes."
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "NIGHTS  ·  A PLANETARIUM SHOW",
+   "cx": 601,
+   "cy": 339.5,
+   "w": 606,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-11.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W400",
+    "fontSize": 24,
+    "color": "#df9655"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "NIGHTS  ·  A PLANETARIUM SHOW"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "142,984 KM",
+   "cx": 917,
+   "cy": 611.5,
+   "w": 446,
+   "h": 55,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-10.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 52,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "142,984 KM"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "5,268 KM",
+   "cx": 927,
+   "cy": 730.5,
+   "w": 424,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-06.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "5,268 KM"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "4,821 KM",
+   "cx": 924,
+   "cy": 848.5,
+   "w": 428,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-07.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "4,821 KM"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "3,643 KM",
+   "cx": 924,
+   "cy": 966.5,
+   "w": 428,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-08.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "3,643 KM"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "3,122 KM",
+   "cx": 926.5,
+   "cy": 1084.5,
+   "w": 425,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-09.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 64,
+    "color": "#ebe4d7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "3,122 KM"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "GANYMEDE",
+   "cx": 359.5,
+   "cy": 727,
+   "w": 599,
+   "h": 62,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-05.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 70,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "GANYMEDE"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "JUPITER",
+   "cx": 291,
+   "cy": 610,
+   "w": 462,
+   "h": 68,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-01.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "JUPITER"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "CALLISTO",
+   "cx": 334.5,
+   "cy": 845.5,
+   "w": 549,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-02.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "CALLISTO"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "IO",
+   "cx": 113,
+   "cy": 963.5,
+   "w": 100,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-03.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe5d9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "IO"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "EUROPA",
+   "cx": 294,
+   "cy": 1081.5,
+   "w": 462,
+   "h": 69,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-04.png",
+   "style": {
+    "fontFile": "Michroma-Regular",
+    "fontSize": 78,
+    "color": "#ebe4d7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "EUROPA"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "JOVIAN",
+   "cx": 600,
+   "cy": 713,
+   "w": 1028,
+   "h": 1214,
+   "cut": "@root/workspace/layer/lettering/t19en/cut-00.png",
+   "style": {
+    "fontFile": "Orbitron-W900",
+    "fontSize": 247,
+    "color": "#ebe5d9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19en",
+    "key": "JOVIAN"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

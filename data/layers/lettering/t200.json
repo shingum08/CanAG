@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t200",
+  "template": "t200-polish-sale",
+  "name": "노을 물 위 병 + 세일"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t200/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "루마 네일",
+   "cx": 599.5,
+   "cy": 78.5,
+   "w": 157,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t200/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fef3e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t200",
+    "key": "루마 네일"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "구경하기",
+   "cx": 598.5,
+   "cy": 1413,
+   "w": 123,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t200/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#212120"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t200",
+    "key": "구경하기"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "15% off",
+   "cx": 598.5,
+   "cy": 1243.5,
+   "w": 405,
+   "h": 101,
+   "cut": "@root/workspace/layer/lettering/t200/cut-02.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 120,
+    "color": "#e3fe5a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t200",
+    "key": "15% off"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "반짝",
+   "cx": 602.5,
+   "cy": 220,
+   "w": 327,
+   "h": 170,
+   "cut": "@root/workspace/layer/lettering/t200/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 170,
+    "color": "#fff4e8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t200",
+    "key": "반짝"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "주간",
+   "cx": 601,
+   "cy": 390.5,
+   "w": 330,
+   "h": 171,
+   "cut": "@root/workspace/layer/lettering/t200/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 170,
+    "color": "#fef3e7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t200",
+    "key": "주간"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

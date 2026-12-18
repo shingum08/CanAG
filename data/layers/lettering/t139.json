@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t139",
+  "template": "t139-giant-slip",
+  "name": "거대 글자 + 띠 + 종이 쪽지"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t139/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "가을 / 겨울 2026",
+   "cx": 142.5,
+   "cy": 1570,
+   "w": 171,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t139/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "가을 / 겨울 2026"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "동네상점.kr",
+   "cx": 1081.5,
+   "cy": 1569,
+   "w": 125,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t139/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "동네상점.kr"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "UP TO",
+   "cx": 271,
+   "cy": 981.5,
+   "w": 90,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t139/cut-07.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 40,
+    "color": "#141012"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "UP TO"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "한 해 동안 사랑받은 물건을 한 번에",
+   "cx": 598.5,
+   "cy": 582.5,
+   "w": 681,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t139/cut-05.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 44,
+    "color": "#f0f0f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "한 해 동안 사랑받은 물건을 한 번에"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "12.20 — 12.31",
+   "cx": 928.5,
+   "cy": 964,
+   "w": 227,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t139/cut-06.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 44,
+    "color": "#141012"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "12.20 — 12.31"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "할인",
+   "cx": 708.5,
+   "cy": 1008,
+   "w": 137,
+   "h": 76,
+   "cut": "@root/workspace/layer/lettering/t139/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 80,
+    "color": "#141012"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "할인"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "40%",
+   "cx": 487.5,
+   "cy": 1031,
+   "w": 311,
+   "h": 150,
+   "cut": "@root/workspace/layer/lettering/t139/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 150,
+    "color": "#141012"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "40%"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "연말",
+   "cx": 600,
+   "cy": 275,
+   "w": 1148,
+   "h": 478,
+   "cut": "@root/workspace/layer/lettering/t139/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 611,
+    "color": "#c71e2b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "연말"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "대방",
+   "cx": 600,
+   "cy": 813,
+   "w": 1148,
+   "h": 354,
+   "cut": "@root/workspace/layer/lettering/t139/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 611,
+    "color": "#c71e2b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "대방"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "출",
+   "cx": 600,
+   "cy": 1286.5,
+   "w": 1148,
+   "h": 455,
+   "cut": "@root/workspace/layer/lettering/t139/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 611,
+    "color": "#c71d2a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t139",
+    "key": "출"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

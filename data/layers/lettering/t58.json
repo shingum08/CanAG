@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t58",
+  "template": "lt-t58-wave-text",
+  "name": "물결 위 글자 여러 줄"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t58/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "BEGINNER CLASSES DAILY · YANGYANG BEACH · BOARDS INCLUDED",
+   "cx": 600.5,
+   "cy": 1555.5,
+   "w": 935,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t58/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 22,
+    "color": "#fcf8de"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t58",
+    "key": "BEGINNER CLASSES DAILY · YANGYANG BEACH · BOARDS INCLUDED"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "ride the wave · catch the swell · ride the wave · catch the swell · ride the wave · catch the swell · ",
+   "cx": 600,
+   "cy": 1000.5,
+   "w": 1200,
+   "h": 983,
+   "cut": "@root/workspace/layer/lettering/t58/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 24,
+    "color": "#edcf8c"
+   },
+   "kind": "path_text",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t58",
+    "key": "ride the wave · catch the swell · ride the wave · catch the swell · ride the wave · catch the swell · "
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "SCHOOL",
+   "cx": 600,
+   "cy": 430,
+   "w": 1088,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t58/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 260,
+    "color": "#fed066"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t58",
+    "key": "SCHOOL"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "SURF",
+   "cx": 600,
+   "cy": 209.5,
+   "w": 1088,
+   "h": 307,
+   "cut": "@root/workspace/layer/lettering/t58/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 390,
+    "color": "#fdf9df"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t58",
+    "key": "SURF"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t16v",
+  "template": "lt-t16-maze-letters",
+  "name": "미로 글자(칸 위 선으로 짠 글자 + 끊긴 틈 + 속줄)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t16v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "RETRO ARCADE NIGHT / 1 COIN = 1 LIFE",
+   "cx": 965,
+   "cy": 1567.5,
+   "w": 256,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-07.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 14,
+    "color": "#261f21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "RETRO ARCADE NIGHT / 1 COIN = 1 LIFE"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "ARCADE",
+   "cx": 95.5,
+   "cy": 734.5,
+   "w": 79,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-04.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#6b8676"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "ARCADE"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "DATE",
+   "cx": 442.5,
+   "cy": 734.5,
+   "w": 53,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-05.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#6c8677"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "DATE"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "PLACE",
+   "cx": 808.5,
+   "cy": 734.5,
+   "w": 63,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-06.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#6b8676"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "PLACE"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "//  MAZE LETTER / NO.08",
+   "cx": 212,
+   "cy": 64,
+   "w": 314,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-03.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 18,
+    "color": "#fc3b6c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "//  MAZE LETTER / NO.08"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "RETRO NIGHT",
+   "cx": 135,
+   "cy": 765,
+   "w": 154,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-00.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 24,
+    "color": "#e7ecf1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "RETRO NIGHT"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "APR 01 2027",
+   "cx": 490,
+   "cy": 765,
+   "w": 148,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-01.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 24,
+    "color": "#e6ebf0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "APR 01 2027"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "HONGDAE B1",
+   "cx": 851,
+   "cy": 765,
+   "w": 146,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t16v/cut-02.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 24,
+    "color": "#e6ebf0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t16v",
+    "key": "HONGDAE B1"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t155",
+  "template": "t155-card-pile",
+  "name": "흩어진 명함 더미"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t155/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "노을비",
+   "cx": 527.5,
+   "cy": 611.5,
+   "w": 999,
+   "h": 1209,
+   "cut": "@root/workspace/layer/lettering/t155/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Bold.ttf",
+    "fontSize": 20,
+    "color": "#e59fad"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t155",
+    "key": "노을비"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "아트 디렉터",
+   "cx": 530.5,
+   "cy": 648.5,
+   "w": 1033,
+   "h": 1235,
+   "cut": "@root/workspace/layer/lettering/t155/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold.ttf",
+    "fontSize": 20,
+    "color": "#e39faa"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t155",
+    "key": "아트 디렉터"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "010-0000-1234 / 말랑.kr",
+   "cx": 568,
+   "cy": 710,
+   "w": 1136,
+   "h": 1308,
+   "cut": "@root/workspace/layer/lettering/t155/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold.ttf",
+    "fontSize": 20,
+    "color": "#e29ea9"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t155",
+    "key": "010-0000-1234 / 말랑.kr"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "스튜디오 말랑",
+   "cx": 614,
+   "cy": 819.5,
+   "w": 1172,
+   "h": 1531,
+   "cut": "@root/workspace/layer/lettering/t155/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular.ttf",
+    "fontSize": 64,
+    "color": "#ec899c"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t155",
+    "key": "스튜디오 말랑"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t217",
+  "template": "t217-arcade-neon",
+  "name": "아케이드 도시 + 네온 픽셀 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t217/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "픽셀 피어 오락실, 3번 부두",
+   "cx": 601,
+   "cy": 1478.5,
+   "w": 386,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t217/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 32,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t217",
+    "key": "픽셀 피어 오락실, 3번 부두"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "무료 플레이 · 금 밤 8시",
+   "cx": 598,
+   "cy": 1391.5,
+   "w": 498,
+   "h": 55,
+   "cut": "@root/workspace/layer/lettering/t217/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 48,
+    "color": "#35effe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t217",
+    "key": "무료 플레이 · 금 밤 8시"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "게임의",
+   "cx": 608,
+   "cy": 149.5,
+   "w": 1090,
+   "h": 241,
+   "cut": "@root/workspace/layer/lettering/t217/cut-00.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 208,
+    "color": "#7f2492"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t217",
+    "key": "게임의"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "밤",
+   "cx": 595,
+   "cy": 341,
+   "w": 502,
+   "h": 242,
+   "cut": "@root/workspace/layer/lettering/t217/cut-01.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 208,
+    "color": "#9831b0"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t217",
+    "key": "밤"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

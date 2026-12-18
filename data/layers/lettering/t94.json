@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t94",
+  "template": "lt-t94-wall-label",
+  "name": "전시 벽 안내판(넓은 여백)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t94/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "제3전시실",
+   "cx": 955,
+   "cy": 1217,
+   "w": 98,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t94/cut-04.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 22,
+    "color": "#6a6a6a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t94",
+    "key": "제3전시실"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "사진 · 76 × 76 cm",
+   "cx": 913,
+   "cy": 1257.5,
+   "w": 182,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t94/cut-05.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 22,
+    "color": "#7f7f7e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t94",
+    "key": "사진 · 76 × 76 cm"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "버려질 종이를 한 장씩 펴서 다시 찍었다. 주름 하나하나가 그날의 손을 기억한다.",
+   "cx": 471.5,
+   "cy": 1371.5,
+   "w": 549,
+   "h": 75,
+   "cut": "@root/workspace/layer/lettering/t94/cut-02.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 26,
+    "color": "#666665"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t94",
+    "key": "버려질 종이를 한 장씩 펴서 다시 찍었다. 주름 하나하나가 그날의 손을 기억한다."
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "작은 것들의 미술관 — 2027 봄 기획전",
+   "cx": 599.5,
+   "cy": 122,
+   "w": 423,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t94/cut-03.png",
+   "style": {
+    "fontFile": "GowunBatang-Bold",
+    "fontSize": 26,
+    "color": "#353535"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t94",
+    "key": "작은 것들의 미술관 — 2027 봄 기획전"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "종이, 빛, 손의 흔적 · 2027",
+   "cx": 355.5,
+   "cy": 1292,
+   "w": 317,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t94/cut-01.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 28,
+    "color": "#80807f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t94",
+    "key": "종이, 빛, 손의 흔적 · 2027"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "구겨진 파랑",
+   "cx": 323.5,
+   "cy": 1238,
+   "w": 255,
+   "h": 56,
+   "cut": "@root/workspace/layer/lettering/t94/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 48,
+    "color": "#232323"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t94",
+    "key": "구겨진 파랑"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

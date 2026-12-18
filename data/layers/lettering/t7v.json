@@ -1,0 +1,75 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t7v",
+  "template": "lt-t7-letter-colors-torn",
+  "name": "글자마다 색 + 찢은 종이 띠"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t7v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "SILENT DISCO · 06.12 · 한강 반포 달빛광장",
+   "cx": 236.5,
+   "cy": 1581,
+   "w": 419,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t7v/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 22,
+    "color": "#efe8d8"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t7v",
+    "key": "SILENT DISCO · 06.12 · 한강 반포 달빛광장"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "LIKE",
+   "cx": 600,
+   "cy": 660,
+   "w": 1200,
+   "h": 388,
+   "cut": "@root/workspace/layer/lettering/t7v/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 494,
+    "color": "#0d0d0d"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t7v",
+    "key": "LIKE"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

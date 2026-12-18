@@ -1,0 +1,432 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t14en",
+  "template": "lt-t14-deco-gold",
+  "name": "아르데코 금빛 격자(칸마다 다른 글꼴)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t14en/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "SEASON'S",
+   "style": {
+    "fontFile": "Limelight-Regular",
+    "fontSize": 182
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "SEASON'S"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "GREETINGS",
+   "style": {
+    "fontFile": "Limelight-Regular",
+    "fontSize": 182
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "GREETINGS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "Merry",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "Merry"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "WARM WISHES",
+   "style": {
+    "fontFile": "Marcellus-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "WARM WISHES"
+   },
+   "placed": false
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "Joy",
+   "style": {
+    "fontFile": "Italiana-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "Joy"
+   },
+   "placed": false
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "PEACE",
+   "style": {
+    "fontFile": "CinzelDecorative-Bold",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "PEACE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "Starlight",
+   "style": {
+    "fontFile": "PinyonScript-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "Starlight"
+   },
+   "placed": false
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "HOME",
+   "style": {
+    "fontFile": "Limelight-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "HOME"
+   },
+   "placed": false
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Glow",
+   "style": {
+    "fontFile": "DMSerifDisplay-Italic",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "Glow"
+   },
+   "placed": false
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "TOGETHER",
+   "style": {
+    "fontFile": "PoiretOne-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "TOGETHER"
+   },
+   "placed": false
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Snowfall",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "Snowfall"
+   },
+   "placed": false
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "BELIEVE",
+   "style": {
+    "fontFile": "Marcellus-Regular",
+    "fontSize": 132.6
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "BELIEVE"
+   },
+   "placed": false
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "SEND A CARD",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 26
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "SEND A CARD"
+   },
+   "placed": false
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "BEST WISHES FOR 2027",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 24
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "BEST WISHES FOR 2027"
+   },
+   "placed": false
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "HOLIDAY CARD COLLECTION · 10 DESIGNS",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Regular.ttf",
+    "fontSize": 16
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "HOLIDAY CARD COLLECTION · 10 DESIGNS"
+   },
+   "placed": false
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "01",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "01"
+   },
+   "placed": false
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "02",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "02"
+   },
+   "placed": false
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "03",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "03"
+   },
+   "placed": false
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "04",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "04"
+   },
+   "placed": false
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "05",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "05"
+   },
+   "placed": false
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "06",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "06"
+   },
+   "placed": false
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "07",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "07"
+   },
+   "placed": false
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "08",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "08"
+   },
+   "placed": false
+  },
+  {
+   "id": "T23",
+   "type": "text",
+   "text": "09",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "09"
+   },
+   "placed": false
+  },
+  {
+   "id": "T24",
+   "type": "text",
+   "text": "10",
+   "style": {
+    "fontFile": "Marcellus-Regular.ttf",
+    "fontSize": 15
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t14en",
+    "key": "10"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

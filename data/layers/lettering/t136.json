@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t136",
+  "template": "t136-corridor",
+  "name": "접힌 복도 글자(소실점 복도 벽)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t136/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "변하는 것만 변하지 않아요",
+   "cx": 1010,
+   "cy": 1561,
+   "w": 308,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t136/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 24,
+    "color": "#151311"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t136",
+    "key": "변하는 것만 변하지 않아요"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "멈추지",
+   "cx": 605,
+   "cy": 393,
+   "w": 970,
+   "h": 704,
+   "cut": "@root/workspace/layer/lettering/t136/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 258,
+    "color": "#141210"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t136",
+    "key": "멈추지"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "않기",
+   "cx": 612.5,
+   "cy": 1113.5,
+   "w": 795,
+   "h": 677,
+   "cut": "@root/workspace/layer/lettering/t136/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 258,
+    "color": "#141210"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t136",
+    "key": "않기"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "계속",
+   "cx": 603,
+   "cy": 600,
+   "w": 362,
+   "h": 326,
+   "cut": "@root/workspace/layer/lettering/t136/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 258,
+    "color": "#141210"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t136",
+    "key": "계속"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "가기",
+   "cx": 631.5,
+   "cy": 891.5,
+   "w": 303,
+   "h": 267,
+   "cut": "@root/workspace/layer/lettering/t136/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 258,
+    "color": "#141210"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t136",
+    "key": "가기"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

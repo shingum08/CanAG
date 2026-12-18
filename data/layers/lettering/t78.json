@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t78",
+  "template": "lt-t78-recipe",
+  "name": "레시피 카드(사진·재료·순서 번호)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t78/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "1인분 · 약불 · 쉬움",
+   "cx": 984.5,
+   "cy": 573,
+   "w": 237,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t78/cut-11.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#da7807"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "1인분 · 약불 · 쉬움"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "1",
+   "cx": 584.5,
+   "cy": 790,
+   "w": 17,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t78/cut-12.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#fdf6ec"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "1"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "2",
+   "cx": 585,
+   "cy": 856,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t78/cut-13.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#fef7ed"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "2"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "3",
+   "cx": 585,
+   "cy": 922,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t78/cut-14.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#fef7ed"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "3"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "4",
+   "cx": 585,
+   "cy": 988,
+   "w": 22,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t78/cut-15.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 28,
+    "color": "#fdf6ec"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "4"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "버터를 실온에 두어 부드럽게 해요.",
+   "cx": 842.5,
+   "cy": 793,
+   "w": 429,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t78/cut-07.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 30,
+    "color": "#544436"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "버터를 실온에 두어 부드럽게 해요."
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "식빵 한 면에 버터를 고루 발라요.",
+   "cx": 833.5,
+   "cy": 859.5,
+   "w": 413,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t78/cut-08.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 30,
+    "color": "#524234"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "식빵 한 면에 버터를 고루 발라요."
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "설탕과 시나몬을 솔솔 뿌려요.",
+   "cx": 813,
+   "cy": 925.5,
+   "w": 374,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t78/cut-09.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 30,
+    "color": "#524235"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "설탕과 시나몬을 솔솔 뿌려요."
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "마른 팬 약불에 버터 면이 아래로 가게 올려 노릇하게 구워요.",
+   "cx": 860.5,
+   "cy": 1012.5,
+   "w": 465,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t78/cut-10.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 30,
+    "color": "#524234"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "마른 팬 약불에 버터 면이 아래로 가게 올려 노릇하게 구워요."
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "식빵 2장",
+   "cx": 201,
+   "cy": 792,
+   "w": 128,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t78/cut-03.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 34,
+    "color": "#453527"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "식빵 2장"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "버터 20g",
+   "cx": 202,
+   "cy": 854.5,
+   "w": 128,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t78/cut-04.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 34,
+    "color": "#402f21"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "버터 20g"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "설탕 1큰술",
+   "cx": 216.5,
+   "cy": 915.5,
+   "w": 159,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t78/cut-05.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 34,
+    "color": "#4d3d30"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "설탕 1큰술"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "시나몬 가루 조금",
+   "cx": 259.5,
+   "cy": 978,
+   "w": 247,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t78/cut-06.png",
+   "style": {
+    "fontFile": "GowunDodum-Regular",
+    "fontSize": 34,
+    "color": "#453426"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "시나몬 가루 조금"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "재료",
+   "cx": 134,
+   "cy": 717.5,
+   "w": 74,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t78/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#d97706"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "재료"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "만드는 순서",
+   "cx": 649,
+   "cy": 716.5,
+   "w": 182,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t78/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 40,
+    "color": "#d97706"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "만드는 순서"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "5분 버터 토스트",
+   "cx": 323,
+   "cy": 565,
+   "w": 448,
+   "h": 64,
+   "cut": "@root/workspace/layer/lettering/t78/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 72,
+    "color": "#3d2c1e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t78",
+    "key": "5분 버터 토스트"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

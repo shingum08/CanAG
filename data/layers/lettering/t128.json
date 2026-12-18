@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t128",
+  "template": "t128-3d-tapes",
+  "name": "흰 입체 글자 + 노란 테이프"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t128/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "뒷골목에서 온 포스터들",
+   "cx": 600,
+   "cy": 1438,
+   "w": 330,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t128/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#f1f1f1"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "뒷골목에서 온 포스터들"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "도시 글자",
+   "cx": 330,
+   "cy": 228,
+   "w": 180,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t128/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "도시 글자"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "옆 골목",
+   "cx": 861.5,
+   "cy": 417.5,
+   "w": 133,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t128/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "옆 골목"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "날것 인쇄",
+   "cx": 293,
+   "cy": 717.5,
+   "w": 174,
+   "h": 85,
+   "cut": "@root/workspace/layer/lettering/t128/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "날것 인쇄"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "거리의 말",
+   "cx": 870.5,
+   "cy": 975,
+   "w": 175,
+   "h": 66,
+   "cut": "@root/workspace/layer/lettering/t128/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "거리의 말"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "붙인 포스터",
+   "cx": 329,
+   "cy": 1246.5,
+   "w": 218,
+   "h": 61,
+   "cut": "@root/workspace/layer/lettering/t128/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "붙인 포스터"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "골목",
+   "cx": 624,
+   "cy": 392.5,
+   "w": 876,
+   "h": 333,
+   "cut": "@root/workspace/layer/lettering/t128/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325,
+    "color": "#e9e9e9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "골목"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "간판",
+   "cx": 624.5,
+   "cy": 656.5,
+   "w": 877,
+   "h": 331,
+   "cut": "@root/workspace/layer/lettering/t128/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325,
+    "color": "#e4e4e4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "간판"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "소리",
+   "cx": 626.5,
+   "cy": 915.5,
+   "w": 881,
+   "h": 319,
+   "cut": "@root/workspace/layer/lettering/t128/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325,
+    "color": "#dfdfdf"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "소리"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "벽",
+   "cx": 626,
+   "cy": 1179.5,
+   "w": 658,
+   "h": 317,
+   "cut": "@root/workspace/layer/lettering/t128/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 325,
+    "color": "#dadada"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t128",
+    "key": "벽"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

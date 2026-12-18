@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t114",
+  "template": "t114-vortex",
+  "name": "부푼 빛 소용돌이(흰 앞면 + 깊이·위아래로 색이 바뀌는 옆면)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t114/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "한강 빛 축제",
+   "cx": 109,
+   "cy": 61.5,
+   "w": 106,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t114/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 20,
+    "color": "#2d2d42"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t114",
+    "key": "한강 빛 축제"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "7월 24일 — 27일 · 반포",
+   "cx": 1042.5,
+   "cy": 61.5,
+   "w": 203,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t114/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 20,
+    "color": "#2d2d42"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t114",
+    "key": "7월 24일 — 27일 · 반포"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "여름",
+   "cx": 599.5,
+   "cy": 783.5,
+   "w": 815,
+   "h": 261,
+   "cut": "@root/workspace/layer/lettering/t114/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 312,
+    "color": "#f2f8fe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t114",
+    "key": "여름"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "끝없는",
+   "cx": 600,
+   "cy": 527,
+   "w": 1136,
+   "h": 548,
+   "cut": "@root/workspace/layer/lettering/t114/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 468,
+    "color": "#f0f7fd"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t114",
+    "key": "끝없는"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "밤",
+   "cx": 598.5,
+   "cy": 1052.5,
+   "w": 407,
+   "h": 507,
+   "cut": "@root/workspace/layer/lettering/t114/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 468,
+    "color": "#f3f8fe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t114",
+    "key": "밤"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t45",
+  "template": "lt-t45-countdown",
+  "name": "거대 숫자 카운트다운(망점 그림자·요일 칸)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t45/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "FRI",
+   "cx": 130,
+   "cy": 1385.5,
+   "w": 50,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t45/cut-10.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "FRI"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "SAT",
+   "cx": 290.5,
+   "cy": 1386,
+   "w": 61,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t45/cut-11.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#131313"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "SAT"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "SUN",
+   "cx": 449.5,
+   "cy": 1386,
+   "w": 65,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t45/cut-12.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "SUN"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "MON",
+   "cx": 610,
+   "cy": 1386,
+   "w": 74,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t45/cut-13.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "MON"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "TUE",
+   "cx": 770,
+   "cy": 1386,
+   "w": 62,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t45/cut-14.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "TUE"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "WED",
+   "cx": 929.5,
+   "cy": 1385.5,
+   "w": 77,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t45/cut-15.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 26,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "WED"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "NEW SNEAKER DROP — 05.21 — 10AM KST",
+   "cx": 463,
+   "cy": 1282.5,
+   "w": 810,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t45/cut-09.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 36,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "NEW SNEAKER DROP — 05.21 — 10AM KST"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "LAUNCH IN SEVEN DAYS",
+   "cx": 344,
+   "cy": 115,
+   "w": 572,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t45/cut-01.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "LAUNCH IN SEVEN DAYS"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "15",
+   "cx": 130.5,
+   "cy": 1439.5,
+   "w": 41,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "15"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "16",
+   "cx": 290.5,
+   "cy": 1439.5,
+   "w": 41,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "16"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "17",
+   "cx": 450,
+   "cy": 1439.5,
+   "w": 40,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-04.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "17"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "18",
+   "cx": 610,
+   "cy": 1439.5,
+   "w": 40,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-05.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "18"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "19",
+   "cx": 770.5,
+   "cy": 1439.5,
+   "w": 41,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-06.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "19"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "20",
+   "cx": 930,
+   "cy": 1439.5,
+   "w": 46,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-07.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#111111"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "20"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "21",
+   "cx": 1091,
+   "cy": 1439.5,
+   "w": 40,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t45/cut-08.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 40,
+    "color": "#fef3e5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "21"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "D-7",
+   "cx": 615,
+   "cy": 675,
+   "w": 1158,
+   "h": 1038,
+   "cut": "@root/workspace/layer/lettering/t45/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 1300,
+    "color": "#fef3e5"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t45",
+    "key": "D-7"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

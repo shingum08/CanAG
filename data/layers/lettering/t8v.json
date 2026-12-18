@@ -1,0 +1,264 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t8v",
+  "template": "lt-t8-cropped-inverse",
+  "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t8v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "졸업 축하 파티",
+   "cx": 333,
+   "cy": 909.5,
+   "w": 94,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#855f14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "졸업 축하 파티"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "GRADUATION PARTY",
+   "cx": 363.5,
+   "cy": 927.5,
+   "w": 155,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#855f14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "GRADUATION PARTY"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "학교 앞 카페 2층",
+   "cx": 640,
+   "cy": 909.5,
+   "w": 108,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#845e14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "학교 앞 카페 2층"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "2F CAFE",
+   "cx": 619,
+   "cy": 927.5,
+   "w": 66,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-08.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#835d14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "2F CAFE"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "2.14 금 18:00",
+   "cx": 936.5,
+   "cy": 909.5,
+   "w": 101,
+   "h": 137,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-09.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#835c14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "2.14 금 18:00"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "FRI 6PM",
+   "cx": 919.5,
+   "cy": 927.5,
+   "w": 65,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-10.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 15,
+    "color": "#845e14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "FRI 6PM"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "2027 졸업 축하 파티 · 학교 앞 카페 2층 · 2.14 금 18:00",
+   "cx": 283,
+   "cy": 1581,
+   "w": 510,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold.ttf",
+    "fontSize": 22,
+    "color": "#111111"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "2027 졸업 축하 파티 · 학교 앞 카페 2층 · 2.14 금 18:00"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "CLASS 27",
+   "cx": 65,
+   "cy": 920,
+   "w": 130,
+   "h": 156,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 38,
+    "color": "#855f14"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "CLASS 27"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "졸업을 진심으로",
+   "cx": 520,
+   "cy": 570.5,
+   "w": 314,
+   "h": 117,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 101.4,
+    "color": "#0c0c0c"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "졸업을 진심으로"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "축하해",
+   "cx": 600,
+   "cy": 410,
+   "w": 1200,
+   "h": 368,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 468,
+    "color": "#feb11d"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "축하해"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "2027",
+   "cx": 600,
+   "cy": 1328,
+   "w": 1200,
+   "h": 544,
+   "cut": "@root/workspace/layer/lettering/t8v/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular.ttf",
+    "fontSize": 832,
+    "color": "#0b0b0b"
+   },
+   "kind": "text_mask",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t8v",
+    "key": "2027"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

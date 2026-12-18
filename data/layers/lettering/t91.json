@@ -1,0 +1,285 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t91",
+  "template": "lt-t91-typewriter",
+  "name": "타자기 편지(지운 줄·손글씨 서명)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t91/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "SINCE 2027",
+   "cx": 981,
+   "cy": 1327,
+   "w": 130,
+   "h": 26,
+   "cut": "@root/workspace/layer/lettering/t91/cut-11.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 22,
+    "color": "#c15248"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "SINCE 2027"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "Dear neighbor,",
+   "cx": 298.5,
+   "cy": 240,
+   "w": 323,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t91/cut-03.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "Dear neighbor,"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "We are opening a tiny reading room",
+   "cx": 520,
+   "cy": 380.5,
+   "w": 768,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t91/cut-04.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "We are opening a tiny reading room"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "on the corner of Elm Street.",
+   "cx": 441,
+   "cy": 446,
+   "w": 608,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t91/cut-05.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "on the corner of Elm Street."
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "There will be tea, quiet chairs,",
+   "cx": 481.5,
+   "cy": 589.5,
+   "w": 689,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t91/cut-06.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "There will be tea, quiet chairs,"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "and books you can borrow",
+   "cx": 413,
+   "cy": 660.5,
+   "w": 552,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t91/cut-07.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "and books you can borrow"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "without a library card.",
+   "cx": 394.5,
+   "cy": 730,
+   "w": 517,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t91/cut-08.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "without a library card."
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "Come by any evening after six.",
+   "cx": 469,
+   "cy": 870,
+   "w": 662,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t91/cut-09.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "Come by any evening after six."
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Warmly,",
+   "cx": 219.5,
+   "cy": 1100.5,
+   "w": 167,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t91/cut-10.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 42,
+    "color": "#2d2d2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "Warmly,"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "OPEN",
+   "cx": 980.5,
+   "cy": 1274.5,
+   "w": 113,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t91/cut-02.png",
+   "style": {
+    "fontFile": "SpecialElite-Regular",
+    "fontSize": 44,
+    "color": "#b4271f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "OPEN"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "small",
+   "cx": 947,
+   "cy": 380.5,
+   "w": 94,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t91/cut-01.png",
+   "style": {
+    "fontFile": "Caveat-W700",
+    "fontSize": 46,
+    "color": "#b4271f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "small"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "The Elm Street Readers",
+   "cx": 497.5,
+   "cy": 1205,
+   "w": 697,
+   "h": 74,
+   "cut": "@root/workspace/layer/lettering/t91/cut-00.png",
+   "style": {
+    "fontFile": "Caveat-W700",
+    "fontSize": 84,
+    "color": "#1f3a68"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t91",
+    "key": "The Elm Street Readers"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

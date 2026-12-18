@@ -1,0 +1,222 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t24ko",
+  "template": "lt-t24-type-tunnel",
+  "name": "글자 터널(겹겹 + 줌 번짐)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t24ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "별 보기 야간 산책",
+   "cx": 109.5,
+   "cy": 46,
+   "w": 145,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#e5def7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "별 보기 야간 산책"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "8월 12일 밤",
+   "cx": 1110.5,
+   "cy": 46,
+   "w": 109,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#e5def7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "8월 12일 밤"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "페르세우스자리 유성우",
+   "cx": 127,
+   "cy": 1558,
+   "w": 182,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-07.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#dbd5ed"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "페르세우스자리 유성우"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "천문대 앞 잔디밭",
+   "cx": 1095,
+   "cy": 1558,
+   "w": 140,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-08.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#e6dff8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "천문대 앞 잔디밭"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "끝없는",
+   "cx": 601,
+   "cy": 645,
+   "w": 474,
+   "h": 128,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-01.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 119.6,
+    "color": "#f2ecfa"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "끝없는"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "밤으로",
+   "cx": 599,
+   "cy": 749,
+   "w": 488,
+   "h": 130,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-02.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 119.6,
+    "color": "#f1ebf9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "밤으로"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "걸어",
+   "cx": 606.5,
+   "cy": 851,
+   "w": 393,
+   "h": 132,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-03.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 119.6,
+    "color": "#f1ecfa"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "걸어"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "들어가기",
+   "cx": 607.5,
+   "cy": 954.5,
+   "w": 489,
+   "h": 127,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-04.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 119.6,
+    "color": "#f2ecfa"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "들어가기"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "밤하늘",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "cut": "@root/workspace/layer/lettering/t24ko/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 676,
+    "color": "#1c3578"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24ko",
+    "key": "밤하늘"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

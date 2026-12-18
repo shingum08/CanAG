@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t119",
+  "template": "t119-opart-card",
+  "name": "옵아트 동심원 + 카드 무늬"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t119/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "보드게임의 밤 · 매주 목요일",
+   "cx": 599.5,
+   "cy": 1558.5,
+   "w": 277,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t119/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#9c1f2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t119",
+    "key": "보드게임의 밤 · 매주 목요일"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "가장 좋은\n패를 내요",
+   "cx": 256.5,
+   "cy": 73,
+   "w": 119,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t119/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 26,
+    "color": "#9c1e2b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t119",
+    "key": "가장 좋은\n패를 내요"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "♥",
+   "cx": 100.5,
+   "cy": 197.5,
+   "w": 59,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t119/cut-03.png",
+   "style": {
+    "fontFile": "NotoSansKR-W900",
+    "fontSize": 60,
+    "color": "#9b1d2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t119",
+    "key": "♥"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "A",
+   "cx": 87,
+   "cy": 98.5,
+   "w": 66,
+   "h": 67,
+   "cut": "@root/workspace/layer/lettering/t119/cut-02.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W900",
+    "fontSize": 80,
+    "color": "#9b1d2a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t119",
+    "key": "A"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "에이스",
+   "cx": 840,
+   "cy": 315,
+   "w": 568,
+   "h": 338,
+   "cut": "@root/workspace/layer/lettering/t119/cut-00.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 377,
+    "color": "#ebe2d7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t119",
+    "key": "에이스"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "카드",
+   "cx": 830,
+   "cy": 645,
+   "w": 588,
+   "h": 338,
+   "cut": "@root/workspace/layer/lettering/t119/cut-01.png",
+   "style": {
+    "fontFile": "NotoSerifKR-W900",
+    "fontSize": 377,
+    "color": "#eee9dd"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t119",
+    "key": "카드"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

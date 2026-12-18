@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t206",
+  "template": "t206-toy-robot",
+  "name": "장난감 로봇 + 속 빈 글자 벽"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t206/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "태엽 로봇과",
+   "cx": 770,
+   "cy": 944,
+   "w": 748,
+   "h": 1052,
+   "cut": "@root/workspace/layer/lettering/t206/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f3ebdc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t206",
+    "key": "태엽 로봇과"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "오래된 양철 친구들",
+   "cx": 770,
+   "cy": 964,
+   "w": 746,
+   "h": 1092,
+   "cut": "@root/workspace/layer/lettering/t206/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#f3ebdc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t206",
+    "key": "오래된 양철 친구들"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "12.20 토 · 오전 11시",
+   "cx": 270.5,
+   "cy": 1529.5,
+   "w": 423,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t206/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 46,
+    "color": "#fee8a7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t206",
+    "key": "12.20 토 · 오전 11시"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "팅커 장난감 장터",
+   "cx": 412,
+   "cy": 946.5,
+   "w": 706,
+   "h": 1057,
+   "cut": "@root/workspace/layer/lettering/t206/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t206",
+    "key": "팅커 장난감 장터"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "삐빅 뿌뽀",
+   "cx": 600,
+   "cy": 706,
+   "w": 1152,
+   "h": 1340,
+   "cut": "@root/workspace/layer/lettering/t206/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 169,
+    "color": "#e1493b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t206",
+    "key": "삐빅 뿌뽀"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

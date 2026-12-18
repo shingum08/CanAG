@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t24en",
+  "template": "lt-t24-type-tunnel",
+  "name": "글자 터널(겹겹 + 줌 번짐)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t24en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "AMBIENT MUSIC FESTIVAL",
+   "cx": 170.5,
+   "cy": 43.5,
+   "w": 269,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-04.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#ded7f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "AMBIENT MUSIC FESTIVAL"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "MAY 14–16",
+   "cx": 1105.5,
+   "cy": 46,
+   "w": 117,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#cfc8e3"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "MAY 14–16"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "3 NIGHTS · 12 ARTISTS",
+   "cx": 160,
+   "cy": 1558,
+   "w": 248,
+   "h": 18,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-SemiBold",
+    "fontSize": 15,
+    "color": "#c5bdd9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "3 NIGHTS · 12 ARTISTS"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "SEOUL FOREST STAGE",
+   "cx": 1052,
+   "cy": 1559.5,
+   "w": 224,
+   "h": 19,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-07.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 15,
+    "color": "#dad3ee"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "SEOUL FOREST STAGE"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "LOST",
+   "cx": 601.5,
+   "cy": 644,
+   "w": 485,
+   "h": 126,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-01.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 119.6,
+    "color": "#f3edfb"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "LOST"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "IN THE",
+   "cx": 602.5,
+   "cy": 748.5,
+   "w": 493,
+   "h": 133,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-02.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 119.6,
+    "color": "#f2ecfa"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "IN THE"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2027",
+   "cx": 604.5,
+   "cy": 953.5,
+   "w": 481,
+   "h": 129,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-03.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 119.6,
+    "color": "#f3edfb"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "2027"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "SOUND",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "cut": "@root/workspace/layer/lettering/t24en/cut-00.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 676,
+    "color": "#3c2283"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t24en",
+    "key": "SOUND"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

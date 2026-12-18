@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t132",
+  "template": "t132-display-italic",
+  "name": "굵은 둥근 글자와 기울인 세리프 번갈아"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t132/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "둥둥 소리의 밤 모임은 강가의 옛 인쇄소에서 한 달에 한 번 열리는 음반과 작은 밴드, 큰 스피커의 밤입니다.",
+   "cx": 542,
+   "cy": 1417.5,
+   "w": 972,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t132/cut-04.png",
+   "style": {
+    "fontFile": "GowunBatang-Regular",
+    "fontSize": 22,
+    "color": "#d9c318"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t132",
+    "key": "둥둥 소리의 밤 모임은 강가의 옛 인쇄소에서 한 달에 한 번 열리는 음반과 작은 밴드, 큰 스피커의 밤입니다."
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "소리의",
+   "cx": 642,
+   "cy": 570,
+   "w": 1116,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t132/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 390,
+    "color": "#fee719"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t132",
+    "key": "소리의"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "모임",
+   "cx": 543.5,
+   "cy": 1250,
+   "w": 1087,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t132/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 390,
+    "color": "#fee719"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t132",
+    "key": "모임"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "둥둥",
+   "cx": 600,
+   "cy": 229.5,
+   "w": 1128,
+   "h": 347,
+   "cut": "@root/workspace/layer/lettering/t132/cut-00.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 442,
+    "color": "#fee71a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t132",
+    "key": "둥둥"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "밤",
+   "cx": 599.5,
+   "cy": 909.5,
+   "w": 673,
+   "h": 347,
+   "cut": "@root/workspace/layer/lettering/t132/cut-01.png",
+   "style": {
+    "fontFile": "Jua-Regular",
+    "fontSize": 442,
+    "color": "#fee719"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t132",
+    "key": "밤"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

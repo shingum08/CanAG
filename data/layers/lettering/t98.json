@@ -1,0 +1,285 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t98",
+  "template": "lt-t98-checklist",
+  "name": "손그림 체크리스트"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t98/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "2박 3일 제주",
+   "cx": 1045.5,
+   "cy": 129,
+   "w": 157,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t98/cut-10.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 40,
+    "color": "#e97255"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "2박 3일 제주"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "렌터카 예약 번호 캡처해 두기 · 공항 가는 버스 첫차 6시 10분 · 숙소 체크인 오후 3시",
+   "cx": 587,
+   "cy": 1186.5,
+   "w": 902,
+   "h": 99,
+   "cut": "@root/workspace/layer/lettering/t98/cut-11.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 40,
+    "color": "#314f5b"
+   },
+   "kind": "para",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "렌터카 예약 번호 캡처해 두기 · 공항 가는 버스 첫차 6시 10분 · 숙소 체크인 오후 3시"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "잊지 말 것!",
+   "cx": 211.5,
+   "cy": 1091,
+   "w": 149,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t98/cut-09.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 44,
+    "color": "#e87153"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "잊지 말 것!"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "여권 대신 신분증",
+   "cx": 295.5,
+   "cy": 348,
+   "w": 217,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t98/cut-01.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#294956"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "여권 대신 신분증"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "충전기 · 보조배터리",
+   "cx": 849,
+   "cy": 350,
+   "w": 286,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t98/cut-02.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#294956"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "충전기 · 보조배터리"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "선크림",
+   "cx": 228.5,
+   "cy": 509,
+   "w": 85,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t98/cut-03.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#294956"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "선크림"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "수영복",
+   "cx": 748.5,
+   "cy": 509,
+   "w": 85,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t98/cut-04.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#2a4a56"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "수영복"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "가벼운 겉옷",
+   "cx": 264.5,
+   "cy": 668.5,
+   "w": 155,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t98/cut-05.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#294956"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "가벼운 겉옷"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "상비약",
+   "cx": 756.5,
+   "cy": 668,
+   "w": 101,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t98/cut-06.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#294956"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "상비약"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "우산",
+   "cx": 215.5,
+   "cy": 828,
+   "w": 57,
+   "h": 38,
+   "cut": "@root/workspace/layer/lettering/t98/cut-07.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#2a4a57"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "우산"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "엽서와 펜",
+   "cx": 780,
+   "cy": 829,
+   "w": 146,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t98/cut-08.png",
+   "style": {
+    "fontFile": "NanumPenScript-Regular",
+    "fontSize": 46,
+    "color": "#294956"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "엽서와 펜"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "여행 준비물",
+   "cx": 430,
+   "cy": 135,
+   "w": 708,
+   "h": 158,
+   "cut": "@root/workspace/layer/lettering/t98/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 195,
+    "color": "#264653"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t98",
+    "key": "여행 준비물"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

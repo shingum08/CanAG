@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t15v",
+  "template": "lt-t15-techno-modular",
+  "name": "테크노 조각 글자(칸으로 직접 짠 글자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t15v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "[ ROBOT ARENA · STUDENT ROBOT LEAGUE 2027 ]",
+   "cx": 953,
+   "cy": 1553,
+   "w": 378,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t15v/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 16,
+    "color": "#c9cacb"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15v",
+    "key": "[ ROBOT ARENA · STUDENT ROBOT LEAGUE 2027 ]"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "DATE\n2027.09.18",
+   "cx": 119,
+   "cy": 730.5,
+   "w": 106,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15v/cut-00.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0c1217"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15v",
+    "key": "DATE\n2027.09.18"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "PLACE\nKINTEX HALL 5",
+   "cx": 416,
+   "cy": 730.5,
+   "w": 138,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15v/cut-01.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0b1116"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15v",
+    "key": "PLACE\nKINTEX HALL 5"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "LEAGUE\nMINI SUMO",
+   "cx": 679.5,
+   "cy": 730.5,
+   "w": 105,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15v/cut-02.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0c1217"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15v",
+    "key": "LEAGUE\nMINI SUMO"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "ENTRY\n12,000 KRW",
+   "cx": 962.5,
+   "cy": 731.5,
+   "w": 113,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t15v/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0c1117"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15v",
+    "key": "ENTRY\n12,000 KRW"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

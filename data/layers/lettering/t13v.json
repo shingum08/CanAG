@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t13v",
+  "template": "lt-t13-urban",
+  "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t13v/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "eat the city",
+   "cx": 1107.5,
+   "cy": 1465.5,
+   "w": 99,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t13v/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 18,
+    "color": "#322e1e"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13v",
+    "key": "eat the city"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "LATE NIGHT FOOD TRUCKS / SEONGSU",
+   "cx": 249,
+   "cy": 327.5,
+   "w": 412,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t13v/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22,
+    "color": "#1d1d1c"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13v",
+    "key": "LATE NIGHT FOOD TRUCKS / SEONGSU"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "EVERY SATURDAY 8PM / RIVERSIDE LOT",
+   "cx": 257,
+   "cy": 1467.5,
+   "w": 428,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t13v/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22,
+    "color": "#1c1c1c"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13v",
+    "key": "EVERY SATURDAY 8PM / RIVERSIDE LOT"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "STREET",
+   "cx": 600,
+   "cy": 165,
+   "w": 1128,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t13v/cut-01.png",
+   "style": {
+    "fontFile": "DelaGothicOne-Regular.ttf",
+    "fontSize": 325,
+    "color": "#1b1b1b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13v",
+    "key": "STREET"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "EATS",
+   "cx": 600,
+   "cy": 1305,
+   "w": 1128,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t13v/cut-02.png",
+   "style": {
+    "fontFile": "DelaGothicOne-Regular.ttf",
+    "fontSize": 325,
+    "color": "#1b1b1b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13v",
+    "key": "EATS"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "late night",
+   "cx": 601.5,
+   "cy": 733,
+   "w": 1013,
+   "h": 406,
+   "cut": "@root/workspace/layer/lettering/t13v/cut-00.png",
+   "style": {
+    "fontFile": "SedgwickAveDisplay-Regular.ttf",
+    "fontSize": 429,
+    "color": "#1b1b1b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13v",
+    "key": "late night"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

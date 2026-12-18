@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t199",
+  "template": "t199-velvet-letter",
+  "name": "비단 봉투 뉴스레터"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t199/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "벨벳레터",
+   "cx": 600,
+   "cy": 69,
+   "w": 118,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t199/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 22,
+    "color": "#f9e8fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "벨벳레터"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "음악. 자신감. 약간의 혼돈.",
+   "cx": 599.5,
+   "cy": 828,
+   "w": 311,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t199/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#6b4b7b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "음악. 자신감. 약간의 혼돈."
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "소식지 받기",
+   "cx": 598,
+   "cy": 1467.5,
+   "w": 208,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t199/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 36,
+    "color": "#f9e8fd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "소식지 받기"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "달콤한 편지를",
+   "cx": 601,
+   "cy": 597.5,
+   "w": 318,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t199/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 52,
+    "color": "#3b1b4b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "달콤한 편지를"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "받은편지함으로",
+   "cx": 600,
+   "cy": 663.5,
+   "w": 352,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t199/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 52,
+    "color": "#3b1b4b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "받은편지함으로"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "보내 드려요.",
+   "cx": 598.5,
+   "cy": 729,
+   "w": 279,
+   "h": 58,
+   "cut": "@root/workspace/layer/lettering/t199/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 52,
+    "color": "#3b1b4b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "보내 드려요."
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "벨벳 편지",
+   "cx": 602,
+   "cy": 163.5,
+   "w": 484,
+   "h": 153,
+   "cut": "@root/workspace/layer/lettering/t199/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 110,
+    "color": "#fcf3fe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t199",
+    "key": "벨벳 편지"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

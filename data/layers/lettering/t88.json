@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t88",
+  "template": "lt-t88-8bit",
+  "name": "8비트 게임 화면"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t88/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "FRI 7PM · YOUTH CENTER",
+   "cx": 598.5,
+   "cy": 947.5,
+   "w": 665,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t88/cut-04.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 30,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t88",
+    "key": "FRI 7PM · YOUTH CENTER"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "RETRO CONSOLES",
+   "cx": 598,
+   "cy": 877.5,
+   "w": 508,
+   "h": 39,
+   "cut": "@root/workspace/layer/lettering/t88/cut-03.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 36,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t88",
+    "key": "RETRO CONSOLES"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "> PRESS START",
+   "cx": 600,
+   "cy": 1127.5,
+   "w": 518,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t88/cut-02.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 40,
+    "color": "#fbd000"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t88",
+    "key": "> PRESS START"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "GAME",
+   "cx": 592,
+   "cy": 511.5,
+   "w": 512,
+   "h": 123,
+   "cut": "@root/workspace/layer/lettering/t88/cut-00.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 130,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t88",
+    "key": "GAME"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "NIGHT",
+   "cx": 592,
+   "cy": 691.5,
+   "w": 642,
+   "h": 123,
+   "cut": "@root/workspace/layer/lettering/t88/cut-01.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 130,
+    "color": "#facf00"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t88",
+    "key": "NIGHT"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

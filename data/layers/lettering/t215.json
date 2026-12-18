@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t215",
+  "template": "t215-melt-psyche",
+  "name": "사이키델릭 바탕 + 검은 원 속 녹는 크롬 얼굴"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t215/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "밴드 셋 · 조명 쇼 · 밤 8시",
+   "cx": 599.5,
+   "cy": 1487.5,
+   "w": 375,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t215/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#feb2e5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t215",
+    "key": "밴드 셋 · 조명 쇼 · 밤 8시"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "사이키 나이트 · 1월 9일",
+   "cx": 598,
+   "cy": 1395.5,
+   "w": 604,
+   "h": 63,
+   "cut": "@root/workspace/layer/lettering/t215/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 56,
+    "color": "#fef3d5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t215",
+    "key": "사이키 나이트 · 1월 9일"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "녹는 꿈",
+   "cx": 600,
+   "cy": 155,
+   "w": 1128,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t215/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 299,
+    "color": "#fdf2d4"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t215",
+    "key": "녹는 꿈"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

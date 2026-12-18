@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t219",
+  "template": "t219-candy-puffy",
+  "name": "사탕 테두리 + 부푼 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t219/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "단 거 좋아하는 입만 가져오기",
+   "cx": 599.5,
+   "cy": 1203,
+   "w": 339,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t219/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#7b2b50"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t219",
+    "key": "단 거 좋아하는 입만 가져오기"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "미아의 일곱 번째 생일",
+   "cx": 600.5,
+   "cy": 416,
+   "w": 441,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t219/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#d81b72"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t219",
+    "key": "미아의 일곱 번째 생일"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "1월 10일 토 · 오후 2시",
+   "cx": 598.5,
+   "cy": 1136,
+   "w": 407,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t219/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 40,
+    "color": "#d81b72"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t219",
+    "key": "1월 10일 토 · 오후 2시"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "사탕",
+   "cx": 599.5,
+   "cy": 612.5,
+   "w": 845,
+   "h": 327,
+   "cut": "@root/workspace/layer/lettering/t219/cut-00.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 351,
+    "color": "#e65597"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t219",
+    "key": "사탕"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "파티",
+   "cx": 601,
+   "cy": 904.5,
+   "w": 848,
+   "h": 331,
+   "cut": "@root/workspace/layer/lettering/t219/cut-01.png",
+   "style": {
+    "fontFile": "BagelFatOne-Regular",
+    "fontSize": 351,
+    "color": "#e65597"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t219",
+    "key": "파티"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

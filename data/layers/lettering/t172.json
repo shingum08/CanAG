@@ -1,0 +1,80 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t172",
+  "template": "t172-sparkler",
+  "name": "불꽃놀이 손글씨(불티)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t172/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "겨울",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 330
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t172",
+    "key": "겨울"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "따뜻한",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular",
+    "fontSize": 260
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t172",
+    "key": "따뜻한"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "겨울밤 장터 · 12월 20일",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t172",
+    "key": "겨울밤 장터 · 12월 20일"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}

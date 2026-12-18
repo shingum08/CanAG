@@ -1,0 +1,243 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t84",
+  "template": "lt-t84-scoreboard",
+  "name": "전광판(점 글꼴 숫자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t84/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "FREE ENTRY · BRING YOUR CHEERS",
+   "cx": 600.5,
+   "cy": 1380.5,
+   "w": 605,
+   "h": 29,
+   "cut": "@root/workspace/layer/lettering/t84/cut-09.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 28,
+    "color": "#fbac01"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "FREE ENTRY · BRING YOUR CHEERS"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "FINAL · SAT 7PM · RIVERSIDE FUTSAL PARK",
+   "cx": 601,
+   "cy": 1320,
+   "w": 896,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t84/cut-08.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 34,
+    "color": "#efefef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "FINAL · SAT 7PM · RIVERSIDE FUTSAL PARK"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "MANGWON FC  vs  RIVER UNITED",
+   "cx": 600,
+   "cy": 1111,
+   "w": 454,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t84/cut-07.png",
+   "style": {
+    "fontFile": "VT323-Regular",
+    "fontSize": 40,
+    "color": "#dcdcdc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "MANGWON FC  vs  RIVER UNITED"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "FUTSAL LEAGUE FINAL",
+   "cx": 601.5,
+   "cy": 121,
+   "w": 767,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t84/cut-06.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 54,
+    "color": "#f0f0f0"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "FUTSAL LEAGUE FINAL"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "HOME",
+   "cx": 326.5,
+   "cy": 296,
+   "w": 241,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t84/cut-04.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 60,
+    "color": "#fdae00"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "HOME"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "AWAY",
+   "cx": 866.5,
+   "cy": 296,
+   "w": 241,
+   "h": 60,
+   "cut": "@root/workspace/layer/lettering/t84/cut-05.png",
+   "style": {
+    "fontFile": "PressStart2P-Regular",
+    "fontSize": 60,
+    "color": "#fdae00"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "AWAY"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "2ND HALF  38'",
+   "cx": 596.5,
+   "cy": 998.5,
+   "w": 359,
+   "h": 53,
+   "cut": "@root/workspace/layer/lettering/t84/cut-03.png",
+   "style": {
+    "fontFile": "VT323-Regular",
+    "fontSize": 70,
+    "color": "#fdae00"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "2ND HALF  38'"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": ":",
+   "cx": 600,
+   "cy": 652,
+   "w": 30,
+   "h": 104,
+   "cut": "@root/workspace/layer/lettering/t84/cut-02.png",
+   "style": {
+    "fontFile": "VT323-Regular",
+    "fontSize": 200,
+    "color": "#37fd13"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": ":"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "3",
+   "cx": 329.5,
+   "cy": 640.5,
+   "w": 325,
+   "h": 577,
+   "cut": "@root/workspace/layer/lettering/t84/cut-00.png",
+   "style": {
+    "fontFile": "VT323-Regular",
+    "fontSize": 676,
+    "color": "#36fc12"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "3"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "2",
+   "cx": 869.5,
+   "cy": 640.5,
+   "w": 325,
+   "h": 577,
+   "cut": "@root/workspace/layer/lettering/t84/cut-01.png",
+   "style": {
+    "fontFile": "VT323-Regular",
+    "fontSize": 676,
+    "color": "#36fc12"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t84",
+    "key": "2"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

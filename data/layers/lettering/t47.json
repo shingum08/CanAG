@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t47",
+  "template": "lt-t47-pricetag",
+  "name": "가격표(매단 꼬리표·거대 할인)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t47/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "SAT & SUN · MANGWON MARKET",
+   "cx": 600.5,
+   "cy": 1341,
+   "w": 517,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t47/cut-04.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 26,
+    "color": "#ede3cc"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t47",
+    "key": "SAT & SUN · MANGWON MARKET"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "CLOTHING SALE",
+   "cx": 600,
+   "cy": 730.5,
+   "w": 400,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t47/cut-03.png",
+   "style": {
+    "fontFile": "Montserrat-W800",
+    "fontSize": 36,
+    "color": "#efe5ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t47",
+    "key": "CLOTHING SALE"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "OFF EVERYTHING",
+   "cx": 600.5,
+   "cy": 1230.5,
+   "w": 477,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t47/cut-02.png",
+   "style": {
+    "fontFile": "Montserrat-W900",
+    "fontSize": 44,
+    "color": "#efe5ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t47",
+    "key": "OFF EVERYTHING"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "VINTAGE",
+   "cx": 598,
+   "cy": 644,
+   "w": 370,
+   "h": 68,
+   "cut": "@root/workspace/layer/lettering/t47/cut-01.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W900",
+    "fontSize": 80,
+    "color": "#efe5ce"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t47",
+    "key": "VINTAGE"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "50%",
+   "cx": 600,
+   "cy": 980,
+   "w": 688,
+   "h": 388,
+   "cut": "@root/workspace/layer/lettering/t47/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 494,
+    "color": "#f1c84b"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t47",
+    "key": "50%"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

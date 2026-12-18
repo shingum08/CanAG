@@ -1,0 +1,264 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t127",
+  "template": "t127-split-lineup",
+  "name": "두 색 번진 바탕 + 손글씨 제목 + 라인업"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t127/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "가나다순",
+   "cx": 600,
+   "cy": 869,
+   "w": 102,
+   "h": 32,
+   "cut": "@root/workspace/layer/lettering/t127/cut-10.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#f4eee6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "가나다순"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "추가 라인업 곧 공개",
+   "cx": 599,
+   "cy": 1298,
+   "w": 236,
+   "h": 34,
+   "cut": "@root/workspace/layer/lettering/t127/cut-09.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 26,
+    "color": "#f3efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "추가 라인업 곧 공개"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "6월 14일 토요일\n북쪽 잔디마당\nB 게이트",
+   "cx": 1046,
+   "cy": 79,
+   "w": 212,
+   "h": 90,
+   "cut": "@root/workspace/layer/lettering/t127/cut-08.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28,
+    "color": "#f4efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "6월 14일 토요일\n북쪽 잔디마당\nB 게이트"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "강변\n들판",
+   "cx": 82.5,
+   "cy": 74,
+   "w": 71,
+   "h": 72,
+   "cut": "@root/workspace/layer/lettering/t127/cut-07.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 38,
+    "color": "#f3efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "강변\n들판"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "작은 항구 & 이끼  ·  종이달",
+   "cx": 601,
+   "cy": 935.5,
+   "w": 532,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t127/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 46,
+    "color": "#f4efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "작은 항구 & 이끼  ·  종이달"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "느린 도시  ·  노바 B2B 주노",
+   "cx": 599.5,
+   "cy": 1008.5,
+   "w": 547,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t127/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 46,
+    "color": "#f4efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "느린 도시  ·  노바 B2B 주노"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "유리 지도  ·  한밤 과수원",
+   "cx": 600.5,
+   "cy": 1079.5,
+   "w": 479,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t127/cut-05.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 46,
+    "color": "#f3efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "유리 지도  ·  한밤 과수원"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "부드러운 기계  ·  굴뚝새",
+   "cx": 600,
+   "cy": 1152.5,
+   "w": 468,
+   "h": 43,
+   "cut": "@root/workspace/layer/lettering/t127/cut-06.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 46,
+    "color": "#f3efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "부드러운 기계  ·  굴뚝새"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "빛의 사람들",
+   "cx": 599.5,
+   "cy": 784.5,
+   "w": 285,
+   "h": 57,
+   "cut": "@root/workspace/layer/lettering/t127/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#f4efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "빛의 사람들"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "북쪽 골목",
+   "cx": 599.5,
+   "cy": 682,
+   "w": 349,
+   "h": 80,
+   "cut": "@root/workspace/layer/lettering/t127/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 96,
+    "color": "#f3efe7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "북쪽 골목"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "종이연 밴드",
+   "cx": 600,
+   "cy": 410,
+   "w": 988,
+   "h": 308,
+   "cut": "@root/workspace/layer/lettering/t127/cut-00.png",
+   "style": {
+    "fontFile": "YeonSung-Regular",
+    "fontSize": 390,
+    "color": "#f3efe7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t127",
+    "key": "종이연 밴드"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

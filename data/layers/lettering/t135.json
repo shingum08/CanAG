@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t135",
+  "template": "t135-halo",
+  "name": "무지개 빛 테 글자"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t135/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "앰비언트 음악의 밤",
+   "cx": 600,
+   "cy": 60,
+   "w": 196,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t135/cut-02.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 22,
+    "color": "#fdcede"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t135",
+    "key": "앰비언트 음악의 밤"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "꿈",
+   "cx": 600,
+   "cy": 437,
+   "w": 830,
+   "h": 844,
+   "cut": "@root/workspace/layer/lettering/t135/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 806,
+    "color": "#654291"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t135",
+    "key": "꿈"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "속으로",
+   "cx": 600,
+   "cy": 1110,
+   "w": 1200,
+   "h": 890,
+   "cut": "@root/workspace/layer/lettering/t135/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 806,
+    "color": "#9d4f93"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t135",
+    "key": "속으로"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

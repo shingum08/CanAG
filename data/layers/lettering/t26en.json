@@ -1,0 +1,306 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t26en",
+  "template": "lt-t26-break-grid",
+  "name": "틀을 깨는 글자(낱자마다 다른 무늬)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t26en/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "MAKE\nSOME\nNOISE",
+   "cx": 1096,
+   "cy": 722,
+   "w": 62,
+   "h": 54,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-10.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700.ttf",
+    "fontSize": 17,
+    "color": "#f0ede4"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "MAKE\nSOME\nNOISE"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "SOUND / FORM / SPACE",
+   "cx": 136,
+   "cy": 817,
+   "w": 190,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-11.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700.ttf",
+    "fontSize": 17,
+    "color": "#efece3"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "SOUND / FORM / SPACE"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "NO FIXED\nSTRUCTURE",
+   "cx": 1081.5,
+   "cy": 1385.5,
+   "w": 101,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-12.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700.ttf",
+    "fontSize": 17,
+    "color": "#f0ede4"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "NO FIXED\nSTRUCTURE"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "JOIN THE SOUND LAB  →",
+   "cx": 600.5,
+   "cy": 1505.5,
+   "w": 329,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-09.png",
+   "style": {
+    "fontFile": "SpaceGrotesk-W700",
+    "fontSize": 26,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "JOIN THE SOUND LAB  →"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "SOME",
+   "cx": 603.5,
+   "cy": 668,
+   "w": 1077,
+   "h": 334,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-08.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 364,
+    "color": "#37c887"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "SOME"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "K",
+   "cx": 772,
+   "cy": 296,
+   "w": 336,
+   "h": 478,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-06.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 572,
+    "color": "#335fee"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "K"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "O",
+   "cx": 426.5,
+   "cy": 1105.5,
+   "w": 349,
+   "h": 467,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-07.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 572,
+    "color": "#ef457f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "O"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "M",
+   "cx": 209,
+   "cy": 274,
+   "w": 396,
+   "h": 516,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-03.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 598,
+    "color": "#ef6436"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "M"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "N",
+   "cx": 181,
+   "cy": 1087,
+   "w": 344,
+   "h": 504,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-04.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 598,
+    "color": "#a16a36"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "N"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "I",
+   "cx": 664,
+   "cy": 1097,
+   "w": 186,
+   "h": 492,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-05.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 598,
+    "color": "#efab28"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "I"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "A",
+   "cx": 492,
+   "cy": 264.5,
+   "w": 290,
+   "h": 515,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-00.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 611,
+    "color": "#e4e1da"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "A"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "E",
+   "cx": 1024,
+   "cy": 687,
+   "w": 352,
+   "h": 1334,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-01.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 611,
+    "color": "#eb6f29"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "E"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "S",
+   "cx": 819,
+   "cy": 1081.5,
+   "w": 270,
+   "h": 497,
+   "cut": "@root/workspace/layer/lettering/t26en/cut-02.png",
+   "style": {
+    "fontFile": "Anton-Regular",
+    "fontSize": 611,
+    "color": "#3561ed"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26en",
+    "key": "S"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

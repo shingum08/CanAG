@@ -1,0 +1,369 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t87",
+  "template": "lt-t87-timeline",
+  "name": "하루 일정표(세로 선·시각·설명)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t87/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "tea in the garden",
+   "cx": 751,
+   "cy": 429.5,
+   "w": 228,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t87/cut-14.png",
+   "style": {
+    "fontFile": "Lora-W400",
+    "fontSize": 28,
+    "color": "#cb857d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "tea in the garden"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "under the old pine",
+   "cx": 440,
+   "cy": 629.5,
+   "w": 246,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t87/cut-15.png",
+   "style": {
+    "fontFile": "Lora-W400",
+    "fontSize": 28,
+    "color": "#cb857d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "under the old pine"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "HANA & JUN · 05.22.2027",
+   "cx": 601.5,
+   "cy": 263.5,
+   "w": 559,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t87/cut-13.png",
+   "style": {
+    "fontFile": "Marcellus-Regular",
+    "fontSize": 30,
+    "color": "#cc857e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "HANA & JUN · 05.22.2027"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "Guests Arrive",
+   "cx": 771.5,
+   "cy": 382,
+   "w": 269,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t87/cut-07.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 40,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Guests Arrive"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "Ceremony",
+   "cx": 463,
+   "cy": 588,
+   "w": 204,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t87/cut-08.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 40,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Ceremony"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "Photos",
+   "cx": 706.5,
+   "cy": 782,
+   "w": 137,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t87/cut-09.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 40,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Photos"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "Lunch",
+   "cx": 500.5,
+   "cy": 982,
+   "w": 125,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t87/cut-10.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 40,
+    "color": "#4a3b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Lunch"
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "Cake & Toasts",
+   "cx": 772,
+   "cy": 1182,
+   "w": 270,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t87/cut-11.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 40,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Cake & Toasts"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "Farewell",
+   "cx": 480,
+   "cy": 1382,
+   "w": 166,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t87/cut-12.png",
+   "style": {
+    "fontFile": "Lora-W700",
+    "fontSize": 40,
+    "color": "#4a3b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Farewell"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "11:30",
+   "cx": 505,
+   "cy": 412,
+   "w": 114,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t87/cut-01.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#4a3b3b"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "11:30"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "12:00",
+   "cx": 701.5,
+   "cy": 608,
+   "w": 129,
+   "h": 36,
+   "cut": "@root/workspace/layer/lettering/t87/cut-02.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "12:00"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "12:40",
+   "cx": 500.5,
+   "cy": 811,
+   "w": 123,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t87/cut-03.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "12:40"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "13:00",
+   "cx": 700.5,
+   "cy": 1012,
+   "w": 127,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t87/cut-04.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "13:00"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "15:00",
+   "cx": 498.5,
+   "cy": 1209.5,
+   "w": 125,
+   "h": 45,
+   "cut": "@root/workspace/layer/lettering/t87/cut-05.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "15:00"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "16:00",
+   "cx": 702.5,
+   "cy": 1403,
+   "w": 131,
+   "h": 46,
+   "cut": "@root/workspace/layer/lettering/t87/cut-06.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W700",
+    "fontSize": 50,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "16:00"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "Our Day",
+   "cx": 608,
+   "cy": 138,
+   "w": 442,
+   "h": 156,
+   "cut": "@root/workspace/layer/lettering/t87/cut-00.png",
+   "style": {
+    "fontFile": "GreatVibes-Regular",
+    "fontSize": 130,
+    "color": "#4b3c3c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t87",
+    "key": "Our Day"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t138",
+  "template": "t138-chrome-thorns",
+  "name": "크롬 가시 장식 + 그라데이션"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t138/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "19세 이상",
+   "cx": 601,
+   "cy": 1098.5,
+   "w": 120,
+   "h": 33,
+   "cut": "@root/workspace/layer/lettering/t138/cut-07.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 26,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "19세 이상"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "라이브 디제이 공연",
+   "cx": 600,
+   "cy": 628.5,
+   "w": 266,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t138/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 28,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "라이브 디제이 공연"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "밤 10시부터",
+   "cx": 599.5,
+   "cy": 1017.5,
+   "w": 165,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t138/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#fdfdfd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "밤 10시부터"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "2027. 1. 24",
+   "cx": 601,
+   "cy": 959.5,
+   "w": 274,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t138/cut-04.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 50,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "2027. 1. 24"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "유리 지도",
+   "cx": 600,
+   "cy": 715.5,
+   "w": 198,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t138/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 54,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "유리 지도"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "한밤 과수원",
+   "cx": 600,
+   "cy": 780.5,
+   "w": 244,
+   "h": 51,
+   "cut": "@root/workspace/layer/lettering/t138/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 54,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "한밤 과수원"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "디제이 굴뚝새",
+   "cx": 600,
+   "cy": 847.5,
+   "w": 292,
+   "h": 49,
+   "cut": "@root/workspace/layer/lettering/t138/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 54,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "디제이 굴뚝새"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "새벽 세트",
+   "cx": 600,
+   "cy": 480,
+   "w": 588,
+   "h": 208,
+   "cut": "@root/workspace/layer/lettering/t138/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 260,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t138",
+    "key": "새벽 세트"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

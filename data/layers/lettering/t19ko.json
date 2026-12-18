@@ -1,0 +1,516 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t19ko",
+  "template": "lt-t19-list-planets",
+  "name": "목록 + 행성 구슬 + 행성 지평선"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t19ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T20",
+   "type": "text",
+   "text": "기간",
+   "cx": 134.5,
+   "cy": 412,
+   "w": 35,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-20.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 13,
+    "color": "#5b6478"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "기간"
+   }
+  },
+  {
+   "id": "T21",
+   "type": "text",
+   "text": "관람",
+   "cx": 494,
+   "cy": 411.5,
+   "w": 36,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-21.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 13,
+    "color": "#68738a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "관람"
+   }
+  },
+  {
+   "id": "T22",
+   "type": "text",
+   "text": "장소",
+   "cx": 854,
+   "cy": 412,
+   "w": 36,
+   "h": 20,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-22.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 13,
+    "color": "#5f6980"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "장소"
+   }
+  },
+  {
+   "id": "T17",
+   "type": "text",
+   "text": "행성",
+   "cx": 74,
+   "cy": 512.5,
+   "w": 36,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-17.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 14,
+    "color": "#656e82"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "행성"
+   }
+  },
+  {
+   "id": "T18",
+   "type": "text",
+   "text": "자전 한 바퀴",
+   "cx": 1086.5,
+   "cy": 512.5,
+   "w": 111,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-18.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 14,
+    "color": "#6b758a"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "자전 한 바퀴"
+   }
+  },
+  {
+   "id": "T19",
+   "type": "text",
+   "text": "별빛 천문대 · 돔 영상관",
+   "cx": 600.5,
+   "cy": 1556.5,
+   "w": 217,
+   "h": 21,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-19.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 14,
+    "color": "#dbe3ef"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "별빛 천문대 · 돔 영상관"
+   }
+  },
+  {
+   "id": "T16",
+   "type": "text",
+   "text": "별빛 천문대 겨울 특별전",
+   "cx": 599.5,
+   "cy": 81,
+   "w": 281,
+   "h": 24,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-16.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 17,
+    "color": "#828da5"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "별빛 천문대 겨울 특별전"
+   }
+  },
+  {
+   "id": "T13",
+   "type": "text",
+   "text": "2027. 1 – 2",
+   "cx": 185,
+   "cy": 438,
+   "w": 136,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-13.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 18,
+    "color": "#a8aeb9"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "2027. 1 – 2"
+   }
+  },
+  {
+   "id": "T14",
+   "type": "text",
+   "text": "40분",
+   "cx": 500,
+   "cy": 439.5,
+   "w": 48,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-14.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 18,
+    "color": "#cbd1dd"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "40분"
+   }
+  },
+  {
+   "id": "T15",
+   "type": "text",
+   "text": "돔 영상관",
+   "cx": 880.5,
+   "cy": 439.5,
+   "w": 89,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-15.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 18,
+    "color": "#c7cdd8"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "돔 영상관"
+   }
+  },
+  {
+   "id": "T12",
+   "type": "text",
+   "text": "행성마다 제자리에서 한 바퀴 도는 시간이 다릅니다.\n금성은 243일이 걸리고, 가장 큰 목성은 열 시간도 걸리지 않습니다.\n돔 천장 아래에서 다섯 행성의 하루를 함께 지켜보세요.",
+   "cx": 597.5,
+   "cy": 1394,
+   "w": 679,
+   "h": 138,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-12.png",
+   "style": {
+    "fontFile": "Orbit-Regular.ttf",
+    "fontSize": 21,
+    "color": "#173e6c"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "행성마다 제자리에서 한 바퀴 도는 시간이 다릅니다.\n금성은 243일이 걸리고, 가장 큰 목성은 열 시간도 걸리지 않습니다.\n돔 천장 아래에서 다섯 행성의 하루를 함께 지켜보세요."
+   }
+  },
+  {
+   "id": "T11",
+   "type": "text",
+   "text": "자전 한 바퀴에 걸리는 시간",
+   "cx": 600.5,
+   "cy": 343,
+   "w": 421,
+   "h": 30,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-11.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 24,
+    "color": "#609ec7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "자전 한 바퀴에 걸리는 시간"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "58.6일",
+   "cx": 1040.5,
+   "cy": 611.5,
+   "w": 197,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-06.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 64,
+    "color": "#e6ecf6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "58.6일"
+   }
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "243일",
+   "cx": 1052,
+   "cy": 729.5,
+   "w": 172,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-07.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 64,
+    "color": "#e6ecf6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "243일"
+   }
+  },
+  {
+   "id": "T08",
+   "type": "text",
+   "text": "23시간 56분",
+   "cx": 957.5,
+   "cy": 847.5,
+   "w": 367,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-08.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 64,
+    "color": "#e6ecf6"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "23시간 56분"
+   }
+  },
+  {
+   "id": "T09",
+   "type": "text",
+   "text": "24시간 37분",
+   "cx": 957.5,
+   "cy": 965.5,
+   "w": 367,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-09.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 64,
+    "color": "#e7edf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "24시간 37분"
+   }
+  },
+  {
+   "id": "T10",
+   "type": "text",
+   "text": "9시간 56분",
+   "cx": 978.5,
+   "cy": 1083.5,
+   "w": 327,
+   "h": 65,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-10.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 64,
+    "color": "#e5ecf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "9시간 56분"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "수성",
+   "cx": 127,
+   "cy": 612.5,
+   "w": 136,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-01.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 78,
+    "color": "#e7edf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "수성"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "금성",
+   "cx": 127.5,
+   "cy": 730.5,
+   "w": 135,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-02.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 78,
+    "color": "#e7edf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "금성"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "지구",
+   "cx": 130.5,
+   "cy": 848,
+   "w": 141,
+   "h": 78,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-03.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 78,
+    "color": "#e7edf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "지구"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "화성",
+   "cx": 127,
+   "cy": 966.5,
+   "w": 136,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-04.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 78,
+    "color": "#e7edf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "화성"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "목성",
+   "cx": 127.5,
+   "cy": 1084.5,
+   "w": 135,
+   "h": 79,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-05.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 78,
+    "color": "#e6edf7"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "목성"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "행성의 하루",
+   "cx": 600,
+   "cy": 716.5,
+   "w": 1028,
+   "h": 1221,
+   "cut": "@root/workspace/layer/lettering/t19ko/cut-00.png",
+   "style": {
+    "fontFile": "Orbit-Regular",
+    "fontSize": 247,
+    "color": "#e7edf7"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t19ko",
+    "key": "행성의 하루"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

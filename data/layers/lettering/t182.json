@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t182",
+  "template": "t182-chrome-orbit",
+  "name": "크롬 로고 + 궤도 고리 + 별빛"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t182/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "10주년 모임 · 2037",
+   "cx": 600.5,
+   "cy": 1297.5,
+   "w": 341,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t182/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 30,
+    "color": "#c7ccde"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t182",
+    "key": "10주년 모임 · 2037"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "27학번",
+   "cx": 598.5,
+   "cy": 952,
+   "w": 257,
+   "h": 78,
+   "cut": "@root/workspace/layer/lettering/t182/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 90,
+    "color": "#d2d5df"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t182",
+    "key": "27학번"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "클럽",
+   "cx": 602.5,
+   "cy": 750,
+   "w": 875,
+   "h": 280,
+   "cut": "@root/workspace/layer/lettering/t182/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#c6c8d1"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t182",
+    "key": "클럽"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t186",
+  "template": "t186-chair-serif",
+  "name": "긴 세리프 줄 사이 사진 칸"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t186/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "가구점 · 1962년부터",
+   "cx": 151.5,
+   "cy": 38,
+   "w": 189,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t186/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 20,
+    "color": "#1f1b17"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "가구점 · 1962년부터"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "1/6",
+   "cx": 1127,
+   "cy": 42.5,
+   "w": 36,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t186/cut-06.png",
+   "style": {
+    "fontFile": "Montserrat-W600",
+    "fontSize": 20,
+    "color": "#2b2722"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "1/6"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "등나무",
+   "cx": 600,
+   "cy": 195,
+   "w": 1088,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t186/cut-00.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 325,
+    "color": "#1d1915"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "등나무"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "의자",
+   "cx": 440,
+   "cy": 495,
+   "w": 766,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t186/cut-01.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 325,
+    "color": "#1d1915"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "의자"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "(1962)",
+   "cx": 340,
+   "cy": 795,
+   "w": 568,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t186/cut-02.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 325,
+    "color": "#1d1915"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "(1962)"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "북쪽",
+   "cx": 380,
+   "cy": 1095,
+   "w": 648,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t186/cut-03.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 325,
+    "color": "#1d1915"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "북쪽"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "공방",
+   "cx": 599.5,
+   "cy": 1395,
+   "w": 1087,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t186/cut-04.png",
+   "style": {
+    "fontFile": "NanumMyeongjo-ExtraBold",
+    "fontSize": 325,
+    "color": "#1d1915"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t186",
+    "key": "공방"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

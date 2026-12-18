@@ -1,0 +1,201 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t100",
+  "template": "lt-t100-ransom",
+  "name": "오려 붙인 글자(글자마다 다른 상자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t100/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T07",
+   "type": "text",
+   "text": "THE ZINE SHOP — BACK FROM WINTER BREAK — MON 03.02",
+   "cx": 599.5,
+   "cy": 1451.5,
+   "w": 863,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t100/cut-07.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 28,
+    "color": "#121212"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "THE ZINE SHOP — BACK FROM WINTER BREAK — MON 03.02"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "W",
+   "cx": 221,
+   "cy": 349.5,
+   "w": 216,
+   "h": 211,
+   "cut": "@root/workspace/layer/lettering/t100/cut-00.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W900",
+    "fontSize": 312,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "W"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "E",
+   "cx": 679,
+   "cy": 709.5,
+   "w": 520,
+   "h": 983,
+   "cut": "@root/workspace/layer/lettering/t100/cut-01.png",
+   "style": {
+    "fontFile": "Bungee-Regular",
+    "fontSize": 312,
+    "color": "#e73b47"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "E"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "A",
+   "cx": 244.5,
+   "cy": 711,
+   "w": 249,
+   "h": 254,
+   "cut": "@root/workspace/layer/lettering/t100/cut-02.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 312,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "A"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "R",
+   "cx": 526,
+   "cy": 710,
+   "w": 232,
+   "h": 262,
+   "cut": "@root/workspace/layer/lettering/t100/cut-03.png",
+   "style": {
+    "fontFile": "Bungee-Regular",
+    "fontSize": 312,
+    "color": "#fefefe"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "R"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "O",
+   "cx": 225,
+   "cy": 1070.5,
+   "w": 228,
+   "h": 251,
+   "cut": "@root/workspace/layer/lettering/t100/cut-04.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 312,
+    "color": "#e63946"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "O"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "P",
+   "cx": 496.5,
+   "cy": 1070,
+   "w": 221,
+   "h": 250,
+   "cut": "@root/workspace/layer/lettering/t100/cut-05.png",
+   "style": {
+    "fontFile": "PlayfairDisplay-W900",
+    "fontSize": 312,
+    "color": "#111111"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "P"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "N",
+   "cx": 998.5,
+   "cy": 1070,
+   "w": 191,
+   "h": 250,
+   "cut": "@root/workspace/layer/lettering/t100/cut-06.png",
+   "style": {
+    "fontFile": "Righteous-Regular",
+    "fontSize": 312,
+    "color": "#e63946"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t100",
+    "key": "N"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

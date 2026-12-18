@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t227",
+  "template": "t227-torn-eyes",
+  "name": "찢어진 틈 사이 판화 눈"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t227/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "판화와 지폐 그림, 1890-1960",
+   "cx": 287,
+   "cy": 1226,
+   "w": 460,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t227/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#fde0da"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t227",
+    "key": "판화와 지폐 그림, 1890-1960"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "판화실 갤러리 · 2월 28일까지",
+   "cx": 286,
+   "cy": 1515,
+   "w": 458,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t227/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 34,
+    "color": "#f2ebdf"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t227",
+    "key": "판화실 갤러리 · 2월 28일까지"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "선 하나하나",
+   "cx": 204,
+   "cy": 1135.5,
+   "w": 292,
+   "h": 59,
+   "cut": "@root/workspace/layer/lettering/t227/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 64,
+    "color": "#f2ebdf"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t227",
+    "key": "선 하나하나"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "자세히 보기",
+   "cx": 600,
+   "cy": 289.5,
+   "w": 1088,
+   "h": 347,
+   "cut": "@root/workspace/layer/lettering/t227/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 442,
+    "color": "#f3ebdf"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t227",
+    "key": "자세히 보기"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

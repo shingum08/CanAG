@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t15a",
+  "template": "lt-t15-techno-modular",
+  "name": "테크노 조각 글자(칸으로 직접 짠 글자)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t15a/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "[ SIGNAL LOST · MEDIA ART FESTIVAL · SEOUL ]",
+   "cx": 963.5,
+   "cy": 1553,
+   "w": 359,
+   "h": 22,
+   "cut": "@root/workspace/layer/lettering/t15a/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 16,
+    "color": "#c6c6c6"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15a",
+    "key": "[ SIGNAL LOST · MEDIA ART FESTIVAL · SEOUL ]"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "DATE\n2027.03.12",
+   "cx": 118.5,
+   "cy": 822.5,
+   "w": 105,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15a/cut-00.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0d0d0f"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15a",
+    "key": "DATE\n2027.03.12"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "VENUE\nSEOUL ARTS",
+   "cx": 403.5,
+   "cy": 822.5,
+   "w": 115,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15a/cut-01.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0d0c0f"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15a",
+    "key": "VENUE\nSEOUL ARTS"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "TYPE\nMEDIA ART",
+   "cx": 679,
+   "cy": 822.5,
+   "w": 106,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15a/cut-02.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0c0c0e"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15a",
+    "key": "TYPE\nMEDIA ART"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "ENTRY\nFREE",
+   "cx": 939.5,
+   "cy": 822.5,
+   "w": 65,
+   "h": 47,
+   "cut": "@root/workspace/layer/lettering/t15a/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 18,
+    "color": "#0c0c0e"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t15a",
+    "key": "ENTRY\nFREE"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

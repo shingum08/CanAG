@@ -1,0 +1,138 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t214",
+  "template": "t214-chrome-can",
+  "name": "크롬 캔 + 물결 제목"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t214/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "설탕 0",
+   "cx": 130,
+   "cy": 1517.5,
+   "w": 102,
+   "h": 41,
+   "cut": "@root/workspace/layer/lettering/t214/cut-02.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#3c0b5f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t214",
+    "key": "설탕 0"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "0 칼로리",
+   "cx": 303.5,
+   "cy": 1518,
+   "w": 133,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t214/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#3c0b5f"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t214",
+    "key": "0 칼로리"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "신제품",
+   "cx": 483,
+   "cy": 1518,
+   "w": 108,
+   "h": 40,
+   "cut": "@root/workspace/layer/lettering/t214/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 34,
+    "color": "#3b0a5e"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t214",
+    "key": "신제품"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "탄산수인데, 더 시끄럽게",
+   "cx": 270,
+   "cy": 1437,
+   "w": 422,
+   "h": 48,
+   "cut": "@root/workspace/layer/lettering/t214/cut-01.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 38,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t214",
+    "key": "탄산수인데, 더 시끄럽게"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "피즈웨이브",
+   "cx": 599,
+   "cy": 217,
+   "w": 1182,
+   "h": 384,
+   "cut": "@root/workspace/layer/lettering/t214/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 338,
+    "color": "#fcfcfc"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t214",
+    "key": "피즈웨이브"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

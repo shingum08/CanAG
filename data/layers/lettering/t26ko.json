@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t26ko",
+  "template": "lt-t26-break-grid",
+  "name": "틀을 깨는 글자(낱자마다 다른 무늬)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t26ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "틀을\n깨라",
+   "cx": 1100.5,
+   "cy": 1039,
+   "w": 43,
+   "h": 42,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-05.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 17,
+    "color": "#f1ede5"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "틀을\n깨라"
+   }
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "형태 / 소리 / 공간",
+   "cx": 112,
+   "cy": 1441.5,
+   "w": 142,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-06.png",
+   "style": {
+    "fontFile": "GothicA1-Black.ttf",
+    "fontSize": 17,
+    "color": "#efece3"
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "형태 / 소리 / 공간"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "내 포스터 만들기  →",
+   "cx": 600.5,
+   "cy": 1502.5,
+   "w": 259,
+   "h": 35,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-04.png",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 26,
+    "color": "#fefefe"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "내 포스터 만들기  →"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "틀",
+   "cx": 326,
+   "cy": 387,
+   "w": 634,
+   "h": 720,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 832,
+    "color": "#e4e1d9"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "틀"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "라",
+   "cx": 871,
+   "cy": 1106.5,
+   "w": 638,
+   "h": 715,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-03.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 832,
+    "color": "#915c65"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "라"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "을",
+   "cx": 872.5,
+   "cy": 380.5,
+   "w": 653,
+   "h": 729,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 858,
+    "color": "#3e69e3"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "을"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "깨",
+   "cx": 357,
+   "cy": 1081.5,
+   "w": 644,
+   "h": 693,
+   "cut": "@root/workspace/layer/lettering/t26ko/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 858,
+    "color": "#38c988"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t26ko",
+    "key": "깨"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

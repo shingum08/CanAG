@@ -1,0 +1,159 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t13ko",
+  "template": "lt-t13-urban",
+  "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t13ko/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "천천히 걷기",
+   "cx": 1111.5,
+   "cy": 1464.5,
+   "w": 91,
+   "h": 25,
+   "cut": "@root/workspace/layer/lettering/t13ko/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium.ttf",
+    "fontSize": 18,
+    "color": "#171717"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13ko",
+    "key": "천천히 걷기"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "도시 밤 산책 모임 / 매주 토요일",
+   "cx": 184,
+   "cy": 327,
+   "w": 284,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t13ko/cut-03.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22,
+    "color": "#151515"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13ko",
+    "key": "도시 밤 산책 모임 / 매주 토요일"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "을지로 · 종로 · 청계천 / 밤 9시",
+   "cx": 181,
+   "cy": 1467,
+   "w": 278,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t13ko/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold.ttf",
+    "fontSize": 22,
+    "color": "#161615"
+   },
+   "kind": "small",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13ko",
+    "key": "을지로 · 종로 · 청계천 / 밤 9시"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "서울",
+   "cx": 600,
+   "cy": 165,
+   "w": 1120,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t13ko/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 325,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13ko",
+    "key": "서울"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "야행",
+   "cx": 600,
+   "cy": 1305,
+   "w": 1128,
+   "h": 258,
+   "cut": "@root/workspace/layer/lettering/t13ko/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 325,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13ko",
+    "key": "야행"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "밤산책",
+   "cx": 595,
+   "cy": 731,
+   "w": 1024,
+   "h": 404,
+   "cut": "@root/workspace/layer/lettering/t13ko/cut-00.png",
+   "style": {
+    "fontFile": "NanumBrushScript-Regular.ttf",
+    "fontSize": 429,
+    "color": "#141414"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t13ko",
+    "key": "밤산책"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

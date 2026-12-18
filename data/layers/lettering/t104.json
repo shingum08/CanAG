@@ -1,0 +1,180 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t104",
+  "template": "t104-trail",
+  "name": "글자 꼬리 번짐(아래로 길게 끌린 자국)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t104/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T06",
+   "type": "text",
+   "text": "서체  가는 고딕\n효과  긴 꼬리",
+   "cx": 118,
+   "cy": 124,
+   "w": 104,
+   "h": 44,
+   "cut": "@root/workspace/layer/lettering/t104/cut-06.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Medium",
+    "fontSize": 16,
+    "color": "#202229"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "서체  가는 고딕\n효과  긴 꼬리"
+   }
+  },
+  {
+   "id": "T05",
+   "type": "text",
+   "text": "매일 밤 12시 · 89.1MHz",
+   "cx": 1027.5,
+   "cy": 75.5,
+   "w": 211,
+   "h": 27,
+   "cut": "@root/workspace/layer/lettering/t104/cut-05.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 20,
+    "color": "#0c0e16"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "매일 밤 12시 · 89.1MHz"
+   }
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "012",
+   "cx": 90.5,
+   "cy": 77.5,
+   "w": 47,
+   "h": 23,
+   "cut": "@root/workspace/layer/lettering/t104/cut-03.png",
+   "style": {
+    "fontFile": "SpaceMono-Bold",
+    "fontSize": 22,
+    "color": "#0e1018"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "012"
+   }
+  },
+  {
+   "id": "T04",
+   "type": "text",
+   "text": "잠들기 전 한 시간, 느린 음악과 짧은 이야기",
+   "cx": 599.5,
+   "cy": 1540,
+   "w": 383,
+   "h": 28,
+   "cut": "@root/workspace/layer/lettering/t104/cut-04.png",
+   "style": {
+    "fontFile": "IBMPlexSansKR-Bold",
+    "fontSize": 22,
+    "color": "#0c0e16"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "잠들기 전 한 시간, 느린 음악과 짧은 이야기"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "깊은",
+   "cx": 601,
+   "cy": 541.5,
+   "w": 1054,
+   "h": 711,
+   "cut": "@root/workspace/layer/lettering/t104/cut-00.png",
+   "style": {
+    "fontFile": "NotoSansKR-W300",
+    "fontSize": 390,
+    "color": "#31333a"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "깊은"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "밤의",
+   "cx": 600,
+   "cy": 890.5,
+   "w": 1056,
+   "h": 725,
+   "cut": "@root/workspace/layer/lettering/t104/cut-01.png",
+   "style": {
+    "fontFile": "NotoSansKR-W300",
+    "fontSize": 390,
+    "color": "#3d3f46"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "밤의"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "생각들",
+   "cx": 600.5,
+   "cy": 1234,
+   "w": 1053,
+   "h": 732,
+   "cut": "@root/workspace/layer/lettering/t104/cut-02.png",
+   "style": {
+    "fontFile": "NotoSansKR-W300",
+    "fontSize": 390,
+    "color": "#5b5d63"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t104",
+    "key": "생각들"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

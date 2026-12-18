@@ -1,0 +1,117 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t118",
+  "template": "t118-spiral",
+  "name": "최면 소용돌이 줄무늬"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "plate",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t118/plate.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "캠핑 · 라디오 · 별",
+   "cx": 600,
+   "cy": 1028.5,
+   "w": 190,
+   "h": 31,
+   "cut": "@root/workspace/layer/lettering/t118/cut-03.png",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 24,
+    "color": "#205b2d"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t118",
+    "key": "캠핑 · 라디오 · 별"
+   }
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "전파 없는 주말",
+   "cx": 600.5,
+   "cy": 977.5,
+   "w": 221,
+   "h": 37,
+   "cut": "@root/workspace/layer/lettering/t118/cut-02.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 38,
+    "color": "#1f5a2c"
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t118",
+    "key": "전파 없는 주말"
+   }
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "밖으로",
+   "cx": 438.5,
+   "cy": 437,
+   "w": 827,
+   "h": 720,
+   "cut": "@root/workspace/layer/lettering/t118/cut-00.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#215c2e"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t118",
+    "key": "밖으로"
+   }
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "나가자",
+   "cx": 644.5,
+   "cy": 1217,
+   "w": 841,
+   "h": 766,
+   "cut": "@root/workspace/layer/lettering/t118/cut-01.png",
+   "style": {
+    "fontFile": "BlackHanSans-Regular",
+    "fontSize": 390,
+    "color": "#225d2f"
+   },
+   "kind": "tm",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t118",
+    "key": "나가자"
+   }
+  }
+ ],
+ "level": "half",
+ "note": "판은 그림 한 장. 글 레이어의 글을 바꾸면 gen(틀 코드)으로 다시 그린다: scripts/layer/lettering_edit.py"
+}

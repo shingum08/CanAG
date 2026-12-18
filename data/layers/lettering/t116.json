@@ -1,0 +1,96 @@
+{
+ "format": "canvaag-layer/0.1",
+ "source": {
+  "kind": "lettering",
+  "tpl": "t116",
+  "template": "t116-wall-tunnel",
+  "name": "글자 벽 터널(호를 따라 휜 글자 + 소실점 압출)"
+ },
+ "canvas": {
+  "w": 1200,
+  "h": 1600
+ },
+ "tokens": {
+  "color": {},
+  "font": {}
+ },
+ "fonts": [],
+ "layers": [
+  {
+   "id": "plate",
+   "type": "image",
+   "role": "flat",
+   "cx": 600,
+   "cy": 800,
+   "w": 1200,
+   "h": 1600,
+   "src": "@root/workspace/layer/lettering/t116/orig.png",
+   "fit": "fill"
+  },
+  {
+   "id": "T00",
+   "type": "text",
+   "text": "사람",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 328
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t116",
+    "key": "사람"
+   },
+   "placed": false
+  },
+  {
+   "id": "T01",
+   "type": "text",
+   "text": "다운",
+   "style": {
+    "fontFile": "BlackHanSans-Regular.ttf",
+    "fontSize": 328
+   },
+   "kind": "pil",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t116",
+    "key": "다운"
+   },
+   "placed": false
+  },
+  {
+   "id": "T02",
+   "type": "text",
+   "text": "서툴러도 괜찮은 자리",
+   "style": {
+    "fontFile": "GothicA1-Black",
+    "fontSize": 28
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t116",
+    "key": "서툴러도 괜찮은 자리"
+   },
+   "placed": false
+  },
+  {
+   "id": "T03",
+   "type": "text",
+   "text": "손으로 만드는 사람들의 이야기 · 11월 3일",
+   "style": {
+    "fontFile": "GothicA1-Bold",
+    "fontSize": 18
+   },
+   "kind": "T",
+   "gen": {
+    "engine": "py-lettering",
+    "tpl": "t116",
+    "key": "손으로 만드는 사람들의 이야기 · 11월 3일"
+   },
+   "placed": false
+  }
+ ],
+ "level": "flat"
+}
