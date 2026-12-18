@@ -15,6 +15,7 @@ CanAG = Team AG 디자이너가 쓸 **자유 라이선스 템플릿 "뼈대" 창
 - 나중에 TEAMAG가 붙을 곳은 `src/starter.mjs`(`starterPrompt` — 한 번에 쓰는 입구), 그 안에서 쓰는 `src/skeleton.mjs`(`pickSkeletons`, `skeletonToPrompt`), `src/mood.mjs`(`pickMoods`, `moodToPrompt`), `src/credits.mjs`(`creditLines`)이다. 연결 안내는 `docs/TEAMAG-연결.md`. 함수 모양을 바꾸면 CHANGELOG에 적는다.
 - 쓰는 법: 뼈대 카드 3장(구조) × 분위기 카드 3장(색·글꼴·사진 처리·효과)을 짝지어 컨셉 카드 3장을 만든다. 분위기는 의뢰 글로 카테고리를 고를 수 있다(`pickMoods({brief})`). 클래식·빈티지는 10개 카테고리 중 하나일 뿐이다(운영자 결정 12/10).
 - 재즈 앱(jazz-solo-Clu) 관련 내용은 여기에 넣지 않는다.
+- **시험은 CanvaAG를 통해(운영자, 12/19 03:15)**: 시안 시험은 Claude가 손으로 짜지 말고 CanvaAG 엔진으로 만든다. 궁극적으로 Claude가 없어도 같은 결과물이 나와야 하고, 종국엔 CanvaAG 자체가 하나의 AI 모델이 된다. 사람들이 무료로 CanvaAG를 써서 디자인을 잘하게 하는 것이 목표. → Claude가 판단한 것(주제→분위기, 형식→구조, 고치기)은 규칙 · 데이터로 엔진에 넣고, 창고(레이어 문서 + 좋아요 기록)는 나중 모델의 학습 자료가 된다.
 - **목적(운영자, 12/19)**: 캔바를 유료로 쓰지 않고도 비슷한 품질의 디자인을 여러 종류에 걸쳐 얻는 것. 무료가 먼저다(오픈소스 도구 · 자유 라이선스 재료 · 학교 PC 로컬 그림 모델). 유료 그림 서비스(나노바나나 API · 힉스필드 등)는 기본 경로에 넣지 않는다. 설계 문서: https://claude.ai/artifact/XDBASuLYhNVjhjNa6gLLsy
 
 ## 1-1. 실험에서 배운 것 (1차, 12/10)
