@@ -256,13 +256,20 @@ sec('link', G(80, 'margin-top:auto;margin-bottom:auto;align-items:center') + '<d
 sec('drafts', head('이 발표의 디자인도 CanvaAG로', '분위기 카드 15장으로 같은 장을 만들어 보고 → O 선택') + flat('th', 1720, 690, '발표 디자인 시안 15개', 'margin-top:auto'),
     notes='A~E: 브루탈리즘·사이버펑크·클래식·애시드·네온 / F~O: 힙합·브루탈·픽셀·베이퍼웨이브·Y2K·클래식 2·사이버펑크·네온·그래피티. 처음엔 J(유리 알약), 12/18 오전에 O(그래피티 테이프 메모)로.')
 # ===== 5부 · 12/18 오후 — PT 템플릿 학습 =====
-divider('p6', '5부 · 12/18 오후', '<span>PT 템플릿도</span><br>같은 방법으로', 'PT 템플릿 캡처 다섯 묶음(64쪽)을 보고 구조 · 표기 · 색 규칙만 뽑아, 콘셉트마다 새 내용 3개로 바로 만들었다 — 192장',
+divider('p6', '5부 · 12/18 오후', '<span>PT 템플릿도</span><br>같은 방법으로', 'PT 템플릿 캡처 열두 묶음(159쪽)을 보고 구조 · 표기 · 색 규칙만 뽑아, 콘셉트마다 새 내용 3개로 바로 만들었다 — 393장',
         notes='원본 캡처는 workspace/pt-ref(저장소 제외). 캡처에 miricanvas.com이 보임 — 이용 조건 확인 필요. 규칙은 data/pt/concepts.json, 코드는 scripts/pt/.')
 PTC = [('c01', 1, '빛 선 비즈니스 리포트', 16, 48, 1950 / 1110, '따뜻한 색 + 차가운 색, 화면을 가로지르는 선', '빵집 · 러닝 크루 · 바다 줍기'),
        ('c02', 2, '한 색 진하기 · 완료 보고서', 18, 54, 2930 / 830, '한 색의 진하기 5단계 + 쪽마다 맨 아래 결론 알약', '카페 앱 · 도서관 · 학교 축제'),
        ('c03', 3, '브랜드(CI) 가이드라인', 10, 30, 2440 / 550, '코드(BS 01) · 큰 영문 · 옅은 판 — 굵기로만 위계', '밀과 결 · DAWN 10K · WAVE PICK'),
        ('c04', 4, '파스텔 바탕 회사 소개', 13, 39, 2440 / 830, '파스텔 바탕 위 흰 둥근 판, 제목 위 점 세 개', '출판사 · 자전거 공방 · 앱 스튜디오'),
-       ('c05', 5, '사진 위 그라데이션 IR', 7, 21, 1950 / 550, '두 색 그라데이션 하나를 사진 · 글자 · 원에 똑같이', '식물가게 · 젤라또 · 로스터리')]
+       ('c05', 5, '사진 위 그라데이션 IR', 7, 21, 1950 / 550, '두 색 그라데이션 하나를 사진 · 글자 · 원에 똑같이', '식물가게 · 젤라또 · 로스터리'),
+       ('c06', 6, '3D 방 무대 회사 소개', 10, 30, 2440 / 550, '원근 있는 방 + 주제 소품, 옆 세로 띠에 큰 세로 제목', '사진관 · 팟캐스트 · 공연 기획'),
+       ('c07', 7, '검정 바탕 타운홀 30쪽', 30, 36, 2930 / 1390, '검정 바탕 빛 번짐 + 아주 큰 그라데이션 영문 제목', '앱 회사 · 자전거 공방 · 식물 가게'),
+       ('c08', 8, '두 색 그라데이션 채용설명회', 20, 30, 2440 / 1110, 'CHAPTER 꼬리표 + 흐르는 띠 장식 + 표 · 합계 막대', '첫 팀원 채용 · 도서관 봉사 · 페이서 모집'),
+       ('c09', 9, '숯색 장식 세리프 에이전시', 8, 24, 1950 / 550, '숯색 바탕 + 장식 세리프, 강조 한 칸만 색', '꽃집 · 빈티지 옷가게 · 도예 공방'),
+       ('c10', 10, '젖빛 흰 판 안내 발표', 9, 27, 1460 / 830, '젖빛 흰 판 + 세리프 번호 + 한 색 5단계', '북카페 · 요리 교실 · 자전거 안전'),
+       ('c11', 11, '심플&모던 발표', 9, 27, 1460 / 830, '점선 제목 + 영문 꼬리표 + 3D 원그래프 · 분자 모양', '해변 정화 · 꽃시장 · 코딩 동아리'),
+       ('c12', 12, '하늘색 회사 소개서', 9, 27, 1460 / 830, '회색 → 중간 → 선명한 본색 3단계로 순서', '실내 정원 · 도자기 · 자전거 회사')]
 for c, n, nm, k, m, r, learn, decks in PTC:
     if r < 2.2:
         w = 820; h = int(w / r)
@@ -274,11 +281,12 @@ for c, n, nm, k, m, r, learn, decks in PTC:
         notes=f'위(왼쪽) 원본 캡처 {k}쪽, 아래(오른쪽) 같은 규칙으로 만든 첫 번째 새 내용. 원본의 글 · 그림 · 색 값은 쓰지 않음.')
     sec(f'pt{c}b', head(f'PT 콘셉트 {n} · 우리가 만든 것', E(decks)) + img(f'picks-{c}', 1720, 648, '응용 템플릿 여섯 쪽', fit='contain', extra='box-shadow:none;align-self:center'),
         notes='세 가지 새 내용에서 두 쪽씩. 색 · 글꼴 · 사진은 내용에 맞춤.')
-sec('ptsum', head('PT 템플릿 학습 정리', '콘셉트 5개 · 쪽 구조 64가지 · 시험 192장') +
-    '<table class="t" style="border-spacing:0 10px"><tr><th>콘셉트</th><th>배운 것</th><th>시험</th></tr>' +
-    ''.join(f'<tr><td class="k" style="padding:10px 24px">{n}. {E(nm)}</td><td style="padding:10px 24px">{E(learn)}</td><td class="hi" style="padding:10px 24px;white-space:nowrap">{m}장</td></tr>' for c, n, nm, k, m, r, learn, decks in PTC) + '</table>' +
-    strip('원본을 떼어 오지 않고 <b>규칙만</b> — 색은 매번 내용에서 다시 고른다', 'hot', 'margin-top:auto'),
-    notes='쪽마다 넘침 검사 통과(장식은 의도). 비율은 작은 캡처 눈대중 — 큰 캡처를 받으면 코드로 잴 수 있음.')
+for si, (sid, part) in enumerate([('ptsum', PTC[:6]), ('ptsum2', PTC[6:])]):
+    sec(sid, head('PT 템플릿 학습 정리' + (' (2)' if si else ''), '콘셉트 12개 · 쪽 구조 159가지 · 시험 393장') +
+        '<table class="t" style="border-spacing:0 10px"><tr><th>콘셉트</th><th>배운 것</th><th>시험</th></tr>' +
+        ''.join(f'<tr><td class="k" style="padding:10px 24px">{n}. {E(nm)}</td><td style="padding:10px 24px">{E(learn)}</td><td class="hi" style="padding:10px 24px;white-space:nowrap">{m}장</td></tr>' for c, n, nm, k, m, r, learn, decks in part) + '</table>' +
+        strip('원본을 떼어 오지 않고 <b>규칙만</b> — 색은 매번 내용에서 다시 고른다', 'hot', 'margin-top:auto'),
+        notes='쪽마다 넘침 검사 통과(장식은 의도). 비율은 작은 캡처 눈대중 — 큰 캡처를 받으면 코드로 잴 수 있음.')
 
 sec('end', '<div style="margin-top:auto;margin-bottom:auto"><p class="eyebrow">정리</p><h1 class="title"><span>많이 읽되 같은 질문으로,</span><br>기법을 뽑고,<br>새 주제로 바로 검증한다</h1><p class="lead" style="margin-top:36px">12/10 시안 1,981장 → 12/17 템플릿 227개 · 모두 한·영</p></div>', 'accent')
 
