@@ -1,0 +1,39 @@
+"""글자 템플릿(반 레이어 문서 249개) → 엔진 템플릿 카드(12/19). 모델 호출 0.
+카드: 형식(poster, 1200×1600), 어울리는 주제(data/mix/tpl_fits.json — 틀 이름 · 원래 글로 정한 것), 제목 언어,
+글 자리(제목 · 부제 · 정보 · 낱말은 그릴 때 remix.assign이 크기 순서로 나눔), 사진이 묶인 틀인지.
+  python3 scripts/engine/tag-lettering.py  → data/engine/cards-lettering.json
+"""
+import os, re, json, glob
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..'))
+FITS = {k: v for k, v in json.load(open(os.path.join(ROOT, 'data/mix/tpl_fits.json'))).items() if not k.startswith('_')}
+PHOTO = set(json.load(open(os.path.join(ROOT, 'workspace/remix2/photo_tpl.json')))) if os.path.exists(os.path.join(ROOT, 'workspace/remix2/photo_tpl.json')) else set()
+HANGUL = re.compile('[\uac00-\ud7a3]')
+base = lambda t: re.sub(r'(ko|en|v|a|b)$', '', t)
+cards, skipped = [], {'no-fits': [], 'photo': []}
+# 용도(use): 틀 이름으로 정한다. 포스터 의뢰(날짜 · 장소가 있는 행사)는 event만, 메뉴 의뢰는 menu만 쓴다(12/19: 견본표 · 메뉴판이 카페 오픈 포스터로 나온 사고)
+USE = [('menu', ['메뉴', '가격표', '칠판']), ('specimen', ['견본', '글꼴', '굵기', '가이드', '글자표', '소개 카드']), ('calendar', ['달력', '계획표', '일정표', '체크리스트']),
+       ('info', ['인포그래픽', '결산', '성분표', '안내판', '9칸', '지도']), ('certificate', ['수료증', '명함']), ('quote', ['인용', '문구 카드', '명언']), ('feed', ['피드', '9칸 문구', '목업', '굿즈'])]
+def use_of(name):
+    for u, ws in USE:
+        if any(w in (name or '') for w in ws): return u
+    return 'event'
+for f in sorted(glob.glob(os.path.join(ROOT, 'data/layers/lettering/*.json'))):
+    d = json.load(open(f)); tid = d['source']['tpl']
+    texts = [l for l in d['layers'] if l['type'] == 'text']
+    if not texts: continue
+    big = max(texts, key=lambda l: l['style'].get('fontSize') or 0)
+    lang = 'ko' if HANGUL.search(big['text']) else 'en'
+    fits = FITS.get(base(tid)) or FITS.get(tid) or []
+    if base(tid) in PHOTO or tid in PHOTO: skipped['photo'].append(tid); continue
+    if not fits: skipped['no-fits'].append(tid); continue
+    # 글자를 한 자씩 짜는 틀(세로쓰기 · 글자 격자 · 원 위 글 · 자모 해체)은 아무 글이나 넣으면 깨진다 → fixedText(엔진에서 뺌, 12/19 t55 사고)
+    M = max((l['style'].get('fontSize') or 0) for l in texts) or 1
+    singles = sum(1 for l in texts if len(l['text'].strip()) == 1 and re.match(r'[A-Za-z\uac00-\ud7a3]', l['text'].strip()) and (l['style'].get('fontSize') or 0) >= .3 * M)
+    fixed = singles >= 3 or any(w in (d['source'].get('name') or '') for w in ['세로', '격자', '원 위', '자모', '한 글자씩', '글자표', '쌓아'])
+    small = [l for l in texts if (l['style'].get('fontSize') or 0) < .45 * (big['style'].get('fontSize') or 1)]
+    cards.append(dict(id='lt-' + tid, kind='poster', use=use_of(d['source'].get('name')), infoSlots=len(small), fixedText=fixed, size=d['canvas'], engine='py-lettering', tpl=tid, doc=os.path.relpath(f, ROOT), level=d.get('level'), lang=lang,
+                      fitsTopics=fits, name=d['source'].get('name'), titleText=big['text'][:30]))
+json.dump(dict(_설명='글자 템플릿 카드. 글 자리는 그릴 때 remix.assign이 크기로 나눔(제목 · 부제 · 정보 · 낱말). fitsTopics는 data/remix/topics100.txt 주제 이름.', skipped={k: len(v) for k, v in skipped.items()}, cards=cards),
+          open(os.path.join(ROOT, 'data/engine/cards-lettering.json'), 'w'), ensure_ascii=False, indent=1)
+print('cards', len(cards), {k: len(v) for k, v in skipped.items()}, 'ko', sum(c['lang'] == 'ko' for c in cards))
+print('no-fits:', ' '.join(skipped['no-fits']))

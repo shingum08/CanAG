@@ -97,6 +97,11 @@ description: CanAG에서 운영자의 핀(참고 디자인) 한 장을 분석해
    - QA는 `scripts/qa/check.mjs`로 한다.
    - 운영자 등급(바로 사용 / 나쁘지 않음 / 다듬기 / 별로)을 받는다.
    - OK한 것만 시안 창고(`scripts/drafts/site.mjs` → artifact)에 넣는다.
+   - **결과물은 엔진이 쓰는 템플릿 카드로 남긴다(12/19, 운영자: 시험은 CanvaAG로 · Claude 없이도 같은 결과).** 따라 그린 그림이나 파이썬 그림 한 장으로 끝내지 않는다.
+     - 레이어 문서로 저장한다(`docs/레이어-문서.md`, HTML로 만들었으면 `scripts/layer/batch.mjs` 추출기, 파이썬 틀이면 `scripts/layer/lettering.py`).
+     - 템플릿 카드를 붙인다: 형식(kind), 어울리는 주제(fitsTopics, `data/remix/topics100.txt` 이름), 분위기 카테고리(fits, `data/moods/styles.json`), 용도(use: event · menu · quote …), 글 자리 이름표(slots: title · sub · date · place · items.N …), 사물 고유색(keep). `scripts/engine/tag.mjs` · `tag-lettering.py` 참고.
+     - 검증은 엔진으로: 원본에 없는 새 내용 3개를 `data/engine/briefs/`에 쓰고 `node scripts/engine/canvaag.mjs --content …`로 뽑는다. 엔진 검수(대비 · 꼭 들어갈 정보)를 통과해야 창고에 넣는다.
+     - 손으로 한 판단(이 주제엔 이 시대 · 이 배색 · 이 글꼴)은 규칙으로 옮긴다: 분위기 카테고리(`styles.json`), 같은 뜻 낱말(`data/engine/synonyms.json`), 지침(`docs/모델-지침.md`).
 10. **커밋**: CLAUDE.md 규칙을 따른다. 메시지는 한국어로 짧게 쓰고, `git status`로 workspace가 안 들어갔는지 확인한다.
 
 ## 하지 말 것 (실제로 지적받은 것)

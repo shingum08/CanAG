@@ -20,11 +20,27 @@ const brief = arg('brief', content.brief); const N = +arg('n', 3);
 const kinds = arg('kind', 'all') === 'all' ? ['poster', 'leaflet', 'cardnews', 'ppt'] : arg('kind').split(',');
 const run = arg('run', new Date().toISOString().slice(0, 16).replace(/[-:T]/g, ''));
 const OUT = path.join(ROOT, 'workspace/engine', run); fs.mkdirSync(OUT, { recursive: true });
-const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/engine/templates.json'))).cards;
+const T = [...JSON.parse(fs.readFileSync(path.join(ROOT, 'data/engine/templates.json'))).cards,
+  ...(fs.existsSync(path.join(ROOT, 'data/engine/cards-lettering.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/engine/cards-lettering.json'))).cards : [])];
+// 주제 맞추기: data/remix/topics100.txt 주제 이름 · 낱말이 의뢰 글에 있으면 그 주제(템플릿 카드의 fitsTopics와 비교)
+const TOPICS = fs.readFileSync(path.join(ROOT, 'data/remix/topics100.txt'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('|')).map((c) => ({ name: c[1], words: [c[1], ...c[1].split(/[·\s]/), ...(c[8] || '').split(',')].map((w) => w.trim()).filter((w) => w.length >= 2) }));
+// 디자인 원칙(12/11): 정적인 주제(카페 · 책 · 전시)는 여백 있는 조용한 틀, 록 · 힙합 · 러닝 · 바다는 꽉 차고 동적인 틀.
+// 주제가 직접 맞는 틀이 모자라면 같은 성격(정적/동적)의 행사 틀까지 넓힌다(12/19: 카페 오픈 후보 3개뿐)
+const STATIC = ['카페', '베이커리', '책 리뷰', '북토크 초대', '북페어', '전시', '전시 오프닝', '감사 모임', '결혼', '약혼식', 'ASMR·힐링', '식물 생활', '향수·캔들', '꽃집', '클래스 초대', '시음회', '개업', '집들이', '명언', '홈 인테리어', '문구·다이어리', '취미 공방'];
+const DYNAMIC = ['공연', '음악', '스포츠', '스포츠 대회', '파티', '축제', '게임', '할인 행사', '패션 세일', '운동', '라이브 예고', '무용 공연', '여행', '캠핑 아웃도어', '자동차 라이프', '영화'];
+const SYN = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/engine/synonyms.json')));
+const topicsFor = (b) => [...new Set([...TOPICS.filter((t) => t.words.some((w) => b.includes(w))).map((t) => t.name), ...Object.entries(SYN).filter(([w]) => !w.startsWith('_') && b.includes(w)).flatMap(([, ts]) => ts)])];
 
-const cats = categoriesForBrief(brief); const cat = cats[0] || 'classic';
+const cats = categoriesForBrief(brief); const cat = cats[0] || 'classic'; const topics = topicsFor(brief);
 const log = (o) => fs.appendFileSync(path.join(ROOT, 'data/engine/runs.jsonl'), JSON.stringify({ at: new Date().toISOString(), run, brief, ...o }) + '\n');
-console.log('의뢰:', brief, '→ 분위기 카테고리', cats.length ? cats.join(', ') : '(맞는 낱말 없음 → classic)');
+console.log('의뢰:', brief, '→ 분위기 카테고리', cats.length ? cats.join(', ') : '(맞는 낱말 없음 → classic)', '· 주제', topics.join(', ') || '-');
+// 내용 → 글자 템플릿용 주제 묶음(remix.assign 형식)
+function topicOf(v) {
+  const ko = { t: String(v.title || '').replace(/\n/g, ' '), s: v.sub || '', i: v.info || [[v.date, v.time].filter(Boolean).join(' '), v.place, v.note, v.lineup].filter(Boolean), k: v.keywords || String(v.title || '').split(/\s+/).filter(Boolean) };
+  const en = { t: v.title_en || ko.t, s: v.sub_en || ko.s, i: v.info_en || ko.i, k: v.keywords_en || (v.title_en ? v.title_en.split(/\s+/) : ko.k) };
+  return { t_ko: ko.t, s_ko: ko.s, i_ko: ko.i, k_ko: ko.k, t_en: en.t, s_en: en.s, i_en: en.i, k_en: en.k };
+}
+const seeded = (str) => { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0) / 4294967296); };
 
 // 글 자리 채우기: 줄바꿈(\n)은 글 조각으로, 첫 조각 모양을 이어 쓴다. 바꾼 글은 상자에 맞춰 줄인다(fit)
 function fill(doc, slots, values) {
@@ -64,23 +80,49 @@ async function qa(doc, f) {
 }
 const report = [];
 for (const kind of kinds) {
-  const cand = T.filter((t) => t.kind === kind && (t.fits.includes('*') || t.fits.includes(cat)));
+  const values0 = content[kind] || {};
+  const rnd = seeded(brief + kind);
+  const energy = topics.some((x) => DYNAMIC.includes(x)) ? DYNAMIC : topics.some((x) => STATIC.includes(x)) ? STATIC : null;
+  const fitScore = (t) => (t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) : 0);
+  // 행사 정보(날짜 · 장소)가 있으면 행사 포스터 용도(event)이고 정보 자리가 2개 이상인 틀만
+  const isEvent = !!(values0.date || values0.place); const needInfo = [values0.date, values0.place].filter(Boolean).length;
+  const cand = T.filter((t) => t.kind === kind && fitScore(t) > 0 && !(t.lang === 'en' && !values0.title_en) && !t.fixedText && (!t.use || !isEvent || t.use === 'event') && (!t.infoSlots || t.infoSlots >= needInfo))
+    .map((t) => ({ t, s: fitScore(t) + rnd() })).sort((a, b) => b.s - a.s).map((x) => x.t)
+    .filter((t, i, a) => !t.tpl || a.findIndex((u) => u.tpl && u.tpl.replace(/(ko|en|v|a|b)$/, '') === t.tpl.replace(/(ko|en|v|a|b)$/, '')) === i); // 같은 틀의 한글 · 영문 · 변형판은 하나만
   if (!cand.length) { console.log(kind, '→ 어울리는 구조 없음(만들지 않음)'); log({ kind, cat, status: 'no-template' }); report.push({ kind, status: 'no-template' }); continue; }
-  const tpl = cand[0]; const values = content[kind];
+  const values = content[kind];
   if (!values) { console.log(kind, '→ 내용(카피) 없음(만들지 않음)'); log({ kind, cat, status: 'no-content' }); report.push({ kind, status: 'no-content' }); continue; }
+  // 후보 순서대로 장마다 다른 구조(같은 틀 색만 바꾼 장은 구조 후보가 모자랄 때만). 분위기 카테고리용으로 만든 틀이 먼저(fitScore 100)
+  const list = cand.slice(0, N * 3); const made = [];
+  // ① 글자 템플릿은 파이썬으로 한꺼번에
+  const lt = list.filter((t) => t.engine === 'py-lettering');
+  const ltRes = new Map();
+  if (lt.length) {
+    const jobs = lt.map((t, i) => ({ tpl: t.tpl, card: t.id, topic: topicOf(values), must: [[values.date, values.time].filter(Boolean).join(' '), values.place].filter(Boolean),
+      palette: i % 2 === 0 ? null : ['bg', 'ink', 'accent', 'support', 'third'].map((k) => moods[i % moods.length].palette[k]).filter(Boolean), mood: i % 2 === 0 ? 'template' : moods[i % moods.length].id, seed: i + 1, out: path.join(OUT, `${kind}-c-${t.tpl}.png`) }));
+    fs.writeFileSync(path.join(OUT, kind + '-jobs.json'), JSON.stringify({ jobs }));
+    const res = execFileSync('python3', [path.join(ROOT, 'scripts/engine/lettering_render.py'), path.join(OUT, kind + '-jobs.json')], { maxBuffer: 1 << 26 }).toString().trim().split('\n').filter((l) => l.startsWith('{')).map((l) => JSON.parse(l));
+    res.forEach((r, i) => {
+      const j = jobs[i]; const missing = j.must.filter((m) => !(r.placed || []).some((p) => String(p).includes(m.split(' ')[0])));
+      if (missing.length && !r.error) r.error = '정보 빠짐: ' + missing.join(', ');
+      const ok = !r.error && (r.titleContrast == null || r.titleContrast >= 2.5);
+      ltRes.set(j.card, { ok, png: r.out, palette: j.mood, qaMin: r.titleContrast, why: r.error || (ok ? '' : '제목 대비 ' + r.titleContrast) });
+    });
+  }
+  // ② 레이어 문서 틀 · PT: 첫 장은 틀 원래 색(PT는 분위기 카드), 검수 · 고치기 포함
   let mi = 0;
-  for (let v = 0; v < N; v++) {
-    const f = path.join(OUT, `${kind}-v${v + 1}`); let doc, palette = 'template', check, tries = 0;
+  async function makeLayer(tpl, useMood, tag) {
+    const f = path.join(OUT, `${kind}-c-${tpl.id}${tag}`); let doc, palette = 'template', check, tries = 0;
     while (true) {
       tries++;
-      const mood = tpl.engine === 'ptkit' || v > 0 ? moods[mi++ % moods.length] : null; palette = mood ? mood.id : 'template';
-      if (tpl.engine === 'ptkit') { // PT: 쪽 종류 + 내용 → HTML → 레이어 문서
+      const mood = tpl.engine === 'ptkit' || useMood ? moods[mi++ % moods.length] : null; palette = mood ? mood.id : 'template';
+      if (tpl.engine === 'ptkit') {
         fs.writeFileSync(f + '-src.html', pageHtml(ptTheme(mood), values));
         doc = await fromHtmlFile(b, f + '-src.html', { width: 1920, height: 1080 }, { kind: 'engine', template: `pt:${values.type}`, mood: mood.id });
       } else {
         doc = JSON.parse(fs.readFileSync(path.join(ROOT, tpl.doc)));
         const used = fill(doc, tpl.slots, values);
-        if (mood) { // 사물 고유색(keep)은 그대로 두고 나머지 토큰만 새 배색으로
+        if (mood) {
           const keepK = Object.entries(doc.tokens.color).filter(([, h]) => (tpl.keep || []).includes(h)).map(([k]) => k);
           const rc = recolor(Object.fromEntries(Object.entries(doc.tokens.color).filter(([k]) => !keepK.includes(k))), mood.palette, { allowFlip: imageShare(doc) < 0.25 }).color;
           doc.tokens.color = { ...doc.tokens.color, ...rc };
@@ -88,7 +130,6 @@ for (const kind of kinds) {
         doc.source = { kind: 'engine', template: tpl.id, mood: palette, filled: used };
       }
       await renderDoc(b, doc, f + '.png'); check = await qa(doc, f);
-      // 고치기: 대비가 모자란 글은 그 글 색 토큰의 밝기만 바탕 반대쪽으로 조금씩(최대 5번) — 색감은 그대로
       for (let k = 0; k < 5 && check.fails.length; k++) {
         for (const [id, , , bg] of check.fails) {
           const l = doc.layers.find((x) => x.id === id); const tok = String(l?.style?.color || '').match(/--(c\d+)/)?.[1]; if (!tok) continue;
@@ -98,14 +139,21 @@ for (const kind of kinds) {
         await renderDoc(b, doc, f + '.png'); check = await qa(doc, f);
       }
       if (!check.fails.length || !mood || tries >= 6) break;
-      console.log(kind, 'v' + (v + 1), palette, '검수 탈락(대비)', check.fails.slice(0, 2).map((x) => x[1] + ' ' + x[2]).join(', '), '→ 다음 배색');
-      log({ kind, cat, template: tpl.id, variant: v + 1, palette, status: 'qa-fail', qa: check });
+      log({ kind, cat, template: tpl.id, palette, status: 'qa-fail', qa: check });
     }
     fs.writeFileSync(f + '.json', JSON.stringify(portable(doc)));
-    log({ kind, cat, template: tpl.id, variant: v + 1, palette, out: path.relative(ROOT, f + '.png'), status: check.fails.length ? 'made-with-warnings' : 'made', qa: { min: check.min, fails: check.fails.length } });
-    report.push({ kind, variant: v + 1, template: tpl.id, palette, png: path.relative(ROOT, f + '.png'), qaMin: check.min, qaFails: check.fails });
-    console.log(kind, 'v' + (v + 1), tpl.id, palette, '최저 대비', check.min, check.fails.length ? '경고 ' + check.fails.length : '통과');
+    return { ok: !check.fails.length, png: f + '.png', palette, qaMin: check.min, why: check.fails.length ? '대비 ' + check.fails.map((x) => x[2]).join(',') : '' };
   }
+  for (const t of list) {
+    if (made.length >= N) break;
+    const r = t.engine === 'py-lettering' ? ltRes.get(t.id) : await makeLayer(t, false, '');
+    log({ kind, cat, topics, template: t.id, palette: r.palette, out: path.relative(ROOT, r.png), status: r.ok ? 'made' : 'qa-fail', why: r.why, qaMin: r.qaMin });
+    if (r.ok) made.push({ t, ...r }); else console.log(kind, t.id, '탈락', r.why);
+  }
+  // 구조 후보가 모자라면 레이어 틀에 분위기 카드 색을 입힌 장으로 채운다
+  const base = list.find((t) => t.engine !== 'py-lettering');
+  for (let k = 1; made.length < N && base && k <= N; k++) { const r = await makeLayer(base, true, '-m' + k); log({ kind, cat, template: base.id, palette: r.palette, status: r.ok ? 'made' : 'qa-fail' }); if (r.ok) made.push({ t: base, ...r }); }
+  made.forEach((m, i) => { const f = path.join(OUT, `${kind}-v${i + 1}.png`); fs.copyFileSync(m.png, f); report.push({ kind, variant: i + 1, template: m.t.id, palette: m.palette, png: path.relative(ROOT, f), qaMin: m.qaMin }); console.log(kind, 'v' + (i + 1), m.t.id, m.palette, '최저 대비', m.qaMin); });
 }
 await b.close();
 fs.writeFileSync(path.join(OUT, 'report.json'), JSON.stringify({ brief, cats, report }, null, 1));

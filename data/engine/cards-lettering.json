@@ -1,0 +1,4255 @@
+{
+ "_설명": "글자 템플릿 카드. 글 자리는 그릴 때 remix.assign이 크기로 나눔(제목 · 부제 · 정보 · 낱말). fitsTopics는 data/remix/topics100.txt 주제 이름.",
+ "skipped": {
+  "no-fits": 12,
+  "photo": 47
+ },
+ "cards": [
+  {
+   "id": "lt-t100",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t100",
+   "doc": "data/layers/lettering/t100.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "캠페인",
+    "어린이 행사",
+    "북페어"
+   ],
+   "name": "오려 붙인 글자(글자마다 다른 상자)",
+   "titleText": "W"
+  },
+  {
+   "id": "lt-t101",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t101",
+   "doc": "data/layers/lettering/t101.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "식물 생활",
+    "개업"
+   ],
+   "name": "반복 로고 벽지 + 가운데 배지",
+   "titleText": "mossy"
+  },
+  {
+   "id": "lt-t102",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t102",
+   "doc": "data/layers/lettering/t102.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "향수·캔들",
+    "북토크 초대"
+   ],
+   "name": "카드 점 아치 테두리(별·달)",
+   "titleText": "Reading Night"
+  },
+  {
+   "id": "lt-t103",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 8,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t103",
+   "doc": "data/layers/lettering/t103.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "뷰티",
+    "주스·스무디"
+   ],
+   "name": "성분표 라벨 틀",
+   "titleText": "인생 성분표"
+  },
+  {
+   "id": "lt-t104",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t104",
+   "doc": "data/layers/lettering/t104.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "책 리뷰",
+    "ASMR·힐링"
+   ],
+   "name": "글자 꼬리 번짐(아래로 길게 끌린 자국)",
+   "titleText": "깊은"
+  },
+  {
+   "id": "lt-t105",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t105",
+   "doc": "data/layers/lettering/t105.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "여행",
+    "꽃집"
+   ],
+   "name": "겹친 소문자(겹친 곳만 진하게)",
+   "titleText": "봄"
+  },
+  {
+   "id": "lt-t106",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t106",
+   "doc": "data/layers/lettering/t106.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "명언",
+    "브이로그"
+   ],
+   "name": "유리 방울·튜브(뒤 글자 굴절)",
+   "titleText": "오늘도"
+  },
+  {
+   "id": "lt-t107",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t107",
+   "doc": "data/layers/lettering/t107.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "향수·캔들",
+    "시음회"
+   ],
+   "name": "잉크 번짐 대칭 장식 목록",
+   "titleText": "여섯 가지 향"
+  },
+  {
+   "id": "lt-t108",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t108",
+   "doc": "data/layers/lettering/t108.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전시",
+    "축제"
+   ],
+   "name": "점으로 그린 꽃 + 보라 빛",
+   "titleText": "야간"
+  },
+  {
+   "id": "lt-t109",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t109",
+   "doc": "data/layers/lettering/t109.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "창업 컨퍼런스",
+    "운동",
+    "승진 축하"
+   ],
+   "name": "빛 번지는 글자 + 세로 반복 글자",
+   "titleText": "지금이"
+  },
+  {
+   "id": "lt-t110",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t110",
+   "doc": "data/layers/lettering/t110.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "파티",
+    "음악"
+   ],
+   "name": "홀로그램 호일 글자 + 형광 흘림",
+   "titleText": "밤"
+  },
+  {
+   "id": "lt-t112",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t112",
+   "doc": "data/layers/lettering/t112.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "과학 실험",
+    "어린이 행사"
+   ],
+   "name": "소실점 압출(글자 옆면이 가운데로 깊어짐)",
+   "titleText": "더 넓은"
+  },
+  {
+   "id": "lt-t113",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t113",
+   "doc": "data/layers/lettering/t113.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "육아 정보",
+    "운동"
+   ],
+   "name": "접힌 리본 줄무늬(접힘마다 밝기 뒤집힘)",
+   "titleText": "키"
+  },
+  {
+   "id": "lt-t114",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t114",
+   "doc": "data/layers/lettering/t114.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "공연",
+    "파티"
+   ],
+   "name": "부푼 빛 소용돌이(흰 앞면 + 깊이·위아래로 색이 바뀌는 옆면)",
+   "titleText": "끝없는"
+  },
+  {
+   "id": "lt-t115",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t115",
+   "doc": "data/layers/lettering/t115.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "축제"
+   ],
+   "name": "꼬인 띠 글자(앞·뒷면이 번갈아 보이는 리본)",
+   "titleText": "야시장 열려요 야시장 열려요 야시장 열려요 "
+  },
+  {
+   "id": "lt-t116",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t116",
+   "doc": "data/layers/lettering/t116.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "환영회",
+    "모집·채용"
+   ],
+   "name": "글자 벽 터널(호를 따라 휜 글자 + 소실점 압출)",
+   "titleText": "사람"
+  },
+  {
+   "id": "lt-t117",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t117",
+   "doc": "data/layers/lettering/t117.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "드라마 리뷰",
+    "영화"
+   ],
+   "name": "반짝이는 검은 액체 흘림(광택 줄 + 붉은 테)",
+   "titleText": "녹아"
+  },
+  {
+   "id": "lt-t118",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t118",
+   "doc": "data/layers/lettering/t118.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "캠핑 아웃도어",
+    "여행"
+   ],
+   "name": "최면 소용돌이 줄무늬",
+   "titleText": "밖으로"
+  },
+  {
+   "id": "lt-t119",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t119",
+   "doc": "data/layers/lettering/t119.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "게임",
+    "연극"
+   ],
+   "name": "옵아트 동심원 + 카드 무늬",
+   "titleText": "에이스"
+  },
+  {
+   "id": "lt-t11en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t11en",
+   "doc": "data/layers/lettering/t11en.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "축제",
+    "파티"
+   ],
+   "name": "그루비 겹겹 외곽선 + 라벨 상자 격자",
+   "titleText": "SUNNY"
+  },
+  {
+   "id": "lt-t11ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t11ko",
+   "doc": "data/layers/lettering/t11ko.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "축제",
+    "파티"
+   ],
+   "name": "그루비 겹겹 외곽선 + 라벨 상자 격자",
+   "titleText": "여름밤"
+  },
+  {
+   "id": "lt-t11v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t11v",
+   "doc": "data/layers/lettering/t11v.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "축제",
+    "파티"
+   ],
+   "name": "그루비 겹겹 외곽선 + 라벨 상자 격자",
+   "titleText": "ROLLER"
+  },
+  {
+   "id": "lt-t120",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t120",
+   "doc": "data/layers/lettering/t120.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "북페어",
+    "미술 공모전"
+   ],
+   "name": "4분원 격자 + 반반 색 제목",
+   "titleText": "디자인"
+  },
+  {
+   "id": "lt-t121",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t121",
+   "doc": "data/layers/lettering/t121.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "공연",
+    "음악"
+   ],
+   "name": "화살 반복 + 격자 + 도시 상자",
+   "titleText": "겨울"
+  },
+  {
+   "id": "lt-t122",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t122",
+   "doc": "data/layers/lettering/t122.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "영화"
+   ],
+   "name": "별 폭발 도형 + 어긋난 그림자",
+   "titleText": "심야"
+  },
+  {
+   "id": "lt-t123",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t123",
+   "doc": "data/layers/lettering/t123.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "감사 모임",
+    "동창회"
+   ],
+   "name": "유리 손글씨(투명 굴절 + 밝은 테 + 반짝이)",
+   "titleText": "날"
+  },
+  {
+   "id": "lt-t124",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t124",
+   "doc": "data/layers/lettering/t124.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "여행",
+    "운동"
+   ],
+   "name": "크롬 스티커 손글씨(흰 오린 테 + 파란 테)",
+   "titleText": "파도"
+  },
+  {
+   "id": "lt-t125",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t125",
+   "doc": "data/layers/lettering/t125.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "ASMR·힐링",
+    "음악"
+   ],
+   "name": "물결치는 기울인 굵은 글자 + 궤도",
+   "titleText": "떠다니는"
+  },
+  {
+   "id": "lt-t126",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t126",
+   "doc": "data/layers/lettering/t126.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "스포츠 대회",
+    "학원"
+   ],
+   "name": "글자 속 하늘(구름 채움 + 거친 인쇄)",
+   "titleText": "끝까지"
+  },
+  {
+   "id": "lt-t127",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 10,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t127",
+   "doc": "data/layers/lettering/t127.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "공연",
+    "축제"
+   ],
+   "name": "두 색 번진 바탕 + 손글씨 제목 + 라인업",
+   "titleText": "종이연 밴드"
+  },
+  {
+   "id": "lt-t128",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t128",
+   "doc": "data/layers/lettering/t128.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "지역 소식",
+    "개업"
+   ],
+   "name": "흰 입체 글자 + 노란 테이프",
+   "titleText": "골목"
+  },
+  {
+   "id": "lt-t129",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t129",
+   "doc": "data/layers/lettering/t129.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "뷰티",
+    "앱 서비스"
+   ],
+   "name": "물결 렌즈 크롬",
+   "titleText": "가까이"
+  },
+  {
+   "id": "lt-t12en",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 26,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t12en",
+   "doc": "data/layers/lettering/t12en.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "카페",
+    "개업",
+    "취미 공방"
+   ],
+   "name": "굵기 사다리 브랜드 가이드",
+   "titleText": "SOLACE"
+  },
+  {
+   "id": "lt-t12ko",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 26,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t12ko",
+   "doc": "data/layers/lettering/t12ko.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "카페",
+    "개업",
+    "취미 공방"
+   ],
+   "name": "굵기 사다리 브랜드 가이드",
+   "titleText": "고요"
+  },
+  {
+   "id": "lt-t12v",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 26,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t12v",
+   "doc": "data/layers/lettering/t12v.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "카페",
+    "개업",
+    "취미 공방"
+   ],
+   "name": "굵기 사다리 브랜드 가이드",
+   "titleText": "숨결"
+  },
+  {
+   "id": "lt-t130",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 0,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t130",
+   "doc": "data/layers/lettering/t130.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "명언",
+    "브이로그"
+   ],
+   "name": "9칸 문구 카드(부푼 글자)",
+   "titleText": "천천히"
+  },
+  {
+   "id": "lt-t131",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t131",
+   "doc": "data/layers/lettering/t131.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "교육·카드뉴스",
+    "강의"
+   ],
+   "name": "꽉 찬 글자 격자(꽉 찬·속 빈·돌린 글자)",
+   "titleText": "다"
+  },
+  {
+   "id": "lt-t132",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t132",
+   "doc": "data/layers/lettering/t132.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "음악",
+    "ASMR·힐링"
+   ],
+   "name": "굵은 둥근 글자와 기울인 세리프 번갈아",
+   "titleText": "둥둥"
+  },
+  {
+   "id": "lt-t133",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t133",
+   "doc": "data/layers/lettering/t133.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "생활 꿀팁"
+   ],
+   "name": "구겨진 종이 글자",
+   "titleText": "채"
+  },
+  {
+   "id": "lt-t134",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t134",
+   "doc": "data/layers/lettering/t134.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "명언",
+    "캠페인"
+   ],
+   "name": "벽에 건 꽉 맞춘 단어 포스터",
+   "titleText": "네"
+  },
+  {
+   "id": "lt-t135",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t135",
+   "doc": "data/layers/lettering/t135.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "음악",
+    "ASMR·힐링"
+   ],
+   "name": "무지개 빛 테 글자",
+   "titleText": "꿈"
+  },
+  {
+   "id": "lt-t136",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t136",
+   "doc": "data/layers/lettering/t136.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "운동",
+    "창업 컨퍼런스"
+   ],
+   "name": "접힌 복도 글자(소실점 복도 벽)",
+   "titleText": "멈추지"
+  },
+  {
+   "id": "lt-t137",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t137",
+   "doc": "data/layers/lettering/t137.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "패션 세일",
+    "뷰티"
+   ],
+   "name": "천으로 감싼 글자(주름·빛)",
+   "titleText": "새 시즌"
+  },
+  {
+   "id": "lt-t138",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t138",
+   "doc": "data/layers/lettering/t138.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "음악",
+    "파티"
+   ],
+   "name": "크롬 가시 장식 + 그라데이션",
+   "titleText": "새벽 세트"
+  },
+  {
+   "id": "lt-t139",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t139",
+   "doc": "data/layers/lettering/t139.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "할인 행사"
+   ],
+   "name": "거대 글자 + 띠 + 종이 쪽지",
+   "titleText": "연말"
+  },
+  {
+   "id": "lt-t13en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t13en",
+   "doc": "data/layers/lettering/t13en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "공연",
+    "스포츠 대회",
+    "파티"
+   ],
+   "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐",
+   "titleText": "fixed gear"
+  },
+  {
+   "id": "lt-t13ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t13ko",
+   "doc": "data/layers/lettering/t13ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "공연",
+    "스포츠 대회",
+    "파티"
+   ],
+   "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐",
+   "titleText": "밤산책"
+  },
+  {
+   "id": "lt-t13v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t13v",
+   "doc": "data/layers/lettering/t13v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "공연",
+    "스포츠 대회",
+    "파티"
+   ],
+   "name": "어반: 굵은 고딕 + 낙서 손글씨 + 별 터짐",
+   "titleText": "late night"
+  },
+  {
+   "id": "lt-t140",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 10,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t140",
+   "doc": "data/layers/lettering/t140.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "공연",
+    "과학 실험"
+   ],
+   "name": "정육면체 면 글자 + 스위스 일정",
+   "titleText": "소리"
+  },
+  {
+   "id": "lt-t141",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t141",
+   "doc": "data/layers/lettering/t141.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "주스·스무디",
+    "아이스크림 가게"
+   ],
+   "name": "여러 겹 윤곽선 글자",
+   "titleText": "망고"
+  },
+  {
+   "id": "lt-t142",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t142",
+   "doc": "data/layers/lettering/t142.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "취미 공방",
+    "DIY·공예"
+   ],
+   "name": "점토로 빚은 글자",
+   "titleText": "손으로"
+  },
+  {
+   "id": "lt-t143",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t143",
+   "doc": "data/layers/lettering/t143.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전시",
+    "세미나"
+   ],
+   "name": "잘라 어긋낸 글자 + 작은 반복 글자 바탕",
+   "titleText": "혼"
+  },
+  {
+   "id": "lt-t144",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t144",
+   "doc": "data/layers/lettering/t144.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "동호회 모임",
+    "동창회"
+   ],
+   "name": "굵은 글자 위 손그림 선",
+   "titleText": "10주년"
+  },
+  {
+   "id": "lt-t145",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 10,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t145",
+   "doc": "data/layers/lettering/t145.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "공연",
+    "아이스크림 가게"
+   ],
+   "name": "녹아 흐르는 글자(작은 글도 같은 흐름에 휨)",
+   "titleText": "여름"
+  },
+  {
+   "id": "lt-t146",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 15,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t146",
+   "doc": "data/layers/lettering/t146.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "여행"
+   ],
+   "name": "쪼갠 거대 단어 + 글자 틈에 이름",
+   "titleText": "강릉바다"
+  },
+  {
+   "id": "lt-t147",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 8,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t147",
+   "doc": "data/layers/lettering/t147.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "집들이",
+    "홈 인테리어"
+   ],
+   "name": "대각선 + 선을 따라 누운 작은 글",
+   "titleText": "집"
+  },
+  {
+   "id": "lt-t148",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t148",
+   "doc": "data/layers/lettering/t148.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "개업",
+    "지역 소식"
+   ],
+   "name": "벽에 집게로 건 포스터(잘린 거대 글자)",
+   "titleText": "문"
+  },
+  {
+   "id": "lt-t149",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 10,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t149",
+   "doc": "data/layers/lettering/t149.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "북토크 초대",
+    "책 리뷰"
+   ],
+   "name": "초점 흐린 세리프(-b 또렷한 기울인 세리프)",
+   "titleText": "밤의"
+  },
+  {
+   "id": "lt-t14en",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 13,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t14en",
+   "doc": "data/layers/lettering/t14en.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "결혼",
+    "감사 모임",
+    "시음회"
+   ],
+   "name": "아르데코 금빛 격자(칸마다 다른 글꼴)",
+   "titleText": "SEASON'S"
+  },
+  {
+   "id": "lt-t14ko",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 13,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t14ko",
+   "doc": "data/layers/lettering/t14ko.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "결혼",
+    "감사 모임",
+    "시음회"
+   ],
+   "name": "아르데코 금빛 격자(칸마다 다른 글꼴)",
+   "titleText": "새해"
+  },
+  {
+   "id": "lt-t14v",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 13,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t14v",
+   "doc": "data/layers/lettering/t14v.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "결혼",
+    "감사 모임",
+    "시음회"
+   ],
+   "name": "아르데코 금빛 격자(칸마다 다른 글꼴)",
+   "titleText": "GRAND"
+  },
+  {
+   "id": "lt-t150",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t150",
+   "doc": "data/layers/lettering/t150.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "운동",
+    "강의"
+   ],
+   "name": "한 글자씩 쌓아 가기 + 위로 끌린 자국",
+   "titleText": "ㄲ"
+  },
+  {
+   "id": "lt-t151",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t151",
+   "doc": "data/layers/lettering/t151.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "스포츠",
+    "동호회 모임"
+   ],
+   "name": "아치 슬랩 + 꼬리 손글씨(야구단 문장)",
+   "titleText": "남해등대"
+  },
+  {
+   "id": "lt-t152",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 28,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t152",
+   "doc": "data/layers/lettering/t152.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "꽃집",
+    "클래스 초대"
+   ],
+   "name": "꽃으로 바꾼 글자 + 글자표",
+   "titleText": "송이"
+  },
+  {
+   "id": "lt-t153",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t153",
+   "doc": "data/layers/lettering/t153.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "생활 꿀팁",
+    "명언"
+   ],
+   "name": "세리프 목록 + 흩뿌린 색 조각",
+   "titleText": "살려 두는"
+  },
+  {
+   "id": "lt-t154",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 8,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t154",
+   "doc": "data/layers/lettering/t154.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "식물 생활",
+    "환경 포럼"
+   ],
+   "name": "세로로 긴 세리프 + 가로지르는 손글씨 + 풀 그림",
+   "titleText": "들풀"
+  },
+  {
+   "id": "lt-t155",
+   "kind": "poster",
+   "use": "certificate",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t155",
+   "doc": "data/layers/lettering/t155.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "개업",
+    "모집·채용"
+   ],
+   "name": "흩어진 명함 더미",
+   "titleText": "스튜디오 말랑"
+  },
+  {
+   "id": "lt-t156",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t156",
+   "doc": "data/layers/lettering/t156.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "감사 모임",
+    "브이로그"
+   ],
+   "name": "겹친 종이 카드(주사선 결)",
+   "titleText": "엄마에게"
+  },
+  {
+   "id": "lt-t157",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t157",
+   "doc": "data/layers/lettering/t157.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "스포츠",
+    "스포츠 대회"
+   ],
+   "name": "거친 붓 띠 + 기울인 스포츠 글자",
+   "titleText": "당일"
+  },
+  {
+   "id": "lt-t158",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t158",
+   "doc": "data/layers/lettering/t158.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "ASMR·힐링",
+    "홈 인테리어"
+   ],
+   "name": "등각으로 누운 글자 덩어리 + 두께",
+   "titleText": "천천히"
+  },
+  {
+   "id": "lt-t159",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t159",
+   "doc": "data/layers/lettering/t159.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "드라마 리뷰",
+    "뉴스·이슈"
+   ],
+   "name": "휘어진 체크 + 물결 띠 + 꼬리 손글씨",
+   "titleText": "반전!"
+  },
+  {
+   "id": "lt-t15a",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t15a",
+   "doc": "data/layers/lettering/t15a.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "세미나",
+    "창업 컨퍼런스",
+    "코딩 튜토리얼"
+   ],
+   "name": "테크노 조각 글자(칸으로 직접 짠 글자)",
+   "titleText": "DATE\n2027.03.12"
+  },
+  {
+   "id": "lt-t15b",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t15b",
+   "doc": "data/layers/lettering/t15b.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "세미나",
+    "창업 컨퍼런스",
+    "코딩 튜토리얼"
+   ],
+   "name": "테크노 조각 글자(칸으로 직접 짠 글자)",
+   "titleText": "DATE\n2027.06.04"
+  },
+  {
+   "id": "lt-t15v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t15v",
+   "doc": "data/layers/lettering/t15v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "세미나",
+    "창업 컨퍼런스",
+    "코딩 튜토리얼"
+   ],
+   "name": "테크노 조각 글자(칸으로 직접 짠 글자)",
+   "titleText": "DATE\n2027.09.18"
+  },
+  {
+   "id": "lt-t160",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 12,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t160",
+   "doc": "data/layers/lettering/t160.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "북토크 초대",
+    "명언"
+   ],
+   "name": "거대 따옴표·괄호 + 형광 상자",
+   "titleText": "“"
+  },
+  {
+   "id": "lt-t161",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t161",
+   "doc": "data/layers/lettering/t161.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "파티",
+    "생일"
+   ],
+   "name": "끈적 부푼 글자(흘러내림·방울 빛)",
+   "titleText": "말랑"
+  },
+  {
+   "id": "lt-t162",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t162",
+   "doc": "data/layers/lettering/t162.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "창업 컨퍼런스",
+    "동창회"
+   ],
+   "name": "번지는 동심원 빛 + 기울인 숫자",
+   "titleText": "2027"
+  },
+  {
+   "id": "lt-t163",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t163",
+   "doc": "data/layers/lettering/t163.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "자동차 라이프",
+    "게임"
+   ],
+   "name": "신스웨이브 격자 바닥 + 해 + 화면 틀",
+   "titleText": "밤 드라이브"
+  },
+  {
+   "id": "lt-t164",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 9,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t164",
+   "doc": "data/layers/lettering/t164.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "여행",
+    "책 리뷰"
+   ],
+   "name": "가늘고 긴 세리프 + 돌린 글자 + 밀랍 도장",
+   "titleText": "바다"
+  },
+  {
+   "id": "lt-t165",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t165",
+   "doc": "data/layers/lettering/t165.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "음악",
+    "과학 실험"
+   ],
+   "name": "세로 막대로 번지는 신호 글자",
+   "titleText": "파동"
+  },
+  {
+   "id": "lt-t166",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t166",
+   "doc": "data/layers/lettering/t166.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "캠페인",
+    "패션 세일"
+   ],
+   "name": "손으로 그린 흔들리는 굵은 글자(속 선)",
+   "titleText": "3벌"
+  },
+  {
+   "id": "lt-t167",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t167",
+   "doc": "data/layers/lettering/t167.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "게임",
+    "강의"
+   ],
+   "name": "픽셀 입체 글자(계단 옆면)",
+   "titleText": "업!"
+  },
+  {
+   "id": "lt-t168",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t168",
+   "doc": "data/layers/lettering/t168.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "모집·채용",
+    "취업 박람회"
+   ],
+   "name": "글자가 상자 두 면을 감싸는 원근",
+   "titleText": "언제나"
+  },
+  {
+   "id": "lt-t169",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 15,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t169",
+   "doc": "data/layers/lettering/t169.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "식물 생활",
+    "홈 인테리어"
+   ],
+   "name": "SNS 9칸 피드 세트(같은 브랜드 정사각 9장)",
+   "titleText": "92%"
+  },
+  {
+   "id": "lt-t16en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t16en",
+   "doc": "data/layers/lettering/t16en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "어린이 행사",
+    "게임",
+    "과학 실험"
+   ],
+   "name": "미로 글자(칸 위 선으로 짠 글자 + 끊긴 틈 + 속줄)",
+   "titleText": "48H HACKATHON"
+  },
+  {
+   "id": "lt-t16ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t16ko",
+   "doc": "data/layers/lettering/t16ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "어린이 행사",
+    "게임",
+    "과학 실험"
+   ],
+   "name": "미로 글자(칸 위 선으로 짠 글자 + 끊긴 틈 + 속줄)",
+   "titleText": "미로 탈출 체험"
+  },
+  {
+   "id": "lt-t16v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t16v",
+   "doc": "data/layers/lettering/t16v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "어린이 행사",
+    "게임",
+    "과학 실험"
+   ],
+   "name": "미로 글자(칸 위 선으로 짠 글자 + 끊긴 틈 + 속줄)",
+   "titleText": "RETRO NIGHT"
+  },
+  {
+   "id": "lt-t170",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t170",
+   "doc": "data/layers/lettering/t170.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "북페어",
+    "전통 시장 행사"
+   ],
+   "name": "접힌 포스터(접힌 자국 명암 + 라벨 띠)",
+   "titleText": "종이"
+  },
+  {
+   "id": "lt-t171",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t171",
+   "doc": "data/layers/lettering/t171.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "카페",
+    "개업"
+   ],
+   "name": "바랜 옛 간판(손글씨 + 꼬리 + 별 터짐)",
+   "titleText": "청춘시절"
+  },
+  {
+   "id": "lt-t172",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t172",
+   "doc": "data/layers/lettering/t172.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "축제",
+    "전통 시장 행사"
+   ],
+   "name": "불꽃놀이 손글씨(불티)",
+   "titleText": "겨울"
+  },
+  {
+   "id": "lt-t173",
+   "kind": "poster",
+   "use": "feed",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t173",
+   "doc": "data/layers/lettering/t173.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "개업",
+    "문구·다이어리"
+   ],
+   "name": "브랜드 굿즈 세트 목업(상자·공책·가방)",
+   "titleText": "궤도"
+  },
+  {
+   "id": "lt-t174",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t174",
+   "doc": "data/layers/lettering/t174.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "축제",
+    "파티",
+    "생일"
+   ],
+   "name": "꼬마전구 줄 + 무지개 손글씨",
+   "titleText": "빛나는"
+  },
+  {
+   "id": "lt-t175",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 13,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t175",
+   "doc": "data/layers/lettering/t175.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "여행"
+   ],
+   "name": "글꼴 소개 카드(야자수 노을 + 정보 카드)",
+   "titleText": "산호 해변"
+  },
+  {
+   "id": "lt-t176",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t176",
+   "doc": "data/layers/lettering/t176.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "재테크",
+    "교육·카드뉴스"
+   ],
+   "name": "결산 카드(모서리 빛 물결)",
+   "titleText": "2027"
+  },
+  {
+   "id": "lt-t177",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t177",
+   "doc": "data/layers/lettering/t177.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "앱 서비스",
+    "코딩 튜토리얼"
+   ],
+   "name": "떠 있는 앱 화면 카드 + 큰 기울인 글자",
+   "titleText": "노바"
+  },
+  {
+   "id": "lt-t178",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t178",
+   "doc": "data/layers/lettering/t178.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "생일",
+    "승진 축하",
+    "졸업"
+   ],
+   "name": "소용돌이 색종이 + 굵은 숫자 + 띠 손글씨",
+   "titleText": "2027"
+  },
+  {
+   "id": "lt-t179",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t179",
+   "doc": "data/layers/lettering/t179.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "생활 꿀팁",
+    "교육·카드뉴스"
+   ],
+   "name": "글자·아이콘 타일 격자",
+   "titleText": "여기"
+  },
+  {
+   "id": "lt-t180",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t180",
+   "doc": "data/layers/lettering/t180.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "강의",
+    "문구·다이어리"
+   ],
+   "name": "형광 바탕 + 검은 모눈 카드 + 스티커",
+   "titleText": "디자인"
+  },
+  {
+   "id": "lt-t181",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t181",
+   "doc": "data/layers/lettering/t181.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "영화",
+    "전시"
+   ],
+   "name": "거대 빛 원 + 단 + 작은 사람",
+   "titleText": "모든 밤은"
+  },
+  {
+   "id": "lt-t182",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t182",
+   "doc": "data/layers/lettering/t182.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "동창회",
+    "파티"
+   ],
+   "name": "크롬 로고 + 궤도 고리 + 별빛",
+   "titleText": "클럽"
+  },
+  {
+   "id": "lt-t183",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t183",
+   "doc": "data/layers/lettering/t183.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "재테크",
+    "앱 서비스"
+   ],
+   "name": "선불카드 광고(흑백 덩어리 + 카드 + 특징 3개)",
+   "titleText": "페이로 선불"
+  },
+  {
+   "id": "lt-t184",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t184",
+   "doc": "data/layers/lettering/t184.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "앱 서비스",
+    "문구·다이어리"
+   ],
+   "name": "글꼴 앱 홍보(모눈 + 형광 강조 상자 + 책상 소품)",
+   "titleText": "글꼴"
+  },
+  {
+   "id": "lt-t18en",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 33,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t18en",
+   "doc": "data/layers/lettering/t18en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "맛집",
+    "패션 세일"
+   ],
+   "name": "스크롤 멈춤 견본표(칸마다 다른 글꼴·색 + 비스듬한 띠)",
+   "titleText": "BURGER WEEK"
+  },
+  {
+   "id": "lt-t18ko",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 33,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t18ko",
+   "doc": "data/layers/lettering/t18ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "할인 행사",
+    "맛집",
+    "패션 세일"
+   ],
+   "name": "스크롤 멈춤 견본표(칸마다 다른 글꼴·색 + 비스듬한 띠)",
+   "titleText": "분식 대잔치"
+  },
+  {
+   "id": "lt-t18v",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 33,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t18v",
+   "doc": "data/layers/lettering/t18v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "맛집",
+    "패션 세일"
+   ],
+   "name": "스크롤 멈춤 견본표(칸마다 다른 글꼴·색 + 비스듬한 띠)",
+   "titleText": "TACO TUESDAY"
+  },
+  {
+   "id": "lt-t19en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 22,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t19en",
+   "doc": "data/layers/lettering/t19en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "과학 실험",
+    "강의",
+    "교육·카드뉴스"
+   ],
+   "name": "목록 + 행성 구슬 + 행성 지평선",
+   "titleText": "JOVIAN"
+  },
+  {
+   "id": "lt-t19ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 22,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t19ko",
+   "doc": "data/layers/lettering/t19ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "과학 실험",
+    "강의",
+    "교육·카드뉴스"
+   ],
+   "name": "목록 + 행성 구슬 + 행성 지평선",
+   "titleText": "행성의 하루"
+  },
+  {
+   "id": "lt-t19v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 20,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t19v",
+   "doc": "data/layers/lettering/t19v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "과학 실험",
+    "강의",
+    "교육·카드뉴스"
+   ],
+   "name": "목록 + 행성 구슬 + 행성 지평선",
+   "titleText": "ROCKY"
+  },
+  {
+   "id": "lt-t20en",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 17,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t20en",
+   "doc": "data/layers/lettering/t20en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "어린이 행사",
+    "카페",
+    "베이커리"
+   ],
+   "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)",
+   "titleText": "&"
+  },
+  {
+   "id": "lt-t20ko",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 17,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t20ko",
+   "doc": "data/layers/lettering/t20ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "어린이 행사",
+    "카페",
+    "베이커리"
+   ],
+   "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)",
+   "titleText": "말"
+  },
+  {
+   "id": "lt-t20v",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 17,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t20v",
+   "doc": "data/layers/lettering/t20v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "어린이 행사",
+    "카페",
+    "베이커리"
+   ],
+   "name": "둥근 글꼴 견본 포스터(칸 나눔, 사진 칸은 나중에)",
+   "titleText": "S"
+  },
+  {
+   "id": "lt-t21en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 16,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t21en",
+   "doc": "data/layers/lettering/t21en.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "생일",
+    "감사 모임",
+    "ASMR·힐링"
+   ],
+   "name": "꿈꾸는 손글씨 카드(밤하늘·하트·반짝이) + 네온판",
+   "titleText": "Sweetheart"
+  },
+  {
+   "id": "lt-t21ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 16,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t21ko",
+   "doc": "data/layers/lettering/t21ko.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "생일",
+    "감사 모임",
+    "ASMR·힐링"
+   ],
+   "name": "꿈꾸는 손글씨 카드(밤하늘·하트·반짝이) + 네온판",
+   "titleText": "잘자요"
+  },
+  {
+   "id": "lt-t21v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 16,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t21v",
+   "doc": "data/layers/lettering/t21v.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "생일",
+    "감사 모임",
+    "ASMR·힐링"
+   ],
+   "name": "꿈꾸는 손글씨 카드(밤하늘·하트·반짝이) + 네온판",
+   "titleText": "Happy Day"
+  },
+  {
+   "id": "lt-t22en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t22en",
+   "doc": "data/layers/lettering/t22en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "DIY·공예",
+    "취미 공방",
+    "자동차 라이프"
+   ],
+   "name": "공구판 글자(금속판·노란 판·나사못·낡은 페인트)",
+   "titleText": "TOOL"
+  },
+  {
+   "id": "lt-t22ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t22ko",
+   "doc": "data/layers/lettering/t22ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "DIY·공예",
+    "취미 공방",
+    "자동차 라이프"
+   ],
+   "name": "공구판 글자(금속판·노란 판·나사못·낡은 페인트)",
+   "titleText": "공구창고"
+  },
+  {
+   "id": "lt-t22v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t22v",
+   "doc": "data/layers/lettering/t22v.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "DIY·공예",
+    "취미 공방",
+    "자동차 라이프"
+   ],
+   "name": "공구판 글자(금속판·노란 판·나사못·낡은 페인트)",
+   "titleText": "캠핑장비"
+  },
+  {
+   "id": "lt-t23en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t23en",
+   "doc": "data/layers/lettering/t23en.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "음악",
+    "파티",
+    "자동차 라이프"
+   ],
+   "name": "액체 크롬 긴 글자",
+   "titleText": "LIQUID"
+  },
+  {
+   "id": "lt-t23ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t23ko",
+   "doc": "data/layers/lettering/t23ko.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [
+    "음악",
+    "파티",
+    "자동차 라이프"
+   ],
+   "name": "액체 크롬 긴 글자",
+   "titleText": "물빛"
+  },
+  {
+   "id": "lt-t23v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t23v",
+   "doc": "data/layers/lettering/t23v.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "음악",
+    "파티",
+    "자동차 라이프"
+   ],
+   "name": "액체 크롬 긴 글자",
+   "titleText": "NORTH"
+  },
+  {
+   "id": "lt-t24en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t24en",
+   "doc": "data/layers/lettering/t24en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "음악",
+    "영화",
+    "라이브 예고"
+   ],
+   "name": "글자 터널(겹겹 + 줌 번짐)",
+   "titleText": "SOUND"
+  },
+  {
+   "id": "lt-t24ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 8,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t24ko",
+   "doc": "data/layers/lettering/t24ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "음악",
+    "영화",
+    "라이브 예고"
+   ],
+   "name": "글자 터널(겹겹 + 줌 번짐)",
+   "titleText": "밤하늘"
+  },
+  {
+   "id": "lt-t24v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t24v",
+   "doc": "data/layers/lettering/t24v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "음악",
+    "영화",
+    "라이브 예고"
+   ],
+   "name": "글자 터널(겹겹 + 줌 번짐)",
+   "titleText": "ECHO"
+  },
+  {
+   "id": "lt-t25en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t25en",
+   "doc": "data/layers/lettering/t25en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "파티",
+    "생일",
+    "축제"
+   ],
+   "name": "글자 색종이(흩뿌린 굵은 세리프)",
+   "titleText": "Letterpress Club — open studio"
+  },
+  {
+   "id": "lt-t25ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t25ko",
+   "doc": "data/layers/lettering/t25ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "파티",
+    "생일",
+    "축제"
+   ],
+   "name": "글자 색종이(흩뿌린 굵은 세리프)",
+   "titleText": "한글 놀이터 — 자음과 모음으로\n내 이름 찍어 보기, "
+  },
+  {
+   "id": "lt-t25v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t25v",
+   "doc": "data/layers/lettering/t25v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "파티",
+    "생일",
+    "축제"
+   ],
+   "name": "글자 색종이(흩뿌린 굵은 세리프)",
+   "titleText": "Math Camp — puzzles, games and"
+  },
+  {
+   "id": "lt-t26en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t26en",
+   "doc": "data/layers/lettering/t26en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "전시",
+    "미술 공모전",
+    "캠페인"
+   ],
+   "name": "틀을 깨는 글자(낱자마다 다른 무늬)",
+   "titleText": "A"
+  },
+  {
+   "id": "lt-t26ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t26ko",
+   "doc": "data/layers/lettering/t26ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전시",
+    "미술 공모전",
+    "캠페인"
+   ],
+   "name": "틀을 깨는 글자(낱자마다 다른 무늬)",
+   "titleText": "을"
+  },
+  {
+   "id": "lt-t26v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t26v",
+   "doc": "data/layers/lettering/t26v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "전시",
+    "미술 공모전",
+    "캠페인"
+   ],
+   "name": "틀을 깨는 글자(낱자마다 다른 무늬)",
+   "titleText": "R"
+  },
+  {
+   "id": "lt-t39",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 12,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t39",
+   "doc": "data/layers/lettering/t39.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "세미나",
+    "창업 컨퍼런스",
+    "강의"
+   ],
+   "name": "스위스 격자(거대 숫자·빨간 원·왼쪽 맞춤)",
+   "titleText": "27"
+  },
+  {
+   "id": "lt-t40",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t40",
+   "doc": "data/layers/lettering/t40.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전시",
+    "미술 공모전",
+    "전시 오프닝"
+   ],
+   "name": "바우하우스 도형(원·삼각·사분원·세로 글)",
+   "titleText": "기능"
+  },
+  {
+   "id": "lt-t41",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 20,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t41",
+   "doc": "data/layers/lettering/t41.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "취미 공방",
+    "DIY·공예",
+    "클래스 초대"
+   ],
+   "name": "브루탈리즘(굵은 테 상자·고정폭 글꼴·파란 밑줄)",
+   "titleText": "INDEX"
+  },
+  {
+   "id": "lt-t42",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t42",
+   "doc": "data/layers/lettering/t42.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "동호회 모임",
+    "북페어",
+    "문구·다이어리"
+   ],
+   "name": "리소 두 색 겹침(곱하기·어긋난 판)",
+   "titleText": "같이"
+  },
+  {
+   "id": "lt-t43",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t43",
+   "doc": "data/layers/lettering/t43.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일"
+   ],
+   "name": "반복 줄(속 빈 글자·찬 글자 번갈아)",
+   "titleText": "MORE"
+  },
+  {
+   "id": "lt-t44",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t44",
+   "doc": "data/layers/lettering/t44.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "어린이 행사",
+    "축제"
+   ],
+   "name": "원 위의 글자(동심원 띠)",
+   "titleText": "빙글"
+  },
+  {
+   "id": "lt-t45",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 15,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t45",
+   "doc": "data/layers/lettering/t45.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "앱 서비스",
+    "라이브 예고",
+    "개업"
+   ],
+   "name": "거대 숫자 카운트다운(망점 그림자·요일 칸)",
+   "titleText": "D-7"
+  },
+  {
+   "id": "lt-t46",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 10,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t46",
+   "doc": "data/layers/lettering/t46.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "영화",
+    "공연",
+    "연극"
+   ],
+   "name": "티켓(떼는 부분·점선 구멍·바코드)",
+   "titleText": "영화제"
+  },
+  {
+   "id": "lt-t47",
+   "kind": "poster",
+   "use": "menu",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t47",
+   "doc": "data/layers/lettering/t47.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일"
+   ],
+   "name": "가격표(매단 꼬리표·거대 할인)",
+   "titleText": "50%"
+  },
+  {
+   "id": "lt-t48",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 9,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t48",
+   "doc": "data/layers/lettering/t48.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "뷰티",
+    "패션 세일"
+   ],
+   "name": "잡지 표지(제호·인물·표지 문구)",
+   "titleText": "오늘"
+  },
+  {
+   "id": "lt-t51",
+   "kind": "poster",
+   "use": "calendar",
+   "infoSlots": 39,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t51",
+   "doc": "data/layers/lettering/t51.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "문구·다이어리",
+    "동호회 모임"
+   ],
+   "name": "한 달 달력(큰 달 이름·행사 동그라미)",
+   "titleText": "JULY"
+  },
+  {
+   "id": "lt-t52",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 12,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t52",
+   "doc": "data/layers/lettering/t52.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "교육·카드뉴스",
+    "재테크",
+    "뉴스·이슈"
+   ],
+   "name": "인포그래픽(큰 숫자·막대·도넛)",
+   "titleText": "24"
+  },
+  {
+   "id": "lt-t53",
+   "kind": "poster",
+   "use": "quote",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t53",
+   "doc": "data/layers/lettering/t53.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "명언"
+   ],
+   "name": "인용 카드(거대 따옴표·세리프 문장)",
+   "titleText": "“"
+  },
+  {
+   "id": "lt-t54",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t54",
+   "doc": "data/layers/lettering/t54.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "공연",
+    "축제"
+   ],
+   "name": "공연 라인업(이름 크기 위계)",
+   "titleText": "THE LUMEN"
+  },
+  {
+   "id": "lt-t55",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 34,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t55",
+   "doc": "data/layers/lettering/t55.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "클래스 초대",
+    "역사 이야기"
+   ],
+   "name": "세로쓰기(오른쪽부터 세로 줄·붓 글자·낙관)",
+   "titleText": "가을"
+  },
+  {
+   "id": "lt-t56",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t56",
+   "doc": "data/layers/lettering/t56.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "책 리뷰",
+    "북토크 초대",
+    "북페어"
+   ],
+   "name": "속 빈 세리프 + 한 낱말만 기울여 채움",
+   "titleText": "READ"
+  },
+  {
+   "id": "lt-t57",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 15,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t57",
+   "doc": "data/layers/lettering/t57.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "생활 꿀팁",
+    "캠페인",
+    "지역 소식"
+   ],
+   "name": "아이콘 9칸 안내판",
+   "titleText": "분리수거 안내"
+  },
+  {
+   "id": "lt-t58",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t58",
+   "doc": "data/layers/lettering/t58.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "여행",
+    "캠핑 아웃도어"
+   ],
+   "name": "물결 위 글자 여러 줄",
+   "titleText": "SURF"
+  },
+  {
+   "id": "lt-t59",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t59",
+   "doc": "data/layers/lettering/t59.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "카페",
+    "개업"
+   ],
+   "name": "원형 배지(둘레 글자·리본 띠)",
+   "titleText": "BEAN"
+  },
+  {
+   "id": "lt-t60",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t60",
+   "doc": "data/layers/lettering/t60.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "파티",
+    "여행",
+    "자동차 라이프"
+   ],
+   "name": "70년대 노을 줄무늬(줄로 잘린 해·둥근 굵은 제목)",
+   "titleText": "여름 끝"
+  },
+  {
+   "id": "lt-t61",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t61",
+   "doc": "data/layers/lettering/t61.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "파티",
+    "생일",
+    "어린이 행사"
+   ],
+   "name": "멤피스 무늬(구불선·점·삼각 + 그림자 상자)",
+   "titleText": "FUN"
+  },
+  {
+   "id": "lt-t62",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 13,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t62",
+   "doc": "data/layers/lettering/t62.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "지역 소식",
+    "뉴스·이슈"
+   ],
+   "name": "신문 1면(제호·큰 제목·단 나눔)",
+   "titleText": "동네신문"
+  },
+  {
+   "id": "lt-t63",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t63",
+   "doc": "data/layers/lettering/t63.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "ASMR·힐링",
+    "앱 서비스"
+   ],
+   "name": "오로라 그라데이션 + 가는 큰 글자",
+   "titleText": "calm"
+  },
+  {
+   "id": "lt-t64",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t64",
+   "doc": "data/layers/lettering/t64.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전시",
+    "미술 공모전"
+   ],
+   "name": "옵아트 줄무늬(글자 속 줄이 어긋나 떠 보임)",
+   "titleText": "착시"
+  },
+  {
+   "id": "lt-t65",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t65",
+   "doc": "data/layers/lettering/t65.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "게임",
+    "코딩 튜토리얼"
+   ],
+   "name": "글리치(색 채널 어긋남·조각 밀림·주사선)",
+   "titleText": "GLITCH"
+  },
+  {
+   "id": "lt-t66",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t66",
+   "doc": "data/layers/lettering/t66.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일"
+   ],
+   "name": "긴 그림자(45도 납작 그림자)",
+   "titleText": "가을"
+  },
+  {
+   "id": "lt-t67",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t67",
+   "doc": "data/layers/lettering/t67.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "감사 모임",
+    "결혼",
+    "은퇴 기념"
+   ],
+   "name": "활판 눌림(종이 결 + 눌린 자국)",
+   "titleText": "Thank"
+  },
+  {
+   "id": "lt-t68",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t68",
+   "doc": "data/layers/lettering/t68.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "전통 시장 행사",
+    "축제"
+   ],
+   "name": "스텐실 스프레이(콘크리트 + 분사 번짐)",
+   "titleText": "STREET"
+  },
+  {
+   "id": "lt-t6en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t6en",
+   "doc": "data/layers/lettering/t6en.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "전시",
+    "북페어",
+    "미술 공모전"
+   ],
+   "name": "거친 인쇄 콜라주 타이포(숫자 + 줄 쌓기 + 강조 낱말)",
+   "titleText": "08"
+  },
+  {
+   "id": "lt-t6ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t6ko",
+   "doc": "data/layers/lettering/t6ko.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "전시",
+    "북페어",
+    "미술 공모전"
+   ],
+   "name": "거친 인쇄 콜라주 타이포(숫자 + 줄 쌓기 + 강조 낱말)",
+   "titleText": "5"
+  },
+  {
+   "id": "lt-t6v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t6v",
+   "doc": "data/layers/lettering/t6v.json",
+   "level": "flat",
+   "lang": "en",
+   "fitsTopics": [
+    "전시",
+    "북페어",
+    "미술 공모전"
+   ],
+   "name": "거친 인쇄 콜라주 타이포(숫자 + 줄 쌓기 + 강조 낱말)",
+   "titleText": "24"
+  },
+  {
+   "id": "lt-t72",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t72",
+   "doc": "data/layers/lettering/t72.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "책 리뷰",
+    "북토크 초대"
+   ],
+   "name": "책 표지(한 색 + 작은 도형 그림 + 세리프)",
+   "titleText": "바다의"
+  },
+  {
+   "id": "lt-t73",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 11,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t73",
+   "doc": "data/layers/lettering/t73.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "음악"
+   ],
+   "name": "음반 표지 + 곡 목록",
+   "titleText": "SOFT"
+  },
+  {
+   "id": "lt-t74",
+   "kind": "poster",
+   "use": "menu",
+   "infoSlots": 26,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t74",
+   "doc": "data/layers/lettering/t74.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "식당",
+    "중식당",
+    "분식"
+   ],
+   "name": "메뉴판(두 단·점선 이끌기·가격)",
+   "titleText": "골목 식당"
+  },
+  {
+   "id": "lt-t75",
+   "kind": "poster",
+   "use": "certificate",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t75",
+   "doc": "data/layers/lettering/t75.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "졸업",
+    "강의"
+   ],
+   "name": "수료증(두 줄 테두리·금빛 인장)",
+   "titleText": "Your Name Here"
+  },
+  {
+   "id": "lt-t77",
+   "kind": "poster",
+   "use": "calendar",
+   "infoSlots": 13,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t77",
+   "doc": "data/layers/lettering/t77.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "문구·다이어리",
+    "운동"
+   ],
+   "name": "주간 계획표(요일 칸·체크·습관)",
+   "titleText": "WEEKLY"
+  },
+  {
+   "id": "lt-t79",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t79",
+   "doc": "data/layers/lettering/t79.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "클래스 초대",
+    "전통 시장 행사"
+   ],
+   "name": "붓글씨 한 글자 + 먹 튐 + 낙관",
+   "titleText": "봄"
+  },
+  {
+   "id": "lt-t7en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t7en",
+   "doc": "data/layers/lettering/t7en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "캠페인",
+    "축제",
+    "공연"
+   ],
+   "name": "글자마다 색 + 찢은 종이 띠",
+   "titleText": "STOP"
+  },
+  {
+   "id": "lt-t7ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t7ko",
+   "doc": "data/layers/lettering/t7ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "캠페인",
+    "축제",
+    "공연"
+   ],
+   "name": "글자마다 색 + 찢은 종이 띠",
+   "titleText": "말고"
+  },
+  {
+   "id": "lt-t7v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t7v",
+   "doc": "data/layers/lettering/t7v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "캠페인",
+    "축제",
+    "공연"
+   ],
+   "name": "글자마다 색 + 찢은 종이 띠",
+   "titleText": "LIKE"
+  },
+  {
+   "id": "lt-t80",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t80",
+   "doc": "data/layers/lettering/t80.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "전시",
+    "교육·카드뉴스",
+    "캠페인"
+   ],
+   "name": "한글 자모 해체(자음·모음을 도형처럼)",
+   "titleText": "ㅎ"
+  },
+  {
+   "id": "lt-t81",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t81",
+   "doc": "data/layers/lettering/t81.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "북페어",
+    "전시"
+   ],
+   "name": "점으로 만든 글자",
+   "titleText": "DOTS"
+  },
+  {
+   "id": "lt-t82",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t82",
+   "doc": "data/layers/lettering/t82.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "어린이 행사",
+    "게임"
+   ],
+   "name": "입체 블록 글자(대각선으로 쌓은 옆면)",
+   "titleText": "BUILD"
+  },
+  {
+   "id": "lt-t83",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 15,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t83",
+   "doc": "data/layers/lettering/t83.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "반려동물",
+    "여행"
+   ],
+   "name": "산책 지도(점선 길·번호 핀)",
+   "titleText": "골목 산책 지도"
+  },
+  {
+   "id": "lt-t84",
+   "kind": "poster",
+   "use": "specimen",
+   "infoSlots": 8,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t84",
+   "doc": "data/layers/lettering/t84.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "스포츠",
+    "스포츠 대회"
+   ],
+   "name": "전광판(점 글꼴 숫자)",
+   "titleText": "3"
+  },
+  {
+   "id": "lt-t85",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t85",
+   "doc": "data/layers/lettering/t85.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "어린이 행사",
+    "동호회 모임"
+   ],
+   "name": "네 칸 만화 + 말풍선",
+   "titleText": "우리 동네 만화 교실"
+  },
+  {
+   "id": "lt-t87",
+   "kind": "poster",
+   "use": "calendar",
+   "infoSlots": 15,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t87",
+   "doc": "data/layers/lettering/t87.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "결혼",
+    "세미나"
+   ],
+   "name": "하루 일정표(세로 선·시각·설명)",
+   "titleText": "Our Day"
+  },
+  {
+   "id": "lt-t88",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t88",
+   "doc": "data/layers/lettering/t88.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "게임"
+   ],
+   "name": "8비트 게임 화면",
+   "titleText": "GAME"
+  },
+  {
+   "id": "lt-t89",
+   "kind": "poster",
+   "use": "menu",
+   "infoSlots": 14,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t89",
+   "doc": "data/layers/lettering/t89.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "카페",
+    "베이커리"
+   ],
+   "name": "칠판 메뉴(분필 글씨)",
+   "titleText": "오늘의 커피"
+  },
+  {
+   "id": "lt-t8en",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 9,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t8en",
+   "doc": "data/layers/lettering/t8en.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일",
+    "라이브 예고"
+   ],
+   "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구",
+   "titleText": "N°27"
+  },
+  {
+   "id": "lt-t8ko",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 9,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t8ko",
+   "doc": "data/layers/lettering/t8ko.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일",
+    "라이브 예고"
+   ],
+   "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구",
+   "titleText": "연말"
+  },
+  {
+   "id": "lt-t8v",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 9,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t8v",
+   "doc": "data/layers/lettering/t8v.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일",
+    "라이브 예고"
+   ],
+   "name": "잘린 거대 글자 + 색 뒤집기 + 알약 스티커 + 줄무늬 구",
+   "titleText": "2027"
+  },
+  {
+   "id": "lt-t90",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t90",
+   "doc": "data/layers/lettering/t90.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "여행",
+    "생일"
+   ],
+   "name": "오려 낸 스티커 묶음",
+   "titleText": "chill"
+  },
+  {
+   "id": "lt-t91",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t91",
+   "doc": "data/layers/lettering/t91.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "감사 모임",
+    "송별회"
+   ],
+   "name": "타자기 편지(지운 줄·손글씨 서명)",
+   "titleText": "The Elm Street Readers"
+  },
+  {
+   "id": "lt-t93",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t93",
+   "doc": "data/layers/lettering/t93.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "영화",
+    "연극"
+   ],
+   "name": "영화 포스터 크레딧 블록",
+   "titleText": "CLOUD"
+  },
+  {
+   "id": "lt-t94",
+   "kind": "poster",
+   "use": "info",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t94",
+   "doc": "data/layers/lettering/t94.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "전시",
+    "전시 오프닝"
+   ],
+   "name": "전시 벽 안내판(넓은 여백)",
+   "titleText": "구겨진 파랑"
+  },
+  {
+   "id": "lt-t95",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t95",
+   "doc": "data/layers/lettering/t95.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "은퇴 기념",
+    "스포츠"
+   ],
+   "name": "등번호 유니폼 포스터",
+   "titleText": "10"
+  },
+  {
+   "id": "lt-t96",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 0,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t96",
+   "doc": "data/layers/lettering/t96.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "할인 행사",
+    "패션 세일"
+   ],
+   "name": "엇갈린 테이프 띠 글자",
+   "titleText": "BIG SALE · BIG SALE · BIG SALE"
+  },
+  {
+   "id": "lt-t97",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t97",
+   "doc": "data/layers/lettering/t97.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "여행",
+    "자동차 라이프"
+   ],
+   "name": "그라데이션 글자(글자 속만 노을색)",
+   "titleText": "노을"
+  },
+  {
+   "id": "lt-t98",
+   "kind": "poster",
+   "use": "calendar",
+   "infoSlots": 11,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t98",
+   "doc": "data/layers/lettering/t98.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [
+    "생활 꿀팁",
+    "캠핑 아웃도어"
+   ],
+   "name": "손그림 체크리스트",
+   "titleText": "여행 준비물"
+  },
+  {
+   "id": "lt-t99",
+   "kind": "poster",
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t99",
+   "doc": "data/layers/lettering/t99.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [
+    "패션 세일",
+    "아이스크림 가게"
+   ],
+   "name": "부푼 글자(둥근 명암)",
+   "titleText": "PUFFY"
+  }
+ ]
+}

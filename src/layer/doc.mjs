@@ -77,18 +77,19 @@ export function toHtml(doc, override = {}, opt = {}) {
     if (l.type === 'shape') body += placed(l, '', css(l.style));
     else if (l.type === 'image') body += placed(l, `<img src="${fileUrl(l.src)}" style="width:100%;height:100%;display:block;object-fit:${l.fit || 'fill'};${l.pos ? 'object-position:' + l.pos + ';' : ''}${css(l.style)}">`);
     else if (l.type === 'svg') body += placed(l, l.markup.replace(/^<svg/, `<svg style="position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible"`), `color:${l.color || 'inherit'}`);
-    else if (l.type === 'text' && (l.placed === false || opt.hideText)) continue; // 자리 모르는 글(flat 문서): 그림에 이미 들어 있음
+    else if (l.type === 'text' && (l.placed === false || (opt.hideText && l.cut))) continue; // 자리 모르는 글(flat 문서): 그림에 이미 들어 있음
     else if (l.type === 'text' && l.cut && !l.live) body += placed(l, `<img src="${fileUrl(l.cut)}" style="width:100%;height:100%;display:block">`); // 반 레이어: 효과까지 든 오린 글 그림
     else if (l.type === 'text') {
       const inner = (l.runs || [{ text: l.text }]).map((r) => r.text === '\n' ? '<br>' : `<span${r.style ? ` style="${css(r.style)}"` : ''}>${esc(r.text)}</span>`).join('');
       const st = { ...l.style }; const flex = st.display;
-      body += placed(l, flex ? `<div>${inner}</div>` : inner, css(st) + (flex ? '' : ';display:block')).replace('<div data-layer=', l.fit ? '<div data-fit="1" data-layer=' : '<div data-layer=');
+      body += placed(l, flex ? `<div>${inner}</div>` : inner, css(st) + (flex ? '' : ';display:block')).replace('<div data-layer=', (l.fit ? '<div data-fit="1" ' : '<div ') + (opt.hideText ? 'class="t-hide" ' : '') + 'data-layer=');
     }
   }
   return unport(`<!doctype html><html><head><meta charset="utf-8"><style>${(doc.fonts || []).join('\n')}
 *{box-sizing:border-box;margin:0;padding:0;word-break:keep-all}
 html,body{width:${w}px;height:${h}px;overflow:hidden}
 body{position:relative;${vars}}
+.t-hide,.t-hide *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;-webkit-text-stroke-width:0!important}
 </style></head><body>${body}<script>
 // 글 맞추기: data-fit 글 상자는 넘치면 글자 크기를 줄인다(바꾼 글이 원래 자리 밖으로 나가지 않게)
 document.fonts.ready.then(() => { for (const el of document.querySelectorAll('[data-fit]')) { let fs = parseFloat(getComputedStyle(el).fontSize); const all = [el, ...el.querySelectorAll('span')];
