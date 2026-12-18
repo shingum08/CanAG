@@ -1,0 +1,205 @@
+"""CanAG 발표 12/18 — J(Y2K 유리 알약) 디자인 + 12/18 오전 운영자 수정사항.
+python3 gen_j.py → root/project/slides/*.html, deck.json"""
+import json, os, html
+from assets import A
+R = '/home/claude/deck/root/project'; E = html.escape
+S = []
+def sec(id_, body, cls='', notes='', style=''):
+    a = f'<aside>{E(notes)}</aside>' if notes else ''
+    st = f' style="{style}"' if style else ''
+    S.append((id_, f'<section id="{id_}" class="{cls}"{st}>\n{body}\n{a}\n</section>'))
+def head(eb, h): return (f'<p class="eyebrow">{E(eb)}</p>\n' if eb else '') + f'<h2 class="head">{h}</h2>'
+def img(name, w, h, alt, fit='cover', extra='', cls='shot'): return f'<img class="{cls}" src="{A[name]}" alt="{E(alt)}" style="width:{w}px;height:{h}px;object-fit:{fit};{extra}">'
+def gallery(items, maxh=520, gap=24, ratio=4/3, total=1700):
+    n = len(items); w = (total - gap * (n - 1)) / n; h = w * ratio
+    if h > maxh: h = maxh; w = h / ratio
+    w, h = int(w), int(h)
+    out = f'<div class="gal" style="gap:{gap}px">'
+    for name, cap, sub in items:
+        out += f'<div class="it" style="width:{w}px">{img(name, w, h, cap)}<p class="cap">{E(cap)}</p>' + (f'<p class="sub">{E(sub)}</p>' if sub else '') + '</div>'
+    return out + '</div>'
+def quote(t, who=''): return f'<p class="quote">“{E(t)}”' + (f'<span class="who"> — {E(who)}</span>' if who else '') + '</p>'
+def divider(id_, eb, t, sub, notes=''):
+    sec(id_, f'<div style="margin-top:auto;margin-bottom:auto"><p class="eyebrow">{E(eb)}</p><h1 class="title">{t}</h1><p class="lead" style="margin-top:32px;max-width:1500px">{E(sub)}</p></div>', 'accent', notes)
+def frame(id_, name, alt, notes=''):
+    sec(id_, img(name, 1720, 968, alt, fit='cover', extra='border-radius:28px;box-shadow:0 18px 48px rgba(76,29,149,.22)'), 'framed', notes)
+def pairs(items, iw, ih, per_row, labels=('원본', '우리'), gap=48, capw=None):
+    rows = [items[i:i + per_row] for i in range(0, len(items), per_row)]
+    out = '<div style="display:flex;flex-direction:column;gap:28px;margin-top:auto;margin-bottom:auto">'
+    for r in rows:
+        out += f'<div style="display:flex;gap:{gap}px">'
+        for a, b, t, s in r:
+            out += f'<div style="width:{2 * iw + 14}px"><div style="display:flex;gap:14px">'
+            for k, nm in enumerate((a, b)):
+                out += f'<div><span class="tag {"o" if k == 0 else "u"}">{labels[k]}</span><br>{img(nm, iw, ih, labels[k])}</div>'
+            out += f'</div><p class="cap">{E(t)}</p>' + (f'<p class="sub">{E(s)}</p>' if s else '') + '</div>'
+        out += '</div>'
+    return out + '</div>'
+
+# ===== 1부 · 중간정산 (12/18: 표지·순서 삭제, 12쪽 다시, 13쪽 삭제, 17~19쪽은 21쪽 뒤 한 장으로) =====
+for i in range(1, 10): frame(f'm{i:02d}', f'p-{i:02d}', f'중간정산 {i}쪽')
+sec('m10', head('4. 방향 전환 · 핀 연동', '핀을 “많이”가 아니라 “한 장씩”') +
+    '<div class="two" style="align-items:flex-start;gap:48px">' +
+    f'<div style="flex:none;width:370px">{img("nosignal", 370, 555, "NO SIGNAL 핀")}<p class="cap">핀1 · NO SIGNAL</p><p class="sub">따라 그리기 13차 → 응용 시안 10장 → 새 주제 5장</p></div>' +
+    f'<div class="col">{img("pingrid", 1280, 584, "핀 306개", fit="cover")}<p class="body" style="margin-top:22px"><b>306개</b>를 다 넣는 대신, 원본 1장을 정해 끝까지 따라 그린다</p></div></div>')
+for i in (12, 13, 14, 15): frame(f'm{i:02d}', f'p-{i:02d}', f'중간정산 {i}쪽')
+for i in (19, 20): frame(f'm{i:02d}', f'p-{i:02d}', f'중간정산 {i}쪽')
+LEFT = [('① 1~3차 · 원본을 어떻게 읽었나', '“원본을 네 방식대로 베껴 볼래? 어떻게 인식하는지 궁금해” → 제목 크기·자리, 마른 붓, 색의 역할, 층이 섞이는 방식을 잘못 보고 있었다'),
+        ('② 5~11차 · 한 글자 → 모든 글자', '“하나하나 말하지만 전체에 적용할 방법을 찾아야 해” → 모든 글자를 점검표 8가지로 다시 (원본 글자 폭: S 0.83 · N 0.72 · A 0.56 · L 0.44)')]
+BUB = [('u', '대표님', '오른쪽이 원본, 왼쪽이 너야. O라는 글자에 노란 페인트가 묻은 느낌 … 번개 … 바코드 유무, 빨간색의 사용 빈도 … 아까 글자를 맵핑하는 기능을 스킬셋으로 만들 수 있겠어? 앞으로 무수히 많은 자료들을 지금처럼 학습해야 해'),
+       ('c', 'Claude · 요지', '같은 자리를 코드로 재 보니 번개 칸 원본은 파랑 31 : 나머지 69, 우리는 75 : 25. 장식은 깨끗한 도형이 아니라 붓 자국이고, 빨강은 작게 13곳에 흩어져 있습니다'),
+       ('u', '대표님', '그래도 지금까지의 아웃풋 중에 젤 맘에 든다!!! 지금까지의 과정을 다음에도 반복하지 않도록 스킬셋으로 저장할 수 있겠어?'),
+       ('c', 'Claude · 요지', 'pin-study 스킬로 묶었습니다: 핀 한 장 학습 순서 + 받은 피드백 규칙 + 글자 점검표 + 도구 명령')]
+sec('m16', head('핀1 · 주고받은 프롬프트 ①②③ (12/14–15)', '③ 11~13차 — 숫자로 재고, 스킬로 남기기') +
+    '<div class="two" style="align-items:flex-start;gap:40px"><div style="flex:none;width:470px;display:flex;flex-direction:column;gap:20px">' +
+    ''.join(f'<div class="card" style="padding:24px 28px"><h3 style="font-size:30px">{E(a)}</h3><p style="font-size:23px">{E(b)}</p></div>' for a, b in LEFT) +
+    '</div><div class="col">' + ''.join(f'<p class="bub {k}"><span class="w">{E(w)}</span>{E(t)}</p>' for k, w, t in BUB) + '</div></div>',
+    notes='중간정산 17·18·19쪽을 한 장으로. ③(19쪽)을 크게.')
+PL = [('원본 따라 그리기', '원본을 어떻게 보는지 먼저 확인받기', '원본 | 우리 나란히 비교판, 짚은 곳은 같은 자리 2~3배 확대'),
+      ('넓게 비교', '색 면적 · 덩어리 수 · 12칸 요소 목록', 'postercmp — 색 계열 면적 %, 빨강 덩어리 13곳, 자른 칸만 재기(--box) → 31 : 69'),
+      ('글자 맵핑', '원본 글자를 재서 옮기기', 'mappedtitle.py — 글자 영역 → 씨앗점으로 글자마다 나누기 → 곡선·직선 → 꺾인 각도(Z 27–32°) → 겹침 순서대로 칠하기'),
+      ('피드백 → 전체', '한 곳 지적을 모든 글자 · 칸에', 'matchTemplate으로 캡처 위치 찾기 · 글자 점검표 8가지 · 남의 조각은 주인에게(give)'),
+      ('규칙 기록', '같은 지적을 두 번 받지 않게', 'feedback-rules.md · pins.md · tools.md'),
+      ('새 디자인', '규칙으로 5~10장', 'brushtitle.py 획 + 점검표 · QA check.mjs')]
+sec('pinlogic', head('PinStudy 로직 · 코딩 해석', '말을 숫자로, 숫자를 코드로') +
+    '<table class="t"><tr><th></th><th>하는 일</th><th>코드로는</th></tr>' + ''.join(f'<tr><td class="k"><span class="dot" style="display:inline-flex;width:46px;height:46px;font-size:22px;margin-right:12px;vertical-align:middle">{k + 1}</span>{E(a)}</td><td>{E(b)}</td><td class="hi">{E(c)}</td></tr>' for k, (a, b, c) in enumerate(PL)) + '</table>' +
+    '<div style="display:flex;gap:18px;margin-top:22px">' + ''.join(f'<div class="pill" style="flex:1;padding:10px 24px"><p class="body" style="margin:0;font-size:24px">“{E(a)}” → <b>{E(b)}</b></p></div>' for a, b in [('꼬리 1시 40분', '각도 값'), ('번개 칸 파랑', '면적 비율 31 : 69'), ('R 윗변이 E에', '조각을 R에 돌려줌')]) + '</div>')
+frame('m21', 'p-21', '중간정산 21쪽 — 핀 한 장을 학습하는 순서를 스킬로')
+for i in (22, 23): frame(f'm{i:02d}', f'p-{i:02d}', f'중간정산 {i}쪽')
+frame('m24', 'p-24b', '중간정산 24쪽 — 네 그림 모두 원본', notes='세 번째 그림도 원본(GROUND//ZERO 핀)에서 같은 자리를 잘라 넣음.')
+frame('m25', 'p-25', '중간정산 25쪽')
+sec('m26', head('핀2 · 원본 한 장을 읽는 법 = 맵핑', '왜 GROUND//ZERO 처음부터 맵핑하지 않았나') +
+    '<div class="two" style="align-items:flex-start;gap:44px"><div style="flex:none;width:900px">' + img('map26', 900, 312, '맵핑 다섯 단계', fit='contain') +
+    '<div style="display:flex;gap:16px;margin-top:22px">' + ''.join(f'<div class="pill" style="flex:1;padding:10px 20px;justify-content:center"><p class="body" style="margin:0;font-size:23px">{E(x)}</p></div>' for x in ['1~3차 손으로 → “퇴보”', '4차 mappedtitle.py', '11차 88점']) + '</div></div>' +
+    '<div class="col"><div class="card"><h3>답</h3>' + ''.join(f'<p class="body" style="font-size:25px;margin:0 0 12px">· {E(x)}</p>' for x in [
+        '맵핑은 핀1 끝에 스킬 순서(③ 글자 맵핑)로 적어만 두었고, 붓 그래피티 글자를 재는 도구는 아직 없었다',
+        '그래서 핀2 1~3차는 “구조 먼저(인물·배경·색)”를 따랐고, 제목은 핀1처럼 획을 손으로 정의 → 작아지고 얇아지고 삐뚤빼뚤',
+        '“맵핑을 해” 뒤 4차에 mappedtitle.py를 만들어 원본 글자를 재서 옮김']) +
+    '<p class="body" style="font-size:25px;margin:6px 0 0"><b>배운 것</b> 적어 둔 단계는 다음 핀 전에 도구로 만든다 → CLAUDE.md “적어 두고 그냥 진행 금지” · “도구부터 고른다”</p></div></div></div>')
+for i in (27, 28, 29): frame(f'm{i:02d}', f'p-{i:02d}', f'중간정산 {i}쪽')
+sec('d16d', head('손으로 그린 제목 · ComfyUI + FLUX', '그림 AI는 칠을 잘하고, 수준은 밑그림이 정한다') +
+    '<div class="two"><div class="col" style="gap:20px;flex:none;width:860px">' + img('paint-verygood', 860, 320, 'VERY GOOD FLUX 덧칠') + img('paint-knockout', 860, 320, 'KNOCK OUT FLUX 덧칠') + '</div><div class="col">' +
+    '<p class="body">원본에 없는 단어(VERY GOOD · KNOCK OUT · RIDE ON)로 검증</p><p class="body">① FLUX가 글자 모양만 → 철자 맞음 4/6 · 3/6 · 4/6</p><p class="body">② 핀2에서 잰 규칙으로 밑그림(기울기 · 띠 · 밑줄 막대)</p><p class="body">③ FLUX 덧칠(denoise 0.7)</p>' +
+    quote('VERY GOOD은 오히려 1차가 나아 보인다', '대표님') + '<p class="body" style="margin-top:18px"><b>배운 것</b> 덩어리(크기·굵기)가 먼저, 기울기·띠는 덩어리를 해치지 않는 만큼만</p></div></div>')
+SM = [('1', '레퍼런스를 많이 던지는 것이 핵심이 아니었다', '121장 + 핀 306개, 시안 1,981장', False), ('2', '일부는 바로 먹혔지만 대부분은 효과가 없었다', '좋음 비율 77% → 40%', False), ('3', '레퍼런스를 해석하는 단계가 코드에서 빠졌다', '숫자만 세고, 왜 좋은지는 못 옮김', False),
+      ('4', '“자세히 읽은 한 장이 수백 장보다 정확하다” — 이것도 실패했다', '핀 2장에 사흘(12/14–16), 따라 그리기 13차 · 11차(88점) → 템플릿 창고에 들어간 것 0개', True)]
+sec('sum', head('정리 (12/16에 다시 씀)', '네 가지') + '<div style="display:flex;flex-direction:column;gap:16px">' +
+    ''.join(f'<div class="pill" style="border-radius:32px;padding:18px 30px;{"background:rgba(148,56,240,.16);border-color:#c7a6f7" if f else ""}"><span class="dot">{n}</span><div><p style="font-family:Jua,sans-serif;font-size:{38 if f else 34}px;margin:0;line-height:1.25;{"color:#6d28d9" if f else ""}">{E(a)}</p><p class="body" style="margin:4px 0 0;font-size:25px">{E(b)}</p></div></div>' for n, a, b, f in SM) + '</div>' +
+    quote('핀 이틀 동안 얻은 게 거의 없다. 글자를 디자인처럼 못 쓰는 것 아니냐', '대표님 12/16') + '<p class="body" style="margin-top:14px"><b>원인</b> 목표가 “원본을 정확히 따라 그리기”였다 — 읽은 것을 새 내용에 옮기는 단계가 없었다</p>')
+FX = [('목표', '원본을 픽셀까지 따라 그리기', '어떤 내용에도 옮길 규칙 뽑기 — 구조 · 제목 처리 · 색·질감·사진'),
+      ('결과물', '따라 그린 그림', '템플릿 재료 = 코드 함수 하나'),
+      ('검증', '원본과 점수 비교 (88점)', '원본에 없는 새 내용 3개로 그날 바로 · 한·영'),
+      ('글자', '원본 윤곽을 재서 맵핑', '글자 조립 기법은 코드로 · 그림 AI는 재료·칠·질감만'),
+      ('막혔을 때', '수치만 더 맞춤', '두 번 탈락하면 방식을 바꿈 · 도구부터 고름'),
+      ('단위', '핀 한 장 × 13차', '핀 20장 묶음 × 30분 안팎')]
+sec('fix', head('그래서 스킬셋을 이렇게 고쳤다', '고치기 전 → 고친 뒤') + '<table class="t"><tr><th></th><th>고치기 전</th><th>고친 뒤</th></tr>' + ''.join(f'<tr><td class="k">{E(a)}</td><td style="color:#4b3f66">{E(b)}</td><td class="hi">{E(c)}</td></tr>' for a, b, c in FX) + '</table>' +
+    '<p class="body" style="margin-top:16px;font-size:26px">pin-study 첫 줄: “목표는 픽셀 재현이 아니라 <b>읽고 응용</b>하는 것” · 12/17 더한 것: 겹친다고 넘기지 않기, 다시 보낸 핀은 놓친 특징 찾기, 브랜드는 가상으로</p>')
+RL = [('겹침부터', '지난 핀 · 창고와 비교 — 같은 구조면 어느 템플릿과 겹치는지 표시'), ('세 가지만 읽기', '구조(배치 비율) · 제목 처리 · 색·질감·사진'), ('큰 차이부터 말로', '움직임 · 덩어리 · 테두리 겹 · 장식 출처 · 구도'),
+      ('나누기', '코드로 되는 것 / GPU 재료가 필요한 것 / 버릴 것'), ('기법 = 함수 하나', '원본에 없는 새 주제로 바로, 한·영 두 벌'), ('모음판으로 검토', '약한 장 고치기 → 피드백은 같은 눈으로 전체 다시')]
+sec('logic', head('정리 · 수많은 레퍼런스를 정확하게 읽는 로직', '한 장을 오래 보는 대신, 같은 질문을 모든 장에') +
+    '<div class="two" style="align-items:flex-start;gap:50px"><div class="col" style="gap:12px">' + ''.join(f'<div class="pill"><span class="dot">{k + 1}</span><p style="font-family:Jua,sans-serif;font-size:32px;margin:0;width:260px;flex:none">{E(a)}</p><p class="body" style="margin:0;font-size:25px">{E(b)}</p></div>' for k, (a, b) in enumerate(RL)) + '</div>' +
+    '<div style="flex:none;width:400px;display:flex;flex-direction:column;gap:20px">' + ''.join(f'<div class="card" style="padding:22px 30px"><p class="n" style="font-size:72px">{a}</p><p class="nl">{E(b)}</p></div>' for a, b in [('178', '핀 9묶음 (12/17 오후)'), ('81', '새 템플릿 T104~T184'), ('30분', '한 묶음 안팎')]) + '</div></div>')
+
+# ===== 2부 · 12/16 밤 =====
+divider('p2', '2부 · 12/16 밤', '글자를<br>디자인처럼', '“핀 이틀 동안 얻은 게 거의 없다, 글자를 디자인처럼 못 쓰는 것 아니냐” — 대표님. 여기서 방향이 바뀌었습니다.')
+D16 = [('o5', 't1a-skate', 'T1 모듈 블록 + 필기체 리본', ''), ('o8', 't2a-books', 'T2 입체로 쌓은 세리프', ''), ('o6', 't3a-piano', 'T3 잘린 거대 세리프 + 정보 격자', '★ 첫 템플릿'),
+       ('o4', 't4a-soda', 'T4 사물을 채운 글자', ''), ('o7', 't5a-bakery', 'T5 줄마다 꽉 맞춘 빈티지', '')]
+sec('d16a', head('12/16 밤 · 첫 시험', '따라 그리기 대신, 글자를 “조립”하는 기법 5가지') + pairs(D16, 205, 273, 3, gap=56), notes='원본 글·그림은 쓰지 않고 구성 원리만.')
+sec('d16b', head('T4 · 사물이 된 글자', '그릇을 그리지 않고, 글자가 곧 사물이 되게') +
+    '<div class="two" style="align-items:flex-start"><div style="flex:none;width:1120px">' + gallery([('o4', '원본', '찻잔 핀'), ('t4a-soda', '1판', '잔 안에 채움'), ('t4v2-can', '2판', '곡면에 감싸기'), ('t4v3-mug', '3판', '획이 손잡이'), ('t4v3-balloon', '3판', '획이 바구니 줄')], maxh=420, total=1120, gap=18) + '</div><div class="col">' +
+    quote('찻잔 원본은 잔을 따로 그리지 않았다. 을의 ㅡ가 잔과 이어져 손잡이가 되고, 글자가 잔 모양을 띤다', '대표님') + quote('비슷하다~ 풍선도 너무 좋아', '대표님') + '</div></div>')
+sec('d16c', head('T6 · 거친 인쇄 콜라주', '피드백 네 번에 템플릿이 되다') +
+    '<div class="two" style="align-items:flex-start"><div style="flex:none;width:900px">' + gallery([('o10', '원본', ''), ('t6-records', '08 RECORD STORES', ''), ('t6-market', '서울 야시장', '')], maxh=560, total=900, gap=18) + '</div><div class="col">' +
+    ''.join(f'<div class="tl"><p class="tlt">{a}</p><p class="tlb">{E(b)}</p></div>' for a, b in [('23:29', '글자 줄이 왼쪽→오른쪽으로 살짝 올라간다 (2.5°)'), ('23:36', '입체감은 띠·그림자가 아니라 글자 자체의 명암 — 몇 글자만 옆면을 보여 줘도 두꺼운 입체'), ('23:52', '강조 낱말은 형광 — 위아래 검정 글자와 대비'), ('23:55', '“오 매우 좋다” → T6 템플릿 등록')]) + '</div></div>')
+sec('d16e', head('그날 밤 · 참고 시안 더', '두 장은 바로, 사진이 필요한 두 장은 다음 날로') + pairs([('o15', 't7-loud', 'T7 글자마다 색 + 찢은 종이 띠', ''), ('o16', 't8-seeyou', 'T8 잘린 거대 글자 + 색 뒤집기 + 줄무늬 구', '')], 300, 400, 2, gap=90))
+CR = [('핵심 순환', '창고를 늘리기 위해 학습하고, 학습한 자료로 창고를 늘린다. 공부한 날 원본에 없는 새 내용 3개로 검증'), ('적어 두고 그냥 진행 금지', 'CHANGELOG의 “한계 → 다음 도구”와 tools·scripts를 먼저 확인'), ('도구부터 고른다', '새 재료가 필요하면 가장 잘 만드는 도구·모델을 먼저 따지고 한 줄로 알린 뒤 시작'), ('두 번 탈락하면 방식을 바꾼다', '수치만 더 맞추지 않는다')]
+sec('d16f', head('12/16에 생긴 규칙', 'CLAUDE.md에 들어간 네 가지') + '<div class="cards" style="flex:1;margin-bottom:10px">' + ''.join(f'<div class="card" style="padding:40px 44px"><h3 style="font-size:42px"><span class="dot" style="display:inline-flex;width:48px;height:48px;font-size:22px;margin-right:14px;vertical-align:middle">{k + 1}</span>{E(a)}</h3><p style="font-size:31px">{E(b)}</p></div>' for k, (a, b) in enumerate(CR)) + '</div>')
+
+# ===== 3부 · 12/17 =====
+divider('p3', '3부 · 12/17', '무엇을<br>했나', '템플릿 222개 — GPU를 쓴 곳과 안 쓴 곳, 쓴 도구, 원본과 우리 것을 나란히')
+def colbox(t, n, items, why, grad):
+    return (f'<div class="card" style="flex:1;padding:34px 38px"><span class="tag {grad}" style="font-size:22px">{E(t)}</span><p class="n" style="font-size:80px;margin:10px 0 14px">{n}</p>' +
+            ''.join(f'<p class="body" style="font-size:26px;margin:0 0 8px">· {E(x)}</p>' for x in items) + f'<p class="body" style="font-size:25px;margin-top:16px;color:#3b2d55"><b>왜</b> {E(why)}</p></div>')
+sec('gpu2', head('GPU를 쓴 곳과 안 쓴 곳', '글자는 코드로, 사진만 GPU로') + '<div style="display:flex;gap:36px">' +
+    colbox('GPU 없이 · 코드만', '148개', ['글자 조립: 겹침·잘림·조각·반복', '입체·재질: 소실점 압출·빛 소용돌이·점토·천', '글꼴 견본·짝, 메뉴·티켓·명함·달력', '도형·패턴·앱 카드·SNS 피드 세트'], '철자·한글·자간이 그대로 나오고, 색·문구는 값 하나로 바뀐다. 사용량 0', 'o') +
+    colbox('GPU 사진 재료 + 코드', '74개', ['익명 인물: 점프·덩크·거리·모델', '사물: 컵·병·카세트·티셔츠·로봇', '장면·질감: 산·눈밭·사막·비단·고무', '팝아트 입·판화 눈·빛 양 같은 그림 재료'], '사진은 코드로 못 그리고, 무료 사진은 구도·상표·실존 인물이 안 맞는다. 글자는 그래도 코드(FLUX 철자 9장 중 3장, 한글은 못 씀)', 'u') + '</div>')
+TL = [('ComfyUI 포터블', '학교 PC GPU에서 그림 AI를 돌리는 판 · 12/17은 기본 노드 7개로 주문'), ('FLUX.1 schnell (fp8)', '사진 재료 165장 · 4단계로 장당 6~18초 · 12/16 손글씨 덧칠에도'), ('SDXL + ControlNet · IP-Adapter', '12/14–15 글자 안내·구도·스타일 참고 (SAM2, LaMa 글자 지우기도 설치)'),
+      ('앱 안 브라우저 + PC 폴더 연결', '터미널 입력이 막혀 브라우저로 ComfyUI에 주문 · 결과 폴더는 읽기 전용'), ('Python · PIL · NumPy · OpenCV', '오려 내기(GrabCut) · 원 찾기 · 원근 변환 · 높이 지도로 입체 · 글꼴은 OFL'), ('Claude 스킬 · 아티팩트', 'pin-study 스킬 · 시안 창고 · 저장소 한눈에 · 발표 자료 · 확인과 PDF는 Playwright')]
+sec('tools', head('쓴 도구 · 플러그인', '그림 AI는 재료만, 조립은 코드') + '<div class="cards c3" style="flex:1;margin-bottom:10px">' + ''.join(f'<div class="card" style="padding:36px 38px"><h3 style="font-size:40px">{E(a)}</h3><p style="font-size:29px">{E(b)}</p></div>' for a, b in TL) + '</div>')
+PR = json.load(open('/home/claude/deck/pairs.json'))
+CC = [(f'o-{i}', n, t, '') for i, n, t, s in PR['code']]
+sec('cc', head('원본 → 우리 · GPU 없이 (8쌍)', '원본의 글·그림·브랜드는 쓰지 않고 구성만 — 새 문구, 코드로') + pairs(CC, 180, 240, 4, gap=40), notes='12/18: 세 장(45~47쪽)을 한 장으로.')
+sec('d3', head('코드로 만든 입체감', '다른 도구 없이 원리를 코드로') + gallery([('t112-vanish-en', '소실점 압출', '소실점으로 줄여 가며 뒤에서부터'), ('t113-ribbon-en', '접힌 리본', '접힌 면마다 밝기 뒤집기'), ('t114-vortex-en', '빛 소용돌이', '깊이로 옆면 색'), ('t115-twist-en', '꼬인 띠', 'cos(비틀림)만큼 높이'), ('t140-cube-text-en', '정육면체 면', '세 면에 원근 변환'), ('t142-clay-en', '점토', '높이 지도 + 빛')], maxh=420))
+sec('pm2', head('T39~T103 · 100개 채우기', '스위스·바우하우스·리소·티켓·메뉴판·성분표까지 65개') + img('b100', 1700, 800, 'T39~T103 65개 모음', fit='contain', extra='box-shadow:none'))
+for k in range(0, len(PR['gpu']), 3):
+    sec(f'cg{k // 3 + 1}', head(f'원본 → 우리 · GPU 사진 재료 ({k // 3 + 1}/4)', '사진 부분만 FLUX 재료, 글자·배치·색은 코드') + pairs([(f'o-{i}', n, t, s) for i, n, t, s in PR['gpu'][k:k + 3]], 253, 337, 3, gap=56))
+sec('gq', head('GPU 재료 100장', '받은 재료도 검사한다 — 그대로 쓰지 않는 그림이 있다') + '<div class="two" style="align-items:flex-start"><div style="flex:none">' + img('gpu-mat', 960, 690, 'GPU 재료 모음판', fit='contain', extra='box-shadow:none') + '</div><div class="col">' +
+    '<div style="display:flex;gap:40px;margin-bottom:18px"><div><p class="n">100</p><p class="nl">재료 (시드 2~3)</p></div><div><p class="n" style="font-size:72px">11~18초</p><p class="nl">장당</p></div></div>' +
+    ''.join(f'<div class="pill" style="margin-bottom:12px;padding:12px 24px"><p class="body" style="margin:0;font-size:25px"><b>{E(a)}</b> {E(b)}</p></div>' for a, b in [('상표 같은 글자', '매니큐어 병 → 그 장은 뺌'), ('가짜 간판 글자', '아케이드 → 글자 없는 판으로 다시'), ('너무 센 그림', '실사 괴물 입 → 팝아트 입도'), ('모음판', '어느 핀의 재료인지 이름 옆에')]) + '</div></div>')
+sec('g205', head('T205 NEVER STOP · 한 장을 끝까지', '원본 → 무서운 재료 → 순화 → 원본 구성 → 실사판도') + gallery([('o-225', '원본', 'NEVER STOP 핀'), ('mouth-raw', '처음 재료', '실사 괴물 입'), ('mouth-pop', '다시 뽑은 재료', '팝아트 입'), ('t205-acid-star-en', 'T205', '첫 판'), ('t205-acid-star-en-b', '-b', '원본 구성처럼'), ('t205-acid-star-en-c', '-c', '실사 입을 두 색으로')], maxh=430, gap=20) +
+    '<div class="two" style="margin-top:8px;gap:36px">' + quote('그렇게 무서운 디자인은 아니었던 것 같은데', '대표님') + quote('둘 다 괜찮은데? 둘 다 올려도 될 것 같아', '대표님') + '</div>')
+sec('brand', head('브랜드가 든 핀', '빼지 않고, 구성만 배우고 이름은 가상 브랜드로') + gallery([('t183-prepaid-card-en', '카드 결제 광고 → 페이로', '도박 주제는 쇼핑으로'), ('t184-font-promo-ko', '글꼴 홍보 → 타입민트', ''), ('t176-wrapped-ribbons-en', '결산 카드 → Craftly', ''), ('t180-sticker-card-ko', '트렌드 카드 → Postly', '')], maxh=520), notes='실존 인물은 얼굴 대신 익명 인물(GPU)이나 실루엣으로.')
+FB = [('v1a', 't118-spiral-ko', 'T118 회오리', '“글자도 회오리를 타고” → 글자에 소용돌이 변형'), ('v1b', 't121-arrows-en', 'T121 투어', '“삼각형이 아니라 파형” → 솟고 잦아드는 곡선'), ('v1c', 't123-glass-script-ko', 'T123 눈 오는 날', '“조금 더 크고 반듯하게, 비율은 작게”')]
+sec('fb', head('피드백을 받으면', '처음 → 고친 뒤 · 한 곳을 고치고, 같은 눈으로 전체를 다시') + pairs(FB, 245, 327, 3, labels=('처음', '고친 뒤'), gap=60))
+sec('pm3', head('레퍼런스 정리', '많이 모은 것을 “틀 대표”만 남기기') + '<div class="two"><div class="col">' +
+    ''.join(f'<div class="tl"><p class="tlt">{a}</p><p class="tlb">{E(b)}</p></div>' for a, b in [('Muse', '300종 → 틀 대표 27장 (약 12가지 틀에 색만 바꾼 것)'), ('젠스파크 1차', '77장 → 58장'), ('젠스파크 VOL.2', '300장 → 쓸 만한 134장 → 같은 구조 17장 정리 → 117장')]) +
+    '<p class="body" style="color:#4b3f66">두 서비스 이용 조건은 확인 필요</p></div><div>' + img('dupcheck', 820, 560, '같은 구조 정리 모음', fit='contain', extra='box-shadow:none') + '</div></div>')
+sec('pm5', head('틀 × 주제 무작위 100장 → 좋음 66장', '같은 틀이라도 주제·색·글꼴이 바뀌면 다른 시안 · 수정필요 16 · 별로 12') + img('remix66', 1130, 812, '좋음 66장 모음', fit='contain', extra='align-self:center;box-shadow:none'))
+
+# ===== 사례 · 포트폴리오 =====
+divider('pf', '사례 · 개발자 포트폴리오', '디자인을 빌리는 것과<br>주제에서 출발하는 것', '이장훈(개발자) 포트폴리오 — “AI 티 안 나게” 4가지 × 5장 요청에서 시작')
+ROWS = [('r1', '① 꽃 그림', '정원'), ('r2', '② 사진 · 손글씨', '작업 노트'), ('r3', '③ 산 · 풍경', '산책'), ('r4', '④ 물결', '물결')]
+sec('pf1', head('처음 20장', '원래 포트폴리오의 그림 방식 4가지를 빌려 × 5장 → “디자인을 차용했다”') + '<div style="display:flex;flex-direction:column;gap:14px">' +
+    ''.join(f'<div style="display:flex;align-items:center;gap:26px"><div style="width:250px;flex:none"><span class="tag u" style="font-size:20px">원본 방식</span><p style="font-family:Jua,sans-serif;font-size:32px;margin:4px 0 0">{E(a)}</p><p class="sub">→ {E(b)} 5장</p></div>{img(r, 1290, 196, b, fit="contain", extra="box-shadow:none;border-radius:0")}</div>' for r, a, b in ROWS) + '</div>',
+    style='padding:70px 110px', notes='★ = 받은 사람이 고른 것. 원래 포트폴리오 4쪽 그림은 이 폴더에 없어 방식 이름으로 묶었습니다.')
+GR = [('g1', '화면 · 도구 은유', 1150), ('g2', '기록 · 데이터', 858), ('g3', '인쇄물 · 공간', 858)]
+sec('pf2', head('새로 만든 10장', '원본에서 뽑은 방향으로 · 그림 방식은 버리고 주제에서 출발') +
+    '<div class="two" style="align-items:flex-start;gap:36px"><div style="flex:none;width:520px" class="card"><h3>원본에서 뽑은 것</h3>' +
+    ''.join(f'<p class="body" style="font-size:24px;margin:0 0 10px"><b>{E(a)}</b> {E(b)}</p>' for a, b in [('사람', '생활에 쓰이는 도구를 만드는 개발자'), ('프로젝트 7개', '온결은행 · 계약 의무 관리 · 케어플로우 · 타임 라일락 · TokSnip · 모루 · Classroom Live'), ('요청', '“AI 티 안 나게”')]) +
+    '<h3 style="margin-top:16px">작업할 방향</h3><p class="body" style="font-size:24px;margin:0">개발자가 실제로 만지는 물건 · 화면 · 기록을 은유로, 이름과 프로젝트는 큰 라벨로</p></div>' +
+    '<div class="col" style="gap:10px">' + ''.join(f'<div><span class="tag u" style="font-size:20px">{E(t)}</span><br>{img(g, w * 222 // 268, 222, t, fit="contain", extra="box-shadow:none;border-radius:0")}</div>' for g, t, w in GR) + '</div></div>',
+    style='padding:70px 110px', notes='★ = 받은 사람이 고른 것(바탕화면, 키캡).')
+frame('pf3', 'pf01', '받은 사람이 고른 5장')
+
+# ===== 4부 · 달라진 방식 =====
+divider('p5', '4부 · 달라진 방식', '많이 → 깊게 →<br>빠르고 넓게', '많이 던지기도, 한 장을 깊게도 아닌 — 같은 질문으로 많이 읽고 바로 만들기')
+T = [('레퍼런스', '많이 던짐 (121장 + 핀 306개)', '한 장을 13차까지', '20장 묶음에서 기법만 뽑아 바로'), ('검증', '투표 454개', '짚은 곳 확대 비교', '원본에 없는 새 주제로 한·영'), ('글자', '틀 + 색 바꾸기', '붓 획을 손으로 → 맵핑', '코드로 조립 · 그림 AI는 재료만'),
+     ('겹침', '눈으로', '—', '지난 핀·창고와 비교 후 겹치는 템플릿 표시'), ('고르기', '좋음·별로 투표', '점수', '좋음 / 수정필요 / 별로 화면')]
+loop = [('핀 공부', '구조·제목·색'), ('기법 = 재료', '코드 함수 하나'), ('새 주제로 검증', '원본에 없는 내용'), ('창고 등록', 'register 한 줄'), ('무작위 조합', '틀 × 주제 × 색'), ('고르기', '좋음·수정·별로')]
+sec('way', head('무엇이 바뀌었나 · 핵심 순환', '12/10–15 → 12/16 → 12/17') + '<table class="t"><tr><th></th><th>12/10–12/15</th><th>12/16</th><th>12/17</th></tr>' + ''.join(f'<tr><td class="k">{E(a)}</td><td style="color:#4b3f66">{E(b)}</td><td style="color:#4b3f66">{E(c)}</td><td class="hi">{E(d)}</td></tr>' for a, b, c, d in T) + '</table>' +
+    '<div class="flow" style="margin-top:22px">' + '<div class="arr">→</div>'.join(f'<div class="fb"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in loop) + '</div>', notes='12/18: 무엇이 바뀌었나 + 핵심 순환을 한 장으로.')
+SK = [('pin-study 스킬', '학습 순서 · 피드백 규칙 · 글자 점검표'), ('kit.py · register.py', '공통 그리기 + 창고 등록 한 줄'), ('remix.py', '틀 × 주제 무작위 조합 · 고른 결과 정리'), ('dupcheck.py', '배치 상자 + 그림 신호로 같은 구조 찾기'), ('고르기 화면 · 저장소 한눈에', '좋음/수정/별로 · 창고를 한 페이지에'), ('GPU 큐', '앱 안 브라우저로 ComfyUI에 한꺼번에')]
+RU = ['재료 그림도 검사 — 상표·가짜 글자·센 그림', '다시 보낸 핀은 놓친 특징 찾기', '겹치면 어느 템플릿과 겹치는지 보여 주기', '덩어리가 먼저, 기울기·띠는 그다음', '입체는 글자 자체의 명암으로', '한글은 세게 휘거나 늘리지 않기', '여러 색 무늬 위 글자엔 단색 띠', '브랜드는 가상으로, 얼굴은 익명으로']
+sec('skills', head('스킬 · 도구와 규칙', '반복을 줄이려고 만든 것 · 대표님 피드백에서 나온 것') + '<div class="two" style="align-items:flex-start;gap:40px"><div class="cards" style="flex:none;width:900px;gap:18px">' +
+    ''.join(f'<div class="card" style="padding:22px 26px"><h3 style="font-size:30px">{E(a)}</h3><p style="font-size:23px">{E(b)}</p></div>' for a, b in SK) + '</div><div class="col" style="gap:10px">' +
+    ''.join(f'<div class="pill" style="padding:8px 22px;gap:16px"><span class="dot" style="width:44px;height:44px;font-size:20px">{k + 1}</span><p class="body" style="margin:0;font-size:24px">{E(r)}</p></div>' for k, r in enumerate(RU)) + '</div></div>',
+    notes='12/18: 스킬과 도구 + 오늘 생긴 규칙을 한 장으로.')
+FM = [('글자 중심 포스터', 111), ('사진이 주인공', 63), ('입체·재질 글자', 24), ('생활 실무물', 21), ('글꼴 견본·짝', 8)]
+bars = ''.join(f'<div class="bar" style="margin:0 0 46px"><p class="bl" style="font-size:30px">{E(a)}</p><div class="bt" style="height:56px"><div class="bf" style="height:56px;width:{int(b / 111 * 560)}px"></div></div><p class="bv" style="font-size:40px">{b}</p></div>' for a, b in FM)
+sec('gaps', head('창고에서 비어 있는 곳', '12/17 18시 기준 227개를 형식으로 — 모두 3:4 세로') + '<div class="two" style="align-items:center;flex:1"><div style="flex:none;margin-top:30px">' + bars + '</div><div class="col card" style="padding:40px 44px"><h3 style="font-size:42px">거의 없는 것</h3>' +
+    ''.join(f'<p class="body" style="font-size:30px;margin:0 0 18px">· {E(x)}</p>' for x in ['정사각 · 가로 비율 (SNS · 배너 · 썸네일)', '여러 장짜리 (카드뉴스 · 발표 자료)', '일러스트 · 아이콘, 차트 · 인포그래픽', '포장 · 굿즈 목업, 로고 · 브랜드 세트']) + '</div></div>')
+AH = [('바로', ['판정 대기 106개 정리 (T39~T103 65 + 핀 묶음 41)', '정사각 · 가로 형식 (SNS · 배너 · 썸네일)', '여러 장 형식 — 카드뉴스, 발표 자료 (이 발표가 첫 시험)', '바뀐 pin-study를 PinStudy 저장소에']),
+      ('다음', ['뿌리 × 가지 자동 조합 — 틀 × 주제·색·글꼴 짝·사진·크기·언어', '자동 품질 검사 (글자 겹침 · 대비 · 잘림)', '새 핀의 사진 부분은 그날 바로 GPU 큐', '굿즈 · 브랜드 세트, 일러스트 · 아이콘 · 차트', '젠스파크 VOL.2 A 47장 · 이용 조건 확인']),
+      ('목표', ['템플릿 1,000개 → 10,000개', 'CanvaAG: 의뢰 글 → 뼈대 × 분위기 카드 → 시안 3장', '디자인 · 발표 자료 같은 운영자 작업에 바로 쓰기'])]
+sec('ahead', head('앞으로 채울 것 · 진행 방향', '비어 있는 곳부터, 뿌리를 늘려 가지를 친다') + '<div style="display:flex;gap:28px;flex:1;margin-bottom:10px">' +
+    ''.join(f'<div class="card" style="flex:1;padding:36px 36px"><span class="tag u" style="font-size:28px;padding:8px 26px">{E(t)}</span>' + ''.join(f'<p class="body" style="font-size:28px;margin:20px 0 0">· {E(x)}</p>' for x in xs) + '</div>' for t, xs in AH) + '</div>')
+LINK = 'https://claude.ai/artifact/A2qgbY4aY1ewbeC8eqHXht'
+sec('link', '<div class="two" style="margin-top:auto;margin-bottom:auto;gap:90px"><div class="col">' + head('창고 둘러보기', 'CanAG 저장소 한눈에') +
+    f'<div class="pill" style="padding:18px 30px"><p class="lead" style="font-size:34px;word-break:break-all;margin:0"><a href="{LINK}" target="_blank" rel="noopener" style="color:#6d28d9;text-decoration:underline">{LINK}</a></p></div>' +
+    '<p class="body" style="margin-top:24px">템플릿 227개를 형식별로 · 무작위 조합 좋음 · 자유 주제 변형 · 분위기 카드 · 뼈대·주제·글꼴 숫자</p><p class="body" style="color:#4b3f66">대표님 계정으로 열립니다. 다른 분께 보여 주려면 공유를 켠 뒤 QR로.</p></div>' +
+    f'<a href="{LINK}" target="_blank" rel="noopener" style="flex:none;background:#fff;padding:26px;border-radius:32px;display:block;box-shadow:0 12px 30px rgba(148,56,240,.2)">' + img('qr-inventory', 400, 400, '창고 링크 QR', extra='box-shadow:none;border-radius:0') + '</a></div>')
+sec('drafts', head('이 발표의 디자인도 CanvaAG로', '분위기 카드 15장으로 같은 장을 만들어 보고 → J 선택') + img('th', 1700, 645, '발표 디자인 시안 15개', fit='contain', extra='box-shadow:none;border-radius:0'),
+    notes='A~E: 브루탈리즘·사이버펑크·클래식·애시드·네온 / F~O: 힙합·브루탈·픽셀·베이퍼웨이브·Y2K·클래식 2·사이버펑크·네온·그래피티. 구조도 서로 다르게.')
+sec('end', '<div style="margin-top:auto;margin-bottom:auto"><p class="eyebrow">정리</p><h1 class="title">많이 읽되 같은 질문으로,<br>기법을 뽑고,<br>새 주제로 바로 검증한다</h1><p class="lead" style="margin-top:36px">12/10 시안 1,981장 → 12/17 템플릿 227개 · 모두 한·영</p></div>', 'accent')
+
+order = [i for i, _ in S]
+os.makedirs(f'{R}/slides', exist_ok=True)
+for f in os.listdir(f'{R}/slides'): os.remove(f'{R}/slides/{f}')
+for i, h in S: open(f'{R}/slides/{i}.html', 'w').write(h)
+deck = {"v": 5, "createdOnFiles": {"v": 1, "at": "2026-12-17T07:44:19Z"}, "lists": "css", "format": {"v": 1, "shared": ["project/deck.css"]}, "title": "CanAG 발표 12/18", "order": order,
+        "sections": {"s1": {"description": "1부 중간정산 12/10–12/15 + 정리 다시 씀", "start": "m01"}, "s2": {"description": "2부 12/16 밤 — 글자를 디자인처럼", "start": "p2"}, "s3": {"description": "3부 12/17 — 무엇을 했나", "start": "p3"},
+                     "s5": {"description": "사례 개발자 포트폴리오", "start": "pf"}, "s6": {"description": "4부 달라진 방식 · 앞으로 · 창고 링크 · 디자인 시안", "start": "p5"}},
+        "cover": "m01", "faces": {"jua": {"family": "Jua", "href": "https://fonts.googleapis.com/css2?family=Jua&display=swap"}, "gothic-a1": {"family": "Gothic A1", "href": "https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;900&display=swap"},
+                                   "syne": {"family": "Syne", "href": "https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap"}}, "designSystems": []}
+json.dump(deck, open(f'{R}/deck.json', 'w'), ensure_ascii=False)
+print(len(order))
