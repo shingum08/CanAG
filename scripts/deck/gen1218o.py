@@ -153,6 +153,14 @@ sec('logic', head('정리 · 수많은 레퍼런스를 정확하게 읽는 로�
     COL(26, 'flex:none;align-items:center') + ''.join(f'<div class="circ" style="width:230px;height:230px;transform:rotate({r}deg)"><p class="n">{a}</p><p class="nl">{E(b)}</p></div>' for a, b, r in [('178', '핀 9묶음', -5), ('81', '새 템플릿', 4), ('30분', '한 묶음', -3)]) + '</div></div>',
     notes='12/17 오후: 핀 178장을 9묶음으로 → 새 템플릿 T104~T184.')
 
+OF = [('무엇을 봤나', 'PinStudy — 원본을 읽어 규칙을 뽑고 새 디자인을 만드는 스킬'), ('어디에', 'Claude Code · Cursor · Copilot 등 20개+ 에이전트'),
+      ('조건', '독점 아님 · 올리는 건 무료 · 가격은 우리가 정함'), ('수익', '판매가의 70% (결제 수수료는 Agensi 부담)'), ('추천 링크', '새 사용자가 사면 90% + 첫 6개월 다른 구매의 20%')]
+sec('offer', head('12/17 새벽 · 이메일로 받은 제안', 'Agensi.io — PinStudy를 스킬 마켓에') +
+    G(40, 'align-items:center') + COL(16, 'flex:1;zoom:1.2') + ''.join(f'<div class="strip" style="padding:12px 26px"><p style="width:200px;flex:none;color:#c2008c">{E(a)}</p><p>{E(b)}</p></div>' for a, b in OF) + '</div>' +
+    COL(24, 'flex:none;align-items:center') + ''.join(f'<div class="circ" style="width:210px;height:210px;transform:rotate({r}deg)"><p class="n">{a}</p><p class="nl">{E(b)}</p></div>' for a, b, r in [('70%', '판매 몫', -5), ('90%', '추천 링크', 4), ('3만+', '사용자', -3)]) + '</div></div>' +
+    '<p class="body" style="margin-top:22px">숫자는 메일에 적힌 그대로 — 확인 필요 · 온보딩은 도와준다고 함</p>',
+    notes='보낸 사람: Joeri Brons (Agensi.io), 12/17 00:27 받음. 메일에 적힌 규모: 사용자 3만+, 월 방문 17.5만+ (대부분 검색 유입). 스킬과 도구를 묶어 일을 끝까지 하는 제품을 만들 수 있다고 소개. 확인할 것: 이용 약관, 정산 방식, PinStudy에 원본 그림이 없는지.')
+
 # ===== 2부 · 12/16 밤 =====
 divider('p2', '2부 · 12/16 밤', '<span>글자를</span><br>디자인처럼', '“핀 이틀 동안 얻은 게 거의 없다, 글자를 디자인처럼 못 쓰는 것 아니냐” — 대표님. 여기서 방향이 바뀌었습니다.')
 D16 = [('o5', 't1a-skate', 'T1 모듈 블록 + 필기체 리본', ''), ('o8', 't2a-books', 'T2 입체로 쌓은 세리프', ''), ('o6', 't3a-piano', 'T3 잘린 거대 세리프 + 정보 격자', '★ 첫 템플릿'),
