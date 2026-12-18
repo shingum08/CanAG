@@ -9,7 +9,7 @@ const FONT_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '
 const FONTS = {
   'Noto Sans KR': 'NotoSansKR_wght_.ttf', 'IBM Plex Sans KR': ['IBMPlexSansKR-Regular.ttf', 'IBMPlexSansKR-Bold.ttf'], 'Gothic A1': ['GothicA1-Regular.ttf', 'GothicA1-Bold.ttf'],
   Hahmlet: 'Hahmlet_wght_.ttf', 'Black Han Sans': 'BlackHanSans-Regular.ttf', Montserrat: 'Montserrat_wght_.ttf', Unbounded: 'Unbounded_wght_.ttf',
-  'DM Serif Display': 'DMSerifDisplay-Regular.ttf', 'Space Grotesk': 'SpaceGrotesk_wght_.ttf', 'Gowun Dodum': 'GowunDodum-Regular.ttf', 'Nanum Myeongjo': 'NanumMyeongjo-Regular.ttf', Poppins: ['Poppins-Regular.ttf', 'Poppins-SemiBold.ttf'], 'Do Hyeon': 'DoHyeon-Regular.ttf', 'Gowun Batang': ['GowunBatang-Regular.ttf', 'GowunBatang-Bold.ttf'], 'Source Sans 3': 'SourceSans3_wght_.ttf', 'Nanum Gothic': ['NanumGothic-Regular.ttf', 'NanumGothic-ExtraBold.ttf'],
+  'DM Serif Display': 'DMSerifDisplay-Regular.ttf', 'Space Grotesk': 'SpaceGrotesk_wght_.ttf', 'Gowun Dodum': 'GowunDodum-Regular.ttf', 'Nanum Myeongjo': 'NanumMyeongjo-Regular.ttf', Poppins: ['Poppins-Regular.ttf', 'Poppins-SemiBold.ttf'], 'Do Hyeon': 'DoHyeon-Regular.ttf', Jua: 'Jua-Regular.ttf', 'Gowun Batang': ['GowunBatang-Regular.ttf', 'GowunBatang-Bold.ttf'], 'Source Sans 3': 'SourceSans3_wght_.ttf', 'Nanum Gothic': ['NanumGothic-Regular.ttf', 'NanumGothic-ExtraBold.ttf'],
 };
 export function fontFaces() {
   let css = '';
