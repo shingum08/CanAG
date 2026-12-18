@@ -8,7 +8,7 @@ function pic(n, pre) { const f = fs.readdirSync(`${W}/${n}`).find((x) => x.start
 const T = {
   plants: { g1: '#1fae8c', g2: '#9bcf3c', soft: '#d8f1e6', text: '#1f2a26', sub: '#6b7670', head: 'Noto Sans KR', body: 'Noto Sans KR', latin: 'Montserrat', brand: 'GREEN DRAWER', url: 'www.greendrawer.kr' },
   gelato: { g1: '#ff6f9c', g2: '#ffad5c', soft: '#ffe1e8', text: '#2c2226', sub: '#786a6f', head: 'IBM Plex Sans KR', body: 'IBM Plex Sans KR', latin: 'Poppins', brand: 'SNOWFLAKE', url: 'www.snowflake-gelato.kr' },
-  roastery: { g1: '#c98a4b', g2: '#7b3b2c', soft: '#f1e2d2', text: '#2a201b', sub: '#7a6c64', head: 'Gowun Batang', body: 'Noto Sans KR', latin: 'Lato', brand: 'BEAN NOTE', url: 'www.beannote.kr' },
+  roastery: { g1: '#c98a4b', g2: '#7b3b2c', soft: '#f1e2d2', text: '#2a201b', sub: '#7a6c64', head: 'Gowun Batang', body: 'Noto Sans KR', latin: 'Source Sans 3', brand: 'BEAN NOTE', url: 'www.beannote.kr' },
 };
 const deck = (n, x) => [
   { type: 'cover', year: '2027', name: x.name, en: 'COMPANY BRIEF 2027', small: x.small, photo: x.p1[0], credit: x.p1[1] },

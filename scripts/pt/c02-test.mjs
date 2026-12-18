@@ -8,7 +8,7 @@ function pic(n, pre) { const f = fs.readdirSync(`${W}/${n}`).find((x) => x.start
 }
 const T = {
   cafe: { d0: '#24150d', d1: '#4a2c1b', main: '#9a6440', tint: '#e8d6c6', tint2: '#f7efe8', gray: '#f3f0ed', text: '#2d2420', sub: '#8b7d74', head: 'Noto Sans KR', body: 'Noto Sans KR', latin: 'Poppins', brand: 'BEAN NOTE' },
-  library: { d0: '#0c2419', d1: '#1b4633', main: '#2f8059', tint: '#cfe6d9', tint2: '#eef7f1', gray: '#f1f4f2', text: '#1f2b25', sub: '#7d8c84', head: 'Gowun Batang', body: 'Noto Sans KR', latin: 'Lato', brand: 'TREE LIBRARY' },
+  library: { d0: '#0c2419', d1: '#1b4633', main: '#2f8059', tint: '#cfe6d9', tint2: '#eef7f1', gray: '#f1f4f2', text: '#1f2b25', sub: '#7d8c84', head: 'Gowun Batang', body: 'Noto Sans KR', latin: 'Source Sans 3', brand: 'TREE LIBRARY' },
   festival: { d0: '#2c0817', d1: '#5e1030', main: '#d22d5c', tint: '#f6cfdb', tint2: '#fdf0f4', gray: '#f5f1f3', text: '#2e1f25', sub: '#8e7a82', head: 'Do Hyeon', body: 'IBM Plex Sans KR', latin: 'Poppins', brand: 'STARLIGHT FEST' },
 };
 const [cafeP, cafeC] = pic('pt-cafe', '04'), [libP, libC] = pic('pt-library2', '01'), [lib2P] = pic('pt-library2', '06'), [fesP, fesC] = pic('pt-festival', '01');
