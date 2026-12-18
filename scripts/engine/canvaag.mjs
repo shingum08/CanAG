@@ -83,7 +83,10 @@ for (const kind of kinds) {
   const values0 = content[kind] || {};
   const rnd = seeded(brief + kind);
   const energy = topics.some((x) => DYNAMIC.includes(x)) ? DYNAMIC : topics.some((x) => STATIC.includes(x)) ? STATIC : null;
-  const fitScore = (t) => (t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) : 0);
+  // 시대가 가까운 카테고리(스윙 ≈ 클래식 · 빈티지). 틀의 꾸밈(styles)이 의뢰 분위기와 다르면 주제 1개만큼 뒤로, 같으면 앞으로
+  const NEAR = { swing: ['classic'], classic: ['swing'], hiphop: ['graffiti'], graffiti: ['hiphop'], neon: ['cyberpunk', 'vapor'], cyberpunk: ['neon'], vapor: ['neon', 'y2k'], y2k: ['vapor'] };
+  const styleAdj = (t) => !t.styles || !t.styles.length ? 0 : t.styles.some((x) => x === cat || (NEAR[cat] || []).includes(x)) ? 4 : -6;
+  const fitScore = (t) => (t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? Math.max(0.5, t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) + styleAdj(t)) * (t.fitsTopics.some((x) => topics.includes(x)) || (energy && t.fitsTopics.some((x) => energy.includes(x))) ? 1 : 0) : 0);
   // 행사 정보(날짜 · 장소)가 있으면 행사 포스터 용도(event)이고 정보 자리가 2개 이상인 틀만
   const isEvent = !!(values0.date || values0.place); const needInfo = [values0.date, values0.place].filter(Boolean).length;
   const cand = T.filter((t) => t.kind === kind && fitScore(t) > 0 && !(t.lang === 'en' && !values0.title_en) && !t.fixedText && (!t.use || !isEvent || t.use === 'event') && (!t.infoSlots || t.infoSlots >= needInfo))

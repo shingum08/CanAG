@@ -30,13 +30,22 @@ for job in json.load(open(sys.argv[1]))['jobs']:
             slots = [k for k, v in rep.items() if k not in title and '\n' not in k and not any(x in str(v) for x in job.get('must', []))]
             slots.sort(key=lambda k: (rep[k] not in low, rep[k] == tp.get('s_ko'), -len(k)))
             if slots: rep[slots[0]] = m
+        # 같은 정보가 두 자리에 들어갔거나(assign이 정보를 돌려 채움), 원래 글(숫자 · 영문)이 그대로 남은 작은 자리는 숨긴다 — 가짜 정보 · 중복 금지
+        seen, extra = set(), set()
+        for k in sorted({m['text'] for m in meta} | set(rep), key=lambda k: -len(k)):
+            if k in title: continue
+            v = str(rep.get(k, k)).strip()
+            if v in seen and len(v) > 1: extra.add(k)
+            elif v == k.strip() and any(c.isdigit() or ('a' <= c.lower() <= 'z') for c in v) and not any(v in str(x) for x in job.get('must', [])): extra.add(k)
+            seen.add(v)
+        res['hidden'] = sorted(extra)
         fmap = None
         if job.get('palette'):
             used = V.used_colors(tpl); fmap, flip = V.build_map(used, job['palette'], random.Random(job.get('seed', 1)), V.BG.get(tpl)); res['flip'] = bool(flip)
-        full = render(tpl, rep, fmap, job.get('seed', 1))
+        full = render(tpl, rep, fmap, job.get('seed', 1), hide=extra)
         Image.fromarray(full).save(job['out'])
         try:
-            blank = render(tpl, rep, fmap, job.get('seed', 1), hide=title)
+            blank = render(tpl, rep, fmap, job.get('seed', 1), hide=set(title) | extra)
             con, m = V.title_contrast(full, blank); res['titleContrast'] = round(float(con), 2)
         except Exception as e: res['titleContrast'] = None; res['qaNote'] = '제목만 숨기면 틀이 깨짐 — 대비 못 잼'
         res['rep'] = {k: v for k, v in rep.items() if k in title}; res['placed'] = list(rep.values())
