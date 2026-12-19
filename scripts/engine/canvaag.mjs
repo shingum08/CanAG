@@ -93,7 +93,12 @@ for (const kind of kinds) {
   const photoTopic = topics.find((x) => TP.some((it) => it.topic === x && it.shot === 'hero' && have(it)));
   const photos = photoTopic ? ['hero', 'scene'].map((sh) => TP.find((it) => it.topic === photoTopic && it.shot === sh)).filter((it) => it && have(it)).map((it) => 'workspace/comfy/topic/' + it.id + '.png') : [];
   const photoScore = (t) => !t.photo ? null : !photos.length ? 0 : Math.max(0.5, 3 + t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + styleAdj(t));
-  const fitScore = (t) => photoScore(t) ?? ((t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? Math.max(0.5, t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) + styleAdj(t)) * (t.fitsTopics.some((x) => topics.includes(x)) || (energy && t.fitsTopics.some((x) => energy.includes(x))) ? 1 : 0) : 0));
+  // 대표님 등급(data/engine/likes.jsonl, 고르기 화면): 틀마다 더하고 뺀다. 같은 분위기 카테고리의 등급은 두 배로 친다
+  const LK = fs.existsSync(path.join(ROOT, 'data/engine/likes.jsonl')) ? fs.readFileSync(path.join(ROOT, 'data/engine/likes.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
+  const GW = { '바로 사용': 3, '나쁘지 않음': 1, '다듬기': 0, '별로': -5 };
+  const likeAdj = (t) => LK.filter((r) => r.template === t.id).reduce((a, r) => a + (GW[r.grade] || 0) * (r.cat === cat ? 2 : 1), 0);
+  const fitScore = (t) => { const b = fitScore0(t); return b > 0 ? Math.max(0.5, b + likeAdj(t)) : b; };
+  const fitScore0 = (t) => photoScore(t) ?? ((t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? Math.max(0.5, t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) + styleAdj(t)) * (t.fitsTopics.some((x) => topics.includes(x)) || (energy && t.fitsTopics.some((x) => energy.includes(x))) ? 1 : 0) : 0));
   // 행사 정보(날짜 · 장소)가 있으면 행사 포스터 용도(event)이고 정보 자리가 2개 이상인 틀만
   const isEvent = !!(values0.date || values0.place); const needInfo = [values0.date, values0.place].filter(Boolean).length;
   const cand = T.filter((t) => t.kind === kind && fitScore(t) > 0 && !(t.lang === 'en' && !values0.title_en) && !t.fixedText && (!t.use || !isEvent || t.use === 'event') && (!t.infoSlots || t.infoSlots >= needInfo))
