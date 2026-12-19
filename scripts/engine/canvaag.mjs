@@ -88,7 +88,8 @@ for (const kind of kinds) {
   const styleAdj = (t) => !t.styles || !t.styles.length ? 0 : t.styles.some((x) => x === cat || (NEAR[cat] || []).includes(x)) ? 4 : -6;
   // 주제 사진 재료(data/comfy/topic-photos.json → workspace/comfy/topic/<id>.png). 의뢰 주제 중 사진이 있는 첫 주제의 주인공 · 장면 컷
   const TP = fs.existsSync(path.join(ROOT, 'data/comfy/topic-photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/topic-photos.json'))).items : [];
-  const have = (it) => fs.existsSync(path.join(ROOT, 'workspace/comfy/topic', it.id + '.png'));
+  const TPQA = fs.existsSync(path.join(ROOT, 'data/comfy/topic-photos-qa.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/topic-photos-qa.json'))) : {};
+  const have = (it) => TPQA[it.id]?.ok && fs.existsSync(path.join(ROOT, 'workspace/comfy/topic', it.id + '.png')); // 가짜 글씨 걸린 사진은 안 씀
   const photoTopic = topics.find((x) => TP.some((it) => it.topic === x && it.shot === 'hero' && have(it)));
   const photos = photoTopic ? ['hero', 'scene'].map((sh) => TP.find((it) => it.topic === photoTopic && it.shot === sh)).filter((it) => it && have(it)).map((it) => 'workspace/comfy/topic/' + it.id + '.png') : [];
   const photoScore = (t) => !t.photo ? null : !photos.length ? 0 : Math.max(0.5, 3 + t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + styleAdj(t));
