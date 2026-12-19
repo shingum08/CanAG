@@ -22,7 +22,12 @@ from fonts17 import T, fit, stripes, shadow, ff, slot
 import fonts17 as F17
 
 GEN = os.path.join(os.path.dirname(__file__), '../../workspace/comfy/gen')
+# 엔진(12/19): 주제 사진으로 바꿔 끼우기. SWAP['pool']에 파일을 넣으면 틀이 부르는 사진을 차례로 그 파일로 바꾼다(틀의 자르기 · 처리는 그대로).
+SWAP = {'pool': None, 'i': 0}
 def photo(tag, seed=1):
+    if SWAP.get('pool'):
+        f = SWAP['pool'][SWAP['i'] % len(SWAP['pool'])]; SWAP['i'] += 1
+        return np.asarray(Image.open(f).convert('RGB')).astype(np.float32)
     f = sorted(glob.glob(os.path.join(GEN, f'{tag}-s{seed}_*.png')))
     return np.asarray(Image.open(f[-1]).convert('RGB')).astype(np.float32)
 def cover(img, w, h, fx=.5, fy=.5):

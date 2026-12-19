@@ -11,7 +11,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '../layer'))
 import lettering as LT   # T6~T230 묶음 + 글 숨기기 장치
 V, R_ = LT.V, LT.R_
 
+import photo1217 as PH   # 사진 틀: job['photos'](주제 사진 파일들)로 바꿔 끼움
 def render(tpl, rep, fmap, seed, hide=()):
+    PH.SWAP['i'] = 0
     V.C['mode'] = 'swap' if fmap else 'pass'; V.C['map'] = fmap; V.C['seed'] = seed if fmap else 0
     R_.S.update(mode='swap', rep=rep, fonts={}, canvas=None, depth=0, capture=True, hide=set(hide))
     try: V.JOBS[tpl]()
@@ -20,6 +22,7 @@ def render(tpl, rep, fmap, seed, hide=()):
 
 for job in json.load(open(sys.argv[1]))['jobs']:
     tpl = job['tpl']; res = dict(tpl=tpl, out=job['out'])
+    PH.SWAP['pool'] = [os.path.join(os.path.dirname(__file__), '../..', f) for f in job.get('photos') or []] or None
     try:
         meta = [dict(text=m['text'], m=m['size'], kind=m['kind']) for m in LT.record(tpl)]
         rep, title = R_.assign(meta, job['topic'], random.Random(job.get('seed', 1)))

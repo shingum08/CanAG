@@ -1,0 +1,2358 @@
+{
+ "_설명": "주제별 사진 재료 주문서(12/19) → data/comfy/topic-photos.json\n엔진의 '재료 미리 쌓기'(모델-지침 제안 3). topics100의 주제마다 세 컷:\n  hero  = 주제를 한눈에 보여 주는 주인공 사진(세로 832×1216, 위쪽에 글 놓을 빈 곳)\n  scene = 분위기 · 장소 사진(가로 1216×832)\n  bg    = 글을 얹을 바탕 질감 · 흐린 배경(세로, 대비 낮음)\n규칙: 음식은 사진으로, 꽃은 원래 색, 실제 브랜드 · 로고 · 유명인 금지, 사람은 얼굴이 안 보이게(뒷모습 · 손 · 실루엣).\nFLUX.1 schnell(Apache-2.0)로 그린다. 실행: 브라우저 창(127.0.0.1:8188)에서 /prompt로 넣기 — scripts/comfy/topic_photos.py --js 가 넣을 코드를 만든다.",
+ "model": "flux1-schnell-fp8 (Apache-2.0)",
+ "items": [
+  {
+   "id": "tp001-hero",
+   "topic": "카페",
+   "shot": "hero",
+   "prompt": "a ceramic cup of latte with latte art on a wooden table, coffee beans scattered, soft morning window light, top area empty, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp001-scene",
+   "topic": "카페",
+   "shot": "scene",
+   "prompt": "interior of a small cozy neighborhood cafe with a wooden counter, espresso machine and pastries, warm light, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp001-bg",
+   "topic": "카페",
+   "shot": "bg",
+   "prompt": "blurred warm cafe interior with bokeh lights and wooden tones, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp002-hero",
+   "topic": "패션 세일",
+   "shot": "hero",
+   "prompt": "a neatly folded stack of colorful knit sweaters and denim on a plain table, studio light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp002-scene",
+   "topic": "패션 세일",
+   "shot": "scene",
+   "prompt": "a minimal clothing boutique with garment rack of shirts and coats, bright daylight, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp002-bg",
+   "topic": "패션 세일",
+   "shot": "bg",
+   "prompt": "soft linen fabric texture in light beige, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp003-hero",
+   "topic": "명언",
+   "shot": "hero",
+   "prompt": "a single small sprout growing from cracked soil in soft sunlight, macro, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp003-scene",
+   "topic": "명언",
+   "shot": "scene",
+   "prompt": "an empty winding country road at dawn with mist over the fields, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp003-bg",
+   "topic": "명언",
+   "shot": "bg",
+   "prompt": "soft gradient morning sky with thin clouds, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp004-hero",
+   "topic": "뷰티",
+   "shot": "hero",
+   "prompt": "glass skincare bottles and cream jars on pale stone with water droplets, soft studio light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp004-scene",
+   "topic": "뷰티",
+   "shot": "scene",
+   "prompt": "a bright clean bathroom shelf with towels and green plant, morning light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp004-bg",
+   "topic": "뷰티",
+   "shot": "bg",
+   "prompt": "pale pink rippled water surface texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp005-hero",
+   "topic": "교육·카드뉴스",
+   "shot": "hero",
+   "prompt": "a notebook, pencil and calculator on a desk with coins and a small potted plant, top view, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp005-scene",
+   "topic": "교육·카드뉴스",
+   "shot": "scene",
+   "prompt": "a quiet library study table with stacked books and a desk lamp, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp005-bg",
+   "topic": "교육·카드뉴스",
+   "shot": "bg",
+   "prompt": "light grid paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp006-hero",
+   "topic": "맛집",
+   "shot": "hero",
+   "prompt": "a steaming bowl of Korean noodles with dumplings on a wooden table, overhead food photography, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp006-scene",
+   "topic": "맛집",
+   "shot": "scene",
+   "prompt": "a busy small Korean restaurant kitchen counter with steam and warm lights, cooks seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp006-bg",
+   "topic": "맛집",
+   "shot": "bg",
+   "prompt": "dark wooden table surface texture with soft light, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp007-hero",
+   "topic": "여행",
+   "shot": "hero",
+   "prompt": "a red and white lighthouse on a rocky island coast at golden hour, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp007-scene",
+   "topic": "여행",
+   "shot": "scene",
+   "prompt": "a sunny seaside market street with colorful awnings, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp007-bg",
+   "topic": "여행",
+   "shot": "bg",
+   "prompt": "soft blue sea horizon with pale sky, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp008-hero",
+   "topic": "운동",
+   "shot": "hero",
+   "prompt": "a person doing a plank on a yoga mat in a bright gym, body only, face not visible, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp008-scene",
+   "topic": "운동",
+   "shot": "scene",
+   "prompt": "an empty modern gym with dumbbells and morning light through windows, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp008-bg",
+   "topic": "운동",
+   "shot": "bg",
+   "prompt": "rubber gym floor texture in dark grey, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp009-hero",
+   "topic": "부동산",
+   "shot": "hero",
+   "prompt": "a bright modern apartment living room with large south-facing windows and sofa, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp009-scene",
+   "topic": "부동산",
+   "shot": "scene",
+   "prompt": "a quiet residential street with apartment buildings and trees in spring, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp009-bg",
+   "topic": "부동산",
+   "shot": "bg",
+   "prompt": "soft blurred city skyline in pale light, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp010-hero",
+   "topic": "반려동물",
+   "shot": "hero",
+   "prompt": "a happy golden retriever dog sitting on grass looking at the camera, soft sunlight, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp010-scene",
+   "topic": "반려동물",
+   "shot": "scene",
+   "prompt": "a dog and owner walking in a park, owner seen from behind, autumn trees, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp010-bg",
+   "topic": "반려동물",
+   "shot": "bg",
+   "prompt": "soft pastel background with blurred grass, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp011-hero",
+   "topic": "홈 인테리어",
+   "shot": "hero",
+   "prompt": "a warm living room corner with a floor lamp, wool rug, wooden shelf and monstera plant, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp011-scene",
+   "topic": "홈 인테리어",
+   "shot": "scene",
+   "prompt": "a sunlit minimalist bedroom with linen curtains and plants, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp011-bg",
+   "topic": "홈 인테리어",
+   "shot": "bg",
+   "prompt": "white plaster wall texture with soft window shadows, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp012-hero",
+   "topic": "육아 정보",
+   "shot": "hero",
+   "prompt": "small bowls of colorful baby food purees, pumpkin, broccoli and rice, on a light table, top view, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp012-scene",
+   "topic": "육아 정보",
+   "shot": "scene",
+   "prompt": "a bright nursery room with wooden crib and soft toys, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp012-bg",
+   "topic": "육아 정보",
+   "shot": "bg",
+   "prompt": "soft cream knitted blanket texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp013-hero",
+   "topic": "자동차 라이프",
+   "shot": "hero",
+   "prompt": "a clean modern compact car parked on a coastal road at sunset, no badge, no logo, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp013-scene",
+   "topic": "자동차 라이프",
+   "shot": "scene",
+   "prompt": "a self car wash bay with foam and water spray, car without logos, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp013-bg",
+   "topic": "자동차 라이프",
+   "shot": "bg",
+   "prompt": "smooth asphalt road texture with painted line, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp014-hero",
+   "topic": "앱 서비스",
+   "shot": "hero",
+   "prompt": "a hand holding a smartphone with a blank screen above a tidy desk with coffee and notebook, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp014-scene",
+   "topic": "앱 서비스",
+   "shot": "scene",
+   "prompt": "a bright coworking space with laptops on long tables, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp014-bg",
+   "topic": "앱 서비스",
+   "shot": "bg",
+   "prompt": "soft abstract gradient of light blue and white, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp015-hero",
+   "topic": "생활 꿀팁",
+   "shot": "hero",
+   "prompt": "baking soda, a lemon, a spray bottle and a sponge on a clean kitchen counter, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp015-scene",
+   "topic": "생활 꿀팁",
+   "shot": "scene",
+   "prompt": "a bright clean kitchen with folded towels and plants, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp015-bg",
+   "topic": "생활 꿀팁",
+   "shot": "bg",
+   "prompt": "white ceramic tile texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp016-hero",
+   "topic": "식물 생활",
+   "shot": "hero",
+   "prompt": "a lush monstera plant in a terracotta pot by a sunny window, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp016-scene",
+   "topic": "식물 생활",
+   "shot": "scene",
+   "prompt": "an indoor plant corner with pothos, cactus and herbs on shelves, morning light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp016-bg",
+   "topic": "식물 생활",
+   "shot": "bg",
+   "prompt": "green leaf shadows on a white wall, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp017-hero",
+   "topic": "향수·캔들",
+   "shot": "hero",
+   "prompt": "a lit candle in a glass jar beside dried flowers and a perfume bottle without label, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp017-scene",
+   "topic": "향수·캔들",
+   "shot": "scene",
+   "prompt": "a calm bathroom with candles and bathtub in evening light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp017-bg",
+   "topic": "향수·캔들",
+   "shot": "bg",
+   "prompt": "soft cream silk fabric texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp018-hero",
+   "topic": "문구·다이어리",
+   "shot": "hero",
+   "prompt": "an open planner with washi tape, colored pens and stickers on a desk, top view, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp018-scene",
+   "topic": "문구·다이어리",
+   "shot": "scene",
+   "prompt": "a cozy desk by the window with notebooks and a lamp at night, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp018-bg",
+   "topic": "문구·다이어리",
+   "shot": "bg",
+   "prompt": "kraft paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp019-hero",
+   "topic": "지역 소식",
+   "shot": "hero",
+   "prompt": "a small neighborhood farmers market stall with fresh vegetables, vendor seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp019-scene",
+   "topic": "지역 소식",
+   "shot": "scene",
+   "prompt": "a public library building with trees and a bench in a quiet town, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp019-bg",
+   "topic": "지역 소식",
+   "shot": "bg",
+   "prompt": "soft blurred town street with warm light, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp020-hero",
+   "topic": "취미 공방",
+   "shot": "hero",
+   "prompt": "hands stitching a leather wallet on a wooden workbench with tools, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp020-scene",
+   "topic": "취미 공방",
+   "shot": "scene",
+   "prompt": "a small craft workshop with tools, threads and fabric on the walls, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp020-bg",
+   "topic": "취미 공방",
+   "shot": "bg",
+   "prompt": "natural canvas fabric texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp021-hero",
+   "topic": "브이로그",
+   "shot": "hero",
+   "prompt": "a grocery bag with fresh vegetables and bread on a kitchen counter, morning light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp021-scene",
+   "topic": "브이로그",
+   "shot": "scene",
+   "prompt": "a quiet apartment kitchen with someone cooking, face not visible, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp021-bg",
+   "topic": "브이로그",
+   "shot": "bg",
+   "prompt": "soft blurred window light with sheer curtain, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp022-hero",
+   "topic": "제품 리뷰",
+   "shot": "hero",
+   "prompt": "a pair of wireless over-ear headphones without logo on a plain desk, studio light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp022-scene",
+   "topic": "제품 리뷰",
+   "shot": "scene",
+   "prompt": "a tidy desk setup with laptop, speaker and lamp, no logos, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp022-bg",
+   "topic": "제품 리뷰",
+   "shot": "bg",
+   "prompt": "smooth matte grey surface texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp023-hero",
+   "topic": "강의",
+   "shot": "hero",
+   "prompt": "a chalkboard with blank space and chalk, a stack of books in front, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp023-scene",
+   "topic": "강의",
+   "shot": "scene",
+   "prompt": "an empty lecture hall with rows of seats and warm light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp023-bg",
+   "topic": "강의",
+   "shot": "bg",
+   "prompt": "clean green chalkboard texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp024-hero",
+   "topic": "먹방",
+   "shot": "hero",
+   "prompt": "a big table full of spicy Korean dishes, tteokbokki, fried chicken and kimchi, overhead, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp024-scene",
+   "topic": "먹방",
+   "shot": "scene",
+   "prompt": "a lively Korean street food stall at night with steam and lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp024-bg",
+   "topic": "먹방",
+   "shot": "bg",
+   "prompt": "red chili flakes texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp025-hero",
+   "topic": "라이브 예고",
+   "shot": "hero",
+   "prompt": "a microphone on a stand in front of a soft lit studio backdrop, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp025-scene",
+   "topic": "라이브 예고",
+   "shot": "scene",
+   "prompt": "a small home recording studio with ring light and camera, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp025-bg",
+   "topic": "라이브 예고",
+   "shot": "bg",
+   "prompt": "soft purple and blue bokeh lights, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp026-hero",
+   "topic": "게임",
+   "shot": "hero",
+   "prompt": "a game controller without logo on a desk lit with colorful RGB lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp026-scene",
+   "topic": "게임",
+   "shot": "scene",
+   "prompt": "a dark gaming room with glowing monitors and neon lights, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp026-bg",
+   "topic": "게임",
+   "shot": "bg",
+   "prompt": "abstract neon light streaks on black, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp027-hero",
+   "topic": "뉴스·이슈",
+   "shot": "hero",
+   "prompt": "a folded newspaper with blurred unreadable print next to a coffee cup, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp027-scene",
+   "topic": "뉴스·이슈",
+   "shot": "scene",
+   "prompt": "a city crossing at dusk with traffic light trails, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp027-bg",
+   "topic": "뉴스·이슈",
+   "shot": "bg",
+   "prompt": "soft grey concrete texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp028-hero",
+   "topic": "음악",
+   "shot": "hero",
+   "prompt": "a saxophone lying on a velvet chair under a warm spotlight, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp028-scene",
+   "topic": "음악",
+   "shot": "scene",
+   "prompt": "a small live music stage with instruments and warm lights, empty, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp028-bg",
+   "topic": "음악",
+   "shot": "bg",
+   "prompt": "dark wood texture with warm light, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp029-hero",
+   "topic": "스포츠",
+   "shot": "hero",
+   "prompt": "a soccer ball on green grass near the goal line under stadium lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp029-scene",
+   "topic": "스포츠",
+   "shot": "scene",
+   "prompt": "an empty stadium at dusk with floodlights on, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp029-bg",
+   "topic": "스포츠",
+   "shot": "bg",
+   "prompt": "green grass turf texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp030-hero",
+   "topic": "재테크",
+   "shot": "hero",
+   "prompt": "stacks of coins and a small piggy bank on a wooden table, soft light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp030-scene",
+   "topic": "재테크",
+   "shot": "scene",
+   "prompt": "a calm home office desk with documents and a plant, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp030-bg",
+   "topic": "재테크",
+   "shot": "bg",
+   "prompt": "soft beige paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp031-hero",
+   "topic": "요리 레시피",
+   "shot": "hero",
+   "prompt": "kimchi stew with tofu and scallions in an earthen pot, steam, overhead food photography, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp031-scene",
+   "topic": "요리 레시피",
+   "shot": "scene",
+   "prompt": "a home kitchen stove with pots and fresh ingredients on the counter, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp031-bg",
+   "topic": "요리 레시피",
+   "shot": "bg",
+   "prompt": "light marble countertop texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp032-hero",
+   "topic": "DIY·공예",
+   "shot": "hero",
+   "prompt": "a wooden stool being sanded on a workbench with tools, hands only, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp032-scene",
+   "topic": "DIY·공예",
+   "shot": "scene",
+   "prompt": "a garage workshop with tools hanging on a pegboard, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp032-bg",
+   "topic": "DIY·공예",
+   "shot": "bg",
+   "prompt": "raw plywood texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp033-hero",
+   "topic": "역사 이야기",
+   "shot": "hero",
+   "prompt": "an old paper lantern glowing at night in a traditional Korean alley, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp033-scene",
+   "topic": "역사 이야기",
+   "shot": "scene",
+   "prompt": "a traditional Korean hanok village street at dusk, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp033-bg",
+   "topic": "역사 이야기",
+   "shot": "bg",
+   "prompt": "aged hanji paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp034-hero",
+   "topic": "과학 실험",
+   "shot": "hero",
+   "prompt": "colorful liquids in glass beakers and test tubes on a white lab table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp034-scene",
+   "topic": "과학 실험",
+   "shot": "scene",
+   "prompt": "a school science lab with microscopes and glassware, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp034-bg",
+   "topic": "과학 실험",
+   "shot": "bg",
+   "prompt": "soft blue graph paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp035-hero",
+   "topic": "드라마 리뷰",
+   "shot": "hero",
+   "prompt": "an old film clapperboard and popcorn on a dark table, cinematic light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp035-scene",
+   "topic": "드라마 리뷰",
+   "shot": "scene",
+   "prompt": "an empty cozy home theater with sofa and dim light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp035-bg",
+   "topic": "드라마 리뷰",
+   "shot": "bg",
+   "prompt": "dark velvet curtain texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp036-hero",
+   "topic": "캠핑 아웃도어",
+   "shot": "hero",
+   "prompt": "a camping tent with a warm lantern glowing at dusk in a pine forest, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp036-scene",
+   "topic": "캠핑 아웃도어",
+   "shot": "scene",
+   "prompt": "a campsite with folding chairs and a stove by a lake in the morning, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp036-bg",
+   "topic": "캠핑 아웃도어",
+   "shot": "bg",
+   "prompt": "pine forest floor with needles texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp037-hero",
+   "topic": "동물 관찰",
+   "shot": "hero",
+   "prompt": "a wild deer standing in a misty forest clearing, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp037-scene",
+   "topic": "동물 관찰",
+   "shot": "scene",
+   "prompt": "a river with otters swimming among rocks in the morning, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp037-bg",
+   "topic": "동물 관찰",
+   "shot": "bg",
+   "prompt": "soft green forest bokeh, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp038-hero",
+   "topic": "코딩 튜토리얼",
+   "shot": "hero",
+   "prompt": "a laptop with blurred colorful code on screen on a desk at night with a lamp, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp038-scene",
+   "topic": "코딩 튜토리얼",
+   "shot": "scene",
+   "prompt": "a quiet developer desk with two monitors and a plant, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp038-bg",
+   "topic": "코딩 튜토리얼",
+   "shot": "bg",
+   "prompt": "dark navy background with faint grid lines, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp039-hero",
+   "topic": "책 리뷰",
+   "shot": "hero",
+   "prompt": "an open book with a cup of tea on a cozy blanket by the window, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp039-scene",
+   "topic": "책 리뷰",
+   "shot": "scene",
+   "prompt": "a small independent bookshop with wooden shelves full of books, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp039-bg",
+   "topic": "책 리뷰",
+   "shot": "bg",
+   "prompt": "aged book paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp040-hero",
+   "topic": "ASMR·힐링",
+   "shot": "hero",
+   "prompt": "raindrops on a window with blurred city lights behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp040-scene",
+   "topic": "ASMR·힐링",
+   "shot": "scene",
+   "prompt": "a crackling fireplace in a cozy cabin at night, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp040-bg",
+   "topic": "ASMR·힐링",
+   "shot": "bg",
+   "prompt": "calm ocean waves soft texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp041-hero",
+   "topic": "전시",
+   "shot": "hero",
+   "prompt": "light and shadow patterns through glass onto a white gallery wall, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp041-scene",
+   "topic": "전시",
+   "shot": "scene",
+   "prompt": "an empty modern art gallery with white walls and polished floor, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp041-bg",
+   "topic": "전시",
+   "shot": "bg",
+   "prompt": "soft mist with light rays, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp042-hero",
+   "topic": "공연",
+   "shot": "hero",
+   "prompt": "a drum kit on a stage under colorful spotlights and haze, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp042-scene",
+   "topic": "공연",
+   "shot": "scene",
+   "prompt": "a crowd at an outdoor concert at night seen from behind with stage lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp042-bg",
+   "topic": "공연",
+   "shot": "bg",
+   "prompt": "stage haze with colored light beams, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp043-hero",
+   "topic": "세미나",
+   "shot": "hero",
+   "prompt": "a notebook, laptop and coffee on a conference table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp043-scene",
+   "topic": "세미나",
+   "shot": "scene",
+   "prompt": "a modern seminar room with chairs and a screen, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp043-bg",
+   "topic": "세미나",
+   "shot": "bg",
+   "prompt": "soft blurred office light, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp044-hero",
+   "topic": "영화",
+   "shot": "hero",
+   "prompt": "a night train passing through a misty station, cinematic, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp044-scene",
+   "topic": "영화",
+   "shot": "scene",
+   "prompt": "an empty retro movie theater with red seats, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp044-bg",
+   "topic": "영화",
+   "shot": "bg",
+   "prompt": "film grain dark background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp045-hero",
+   "topic": "축제",
+   "shot": "hero",
+   "prompt": "a night market street with string lights and food stalls, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp045-scene",
+   "topic": "축제",
+   "shot": "scene",
+   "prompt": "a meteor shower over campsite tents under a starry sky, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp045-bg",
+   "topic": "축제",
+   "shot": "bg",
+   "prompt": "starry night sky texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp046-hero",
+   "topic": "모집·채용",
+   "shot": "hero",
+   "prompt": "a bright desk with a laptop, notebook and sticky notes, hands only, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp046-scene",
+   "topic": "모집·채용",
+   "shot": "scene",
+   "prompt": "a friendly modern office with people working, faces not visible, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp046-bg",
+   "topic": "모집·채용",
+   "shot": "bg",
+   "prompt": "soft white office wall with plant shadows, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp047-hero",
+   "topic": "스포츠 대회",
+   "shot": "hero",
+   "prompt": "runners legs and running shoes on asphalt at the start of a race, motion blur, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp047-scene",
+   "topic": "스포츠 대회",
+   "shot": "scene",
+   "prompt": "a city marathon road with runners seen from behind at sunrise, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp047-bg",
+   "topic": "스포츠 대회",
+   "shot": "bg",
+   "prompt": "running track texture in red, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp048-hero",
+   "topic": "할인 행사",
+   "shot": "hero",
+   "prompt": "colorful shopping bags without logos on a bright background, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp048-scene",
+   "topic": "할인 행사",
+   "shot": "scene",
+   "prompt": "a bright department store floor with displays, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp048-bg",
+   "topic": "할인 행사",
+   "shot": "bg",
+   "prompt": "soft confetti on a pastel background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp049-hero",
+   "topic": "캠페인",
+   "shot": "hero",
+   "prompt": "a reusable tumbler and a canvas tote bag on a wooden bench in a park, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp049-scene",
+   "topic": "캠페인",
+   "shot": "scene",
+   "prompt": "volunteers picking up trash on a beach, seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp049-bg",
+   "topic": "캠페인",
+   "shot": "bg",
+   "prompt": "recycled paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp050-hero",
+   "topic": "학원",
+   "shot": "hero",
+   "prompt": "pencils, an eraser and an open workbook on a student desk, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp050-scene",
+   "topic": "학원",
+   "shot": "scene",
+   "prompt": "a bright small classroom with desks and a whiteboard, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp050-bg",
+   "topic": "학원",
+   "shot": "bg",
+   "prompt": "light notebook lined paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp051-hero",
+   "topic": "연극",
+   "shot": "hero",
+   "prompt": "a red theater curtain partly open with a single spotlight on the stage, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp051-scene",
+   "topic": "연극",
+   "shot": "scene",
+   "prompt": "an empty theater auditorium with rows of seats, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp051-bg",
+   "topic": "연극",
+   "shot": "bg",
+   "prompt": "red velvet texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp052-hero",
+   "topic": "무용 공연",
+   "shot": "hero",
+   "prompt": "a contemporary dancer leaping on a dark stage in silhouette, face not visible, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp052-scene",
+   "topic": "무용 공연",
+   "shot": "scene",
+   "prompt": "an empty dance studio with mirrors and wooden floor, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp052-bg",
+   "topic": "무용 공연",
+   "shot": "bg",
+   "prompt": "flowing fabric in light with motion, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp053-hero",
+   "topic": "북페어",
+   "shot": "hero",
+   "prompt": "stacks of colorful independent zines and art books on a table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp053-scene",
+   "topic": "북페어",
+   "shot": "scene",
+   "prompt": "a busy book fair hall with tables of books, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp053-bg",
+   "topic": "북페어",
+   "shot": "bg",
+   "prompt": "risograph paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp054-hero",
+   "topic": "사진 공모전",
+   "shot": "hero",
+   "prompt": "a film camera on a table with printed photographs scattered, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp054-scene",
+   "topic": "사진 공모전",
+   "shot": "scene",
+   "prompt": "a narrow old alley at night with warm street lamps, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp054-bg",
+   "topic": "사진 공모전",
+   "shot": "bg",
+   "prompt": "photo paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp055-hero",
+   "topic": "어린이 행사",
+   "shot": "hero",
+   "prompt": "colorful balloons and a small toy robot on a bright table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp055-scene",
+   "topic": "어린이 행사",
+   "shot": "scene",
+   "prompt": "a children science fair with balloons and tables, kids seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp055-bg",
+   "topic": "어린이 행사",
+   "shot": "bg",
+   "prompt": "pastel balloons blurred background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp056-hero",
+   "topic": "취업 박람회",
+   "shot": "hero",
+   "prompt": "a resume folder, pen and name badge without text on a table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp056-scene",
+   "topic": "취업 박람회",
+   "shot": "scene",
+   "prompt": "a large hall with booths and people walking, faces not visible, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp056-bg",
+   "topic": "취업 박람회",
+   "shot": "bg",
+   "prompt": "soft blue gradient office background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp057-hero",
+   "topic": "전통 시장 행사",
+   "shot": "hero",
+   "prompt": "Korean rice cakes and pancakes on a market stall, steam rising, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp057-scene",
+   "topic": "전통 시장 행사",
+   "shot": "scene",
+   "prompt": "a lively traditional Korean market alley with lanterns, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp057-bg",
+   "topic": "전통 시장 행사",
+   "shot": "bg",
+   "prompt": "woven straw texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp058-hero",
+   "topic": "미술 공모전",
+   "shot": "hero",
+   "prompt": "paint brushes and a palette with colorful paint on a wooden table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp058-scene",
+   "topic": "미술 공모전",
+   "shot": "scene",
+   "prompt": "an art studio with easels and canvases, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp058-bg",
+   "topic": "미술 공모전",
+   "shot": "bg",
+   "prompt": "colorful paint splash texture on paper, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp059-hero",
+   "topic": "창업 컨퍼런스",
+   "shot": "hero",
+   "prompt": "a whiteboard with sticky notes and a laptop on a table, hands only, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp059-scene",
+   "topic": "창업 컨퍼런스",
+   "shot": "scene",
+   "prompt": "a modern conference stage with a big blank screen and audience seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp059-bg",
+   "topic": "창업 컨퍼런스",
+   "shot": "bg",
+   "prompt": "soft abstract blue light background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp060-hero",
+   "topic": "환경 포럼",
+   "shot": "hero",
+   "prompt": "a small tree seedling held in two hands with soil, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp060-scene",
+   "topic": "환경 포럼",
+   "shot": "scene",
+   "prompt": "a green forest with sunlight through tall trees, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp060-bg",
+   "topic": "환경 포럼",
+   "shot": "bg",
+   "prompt": "green leaves texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp061-hero",
+   "topic": "결혼",
+   "shot": "hero",
+   "prompt": "a white bouquet of roses and two wedding rings on linen, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp061-scene",
+   "topic": "결혼",
+   "shot": "scene",
+   "prompt": "a garden wedding venue with white chairs and flowers, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp061-bg",
+   "topic": "결혼",
+   "shot": "bg",
+   "prompt": "soft white peony petals texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp062-hero",
+   "topic": "생일",
+   "shot": "hero",
+   "prompt": "a birthday cake with lit candles and balloons, warm light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp062-scene",
+   "topic": "생일",
+   "shot": "scene",
+   "prompt": "a cozy living room decorated for a birthday party, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp062-bg",
+   "topic": "생일",
+   "shot": "bg",
+   "prompt": "soft confetti and bokeh lights, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp063-hero",
+   "topic": "전시 오프닝",
+   "shot": "hero",
+   "prompt": "wine glasses on a table in a white gallery with paintings, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp063-scene",
+   "topic": "전시 오프닝",
+   "shot": "scene",
+   "prompt": "an art gallery opening evening with people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp063-bg",
+   "topic": "전시 오프닝",
+   "shot": "bg",
+   "prompt": "white gallery wall with spotlight, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp064-hero",
+   "topic": "돌잔치",
+   "shot": "hero",
+   "prompt": "a traditional Korean first birthday table with rice cakes, fruit and a small hanbok, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp064-scene",
+   "topic": "돌잔치",
+   "shot": "scene",
+   "prompt": "a bright party hall decorated with flowers, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp064-bg",
+   "topic": "돌잔치",
+   "shot": "bg",
+   "prompt": "soft pastel silk texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp065-hero",
+   "topic": "파티",
+   "shot": "hero",
+   "prompt": "colorful cocktails on a bar under neon lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp065-scene",
+   "topic": "파티",
+   "shot": "scene",
+   "prompt": "a dance floor with disco lights and people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp065-bg",
+   "topic": "파티",
+   "shot": "bg",
+   "prompt": "disco ball light reflections, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp066-hero",
+   "topic": "집들이",
+   "shot": "hero",
+   "prompt": "a home dinner table with snacks, wine and a board game, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp066-scene",
+   "topic": "집들이",
+   "shot": "scene",
+   "prompt": "a cozy new apartment living room with plants and warm lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp066-bg",
+   "topic": "집들이",
+   "shot": "bg",
+   "prompt": "soft warm wood texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp067-hero",
+   "topic": "개업",
+   "shot": "hero",
+   "prompt": "fresh croissants, bread and a coffee cup on a new bakery counter, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp067-scene",
+   "topic": "개업",
+   "shot": "scene",
+   "prompt": "the front of a small new shop with a blank sign and flower stands, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp067-bg",
+   "topic": "개업",
+   "shot": "bg",
+   "prompt": "soft blurred shop window light, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp068-hero",
+   "topic": "졸업",
+   "shot": "hero",
+   "prompt": "graduation caps thrown in the air against a blue sky, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp068-scene",
+   "topic": "졸업",
+   "shot": "scene",
+   "prompt": "a university campus lawn with trees in spring, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp068-bg",
+   "topic": "졸업",
+   "shot": "bg",
+   "prompt": "soft blue sky with confetti, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp069-hero",
+   "topic": "베이비샤워",
+   "shot": "hero",
+   "prompt": "tiny baby onesies and booties on a soft blanket with flowers, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp069-scene",
+   "topic": "베이비샤워",
+   "shot": "scene",
+   "prompt": "a pastel decorated room with balloons for a baby shower, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp069-bg",
+   "topic": "베이비샤워",
+   "shot": "bg",
+   "prompt": "soft pastel knitted texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp070-hero",
+   "topic": "동호회 모임",
+   "shot": "hero",
+   "prompt": "coffee cups and snacks on a round table with books, top view, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp070-scene",
+   "topic": "동호회 모임",
+   "shot": "scene",
+   "prompt": "a small group meeting in a cafe, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp070-bg",
+   "topic": "동호회 모임",
+   "shot": "bg",
+   "prompt": "soft warm cafe bokeh, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp071-hero",
+   "topic": "약혼식",
+   "shot": "hero",
+   "prompt": "an engagement ring in an open box with roses, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp071-scene",
+   "topic": "약혼식",
+   "shot": "scene",
+   "prompt": "a candlelit restaurant table for two, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp071-bg",
+   "topic": "약혼식",
+   "shot": "bg",
+   "prompt": "soft champagne colored silk, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp072-hero",
+   "topic": "은퇴 기념",
+   "shot": "hero",
+   "prompt": "a bouquet of flowers and a handwritten card on an office desk, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp072-scene",
+   "topic": "은퇴 기념",
+   "shot": "scene",
+   "prompt": "a sunset over a calm lake with a bench, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp072-bg",
+   "topic": "은퇴 기념",
+   "shot": "bg",
+   "prompt": "soft golden sunset gradient, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp073-hero",
+   "topic": "승진 축하",
+   "shot": "hero",
+   "prompt": "champagne glasses toasting, hands only, warm light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp073-scene",
+   "topic": "승진 축하",
+   "shot": "scene",
+   "prompt": "an office celebration with a cake on the table, people seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp073-bg",
+   "topic": "승진 축하",
+   "shot": "bg",
+   "prompt": "golden bokeh lights, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp074-hero",
+   "topic": "환영회",
+   "shot": "hero",
+   "prompt": "pizza boxes and drinks on an office table, top view, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp074-scene",
+   "topic": "환영회",
+   "shot": "scene",
+   "prompt": "a bright modern office lounge with sofas, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp074-bg",
+   "topic": "환영회",
+   "shot": "bg",
+   "prompt": "soft colorful bokeh, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp075-hero",
+   "topic": "송별회",
+   "shot": "hero",
+   "prompt": "handwritten letters, polaroid photos and a small gift on a table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp075-scene",
+   "topic": "송별회",
+   "shot": "scene",
+   "prompt": "a warm restaurant private room with a long table, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp075-bg",
+   "topic": "송별회",
+   "shot": "bg",
+   "prompt": "soft warm string lights bokeh, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp076-hero",
+   "topic": "감사 모임",
+   "shot": "hero",
+   "prompt": "a dinner table set with candles and flowers, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp076-scene",
+   "topic": "감사 모임",
+   "shot": "scene",
+   "prompt": "a banquet hall with round tables and soft lights, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp076-bg",
+   "topic": "감사 모임",
+   "shot": "bg",
+   "prompt": "soft golden fabric texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp077-hero",
+   "topic": "동창회",
+   "shot": "hero",
+   "prompt": "an old school yearbook and photos on a desk, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp077-scene",
+   "topic": "동창회",
+   "shot": "scene",
+   "prompt": "an empty old school classroom with wooden desks at sunset, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp077-bg",
+   "topic": "동창회",
+   "shot": "bg",
+   "prompt": "old school chalkboard texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp078-hero",
+   "topic": "북토크 초대",
+   "shot": "hero",
+   "prompt": "a stack of books with a teacup and reading glasses, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp078-scene",
+   "topic": "북토크 초대",
+   "shot": "scene",
+   "prompt": "a cozy bookstore event space with chairs facing a small stage, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp078-bg",
+   "topic": "북토크 초대",
+   "shot": "bg",
+   "prompt": "soft book paper texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp079-hero",
+   "topic": "시음회",
+   "shot": "hero",
+   "prompt": "glasses of red and white wine with cheese on a wooden board, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp079-scene",
+   "topic": "시음회",
+   "shot": "scene",
+   "prompt": "a wine cellar with barrels and warm light, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp079-bg",
+   "topic": "시음회",
+   "shot": "bg",
+   "prompt": "dark red wine color texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp080-hero",
+   "topic": "클래스 초대",
+   "shot": "hero",
+   "prompt": "hands arranging a bouquet of roses, tulips and eucalyptus on a workbench, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp080-scene",
+   "topic": "클래스 초대",
+   "shot": "scene",
+   "prompt": "a bright flower shop workshop with buckets of flowers, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp080-bg",
+   "topic": "클래스 초대",
+   "shot": "bg",
+   "prompt": "soft flower petals scattered on white, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp081-hero",
+   "topic": "식당",
+   "shot": "hero",
+   "prompt": "a Korean meal set with bibimbap, grilled fish and side dishes, overhead food photography, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp081-scene",
+   "topic": "식당",
+   "shot": "scene",
+   "prompt": "a warm Korean restaurant interior with wooden tables, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp081-bg",
+   "topic": "식당",
+   "shot": "bg",
+   "prompt": "dark slate surface texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp082-hero",
+   "topic": "베이커리",
+   "shot": "hero",
+   "prompt": "freshly baked salt butter rolls, croissants and a baguette on a wooden board, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp082-scene",
+   "topic": "베이커리",
+   "shot": "scene",
+   "prompt": "a bakery shop with bread shelves in morning light, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp082-bg",
+   "topic": "베이커리",
+   "shot": "bg",
+   "prompt": "flour dusted wooden texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp083-hero",
+   "topic": "미용실",
+   "shot": "hero",
+   "prompt": "hair scissors, comb and brush on a salon counter, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp083-scene",
+   "topic": "미용실",
+   "shot": "scene",
+   "prompt": "a bright minimal hair salon with mirrors and chairs, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp083-bg",
+   "topic": "미용실",
+   "shot": "bg",
+   "prompt": "soft blurred salon interior, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp084-hero",
+   "topic": "네일",
+   "shot": "hero",
+   "prompt": "manicured hands with pastel gel nails holding a small flower, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp084-scene",
+   "topic": "네일",
+   "shot": "scene",
+   "prompt": "a clean nail salon table with polish bottles without labels, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp084-bg",
+   "topic": "네일",
+   "shot": "bg",
+   "prompt": "soft pastel marble texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp085-hero",
+   "topic": "헬스장",
+   "shot": "hero",
+   "prompt": "dumbbells and a water bottle on a gym floor, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp085-scene",
+   "topic": "헬스장",
+   "shot": "scene",
+   "prompt": "a modern gym with machines and big windows, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp085-bg",
+   "topic": "헬스장",
+   "shot": "bg",
+   "prompt": "dark textured rubber floor, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp086-hero",
+   "topic": "클리닉",
+   "shot": "hero",
+   "prompt": "a clean clinic reception desk with a plant, bright and calm, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp086-scene",
+   "topic": "클리닉",
+   "shot": "scene",
+   "prompt": "a calm bright waiting room with chairs, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp086-bg",
+   "topic": "클리닉",
+   "shot": "bg",
+   "prompt": "soft clean white and mint background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp087-hero",
+   "topic": "세차",
+   "shot": "hero",
+   "prompt": "foam on a shiny car hood with water droplets, close up, no logo, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp087-scene",
+   "topic": "세차",
+   "shot": "scene",
+   "prompt": "a car wash station with water spray at night, car without logos, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp087-bg",
+   "topic": "세차",
+   "shot": "bg",
+   "prompt": "water droplets on glossy surface, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp088-hero",
+   "topic": "꽃집",
+   "shot": "hero",
+   "prompt": "a bouquet of fresh pink and white flowers wrapped in paper, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp088-scene",
+   "topic": "꽃집",
+   "shot": "scene",
+   "prompt": "a small flower shop front with buckets of colorful flowers, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp088-bg",
+   "topic": "꽃집",
+   "shot": "bg",
+   "prompt": "soft flower petals background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp089-hero",
+   "topic": "분식",
+   "shot": "hero",
+   "prompt": "tteokbokki, gimbap and fish cake skewers on a table, overhead food photography, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp089-scene",
+   "topic": "분식",
+   "shot": "scene",
+   "prompt": "a Korean snack bar counter with steam, cook seen from behind, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp089-bg",
+   "topic": "분식",
+   "shot": "bg",
+   "prompt": "red and orange warm texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp090-hero",
+   "topic": "중식당",
+   "shot": "hero",
+   "prompt": "jajangmyeon black bean noodles and sweet and sour pork on a table, food photography, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp090-scene",
+   "topic": "중식당",
+   "shot": "scene",
+   "prompt": "a Chinese restaurant interior with red lanterns, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp090-bg",
+   "topic": "중식당",
+   "shot": "bg",
+   "prompt": "red lacquer texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp091-hero",
+   "topic": "일식당",
+   "shot": "hero",
+   "prompt": "a plate of fresh sushi and sashimi on a wooden counter, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp091-scene",
+   "topic": "일식당",
+   "shot": "scene",
+   "prompt": "a quiet Japanese restaurant counter with warm light, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp091-bg",
+   "topic": "일식당",
+   "shot": "bg",
+   "prompt": "light hinoki wood texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp092-hero",
+   "topic": "피자·파스타",
+   "shot": "hero",
+   "prompt": "a margherita pizza and carbonara pasta on a rustic table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp092-scene",
+   "topic": "피자·파스타",
+   "shot": "scene",
+   "prompt": "a warm Italian trattoria interior with a wood-fired oven, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp092-bg",
+   "topic": "피자·파스타",
+   "shot": "bg",
+   "prompt": "flour on dark wood texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp093-hero",
+   "topic": "치킨 전문점",
+   "shot": "hero",
+   "prompt": "crispy Korean fried chicken in a basket with spicy sauce, food photography, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp093-scene",
+   "topic": "치킨 전문점",
+   "shot": "scene",
+   "prompt": "a lively chicken pub at night with tables and lights, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp093-bg",
+   "topic": "치킨 전문점",
+   "shot": "bg",
+   "prompt": "warm golden crispy texture blurred, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp094-hero",
+   "topic": "아이스크림 가게",
+   "shot": "hero",
+   "prompt": "scoops of colorful ice cream in cones, pastel background, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp094-scene",
+   "topic": "아이스크림 가게",
+   "shot": "scene",
+   "prompt": "a pastel ice cream parlor counter with tubs of gelato, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp094-bg",
+   "topic": "아이스크림 가게",
+   "shot": "bg",
+   "prompt": "soft pastel melting colors, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp095-hero",
+   "topic": "주스·스무디",
+   "shot": "hero",
+   "prompt": "fresh fruit smoothies in glasses with strawberries, banana and kiwi, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp095-scene",
+   "topic": "주스·스무디",
+   "shot": "scene",
+   "prompt": "a juice bar counter with fresh fruit piles, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp095-bg",
+   "topic": "주스·스무디",
+   "shot": "bg",
+   "prompt": "fresh citrus slices background, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp096-hero",
+   "topic": "사진 스튜디오",
+   "shot": "hero",
+   "prompt": "a camera on a tripod with softbox lights in a studio, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp096-scene",
+   "topic": "사진 스튜디오",
+   "shot": "scene",
+   "prompt": "an empty photo studio with a white backdrop and lights, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp096-bg",
+   "topic": "사진 스튜디오",
+   "shot": "bg",
+   "prompt": "seamless paper backdrop texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp097-hero",
+   "topic": "펫샵",
+   "shot": "hero",
+   "prompt": "a fluffy small dog after grooming with a bow on a table, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp097-scene",
+   "topic": "펫샵",
+   "shot": "scene",
+   "prompt": "a bright pet salon with bathtub and towels, nobody, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp097-bg",
+   "topic": "펫샵",
+   "shot": "bg",
+   "prompt": "soft pastel paw pattern blurred, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp098-hero",
+   "topic": "렌탈 서비스",
+   "shot": "hero",
+   "prompt": "camping gear, a camera and a projector arranged neatly on a floor, top view, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "id": "tp098-scene",
+   "topic": "렌탈 서비스",
+   "shot": "scene",
+   "prompt": "a tidy rental storage room with shelves of equipment, realistic editorial photograph, natural colors, high detail, no text, no letters, no words, no logos, no watermark",
+   "w": 1216,
+   "h": 832
+  },
+  {
+   "id": "tp098-bg",
+   "topic": "렌탈 서비스",
+   "shot": "bg",
+   "prompt": "clean light concrete texture, soft low contrast background texture, calm, large empty space for text, no text, no letters, no logos, no watermark",
+   "w": 832,
+   "h": 1216
+  }
+ ]
+}

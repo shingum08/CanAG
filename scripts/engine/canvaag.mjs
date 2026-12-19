@@ -86,7 +86,13 @@ for (const kind of kinds) {
   // 시대가 가까운 카테고리(스윙 ≈ 클래식 · 빈티지). 틀의 꾸밈(styles)이 의뢰 분위기와 다르면 주제 1개만큼 뒤로, 같으면 앞으로
   const NEAR = { swing: ['classic'], classic: ['swing'], hiphop: ['graffiti'], graffiti: ['hiphop'], neon: ['cyberpunk', 'vapor'], cyberpunk: ['neon'], vapor: ['neon', 'y2k'], y2k: ['vapor'] };
   const styleAdj = (t) => !t.styles || !t.styles.length ? 0 : t.styles.some((x) => x === cat || (NEAR[cat] || []).includes(x)) ? 4 : -6;
-  const fitScore = (t) => (t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? Math.max(0.5, t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) + styleAdj(t)) * (t.fitsTopics.some((x) => topics.includes(x)) || (energy && t.fitsTopics.some((x) => energy.includes(x))) ? 1 : 0) : 0);
+  // 주제 사진 재료(data/comfy/topic-photos.json → workspace/comfy/topic/<id>.png). 의뢰 주제 중 사진이 있는 첫 주제의 주인공 · 장면 컷
+  const TP = fs.existsSync(path.join(ROOT, 'data/comfy/topic-photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/comfy/topic-photos.json'))).items : [];
+  const have = (it) => fs.existsSync(path.join(ROOT, 'workspace/comfy/topic', it.id + '.png'));
+  const photoTopic = topics.find((x) => TP.some((it) => it.topic === x && it.shot === 'hero' && have(it)));
+  const photos = photoTopic ? ['hero', 'scene'].map((sh) => TP.find((it) => it.topic === photoTopic && it.shot === sh)).filter((it) => it && have(it)).map((it) => 'workspace/comfy/topic/' + it.id + '.png') : [];
+  const photoScore = (t) => !t.photo ? null : !photos.length ? 0 : Math.max(0.5, 3 + t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + styleAdj(t));
+  const fitScore = (t) => photoScore(t) ?? ((t.fits && (t.fits.includes(cat) ? 100 : t.fits.includes('*') ? 1 : 0)) || (t.fitsTopics ? Math.max(0.5, t.fitsTopics.filter((x) => topics.includes(x)).length * 5 + (energy && t.fitsTopics.some((x) => energy.includes(x)) && !t.fitsTopics.some((x) => (energy === STATIC ? DYNAMIC : STATIC).includes(x)) ? 1 : 0) + styleAdj(t)) * (t.fitsTopics.some((x) => topics.includes(x)) || (energy && t.fitsTopics.some((x) => energy.includes(x))) ? 1 : 0) : 0));
   // 행사 정보(날짜 · 장소)가 있으면 행사 포스터 용도(event)이고 정보 자리가 2개 이상인 틀만
   const isEvent = !!(values0.date || values0.place); const needInfo = [values0.date, values0.place].filter(Boolean).length;
   const cand = T.filter((t) => t.kind === kind && fitScore(t) > 0 && !(t.lang === 'en' && !values0.title_en) && !t.fixedText && (!t.use || !isEvent || t.use === 'event') && (!t.infoSlots || t.infoSlots >= needInfo))
@@ -101,7 +107,7 @@ for (const kind of kinds) {
   const lt = list.filter((t) => t.engine === 'py-lettering');
   const ltRes = new Map();
   if (lt.length) {
-    const jobs = lt.map((t, i) => ({ tpl: t.tpl, card: t.id, topic: topicOf(values), must: [[values.date, values.time].filter(Boolean).join(' '), values.place].filter(Boolean),
+    const jobs = lt.map((t, i) => ({ tpl: t.tpl, card: t.id, photos: t.photo ? photos : undefined, topic: topicOf(values), must: [[values.date, values.time].filter(Boolean).join(' '), values.place].filter(Boolean),
       palette: i % 2 === 0 ? null : ['bg', 'ink', 'accent', 'support', 'third'].map((k) => moods[i % moods.length].palette[k]).filter(Boolean), mood: i % 2 === 0 ? 'template' : moods[i % moods.length].id, seed: i + 1, out: path.join(OUT, `${kind}-c-${t.tpl}.png`) }));
     fs.writeFileSync(path.join(OUT, kind + '-jobs.json'), JSON.stringify({ jobs }));
     const res = execFileSync('python3', [path.join(ROOT, 'scripts/engine/lettering_render.py'), path.join(OUT, kind + '-jobs.json')], { maxBuffer: 1 << 26 }).toString().trim().split('\n').filter((l) => l.startsWith('{')).map((l) => JSON.parse(l));
