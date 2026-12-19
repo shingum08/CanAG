@@ -11,6 +11,32 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '../layer'))
 import lettering as LT   # T6~T230 묶음 + 글 숨기기 장치
 V, R_ = LT.V, LT.R_
 
+import cv2
+def _lum(x):
+    x = x.astype(np.float32) / 255; x = np.where(x <= .03928, x / 12.92, ((x + .055) / 1.055) ** 2.4)
+    return .2126 * x[..., 0] + .7152 * x[..., 1] + .0722 * x[..., 2]
+def legibility(full, blank):
+    """글자 먹힘 검수(12/20): 제목 글자 '속살' 화소마다 바로 뒤 바탕(제목을 숨긴 판의 같은 자리)과 대비를 재고,
+    가장 나쁜 10%(p10)를 본다. 평균은 좋아도 사진 무늬에 일부가 묻히면 p10이 떨어진다.
+    속살 = 글자 모양을 2px 깎은 안쪽(가장자리 번짐 제외). 깎고 남는 게 적으면 획이 가늘다(thinRatio).
+    바탕 무늬(busy) = 제목 둘레 바탕의 경계선 밀도."""
+    d = np.abs(full.astype(np.int16) - blank.astype(np.int16)).max(2)
+    m = (d > 28).astype(np.uint8)
+    if m.sum() < 2000: return {}
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m)
+    keep = np.zeros_like(m)
+    big = st[1:, 4].max()
+    for k in range(1, n):
+        if st[k, 4] >= big * .02: keep[lab == k] = 1   # 제목 조각들(작은 점 · 잡음 빼고)
+    core = cv2.erode(keep, np.ones((5, 5), np.uint8))
+    thin = 1 - core.sum() / max(1, keep.sum())
+    if core.sum() < 200: core = keep
+    lf, lb = _lum(full)[core > 0], _lum(blank)[core > 0]
+    c = (np.maximum(lf, lb) + .05) / (np.minimum(lf, lb) + .05)
+    x0, y0, w, h = cv2.boundingRect(keep)
+    g = cv2.cvtColor(blank[y0:y0 + h, x0:x0 + w], cv2.COLOR_RGB2GRAY)
+    busy = float((cv2.Canny(g, 60, 160) > 0).mean())
+    return {'legibP10': round(float(np.percentile(c, 10)), 2), 'legibP50': round(float(np.median(c)), 2), 'thin': round(float(thin), 2), 'busy': round(busy, 3)}
 import photo1217 as PH   # 사진 틀: job['photos'](주제 사진 파일들)로 바꿔 끼움
 def render(tpl, rep, fmap, seed, hide=()):
     PH.SWAP['i'] = 0
@@ -50,6 +76,7 @@ for job in json.load(open(sys.argv[1]))['jobs']:
         try:
             blank = render(tpl, rep, fmap, job.get('seed', 1), hide=set(title) | extra)
             con, m = V.title_contrast(full, blank); res['titleContrast'] = round(float(con), 2)
+            res.update(legibility(full, blank))
         except Exception as e: res['titleContrast'] = None; res['qaNote'] = '제목만 숨기면 틀이 깨짐 — 대비 못 잼'
         res['rep'] = {k: v for k, v in rep.items() if k in title}; res['placed'] = list(rep.values())
     except Exception as e:

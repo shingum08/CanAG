@@ -120,8 +120,10 @@ for (const kind of kinds) {
     res.forEach((r, i) => {
       const j = jobs[i]; const missing = j.must.filter((m) => !(r.placed || []).some((p) => String(p).includes(m.split(' ')[0])));
       if (missing.length && !r.error) r.error = '정보 빠짐: ' + missing.join(', ');
-      const ok = !r.error && (r.titleContrast == null || r.titleContrast >= 2.5);
-      ltRes.set(j.card, { ok, png: r.out, palette: j.mood, qaMin: r.titleContrast, why: r.error || (ok ? '' : '제목 대비 ' + r.titleContrast) });
+      // 글자 먹힘(12/20): 제목 글자 속살의 가장 나쁜 10% 대비. 등급 16건으로 맞춤 — '별로 · 글자가 먹힘'은 모두 2.2 이하, 좋은 판은 4.9 이상
+      const eaten = r.legibP10 != null && r.legibP10 < 3;
+      const ok = !r.error && (r.titleContrast == null || r.titleContrast >= 2.5) && !eaten;
+      ltRes.set(j.card, { ok, png: r.out, palette: j.mood, qaMin: r.legibP10 ?? r.titleContrast, why: r.error || (ok ? '' : eaten ? '글자 먹힘 ' + r.legibP10 : '제목 대비 ' + r.titleContrast) });
     });
   }
   // ② 레이어 문서 틀 · PT: 첫 장은 틀 원래 색(PT는 분위기 카드), 검수 · 고치기 포함
