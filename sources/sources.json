@@ -103,7 +103,18 @@
  ],
  "확인_필요": [
   "피그마 커뮤니티 파일: 파일마다 라이선스가 다를 수 있음. .fig를 받아 여는 방법 미확인.",
-  "Penpot 무료 클라우드 요금제의 MCP 포함 여부."
+  "Penpot 무료 클라우드 요금제의 MCP 포함 여부.",
+  {
+   "id": "crello",
+   "name": "Crello dataset (CyberAgent) v5.1.0",
+   "home": "https://huggingface.co/datasets/cyberagent/crello",
+   "license": "CDLA-Permissive-2.0 (데이터셋 배포) + VistaCreate License Agreement 동의 필요",
+   "license_url": "https://create.vista.com/faq/legal/licensing/license_agreements/",
+   "license_checked": "2026-12-20",
+   "license_note": "원문 확인: 배포자는 원본 템플릿 저작권을 갖지 않음, 사용자는 VistaCreate 약관에 동의해야 함, 원본 파일은 재배포 안 함. VistaCreate 약관(시행 2025-02-21) 1.2 '파일은 사이트에서 디자인을 만드는 데에만', 4.1 금지 목록(파일을 디자인과 따로 사용, 로고·상표로 사용 등). 기계 학습·데이터 활용에 대한 조항은 없음. → 회색 지대. 운영자 결정 전까지 쓰지 않음.",
+   "status": "운영자 결정 대기",
+   "how": "허깅페이스 안내문 + VistaCreate 영문 약관 페이지를 직접 읽음. 분할: 학습 19,479 / 검증 1,852 / 시험 1,971"
+  }
  ],
  "제외": [
   {
