@@ -64,7 +64,7 @@ footer{max-width:1240px;margin:auto;padding:0 16px 30px;font-size:12px;color:var
 {
 const ITEMS=""" + data + """;
 const KINDS=""" + kinds + """;
-const WHY=[['빛',0],['기세',0],['색',0],['재질',0],['글자',0],['주제',0],['밋밋',1],['유치',1],['복잡',1],['글자 먹힘',1],['색 탁함',1],['안 맞음',1]];
+const WHY=[['빛',0],['기세',0],['입체감',0],['눈빛',0],['색',0],['재질',0],['글자',0],['주제',0],['밋밋',1],['유치',1],['복잡',1],['글자 먹힘',1],['색 탁함',1],['안 맞음',1]];
 const mine={};let db=null,cur=KINDS[0][0];
 const m=document.getElementById('m'),st=document.getElementById('st'),tabs=document.getElementById('tabs'),d=document.getElementById('d'),di=document.getElementById('di');
 try{const h=location.hash.slice(1);if(KINDS.some(k=>k[0]===h))cur=h}catch(e){}

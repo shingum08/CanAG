@@ -1,0 +1,28 @@
+{
+ "_설명": "엠블럼 레시피 카드(12/21) — docs/느낌-사전.md의 대표님 말에서. 그림은 그림 모델(SDXL · FLUX, 학교 PC)로, 글자 · 고리 · 조립은 엔진으로. 캔바 엠블럼을 따라 그리지 않는다: 규칙만 쓴다.",
+ "id": "emblem-mascot-power",
+ "kind": "emblem",
+ "rules": {
+  "eye": "눈이 가장 대비 센 점, 눈썹은 부리 쪽으로 내려꽂힌 V",
+  "force": "틀을 깨고 앞으로 · 밖으로 뻗는다(닫힘 금지)",
+  "value": "면마다 어둠 · 중간 · 밝음 3단 + 굵은 외곽선",
+  "prop": "상징 소품은 두 색 이상 각진 면",
+  "grip": "몸이 상징을 쥐거나 밟거나 두른다",
+  "motif": "글자 획이 상징 모양을 닮는다",
+  "palette": "먹색 · 뼈색 + 포인트 1색"
+ },
+ "prompt_lock": "esports mascot emblem, bold thick black outline, three-tone cel shading in black grey and white, fierce narrowed glowing eyes, angled brows, dynamic pose bursting forward out of the frame, foreshortened, single accent color, clean flat background, vector style",
+ "prompt_subject_example": "{animal} spreading its wings wide, talons gripping a {symbol}",
+ "negative": "cute, chibi, static pose, centered and contained, flat single color fills, thin lines, text, letters, watermark, logo of real brand",
+ "lettering": {
+  "rule": "획 끝을 뾰족하게 깎고 상징 각도로 기울임, 외곽선 2겹(검정 · 흰)",
+  "tool": "엔진 글자 도구(윤곽선 글자) — 그림 모델에 글자를 맡기지 않음"
+ },
+ "check": [
+  "눈 대비가 판에서 최고인가",
+  "주인공이 틀 밖으로 나왔나",
+  "주인공 영역 밝기 무리 3개 이상",
+  "상징과 몸이 맞닿았나",
+  "글자 획이 상징과 같은 각인가"
+ ]
+}
