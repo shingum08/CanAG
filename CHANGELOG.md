@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 12/21 새벽 — 느낌 사전 시작 · Figma 후보 469개
+- `docs/느낌-사전.md`: 멋있다 / 별로다를 축(빛 · 포인트 색 · 재질 · 비대칭 · 글자 결합 · 감정)으로 같이 정의하는 문서. `scripts/taste/feel_measure.py` → `data/taste/feel-groups.json`(묶음별 중앙값). 사선 방향 자는 원형에 속아서 버림.
+- `scripts/refs/figma_candidates.py`: Figma 커뮤니티 무료 파일(CC BY 4.0) 8종 469개 후보(이름 거름: 앱 메뉴 · 실제 회사 로고 제외). 썸네일은 Figma 그림 서버가 빠른 요청을 막아 15초~2분 간격으로 천천히 받는 중.
+- `scripts/refs/figma_vote.py`: 종류별 탭 5점 투표판 + '종류 아님' + 이유 칩(좋음 6 · 별로 6) + 작가 · 원본 표기.
+
+
 ## 12/20 저녁 — 공개 데이터로 구조 숫자 재기
 - 라이선스 원문 확인(`sources/sources.json`): 쓸 것 16개(Figma 커뮤니티 무료 파일 CC BY 4.0, Kenney CC0, game-icons CC BY 3.0, 아이콘 · 이모지 MIT 계열, SlideHTML-100 MIT, PubLayNet CDLA, SciPostLayout CC BY, PrismLayersPro Apache). 쓰지 않을 것: Crello(VistaCreate 약관), GraphicDesignEvaluation(Crello에서 온 것으로 보임), 비상업(NC) 5개, 라이선스 없는 5개.
 - `scripts/rules/open_slidehtml.mjs`: 슬라이드 덱 100개를 크롬으로 열고 화살표로 넘기며 글자 · 그림 상자를 잼. `open_match.py`로 정답 그림과 같은 화면인지 확인(934장 중 831장 일치).
