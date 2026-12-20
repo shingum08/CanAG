@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 12/20 저녁 — 공개 데이터로 구조 숫자 재기
+- 라이선스 원문 확인(`sources/sources.json`): 쓸 것 16개(Figma 커뮤니티 무료 파일 CC BY 4.0, Kenney CC0, game-icons CC BY 3.0, 아이콘 · 이모지 MIT 계열, SlideHTML-100 MIT, PubLayNet CDLA, SciPostLayout CC BY, PrismLayersPro Apache). 쓰지 않을 것: Crello(VistaCreate 약관), GraphicDesignEvaluation(Crello에서 온 것으로 보임), 비상업(NC) 5개, 라이선스 없는 5개.
+- `scripts/rules/open_slidehtml.mjs`: 슬라이드 덱 100개를 크롬으로 열고 화살표로 넘기며 글자 · 그림 상자를 잼. `open_match.py`로 정답 그림과 같은 화면인지 확인(934장 중 831장 일치).
+- `scripts/rules/open_slide_numbers.py`, `open_boxes.py` → `data/rules/open-layouts.json`(숫자만). 원본은 `workspace/open-data/`.
+- 결과: 크기 사다리 1.385(PT와 같음), 표지 규칙, 정보형 포스터 단 · 채움 · 제목 띠, 문서 여백. `rules.json` 규칙 7개 추가(모두 23개).
+- 우리 슬라이드 규칙을 공개 슬라이드에 돌리면 25.8%만 경고 0. 본문 1.8% 미만 장을 눈으로 보니 실제로 약함 → 기준 유지.
+
+
 
 
 
