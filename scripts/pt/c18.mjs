@@ -9,12 +9,15 @@ const dia = (size, inner, extra = '') => `<div style="width:${size}px;height:${s
 const diaIcon = (t, k, size = 130, fill = false) => `<div style="width:${size * 1.45}px;height:${size * 1.45}px;display:flex;align-items:center;justify-content:center;flex:none">
   ${dia(size, icon(t, k, size * 0.5, fill ? '#fff' : t.main), `border:3px solid ${t.main};background:${fill ? t.main : '#fff'}`)}</div>`;
 // 둥근 마름모(12/22 대표님: "마름모 모서리를 원본처럼 조금 둥글게"): 45° 돌린 둥근 네모의 윤곽을 점으로 찍은 polygon(레이어 문서가 그대로 다시 그림).
-const rdiaPoly = (k = .13, n = 7) => { const pts = [], h = .5, r = k; // 한 변 1인 네모, 모서리 반지름 r
+const rdiaPoly = (k = .18, n = 14) => { const pts = [], h = .5, r = k; // 한 변 1인 네모, 모서리 반지름 r
   for (const [cx, cy, a0] of [[h - r, -h + r, -90], [h - r, h - r, 0], [-h + r, h - r, 90], [-h + r, -h + r, 180]]) for (let q = 0; q <= n; q++) { const a = (a0 + 90 * q / n) * Math.PI / 180, x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
     const X = (x - y) / Math.SQRT2, Y = (x + y) / Math.SQRT2; pts.push(`${(50 + X / Math.SQRT2 * 100).toFixed(2)}% ${(50 + Y / Math.SQRT2 * 100).toFixed(2)}%`); }
   return `clip-path:polygon(${pts.join(',')})`; };
 const diaPhoto = (src, size, extra = '') => { const D = Math.round(size * 1.414), m = -Math.round((D - size) / 2), C = rdiaPoly();
   return `<div style="width:${D}px;height:${D}px;margin:${m}px;${extra}"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 20px 30px rgba(0,0,0,.15))"></div><div style="position:absolute;inset:18px;overflow:hidden;${C}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div></div>`; };
+// 중심 · 반대각선 길이로 놓는 둥근 마름모 사진(흰 테 bw). img = [left, top, w, h] 를 주면 보이는 부분에만 사진을 맞춤(마름모가 판 밖으로 나갈 때)
+const diaAt = (src, cx, cy, R, bw = 14, img) => { const D = 2 * R, C = rdiaPoly(); const im = img ? `position:absolute;left:${img[0]}px;top:${img[1]}px;width:${img[2]}px;height:${img[3]}px` : 'width:100%;height:100%';
+  return `<div style="position:absolute;left:${cx - R}px;top:${cy - R}px;width:${D}px;height:${D}px"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 16px 26px rgba(0,0,0,.13))"></div><div style="position:absolute;inset:${bw}px;overflow:hidden;${C}"><img src="file://${src}" style="${im};object-fit:cover"></div></div>`; };
 const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 
 // 판 + 왼쪽 띠 + 귀퉁이 삼각형
@@ -40,14 +43,16 @@ const PAGES = {
   cover: (t, p) => `<div class="bg"></div><div class="sh"></div>
     <div style="position:absolute;inset:40px;border-radius:28px;overflow:hidden">
       <!-- 마름모를 감싼 세모(원본 다시 보기): 세모의 변이 모두 마름모 변과 나란한 45°. 위 옅은 세모(꼭짓점 아래), 오른쪽 짙은 면이 마름모 뒤를 감싸고, 아래 본색 세모가 마름모 아래 꼭짓점을 받친다. -->
-      <svg style="position:absolute;left:-40px;top:-40px" width="1920" height="1080"><polygon points="730,40 1310,40 1020,330" fill="${t.pale2}"/><polygon points="1020,330 1310,40 1880,40 1880,1040 1770,1040 1475,745 1110,540" fill="${t.grey}"/><polygon points="1180,1040 1770,1040 1475,745" fill="${t.main}"/></svg></div>
-    ${diaPhoto(p.photo, 583, 'position:absolute;left:1182px;top:248px')}
+      <svg style="position:absolute;left:-40px;top:-40px" width="1920" height="1080"><g stroke="#fff" stroke-width="12" stroke-linejoin="miter"><polygon points="700,-20 1330,-20 1021,299" fill="${t.pale2}"/><polygon points="1021,299 1330,-20 1960,-20 1960,1100 1810,1100 1480,770 1144,422" fill="${t.grey}"/><polygon points="1150,1100 1810,1100 1480,770" fill="${t.main}"/></g></svg></div>
+    ${diaAt(p.photo, 1466, 535, 453, 15)}
     <p style="position:absolute;left:120px;top:110px;font:700 36px '${t.head}';color:${t.ink}"><span style="color:${t.main}">◆</span> ${esc(t.brand)}</p>
     <p style="position:absolute;left:120px;top:330px;font:400 40px '${t.body}';color:${t.ink}">${esc(p.sub)}</p>
     <h1 style="position:absolute;left:112px;top:400px;font:400 112px/1.22 '${t.head}';color:${t.ink}">${esc(p.t1)}<br><span style="color:${t.dark}">${esc(p.t2)}</span></h1>
     <div style="position:absolute;left:120px;bottom:120px;display:flex;gap:30px;font:400 28px/1.5 '${t.body}';color:${t.main}"><p>${esc(p.who[0])}<br>${esc(p.who[1])}</p><p style="border-left:2px solid #ccd;padding-left:30px;color:#667">${esc(p.meta[0])}<br>${esc(p.meta[1])}</p></div>${cr(p)}`,
   contents: (t, p) => `${sheet(t)}<div style="position:absolute;left:52px;right:40px;top:40px;height:330px;background:linear-gradient(90deg,${t.pale},#fff);border-top-right-radius:28px;overflow:hidden">
-      <div style="position:absolute;right:0;top:0;width:620px;height:330px;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%)">${photo(p.photo, 620, 330)}</div></div>
+      <!-- 목차 사진(12/22 대표님 '이 부분 잡아줘'): 원본은 위가 판 밖으로 나간 둥근 마름모의 아래쪽(V자, 아래 꼭짓점 둥글게)에 흰 테, 그 뒤 오른쪽 아래에 본색 직각 세모. -->
+      <svg style="position:absolute;left:-52px;top:-40px" width="1920" height="380"><polygon points="1560,${40 + 330} 1900,${40 + 330} 1900,190" fill="${t.main}" opacity=".75"/></svg>
+      ${diaAt(p.photo, 1680 - 52, 330 - 40 - 536, 600, 13, [260, 830, 660, 340])}</div>
     <h2 style="position:absolute;left:120px;top:120px;font:400 96px '${t.head}';color:${t.main};letter-spacing:.02em">CONTENTS</h2><p class="desc" style="left:126px;top:250px;text-align:left">${esc(p.sub)}</p>
     <div style="position:absolute;left:120px;right:110px;top:440px;bottom:110px;display:flex;gap:36px">${p.items.map((x, i) => `<div style="flex:1;background:${t.pale};padding:56px 44px">
       <p style="font:300 86px '${t.head}';color:${t.main}">${String(i + 1).padStart(2, '0')}</p><p style="font:700 44px '${t.head}';color:${t.ink};margin:26px 0 30px">${esc(x[0])}</p>
