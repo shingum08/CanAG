@@ -30,14 +30,17 @@ def token():
     return t
 
 
-def get(path, tok, tries=4):
+def get(path, tok, tries=8):
+    """Figma가 너무 잦다고(429) 하면 Retry-After만큼(최대 5분) 쉬었다가 다시. 무료 계정은 파일 읽기 횟수가 적다."""
     for i in range(tries):
         try:
             req = urllib.request.Request(API + path, headers={'X-Figma-Token': tok})
-            with urllib.request.urlopen(req, timeout=120) as r: return json.load(r)
+            with urllib.request.urlopen(req, timeout=180) as r: return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (403, 404): return {'_err': e.code}
-            if e.code == 429 or e.code >= 500: time.sleep(10 * (i + 1)); continue
+            if e.code == 429 or e.code >= 500:
+                wait = min(300, int(e.headers.get('Retry-After') or 0) or 30 * (i + 1))
+                print(f'  {e.code} → {wait}초 쉼', flush=True); time.sleep(wait); continue
             raise
     return {'_err': 'retry'}
 
@@ -79,10 +82,14 @@ def frame_numbers(els):
 
 
 def one(id_, key, tok):
-    meta = get(f'/files/{key}?depth=2', tok)
+    meta = get(f'/files/{key}?depth=3', tok)
     if '_err' in meta: return dict(id=id_, err=meta['_err'])
-    frames = [c for p in meta['document']['children'] for c in p.get('children', []) if c['type'] in ('FRAME', 'COMPONENT', 'SECTION')]
-    frames = [f for f in frames if f['type'] != 'SECTION'][:12]  # 한 파일에서 최대 12장
+    frames = []
+    for p in meta['document']['children']:          # 페이지
+        for c in p.get('children', []):              # 맨 위 프레임, 섹션 안 프레임, 그룹으로 묶인 한 장
+            if c['type'] == 'SECTION': frames += [g for g in c.get('children', []) if g['type'] in ('FRAME', 'COMPONENT', 'GROUP')]
+            elif c['type'] in ('FRAME', 'COMPONENT', 'GROUP', 'COMPONENT_SET'): frames.append(c)
+    frames = frames[:12]  # 한 파일에서 최대 12장
     if not frames: return dict(id=id_, err='no-frames')
     nodes = get(f'/files/{key}/nodes?ids=' + ','.join(f['id'] for f in frames), tok)
     if '_err' in nodes: return dict(id=id_, err=nodes['_err'])
@@ -105,9 +112,11 @@ def main():
     outp = os.path.join(ROOT, 'data/refs/figma-struct.json')
     res = json.load(open(outp)) if os.path.exists(outp) else {}
     for id_, key in keys.items():
+        if id_ in res and 'frames' in res[id_] and len(sys.argv) == 1: continue  # 이미 한 것은 건너뜀
         r = one(id_, key, tok); res[id_] = r
-        print(id_, r.get('err') or f"{len(r['frames'])}장")
-        time.sleep(2)
+        print(id_, r.get('err') or f"{len(r['frames'])}장", flush=True)
+        json.dump(res, open(outp, 'w'), ensure_ascii=False, indent=1)  # 하나 끝날 때마다 저장
+        time.sleep(20)  # 무료 계정 읽기 한도 — 천천히
     json.dump(res, open(outp, 'w'), ensure_ascii=False, indent=1)
 
 
