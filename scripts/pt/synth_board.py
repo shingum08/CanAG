@@ -2,7 +2,8 @@
 # 덱마다 5점 + 한 줄 메모, db votes/<덱 id>. 표는 data/pt/synth-votes.jsonl로 옮겨 기록한다.
 import glob, json, os, html
 from PIL import Image
-ROOT = '/home/claude/canag'; OUT = f'{ROOT}/workspace/pt/board'; os.makedirs(f'{OUT}/img', exist_ok=True)
+import shutil
+ROOT = '/home/claude/canag'; OUT = f'{ROOT}/workspace/pt/board'; shutil.rmtree(OUT, ignore_errors=True); os.makedirs(f'{OUT}/img', exist_ok=True)
 rec = {r['id']: r for r in json.load(open(f'{ROOT}/data/pt/synth-recipes.json'))['recipes']}
 for line in open(f'{ROOT}/data/pt/synth-random.jsonl'):
     if line.strip(): r = json.loads(line); rec[r['id']] = r
@@ -13,6 +14,8 @@ for d in sorted(glob.glob(f'{ROOT}/workspace/pt/synth/h*')) + sorted(glob.glob(f
         name = f'{did}-{os.path.basename(f)[:-4]}.jpg'
         Image.open(f).convert('RGB').resize((960, 540)).save(f'{OUT}/img/{name}', quality=82); pages.append(name)
     kind = '손으로 고른 짝' if did.startswith('h') else f'랜덤(씨앗 {r.get("seed")})'
+    DN = {'editorial': '잡지형', 'bold': '힘있는형', 'soft': '다정형', 'clean': '단정형', 'collage': '스크랩형'}
+    kind = f'{DN.get(r.get("direction"), "")} · {kind}'
     info = f'{r.get("frame")}({r.get("frameFrom")}) × {r.get("shape")}({r.get("shapeFrom")})'
     extra = f'배색 {r["palette"]} · 글꼴 {r["head"]}' if 'palette' in r else f'글꼴 {r.get("theme", {}).get("head", "")}'
     decks.append({'id': did, 'topic': r.get('topic', ''), 'kind': kind, 'info': info, 'extra': extra, 'pages': pages})

@@ -32,7 +32,17 @@
     "accent": "#f2a33a",
     "head": "Gothic A1",
     "body": "Noto Sans KR"
-   }
+   },
+   "layout": [
+    "cover:center",
+    "contents:pillars",
+    "process:arrowBand",
+    "center:hub",
+    "compare:panel",
+    "chart:base",
+    "closing:base"
+   ],
+   "direction": "clean"
   },
   {
    "id": "h2",
@@ -58,7 +68,17 @@
     "head": "Hahmlet",
     "body": "Noto Sans KR",
     "coverW": 500
-   }
+   },
+   "layout": [
+    "cover:split",
+    "cards:rows",
+    "process:stairs",
+    "stats:strip",
+    "compare:base",
+    "photoText:band",
+    "closing:left"
+   ],
+   "direction": "editorial"
   },
   {
    "id": "h3",
@@ -84,7 +104,16 @@
     "head": "Jua",
     "body": "Noto Sans KR",
     "coverW": 400
-   }
+   },
+   "layout": [
+    "cover:base",
+    "stats:bigLeft",
+    "photoText:base",
+    "cards:base",
+    "center:dome",
+    "closing:base"
+   ],
+   "direction": "collage"
   },
   {
    "id": "h4",
@@ -109,7 +138,16 @@
     "head": "Do Hyeon",
     "body": "Noto Sans KR",
     "coverW": 400
-   }
+   },
+   "layout": [
+    "cover:full",
+    "contents:list2",
+    "chart:base",
+    "process:stairs",
+    "compare:panel",
+    "closing:left"
+   ],
+   "direction": "bold"
   },
   {
    "id": "h5",
@@ -132,16 +170,25 @@
     "accent": "#d9a441",
     "head": "IBM Plex Sans KR",
     "body": "Noto Sans KR"
-   }
+   },
+   "layout": [
+    "cover:base",
+    "cards:plusJoin",
+    "process:timeline",
+    "stats:base",
+    "center:base",
+    "closing:base"
+   ],
+   "direction": "soft"
   },
   {
    "id": "h6",
    "frame": "slash",
    "frameFrom": "c19",
-   "shape": "arch",
-   "shapeFrom": "c22",
+   "shape": "pill",
+   "shapeFrom": "c20",
    "topic": "젤라또 가게 여름 신메뉴 제안",
-   "why": "아이스크림 콘 · 둥근 컵 → 아치 도형, 사선 띠로 여름의 속도감. 색은 초콜릿 + 피스타치오",
+   "why": "둥근 컵 · 숟가락 → 알약 도형, 사선 띠로 여름의 속도감. 색은 초콜릿 + 피스타치오 (아치는 12/22 대표님 금지)",
    "theme": {
     "brand": "GELATO LUNA",
     "main": "#5a3324",
@@ -156,7 +203,16 @@
     "head": "Gowun Dodum",
     "body": "Noto Sans KR",
     "coverW": 400
-   }
+   },
+   "layout": [
+    "cover:center",
+    "cards:plusJoin",
+    "process:base",
+    "chart:area",
+    "photoText:band",
+    "closing:base"
+   ],
+   "direction": "soft"
   }
  ]
 }

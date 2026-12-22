@@ -44,7 +44,7 @@ export const SHAPES = {
 export const SHAPE_SETS = {
   dynamic: ['triangle', 'diamond', 'slant', 'para', 'arrow', 'star', 'burst', 'chamfer', 'hexagon', 'trapezoid', 'pentagon', 'cross', 'rect', 'notch'],
   mid: ['circle', 'hexagon', 'blob', 'pill', 'scallop', 'star', 'chamfer', 'rounded', 'squircle', 'ticket', 'wave', 'octagon', 'leaf', 'quarter', 'half-side', 'diamond'],
-  static: ['circle', 'ellipse', 'rounded', 'squircle', 'half-top', 'pill', 'octagon', 'leaf', 'quarter', 'rect', 'wave', 'blob', 'arch'],
+  static: ['circle', 'ellipse', 'rounded', 'squircle', 'pill', 'octagon', 'leaf', 'quarter', 'rect', 'wave', 'blob'], // arch · half-top(위만 둥근 틀): 12/22 대표님 금지
 };
 export function pickShape(r, energy = 'mid', avoid = []) {
   const set = (SHAPE_SETS[energy] || SHAPE_SETS.mid).filter((s) => !avoid.includes(s));

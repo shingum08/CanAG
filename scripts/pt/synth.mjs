@@ -3,6 +3,7 @@
 // ③ 쪽 구조(LAYOUTS: 판 · 도형과 떨어진 배치). 원본에 있던 (판, 도형) 짝은 쓰지 않고(ORIGINAL), 새 짝 + 내용에서 고른 색 · 글꼴로 새 콘셉트를 만든다.
 // 원본의 글 · 그림 · 로고 · 색 값은 쓰지 않는다. 부품은 말로 배운 구조를 코드로 다시 짠 것.
 import { fontFaces, esc, icon } from './ptkit.mjs';
+import { VARIANTS } from './synth-layouts.mjs';
 
 const img = (src, w, h, extra = '') => `<div style="width:${w}px;height:${h}px;overflow:hidden;${extra}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div>`;
 
@@ -73,7 +74,7 @@ export const FRAMES = {
   streak: { from: 'c25', desc: '흰 바탕 + 위 옅은 그라데이션 머리띠(영문 꼬리말 + 제목) + 오른쪽 위 휘어지는 가는 세로줄 다발',
     bg: (t, p) => { const n = 46; const lines = Array.from({ length: n }, (_, i) => { const x = 1400 + i * 11, y0 = 150 + 220 * Math.sin(i / n * Math.PI), h = 90 + 160 * Math.sin(i / n * Math.PI * 1.3); return `<rect x="${x}" y="${y0 - h / 2 - (p.cover ? 0 : 140)}" width="3" height="${h}" fill="${i > n * .6 ? t.mid : t.main}" opacity="${.25 + .6 * (i / n)}"/>`; }).join('');
       return `<div style="position:absolute;inset:0;background:#fff"></div><div style="position:absolute;left:0;right:0;top:0;height:${p.cover ? 0 : 250}px;background:linear-gradient(180deg,${t.pale},#fff)"></div>
-      <svg style="position:absolute;left:0;top:0" width="1920" height="1080">${lines}${p.cover ? lines.replace(/x="(\d+)"/g, (m, x) => `x="${x - 520}"`).replace(/y="(-?[\d.]+)"/g, (m, y) => `y="${+y + 380}"`) : ''}</svg>
+      <svg style="position:absolute;left:0;top:0" width="1920" height="1080">${lines}</svg>
       <p style="position:absolute;left:90px;top:50px;font:800 22px 'Poppins','${t.body}';color:${t.ink}">◤◢ ${esc(t.brand)}</p>`; },
     head: (t, p) => `<p style="position:absolute;left:96px;top:96px;font:600 24px 'Poppins','${t.body}';color:${t.mid}">${esc(p.kick || '')}</p><h2 style="position:absolute;left:94px;top:134px;font:500 50px/1.3 '${t.head}';color:${t.ink}">${esc(p.title)}</h2>
       ${p.lead ? `<p style="position:absolute;left:96px;top:208px;width:1200px;font:400 26px '${t.body}';color:${t.ink2}">${esc(p.lead)}</p>` : ''}`,
@@ -97,7 +98,8 @@ export const SHAPES = {
   orb: { from: 'c21', node: (t, inner, s, f) => `<div style="width:${s}px;height:${s}px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff,${f ? t.mid : t.pale} 60%,${t.soft});border:2px solid #fff;box-shadow:0 14px 30px rgba(40,80,130,.18),inset 0 -8px 20px rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;flex:none;text-align:center"><div>${inner}</div></div>`,
     photo: (t, src, w, h) => `<div style="width:${w}px;height:${h}px;border-radius:28px;overflow:hidden;border:3px solid rgba(255,255,255,.9);box-shadow:0 18px 40px rgba(40,80,130,.2)"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div>`,
     badge: (t, s) => `<span style="display:inline-block;background:rgba(255,255,255,.8);border:2px solid ${t.soft};color:${t.mid};border-radius:30px;padding:4px 22px;font:700 24px 'Poppins'">${esc(s)}</span>` },
-  arch: { from: 'c22', node: (t, inner, s, f) => `<div style="width:${s * 1.1}px;height:${s * 1.25}px;border-radius:${s}px ${s}px 16px 16px;background:${f ? `linear-gradient(180deg,${t.main},${t.mid})` : `linear-gradient(180deg,${t.pale},#fff)`};display:flex;align-items:center;justify-content:center;flex:none;text-align:center"><div>${inner}</div></div>`,
+  // arch(아치 · 위만 둥근 사진 틀): 12/22 대표님 금지 — "네모와 별 차이 없는 단순한 도형, 테스트에서 가장 많이 봄". 기록용으로만 남김, 방향 · 주제에서 고르지 않는다.
+  arch: { from: 'c22', banned: true, node: (t, inner, s, f) => `<div style="width:${s * 1.1}px;height:${s * 1.25}px;border-radius:${s}px ${s}px 16px 16px;background:${f ? `linear-gradient(180deg,${t.main},${t.mid})` : `linear-gradient(180deg,${t.pale},#fff)`};display:flex;align-items:center;justify-content:center;flex:none;text-align:center"><div>${inner}</div></div>`,
     photo: (t, src, w, h) => `<div style="width:${w}px;height:${h}px;border-radius:${w / 2}px ${w / 2}px 18px 18px;overflow:hidden"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div>`,
     badge: (t, s) => String(s).length <= 2 ? `<span style="display:inline-block;width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.08);color:${t.mid};font:700 24px/52px 'Poppins';text-align:center">${esc(s)}</span>`
       : `<span style="display:inline-block;background:${t.soft};color:${t.ink};border-radius:30px 30px 8px 8px;padding:6px 26px 4px;font:700 22px 'Poppins','${t.body}';white-space:nowrap">${esc(s)}</span>` },
@@ -152,8 +154,21 @@ const LAYOUTS = {
     <div style="position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;gap:40px">${p.contacts.map((c) => `<div style="${F.card(t)};padding:22px 40px;display:flex;gap:16px;font:400 26px '${t.body}'"><b style="color:${t.main}">${esc(c[0])}</b><span style="color:#333">${esc(c[1])}</span></div>`).join('')}</div>`,
 };
 function css(t) { return `${fontFaces()} *{box-sizing:border-box;margin:0;word-break:keep-all} body{width:1920px;height:1080px;overflow:hidden;position:relative;font-family:'${t.body}',sans-serif;color:${t.ink}} .cr{position:absolute;right:60px;bottom:8px;font:400 15px '${t.body}';color:#888}`; }
-export function pageHtml(t, frame, shape, p) {
-  const F = FRAMES[frame], S = SHAPES[shape];
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${css(t)}</style></head><body>${LAYOUTS[p.type](t, F, S, p)}${p.credit ? `<p class="cr">${esc(p.credit)}</p>` : ''}</body></html>`;
+export function pageHtml(t, frame, shape, p, dir = null) {
+  const F = { ...FRAMES[frame], ...(dir?.card ? { card: dir.card } : {}), ...(dir?.head ? { head: dir.head } : {}) }, S = SHAPES[shape];
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${css(t)}${dir?.css ? dir.css(t) : ''}</style></head><body>${(p.variant && p.variant !== 'base' ? VARIANTS[p.type][p.variant] : LAYOUTS[p.type])(t, F, S, p)}${p.credit ? `<p class="cr">${esc(p.credit)}</p>` : ''}</body></html>`;
 }
 export const LAYOUT_TYPES = Object.keys(LAYOUTS);
+// 쪽 종류마다 고를 수 있는 구조 갈래: base(처음 것) + synth-layouts.mjs
+export const VARIANT_NAMES = Object.fromEntries(Object.keys(LAYOUTS).map((k) => [k, ['base', ...Object.keys(VARIANTS[k] || {})]]));
+
+// 색칠놀이 막기(12/22, 대표님 지적 뒤): 쪽마다 구조 갈래를 고르고, 덱끼리 구조가 절반 넘게 겹치면 버린다.
+// usage: 지금까지 쓴 갈래 횟수 — 덜 쓴 갈래를 먼저 고른다(같은 수면 rnd로).
+export function pickVariants(pages, usage, rnd = Math.random, allowed = null) {
+  return pages.map((p) => { const names = (allowed?.[p.type] || VARIANT_NAMES[p.type]).filter((n) => VARIANT_NAMES[p.type].includes(n)); const min = Math.min(...names.map((n) => usage[`${p.type}:${n}`] || 0));
+    const pool = names.filter((n) => (usage[`${p.type}:${n}`] || 0) === min); const v = pool[Math.floor(rnd() * pool.length)];
+    return { ...p, variant: v }; });
+}
+export const signature = (pages) => pages.map((p) => `${p.type}:${p.variant || 'base'}`);
+export function overlap(a, b) { const B = new Set(b); return a.filter((x) => B.has(x)).length / Math.min(a.length, b.length); }
+export function countUse(usage, sig) { sig.forEach((k) => { usage[k] = (usage[k] || 0) + 1; }); }

@@ -63,7 +63,7 @@ export const TOPICS = [
       { type: 'center', kick: 'Why plants', title: '식물이 바꾸는 것', core: '초록 한 칸', items: [['눈의 쉼', '화면 사이로 초록을 봅니다.'], ['대화', '물 주며 나누는 짧은 말.'], ['계절', '계절마다 바뀌는 잎.'], ['정성', '돌봄을 함께 나눕니다.']] },
       { type: 'closing', kick: 'Grow together', t1: '사무실에도', t2: '계절이 들어옵니다', contacts: [['영업팀', '02-0000-0000'], ['메일', 'green@chorok.example']] },
     ] },
-  { id: 'h6', frame: 'slash', shape: 'arch', topic: '젤라또 가게 여름 신메뉴 제안', why: '아이스크림 콘 · 둥근 컵 → 아치 도형, 사선 띠로 여름의 속도감. 색은 초콜릿 + 피스타치오',
+  { id: 'h6', frame: 'slash', shape: 'pill', topic: '젤라또 가게 여름 신메뉴 제안', why: '둥근 컵 · 숟가락 → 알약 도형, 사선 띠로 여름의 속도감. 색은 초콜릿 + 피스타치오 (아치는 12/22 대표님 금지)',
     t: { brand: 'GELATO LUNA', main: '#5a3324', mid: '#7fae8a', soft: '#d8ead9', soft2: '#c4dfc7', pale: '#f6f9f3', bgOut: '#ece6df', ink: '#2a1a12', ink2: '#6a5a50', accent: '#f0a3b5', head: 'Gowun Dodum', body: 'Noto Sans KR', coverW: 400 },
     photos: [pic('pt-gelato', '01'), pic('pt-gelato', '04')],
     pages: (ps) => [

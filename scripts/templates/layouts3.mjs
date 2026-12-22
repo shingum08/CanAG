@@ -72,7 +72,7 @@ export function freeLayout(ctx) {
   if (ctx.rc?.tone === 'light') arrs = arrs.filter((x) => x !== 'full');
   if (ctx.rc?.tone === 'dark' && !ctx.palDark) arrs = ['full'];
   const arr = pick(r, arrs);
-  const shapesFor = energy === 'dynamic' ? ['rect', 'diag', 'diag2', 'para', 'corner', 'rect'] : energy === 'static' ? ['rect', 'rounded', 'arch', 'circle', 'pill', 'rect'] : ['rect', 'rounded', 'arch', 'diag', 'pill', 'para'];
+  const shapesFor = energy === 'dynamic' ? ['rect', 'diag', 'diag2', 'para', 'corner', 'rect'] : energy === 'static' ? ['rect', 'rounded', 'circle', 'pill', 'rect'] : ['rect', 'rounded', 'diag', 'pill', 'para'];
   let imgs = []; let free; let over = false; let overSide = 'bottom';
   if (arr === 'full') {
     imgs.push({ x: 0, y: 0, w: W, h: H, shape: 'rect' }); over = true; overSide = pick(r, ['bottom', 'top', 'left']);
@@ -97,7 +97,7 @@ export function freeLayout(ctx) {
     free = top ? { x: P, y: R(H * .6), w: W - 2 * P, h: R(H * .4) - P } : { x: P, y: P, w: W - 2 * P, h: R(H * .4) };
   } else if (arr === 'bignum') {
     // 레퍼런스 R31·R15: 숫자 하나가 주인공 + 작은 사진
-    const bw = R(W * between(r, .36, .46)); const shape = pick(r, ['circle', 'arch', 'rounded']); const bh = shape === 'circle' ? bw : R(bw * 1.2);
+    const bw = R(W * between(r, .36, .46)); const shape = pick(r, ['circle', 'rounded']); const bh = shape === 'circle' ? bw : R(bw * 1.2);
     const right = r() < .65; imgs.push({ x: right ? W - P - bw : P, y: P + R(H * .04), w: bw, h: bh, shape, shadow: true });
     ctx.bignum = { right, y: P, h: R(H * .5) };
     free = { x: P, y: R(H * .56), w: W - 2 * P, h: R(H * .44) - P };
@@ -125,7 +125,7 @@ export function freeLayout(ctx) {
     const n = Math.min(ctx.imgs.length, pick(r, [2, 3, 3, 4])); const stripH = R(H * between(r, .4, .55)); const y = r() < .5 ? P : H - P - stripH;
     const gap = R(W * .02); const tw = R((W - 2 * P - gap * (n - 1)) / n);
     const stagger = energy !== 'static' && r() < .6;
-    for (let i = 0; i < n; i++) imgs.push({ x: P + i * (tw + gap), y: y + (stagger ? R((i % 2) * stripH * .12) : 0), w: tw, h: stagger ? R(stripH * .88) : stripH, shape: energy === 'static' ? pick(r, ['rect', 'rounded', 'arch']) : 'rect', src: ctx.imgs[i % ctx.imgs.length] });
+    for (let i = 0; i < n; i++) imgs.push({ x: P + i * (tw + gap), y: y + (stagger ? R((i % 2) * stripH * .12) : 0), w: tw, h: stagger ? R(stripH * .88) : stripH, shape: energy === 'static' ? pick(r, ['rect', 'rounded']) : 'rect', src: ctx.imgs[i % ctx.imgs.length] });
     free = y === P ? { x: P, y: y + stripH + P * .6, w: W - 2 * P, h: H - (y + stripH) - P * 1.6 } : { x: P, y: P, w: W - 2 * P, h: y - P * 1.6 };
   }
   if (!free || free.w < W * .3 || free.h < H * .16) { free = { x: P, y: R(H * .55), w: W - 2 * P, h: R(H * .45) - P }; over = true; overSide = 'bottom'; imgs = [{ x: 0, y: 0, w: W, h: H, shape: 'rect' }]; }
