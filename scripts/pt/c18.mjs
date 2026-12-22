@@ -8,8 +8,13 @@ const dia = (size, inner, extra = '') => `<div style="width:${size}px;height:${s
   <div style="width:100%;height:100%;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center">${inner}</div></div>`;
 const diaIcon = (t, k, size = 130, fill = false) => `<div style="width:${size * 1.45}px;height:${size * 1.45}px;display:flex;align-items:center;justify-content:center;flex:none">
   ${dia(size, icon(t, k, size * 0.5, fill ? '#fff' : t.main), `border:3px solid ${t.main};background:${fill ? t.main : '#fff'}`)}</div>`;
-const diaPhoto = (src, size, extra = '') => { const D = Math.round(size * 1.414), m = -Math.round((D - size) / 2), C = 'clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)'; // 돌리지 않고 마름모로 자름(레이어 문서가 그대로 다시 그림, 12/22)
-  return `<div style="width:${D}px;height:${D}px;margin:${m}px;${extra}"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 20px 30px rgba(0,0,0,.15))"></div><div style="position:absolute;inset:16px;overflow:hidden;${C}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div></div>`; };
+// 둥근 마름모(12/22 대표님: "마름모 모서리를 원본처럼 조금 둥글게"): 45° 돌린 둥근 네모의 윤곽을 점으로 찍은 polygon(레이어 문서가 그대로 다시 그림).
+const rdiaPoly = (k = .13, n = 7) => { const pts = [], h = .5, r = k; // 한 변 1인 네모, 모서리 반지름 r
+  for (const [cx, cy, a0] of [[h - r, -h + r, -90], [h - r, h - r, 0], [-h + r, h - r, 90], [-h + r, -h + r, 180]]) for (let q = 0; q <= n; q++) { const a = (a0 + 90 * q / n) * Math.PI / 180, x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
+    const X = (x - y) / Math.SQRT2, Y = (x + y) / Math.SQRT2; pts.push(`${(50 + X / Math.SQRT2 * 100).toFixed(2)}% ${(50 + Y / Math.SQRT2 * 100).toFixed(2)}%`); }
+  return `clip-path:polygon(${pts.join(',')})`; };
+const diaPhoto = (src, size, extra = '') => { const D = Math.round(size * 1.414), m = -Math.round((D - size) / 2), C = rdiaPoly();
+  return `<div style="width:${D}px;height:${D}px;margin:${m}px;${extra}"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 20px 30px rgba(0,0,0,.15))"></div><div style="position:absolute;inset:18px;overflow:hidden;${C}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div></div>`; };
 const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 
 // 판 + 왼쪽 띠 + 귀퉁이 삼각형
@@ -33,11 +38,10 @@ const secT = (t, s, x, y, w) => `<p style="position:absolute;left:${x}px;top:${y
 
 const PAGES = {
   cover: (t, p) => `<div class="bg"></div><div class="sh"></div>
-    <div style="position:absolute;right:40px;top:40px;bottom:40px;width:900px;border-radius:0 28px 28px 0;overflow:hidden">
-      <div style="position:absolute;inset:0;background:${t.pale2};clip-path:polygon(18% 0,100% 0,100% 58%)"></div>
-      <div style="position:absolute;inset:0;background:${t.grey};clip-path:polygon(100% 12%,100% 100%,64% 100%)"></div>
-      <div style="position:absolute;inset:0;background:${t.main};clip-path:polygon(24% 100%,46% 74%,68% 100%)"></div></div>
-    ${diaPhoto(p.photo, 620, 'position:absolute;right:250px;top:220px')}
+    <div style="position:absolute;inset:40px;border-radius:28px;overflow:hidden">
+      <!-- 마름모를 감싼 세모(원본 다시 보기): 세모의 변이 모두 마름모 변과 나란한 45°. 위 옅은 세모(꼭짓점 아래), 오른쪽 짙은 면이 마름모 뒤를 감싸고, 아래 본색 세모가 마름모 아래 꼭짓점을 받친다. -->
+      <svg style="position:absolute;left:-40px;top:-40px" width="1920" height="1080"><polygon points="730,40 1310,40 1020,330" fill="${t.pale2}"/><polygon points="1020,330 1310,40 1880,40 1880,1040 1770,1040 1475,745 1110,540" fill="${t.grey}"/><polygon points="1180,1040 1770,1040 1475,745" fill="${t.main}"/></svg></div>
+    ${diaPhoto(p.photo, 583, 'position:absolute;left:1182px;top:248px')}
     <p style="position:absolute;left:120px;top:110px;font:700 36px '${t.head}';color:${t.ink}"><span style="color:${t.main}">◆</span> ${esc(t.brand)}</p>
     <p style="position:absolute;left:120px;top:330px;font:400 40px '${t.body}';color:${t.ink}">${esc(p.sub)}</p>
     <h1 style="position:absolute;left:112px;top:400px;font:400 112px/1.22 '${t.head}';color:${t.ink}">${esc(p.t1)}<br><span style="color:${t.dark}">${esc(p.t2)}</span></h1>

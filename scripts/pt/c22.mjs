@@ -15,11 +15,13 @@ const head = (t, p) => `${base(t)}${bar(t)}<p style="position:absolute;left:62px
   <h2 style="position:absolute;left:64px;top:200px;font:700 36px '${t.head}';color:#3f454c">${esc(p.chap)} : ${esc(p.title)}</h2>
   <p style="position:absolute;left:66px;top:260px;width:1100px;font:400 21px/1.6 '${t.body}';color:#6a7078">${esc(p.lead || '')}</p>`;
 const glowCircle = (t, cx, cy, r) => `<div style="position:absolute;left:${cx - r}px;top:${cy - r}px;width:${2 * r}px;height:${2 * r}px;border-radius:50%;background:radial-gradient(circle,#fff 62%,${t.c1}44 80%,transparent 100%)"></div>`;
-const sideBlobs = (t) => `<div style="position:absolute;left:-260px;top:260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,${t.c1}99,transparent 70%)"></div><div style="position:absolute;right:-260px;top:260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,${t.c1}99,transparent 70%)"></div>`;
+// 양옆 물방울(12/22 대표님: "원본은 원 3개가 한 줄로 있고, 가운데 원을 두고 양옆에 실루엣 느낌의 물방울이 있다 — 지금은 스프레이 뿌린 느낌"):
+// 가운데 원과 같은 높이 · 비슷한 크기의 원 두 개. 가운데를 향한 쪽 가장자리가 또렷한 그늘이고 바깥쪽으로 갈수록 바탕에 녹는다.
+const sideBlobs = (t, cy = 540) => '<div style="position:absolute;inset:0;overflow:hidden">' + [['left:-110px', '90deg'], ['right:-100px', '270deg']].map(([pos, dir]) => `<div style="position:absolute;${pos};top:${cy - 300}px;width:600px;height:600px;border-radius:50%;background:linear-gradient(${dir},${t.c1}00 8%,${t.c1}30 52%,${t.c1}88 88%,${t.c1}55 100%);filter:blur(1.5px)"></div>`).join('') + '</div>';
 const txt = (t, s, sz = 20) => `<p style="font:400 ${sz}px/1.65 '${t.body}';color:#6a7078">${esc(s)}</p>`;
 
 const PAGES = {
-  cover: (t, p) => `${base(t)}${sideBlobs(t)}${glowCircle(t, 960, 470, 430)}
+  cover: (t, p) => `${base(t)}${sideBlobs(t, 470)}${glowCircle(t, 960, 470, 430)}
     <p style="position:absolute;left:0;right:0;top:150px;text-align:center;font:700 34px sans-serif;color:${t.c2};letter-spacing:-4px">ıııııı➡</p>
     <h1 style="position:absolute;left:0;right:0;top:220px;text-align:center;font:800 118px/1.15 '${t.head}';color:${t.c2}">${esc(p.t1)}<br><span style="color:#4a5058;font-weight:700">${esc(p.t2)}</span></h1>
     <p style="position:absolute;left:0;right:0;top:560px;text-align:center;font:500 40px '${t.body}';color:#6a7078">${esc(p.sub)}</p>

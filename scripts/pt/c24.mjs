@@ -9,8 +9,13 @@ const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 const ic = (t, k, s, c) => icon(t, k, s, c);
 const logo = (t, x, y, s = 22) => `<p style="position:absolute;left:${x}px;top:${y}px;font:800 ${s}px 'Poppins','${t.body}';color:${t.ink}"><span style="color:${t.c2};margin-right:10px">✳</span>${esc(t.brand)}</p>`;
 // 빛 기둥: [x, 높이] 목록, 바닥 y, 기둥 폭, 진하기
-const pillars = (t, list, baseY, w = 52, op = .8) => list.map(([x, h], i) => `<div style="position:absolute;left:${x}px;top:${baseY - h}px;width:${w}px;height:${h}px;background:repeating-linear-gradient(180deg,${i % 3 ? t.c1 : t.c2} 0 6px,transparent 6px 11px);opacity:${op};-webkit-mask:linear-gradient(180deg,transparent,#000 35%,#000 70%,transparent)"></div>`).join('');
-const corners = (t) => pillars(t, [[1700, 330], [1760, 420], [1820, 300], [1870, 380]], 420, 40, .35) + pillars(t, [[10, 300], [60, 380], [110, 260]], 900, 40, .3);
+const pillars = (t, list, baseY, w = 52, op = .8, blur = 1.2) => list.map(([x, h], i) => `<div style="position:absolute;left:${x}px;top:${baseY - h}px;width:${w}px;height:${h}px;background:repeating-linear-gradient(180deg,${i % 3 ? t.c1 : t.c2} 0 6px,transparent 6px 11px);opacity:${op};filter:blur(${blur}px);-webkit-mask:linear-gradient(180deg,transparent,#000 35%,#000 70%,transparent)"></div>`).join('');
+// 안쪽 쪽 빛 테(12/22 대표님: "다음 쪽으로 넘어가며 빛 기둥이 너무 약해져 흰 백지 같다 — 색은 연해도 된다"):
+// 원본 안쪽 쪽은 양 옆 가장자리가 옅은 빛으로 번지고(오른쪽은 위에서 아래까지, 왼쪽은 가운데부터 아래), 그 안에 흐린 빛 기둥이 선다. 위 왼쪽 모서리도 옅게 물든다.
+const corners = (t) => `<div style="position:absolute;inset:0;overflow:hidden">` + `<div style="position:absolute;inset:0;background:linear-gradient(90deg,${t.c1}66,${t.c0}00 13%,${t.c0}00 85%,${t.c1}77),radial-gradient(70% 45% at 0 0,${t.c0},${t.c0}00)"></div>
+  <div style="position:absolute;right:0;top:0;bottom:0;width:240px;background:radial-gradient(120% 60% at 100% 55%,${t.c1}88,${t.c1}00);filter:blur(10px)"></div><div style="position:absolute;left:0;top:380px;bottom:0;width:200px;background:radial-gradient(120% 70% at 0 80%,${t.c1}77,${t.c1}00);filter:blur(10px)"></div>`
+  + pillars(t, [[1772, 820], [1806, 1000], [1840, 700], [1874, 940], [1906, 760]], 1080, 24, .55, 1.6) + pillars(t, [[1728, 420], [1752, 560]], 760, 18, .3, 2)
+  + pillars(t, [[0, 560], [34, 420], [68, 640], [102, 380], [136, 300]], 1060, 24, .5, 1.6) + '</div>';
 const bottom = (t) => `<div style="position:absolute;left:0;bottom:0;width:300px;height:110px;background:linear-gradient(90deg,${t.c3},${t.c2});clip-path:polygon(0 25%,100% 100%,0 100%)"></div><div style="position:absolute;left:0;right:0;bottom:0;height:18px;background:linear-gradient(90deg,${t.c2},${t.c1} 60%,${t.c0})"></div>`;
 const frame = (t, p) => `<div style="position:absolute;inset:0;background:#fff"></div>${corners(t)}${bottom(t)}${logo(t, 96, 52)}
   <p style="position:absolute;left:0;right:0;top:110px;text-align:center"><span style="display:inline-block;background:${t.ink};color:#fff;border-radius:30px;padding:7px 28px;font:500 21px '${t.body}'">${esc(p.tag)}</span></p>
@@ -22,7 +27,7 @@ const ring = (t, x, y, r, label) => `<div style="position:absolute;left:${x - r 
   <div style="position:absolute;left:${x - r}px;top:${y - r}px;width:${2 * r}px;height:${2 * r}px;border-radius:50%;background:${t.c2};border:6px solid #fff;box-shadow:0 0 0 3px ${t.c1};display:flex;align-items:center;justify-content:center;text-align:center;font:700 28px/1.3 '${t.head}';color:#fff">${label}</div>`;
 
 const PAGES = {
-  cover: (t, p) => `<div style="position:absolute;inset:0;background:linear-gradient(160deg,#fff 40%,${t.c0})"></div>${pillars(t, [[760, 380], [850, 470], [940, 560], [1030, 640], [1120, 520], [1210, 700], [1300, 600], [1390, 760], [1480, 640], [1570, 820], [1660, 700], [1750, 560], [1840, 480]], 1010, 62, .75)}${bottom(t)}${logo(t, 150, 140, 26)}
+  cover: (t, p) => `<div style="position:absolute;inset:0;background:linear-gradient(160deg,#fff 40%,${t.c0})"></div><div style="position:absolute;left:700px;right:0;top:420px;bottom:60px;background:radial-gradient(60% 70% at 60% 80%,${t.c1}aa,${t.c1}00);filter:blur(20px)"></div>${pillars(t, [[760, 380], [850, 470], [940, 560], [1030, 640], [1120, 520], [1210, 700], [1300, 600], [1390, 760], [1480, 640], [1570, 820], [1660, 700], [1750, 560], [1840, 480]], 1010, 62, .75)}${bottom(t)}${logo(t, 150, 140, 26)}
     <h1 style="position:absolute;left:150px;top:270px;font:400 132px/1.15 '${t.head}';color:${t.c2}">${esc(p.t1)}<br><span style="color:${t.ink};font-weight:500">${esc(p.t2)}</span></h1>
     <p style="position:absolute;left:156px;top:600px;font:400 28px '${t.body}';color:#5a6270">${esc(p.sub)}</p>
     <div style="position:absolute;left:156px;top:800px">${p.contacts.map((c) => `<p style="font:400 23px/2 '${t.body}';color:#3a414c"><b style="display:inline-block;width:110px;color:${t.c2}">● ${esc(c[0])}</b>${esc(c[1])}</p>`).join('')}</div>`,
