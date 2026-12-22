@@ -1,17 +1,18 @@
 {
  "note": "Figma 커뮤니티 무료 파일(CC BY 4.0)을 대표님 초안으로 복사해 편집 화면에서 잰 구조 숫자(12/22). 글 · 그림 · 색 값 없음. 크기는 프레임 높이 대비.",
- "how": "scripts/refs/figma_struct_inpage.js",
+ "how": "scripts/refs/figma_struct_inpage.js → scripts/refs/figma_struct_merge.py",
  "byKind": {
   "banner": {
-   "frames": 38,
+   "files": 5,
+   "frames": 50,
    "aspect": 1.0,
-   "nText": 8.0,
-   "title": 0.073,
+   "nText": 6.0,
+   "title": 0.078,
    "body": 0.026,
    "titleToBody": 2.893,
-   "nSizes": 3.5,
-   "step": 1.417,
-   "imgShare": 0.105,
+   "nSizes": 3.0,
+   "step": 1.502,
+   "imgShare": 0.022,
    "margin": 0.05,
    "topFonts": [
     [
@@ -28,113 +29,8 @@
     ]
    ]
   },
-  "menu": {
-   "frames": 22,
-   "aspect": 0.56,
-   "nText": 7.5,
-   "title": 0.045,
-   "body": 0.02,
-   "titleToBody": 1.768,
-   "nSizes": 3.0,
-   "step": 1.423,
-   "imgShare": 0.073,
-   "margin": 0.01,
-   "topFonts": [
-    [
-     "Mulish",
-     11
-    ],
-    [
-     "DM Sans",
-     10
-    ],
-    [
-     "Inter",
-     9
-    ],
-    [
-     "Abhaya Libre ExtraBold",
-     7
-    ],
-    [
-     "Alike",
-     7
-    ],
-    [
-     "Island Moments",
-     7
-    ]
-   ]
-  },
-  "invite": {
-   "frames": 14,
-   "aspect": 1.365,
-   "nText": 12.0,
-   "title": 0.072,
-   "body": 0.03,
-   "titleToBody": 2.408,
-   "nSizes": 3.0,
-   "step": 1.557,
-   "imgShare": 0.0,
-   "margin": 0.021,
-   "topFonts": [
-    [
-     "Inria Serif",
-     5
-    ],
-    [
-     "Inspiration",
-     5
-    ],
-    [
-     "Inter",
-     2
-    ],
-    [
-     "Jaldi",
-     1
-    ],
-    [
-     "Jim Nightshade",
-     1
-    ],
-    [
-     "Lato",
-     1
-    ]
-   ]
-  },
-  "flyer": {
-   "frames": 30,
-   "aspect": 1.294,
-   "nText": 8.5,
-   "title": 0.078,
-   "body": 0.02,
-   "titleToBody": 3.9,
-   "nSizes": 5.0,
-   "step": 1.492,
-   "imgShare": 0.498,
-   "margin": 0.017,
-   "topFonts": [
-    [
-     "Poppins",
-     11
-    ],
-    [
-     "Roboto",
-     3
-    ],
-    [
-     "Satisfy",
-     2
-    ],
-    [
-     "Inter",
-     1
-    ]
-   ]
-  },
   "card": {
+   "files": 5,
    "frames": 21,
    "aspect": 0.629,
    "nText": 10,
@@ -157,23 +53,431 @@
     [
      "Figtree",
      3
+    ]
+   ]
+  },
+  "flyer": {
+   "files": 5,
+   "frames": 30,
+   "aspect": 1.294,
+   "nText": 8.5,
+   "title": 0.078,
+   "body": 0.02,
+   "titleToBody": 3.9,
+   "nSizes": 5.0,
+   "step": 1.492,
+   "imgShare": 0.498,
+   "margin": 0.017,
+   "topFonts": [
+    [
+     "Poppins",
+     11
     ],
     [
-     "Karla",
-     1
+     "Roboto",
+     3
     ],
     [
-     "Manrope",
-     1
+     "Satisfy",
+     2
+    ]
+   ]
+  },
+  "info": {
+   "files": 4,
+   "frames": 29,
+   "aspect": 1.778,
+   "nText": 14,
+   "title": 0.045,
+   "body": 0.023,
+   "titleToBody": 2.0,
+   "nSizes": 3,
+   "step": 1.562,
+   "imgShare": 0,
+   "margin": 0.021,
+   "topFonts": [
+    [
+     "Inter",
+     13
     ],
     [
-     "Fira Code",
+     "Montserrat",
+     10
+    ],
+    [
+     "Proxima Nova",
+     8
+    ]
+   ]
+  },
+  "invite": {
+   "files": 5,
+   "frames": 14,
+   "aspect": 1.365,
+   "nText": 12.0,
+   "title": 0.072,
+   "body": 0.03,
+   "titleToBody": 2.408,
+   "nSizes": 3.0,
+   "step": 1.557,
+   "imgShare": 0.0,
+   "margin": 0.021,
+   "topFonts": [
+    [
+     "Inria Serif",
+     5
+    ],
+    [
+     "Inspiration",
+     5
+    ],
+    [
+     "Inter",
+     2
+    ]
+   ]
+  },
+  "logo": {
+   "files": 5,
+   "frames": 16,
+   "aspect": 1.778,
+   "nText": 3.5,
+   "title": 0.133,
+   "body": 0.085,
+   "titleToBody": 1.565,
+   "nSizes": 3.0,
+   "step": 2.428,
+   "imgShare": 0.0,
+   "margin": 0.042,
+   "topFonts": [
+    [
+     "Inter Tight",
+     11
+    ],
+    [
+     "Metropolis",
+     3
+    ],
+    [
+     "Montserrat",
      1
+    ]
+   ]
+  },
+  "menu": {
+   "files": 5,
+   "frames": 22,
+   "aspect": 0.56,
+   "nText": 7.5,
+   "title": 0.045,
+   "body": 0.02,
+   "titleToBody": 1.768,
+   "nSizes": 3.0,
+   "step": 1.423,
+   "imgShare": 0.073,
+   "margin": 0.01,
+   "topFonts": [
+    [
+     "Mulish",
+     11
+    ],
+    [
+     "DM Sans",
+     10
+    ],
+    [
+     "Inter",
+     9
+    ]
+   ]
+  },
+  "ui": {
+   "files": 5,
+   "frames": 43,
+   "aspect": 0.609,
+   "nText": 32,
+   "title": 0.02,
+   "body": 0.007,
+   "titleToBody": 3.0,
+   "nSizes": 5,
+   "step": 1.5,
+   "imgShare": 0.14,
+   "margin": 0.018,
+   "topFonts": [
+    [
+     "Inter",
+     12
+    ],
+    [
+     "Poppins",
+     9
+    ],
+    [
+     "Urbanist",
+     8
     ]
    ]
   }
  },
  "files": {
+  "banner-01": {
+   "name": "Instagram Post Template (Community)",
+   "frames": [
+    {
+     "aspect": 2.0,
+     "w": 1920,
+     "h": 960,
+     "nText": 3,
+     "nImage": 7,
+     "nShape": 1,
+     "title": 0.133,
+     "body": 0.042,
+     "nSizes": 3,
+     "step": 2.22,
+     "imgShare": 0.335,
+     "margin": 0.025,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.081,
+     "body": 0.028,
+     "nSizes": 4,
+     "step": 1.233,
+     "imgShare": 1,
+     "margin": 0.111,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.081,
+     "body": 0.028,
+     "nSizes": 4,
+     "step": 1.233,
+     "imgShare": 1,
+     "margin": 0.061,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.081,
+     "body": 0.028,
+     "nSizes": 4,
+     "step": 1.233,
+     "imgShare": 0.045,
+     "margin": 0.082,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.081,
+     "body": 0.028,
+     "nSizes": 4,
+     "step": 1.233,
+     "imgShare": 1,
+     "margin": 0.111,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.081,
+     "body": 0.028,
+     "nSizes": 4,
+     "step": 1.233,
+     "imgShare": 1,
+     "margin": 0.111,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.081,
+     "body": 0.028,
+     "nSizes": 4,
+     "step": 1.233,
+     "imgShare": 1,
+     "margin": 0.111,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.081,
+     "body": 0.03,
+     "nSizes": 3,
+     "step": 1.927,
+     "imgShare": 0.088,
+     "margin": 0.0,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.778,
+     "w": 1280,
+     "h": 720,
+     "nText": 17,
+     "nImage": 0,
+     "nShape": 46,
+     "title": 0.033,
+     "body": 0.021,
+     "nSizes": 3,
+     "step": 1.274,
+     "imgShare": 0,
+     "margin": 0.031,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "banner-02": {
+   "name": "Social Media Banner Ads | BRIX Templates (Community)",
+   "frames": [
+    {
+     "aspect": 0.983,
+     "w": 1616,
+     "h": 1644,
+     "nText": 3,
+     "nImage": 4,
+     "nShape": 2,
+     "title": 0.043,
+     "body": 0.018,
+     "nSizes": 3,
+     "step": 1.757,
+     "imgShare": 1.551,
+     "margin": null,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Extra Bold"
+    },
+    {
+     "aspect": 0.741,
+     "w": 1379,
+     "h": 1861,
+     "nText": 78,
+     "nImage": 0,
+     "nShape": 15,
+     "title": 0.064,
+     "body": 0.009,
+     "nSizes": 14,
+     "step": 1.154,
+     "imgShare": 0,
+     "margin": 0.043,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Semi Bold"
+    },
+    {
+     "aspect": 1.847,
+     "w": 1156,
+     "h": 626,
+     "nText": 17,
+     "nImage": 0,
+     "nShape": 15,
+     "title": 0.032,
+     "body": 0.019,
+     "nSizes": 2,
+     "step": 1.684,
+     "imgShare": 0,
+     "margin": 0.069,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Semi Bold"
+    },
+    {
+     "aspect": 0.902,
+     "w": 1156,
+     "h": 1281,
+     "nText": 47,
+     "nImage": 0,
+     "nShape": 31,
+     "title": 0.016,
+     "body": 0.009,
+     "nSizes": 3,
+     "step": 1.338,
+     "imgShare": 0,
+     "margin": 0.069,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Semi Bold"
+    },
+    {
+     "aspect": 0.906,
+     "w": 1006,
+     "h": 1110,
+     "nText": 13,
+     "nImage": 0,
+     "nShape": 24,
+     "title": 0.029,
+     "body": 0.018,
+     "nSizes": 6,
+     "step": 1.286,
+     "imgShare": 0,
+     "margin": 0.09,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Semi Bold"
+    }
+   ]
+  },
   "banner-03": {
    "name": "Instagram Carousel Template (Post) - freebies design @atik_gohel (Community)",
    "frames": [
@@ -287,7 +591,7 @@
      "nImage": 12,
      "nShape": 16,
      "title": 0.079,
-     "body": 0.0265,
+     "body": 0.027,
      "nSizes": 8,
      "step": 1.12,
      "imgShare": 0.398,
@@ -372,7 +676,7 @@
      "nImage": 1,
      "nShape": 41,
      "title": 0.032,
-     "body": 0.0285,
+     "body": 0.029,
      "nSizes": 4,
      "step": 1.036,
      "imgShare": 0.695,
@@ -383,58 +687,214 @@
     }
    ]
   },
-  "menu-00": {
-   "name": "food resturent menu card design (Community)",
+  "banner-08": {
+   "name": "Instagram Bundle Templates - 45+ POSTS (Community)",
    "frames": [
     {
-     "aspect": 0.659,
-     "w": 1440,
-     "h": 2185,
-     "nText": 38,
-     "nImage": 3,
-     "nShape": 42,
-     "title": 0.059,
-     "body": 0.011,
-     "nSizes": 6,
-     "step": 1.455,
-     "imgShare": 0.26,
-     "margin": 0.0,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Bold"
-    }
-   ]
-  },
-  "invite-02": {
-   "name": "wedding invitation (Community)",
-   "frames": [
+     "aspect": 2.0,
+     "w": 1920,
+     "h": 960,
+     "nText": 8,
+     "nImage": 17,
+     "nShape": 18,
+     "title": 0.056,
+     "body": 0.018,
+     "nSizes": 3,
+     "step": 2.037,
+     "imgShare": 0.611,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
     {
-     "aspect": 1.441,
-     "w": 1571,
-     "h": 1090,
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 8,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.13,
+     "body": 0.04,
+     "nSizes": 4,
+     "step": 2.077,
+     "imgShare": 0,
+     "margin": 0.069,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 11,
+     "nImage": 0,
+     "nShape": 21,
+     "title": 0.13,
+     "body": 0.026,
+     "nSizes": 2,
+     "step": 5.0,
+     "imgShare": 0,
+     "margin": 0.037,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
      "nText": 5,
-     "nImage": 4,
+     "nImage": 0,
+     "nShape": 6,
+     "title": 0.398,
+     "body": 0.074,
+     "nSizes": 3,
+     "step": 4.112,
+     "imgShare": 0,
+     "margin": 0.022,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 7,
+     "nImage": 1,
      "nShape": 1,
-     "title": 0.07,
-     "body": 0.041,
-     "nSizes": 5,
-     "step": 1.315,
-     "imgShare": 0.368,
-     "margin": 0.036,
-     "fonts": [
-      "Jaldi",
-      "Jim Nightshade"
-     ],
-     "titleFont": "Jim Nightshade",
-     "titleStyle": "Regular"
+     "title": 0.139,
+     "body": 0.026,
+     "nSizes": 6,
+     "step": 1.571,
+     "imgShare": 0.135,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 5,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.074,
+     "body": 0.026,
+     "nSizes": 2,
+     "step": 2.846,
+     "imgShare": 0.219,
+     "margin": 0.055,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 9,
+     "title": 0.044,
+     "body": 0.031,
+     "nSizes": 3,
+     "step": 1.306,
+     "imgShare": 0,
+     "margin": 0.055,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 4,
+     "nShape": 6,
+     "title": 0.13,
+     "body": 0.019,
+     "nSizes": 3,
+     "step": 2.913,
+     "imgShare": 0.128,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 2,
+     "title": 0.444,
+     "body": 0.407,
+     "nSizes": 4,
+     "step": 2.048,
+     "imgShare": 0,
+     "margin": 0.031,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 6,
+     "title": 0.043,
+     "body": 0.024,
+     "nSizes": 4,
+     "step": 1.238,
+     "imgShare": 0,
+     "margin": 0.031,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.13,
+     "body": 0.037,
+     "nSizes": 3,
+     "step": 2.468,
+     "imgShare": 0,
+     "margin": 0.055,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.0,
+     "w": 1080,
+     "h": 1080,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 3,
+     "title": 0.157,
+     "body": 0.037,
+     "nSizes": 3,
+     "step": 2.833,
+     "imgShare": 0,
+     "margin": 0.034,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
     }
    ]
-  },
-  "invite-09": {
-   "name": "Birthday Card Template (Community)",
-   "frames": []
   },
   "banner-14": {
    "name": "Brand Building Design System: with brand guidelines, social media banners (Community)",
@@ -681,9 +1141,2256 @@
     }
    ]
   },
+  "card-00": {
+   "name": "Business Card Template (Community)",
+   "frames": [
+    {
+     "aspect": 2.0,
+     "w": 1920,
+     "h": 960,
+     "nText": 4,
+     "nImage": 4,
+     "nShape": 9,
+     "title": 0.082,
+     "body": 0.044,
+     "nSizes": 4,
+     "step": 1.514,
+     "imgShare": 0.53,
+     "margin": 0.064,
+     "fonts": [
+      "Figtree"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.58,
+     "w": 612,
+     "h": 1056,
+     "nText": 12,
+     "nImage": 3,
+     "nShape": 89,
+     "title": 0.085,
+     "body": 0.011,
+     "nSizes": 5,
+     "step": 1.601,
+     "imgShare": 0.159,
+     "margin": 0.032,
+     "fonts": [
+      "Karla",
+      "Manrope"
+     ],
+     "titleFont": "Manrope",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 0.284,
+     "w": 611,
+     "h": 2150,
+     "nText": 27,
+     "nImage": 11,
+     "nShape": 45,
+     "title": 0.017,
+     "body": 0.005,
+     "nSizes": 7,
+     "step": 1.268,
+     "imgShare": 0.17,
+     "margin": null,
+     "fonts": [
+      "Figtree",
+      "Fira Code",
+      "Inter",
+      "Poppins",
+      "Vollkorn"
+     ],
+     "titleFont": "Vollkorn",
+     "titleStyle": "Regular"
+    },
+    {
+     "aspect": 0.619,
+     "w": 561,
+     "h": 906,
+     "nText": 10,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.022,
+     "body": 0.018,
+     "nSizes": 2,
+     "step": 1.571,
+     "imgShare": 0,
+     "margin": 0,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.768,
+     "w": 311,
+     "h": 405,
+     "nText": 11,
+     "nImage": 1,
+     "nShape": 108,
+     "title": 0.025,
+     "body": 0.02,
+     "nSizes": 2,
+     "step": 1.25,
+     "imgShare": 0.025,
+     "margin": 0.135,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Semi Bold"
+    }
+   ]
+  },
+  "card-01": {
+   "name": "Business Card Design (Community)",
+   "frames": []
+  },
+  "card-03": {
+   "name": "Business Cards Design Kit | BRIX Agency (Community)",
+   "frames": [
+    {
+     "aspect": 0.382,
+     "w": 1631,
+     "h": 4268,
+     "nText": 12,
+     "nImage": 0,
+     "nShape": 3,
+     "title": 0.017,
+     "body": 0.009,
+     "nSizes": 3,
+     "step": 1.376,
+     "imgShare": 0,
+     "margin": 0.033,
+     "fonts": [
+      "Figtree"
+     ],
+     "titleFont": "Figtree",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 0.403,
+     "w": 861,
+     "h": 2136,
+     "nText": 20,
+     "nImage": 0,
+     "nShape": 13,
+     "title": 0.017,
+     "body": 0.013,
+     "nSizes": 3,
+     "step": 1.245,
+     "imgShare": 0,
+     "margin": 0.03,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.629,
+     "w": 662,
+     "h": 1052,
+     "nText": 6,
+     "nImage": 0,
+     "nShape": 7,
+     "title": 0.034,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.478,
+     "imgShare": 0,
+     "margin": 0.076,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.629,
+     "w": 662,
+     "h": 1052,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 35,
+     "title": 0.038,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.652,
+     "imgShare": 0,
+     "margin": 0.223,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.629,
+     "w": 662,
+     "h": 1052,
+     "nText": 8,
+     "nImage": 0,
+     "nShape": 4,
+     "title": 0.038,
+     "body": 0.023,
+     "nSizes": 3,
+     "step": 1.431,
+     "imgShare": 0,
+     "margin": 0.076,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.629,
+     "w": 662,
+     "h": 1052,
+     "nText": 6,
+     "nImage": 0,
+     "nShape": 10,
+     "title": 0.038,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.652,
+     "imgShare": 0,
+     "margin": 0.076,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.629,
+     "w": 662,
+     "h": 1052,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 31,
+     "title": 0.048,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 2.087,
+     "imgShare": 0,
+     "margin": 0.129,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.629,
+     "w": 662,
+     "h": 1052,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 37,
+     "title": 0.023,
+     "body": 0.023,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0,
+     "margin": 0.076,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "card-04": {
+   "name": "Name/business card template (Community)",
+   "frames": [
+    {
+     "aspect": 2.0,
+     "w": 1920,
+     "h": 960,
+     "nText": 14,
+     "nImage": 0,
+     "nShape": 26,
+     "title": 0.054,
+     "body": 0.018,
+     "nSizes": 4,
+     "step": 1.278,
+     "imgShare": 0,
+     "margin": 0.049,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.562,
+     "w": 375,
+     "h": 667,
+     "nText": 8,
+     "nImage": 0,
+     "nShape": 40,
+     "title": 0.072,
+     "body": 0.027,
+     "nSizes": 3,
+     "step": 1.667,
+     "imgShare": 0,
+     "margin": 0.09,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "card-10": {
+   "name": "ITO — Business Card Design Template & Mockups (Community)",
+   "frames": [
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 36,
+     "nImage": 4,
+     "nShape": 46,
+     "title": 0.12,
+     "body": 0.014,
+     "nSizes": 6,
+     "step": 1.267,
+     "imgShare": 0.014,
+     "margin": null,
+     "fonts": [
+      "Satoshi"
+     ],
+     "titleFont": "Satoshi",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 9,
+     "nImage": 1,
+     "nShape": 8,
+     "title": 0.014,
+     "body": 0.014,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0.003,
+     "margin": 0.169,
+     "fonts": [
+      "Satoshi"
+     ],
+     "titleFont": "Satoshi",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 27,
+     "nImage": 3,
+     "nShape": 24,
+     "title": 0.017,
+     "body": 0.017,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0.013,
+     "margin": null,
+     "fonts": [
+      "Satoshi"
+     ],
+     "titleFont": "Satoshi",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 27,
+     "nImage": 3,
+     "nShape": 28,
+     "title": 0.017,
+     "body": 0.017,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0.021,
+     "margin": null,
+     "fonts": [
+      "Satoshi"
+     ],
+     "titleFont": "Satoshi",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 27,
+     "nImage": 3,
+     "nShape": 40,
+     "title": 0.017,
+     "body": 0.017,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0.021,
+     "margin": null,
+     "fonts": [
+      "Satoshi"
+     ],
+     "titleFont": "Satoshi",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.589,
+     "w": 1052,
+     "h": 662,
+     "nText": 9,
+     "nImage": 1,
+     "nShape": 4,
+     "title": 0.042,
+     "body": 0.042,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0.029,
+     "margin": 0.046,
+     "fonts": [
+      "Satoshi"
+     ],
+     "titleFont": "Satoshi",
+     "titleStyle": "Medium"
+    }
+   ]
+  },
   "flyer-00": {
    "name": "A4/A5 Brochure Design Template (Community)",
    "frames": []
+  },
+  "flyer-01": {
+   "name": "Tri-fold brochure (Community)",
+   "frames": [
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 12,
+     "nImage": 1,
+     "nShape": 24,
+     "title": 0.138,
+     "body": 0.019,
+     "nSizes": 5,
+     "step": 1.949,
+     "imgShare": 0.019,
+     "margin": 0.0,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 15,
+     "nShape": 23,
+     "title": 0.113,
+     "body": 0.028,
+     "nSizes": 5,
+     "step": 2.15,
+     "imgShare": 2.209,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.328,
+     "w": 3300,
+     "h": 10076,
+     "nText": 2,
+     "nImage": 4,
+     "nShape": 4,
+     "title": 0.029,
+     "body": 0.019,
+     "nSizes": 2,
+     "step": 3.222,
+     "imgShare": 0.778,
+     "margin": 0.018,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "flyer-02": {
+   "name": "Ex-Out Brochure Templates (Community)",
+   "frames": [
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 1,
+     "nShape": 55,
+     "title": 0.138,
+     "body": 0.014,
+     "nSizes": 6,
+     "step": 1.327,
+     "imgShare": 0.0,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 0,
+     "nShape": 49,
+     "title": 0.104,
+     "body": 0.016,
+     "nSizes": 6,
+     "step": 1.253,
+     "imgShare": 0,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 1,
+     "nShape": 54,
+     "title": 0.138,
+     "body": 0.014,
+     "nSizes": 6,
+     "step": 1.327,
+     "imgShare": 0.0,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 0,
+     "nShape": 49,
+     "title": 0.104,
+     "body": 0.016,
+     "nSizes": 6,
+     "step": 1.253,
+     "imgShare": 0,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 1,
+     "nShape": 54,
+     "title": 0.138,
+     "body": 0.014,
+     "nSizes": 6,
+     "step": 1.327,
+     "imgShare": 0.0,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 13,
+     "nImage": 0,
+     "nShape": 49,
+     "title": 0.104,
+     "body": 0.016,
+     "nSizes": 6,
+     "step": 1.253,
+     "imgShare": 0,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 19,
+     "nImage": 3,
+     "nShape": 61,
+     "title": 0.138,
+     "body": 0.016,
+     "nSizes": 7,
+     "step": 1.492,
+     "imgShare": 1.097,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 17,
+     "nImage": 1,
+     "nShape": 102,
+     "title": 0.086,
+     "body": 0.019,
+     "nSizes": 7,
+     "step": 1.218,
+     "imgShare": 1,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 19,
+     "nImage": 3,
+     "nShape": 60,
+     "title": 0.138,
+     "body": 0.016,
+     "nSizes": 7,
+     "step": 1.492,
+     "imgShare": 1.097,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 17,
+     "nImage": 1,
+     "nShape": 102,
+     "title": 0.086,
+     "body": 0.019,
+     "nSizes": 7,
+     "step": 1.218,
+     "imgShare": 1,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 19,
+     "nImage": 3,
+     "nShape": 60,
+     "title": 0.138,
+     "body": 0.016,
+     "nSizes": 7,
+     "step": 1.492,
+     "imgShare": 1.097,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.294,
+     "w": 3300,
+     "h": 2550,
+     "nText": 17,
+     "nImage": 1,
+     "nShape": 102,
+     "title": 0.086,
+     "body": 0.019,
+     "nSizes": 7,
+     "step": 1.218,
+     "imgShare": 1,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "flyer-05": {
+   "name": "Minimalist Design Brochure (Community)",
+   "frames": [
+    {
+     "aspect": 2.0,
+     "w": 1920,
+     "h": 960,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 2,
+     "title": 0.067,
+     "body": 0.025,
+     "nSizes": 3,
+     "step": 2.075,
+     "imgShare": 0.534,
+     "margin": null,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.053,
+     "body": 0.053,
+     "nSizes": 2,
+     "step": 2.524,
+     "imgShare": 0.497,
+     "margin": 0.055,
+     "fonts": [
+      "Inter",
+      "Poppins"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 2,
+     "title": 0.053,
+     "body": 0.047,
+     "nSizes": 3,
+     "step": 1.683,
+     "imgShare": 0.676,
+     "margin": 0.017,
+     "fonts": [
+      "Poppins",
+      "Satisfy"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 1,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.047,
+     "body": 0.047,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0.762,
+     "margin": 0.017,
+     "fonts": [
+      "Satisfy"
+     ],
+     "titleFont": "Satisfy",
+     "titleStyle": "Regular"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 8,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.037,
+     "body": 0.029,
+     "nSizes": 2,
+     "step": 1.762,
+     "imgShare": 0.42,
+     "margin": 0.0,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Regular"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.037,
+     "body": 0.021,
+     "nSizes": 2,
+     "step": 1.762,
+     "imgShare": 0.42,
+     "margin": 0.034,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 2,
+     "nShape": 1,
+     "title": 0.037,
+     "body": 0.021,
+     "nSizes": 2,
+     "step": 1.762,
+     "imgShare": 0.365,
+     "margin": 0.017,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 9,
+     "nImage": 3,
+     "nShape": 0,
+     "title": 0.053,
+     "body": 0.026,
+     "nSizes": 3,
+     "step": 1.832,
+     "imgShare": 0.199,
+     "margin": 0.034,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 2,
+     "nShape": 1,
+     "title": 0.037,
+     "body": 0.021,
+     "nSizes": 2,
+     "step": 1.762,
+     "imgShare": 0.403,
+     "margin": 0.017,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 2,
+     "nShape": 0,
+     "title": 0.053,
+     "body": 0.021,
+     "nSizes": 2,
+     "step": 2.524,
+     "imgShare": 0.462,
+     "margin": 0.0,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 3,
+     "nImage": 0,
+     "nShape": 2,
+     "title": 0.053,
+     "body": 0.021,
+     "nSizes": 2,
+     "step": 2.524,
+     "imgShare": 0,
+     "margin": 0.0,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.566,
+     "w": 595,
+     "h": 380,
+     "nText": 2,
+     "nImage": 1,
+     "nShape": 1,
+     "title": 0.053,
+     "body": 0.037,
+     "nSizes": 2,
+     "step": 2.524,
+     "imgShare": 0.5,
+     "margin": 0.034,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    }
+   ]
+  },
+  "flyer-12": {
+   "name": "A4 Size Fashion Flyer Print Templates (Community)",
+   "frames": [
+    {
+     "aspect": 0.707,
+     "w": 595,
+     "h": 842,
+     "nText": 8,
+     "nImage": 1,
+     "nShape": 11,
+     "title": 0.078,
+     "body": 0.02,
+     "nSizes": 5,
+     "step": 1.329,
+     "imgShare": 0.587,
+     "margin": null,
+     "fonts": [
+      "Roboto"
+     ],
+     "titleFont": "Roboto",
+     "titleStyle": "Black"
+    },
+    {
+     "aspect": 0.707,
+     "w": 595,
+     "h": 842,
+     "nText": 8,
+     "nImage": 1,
+     "nShape": 11,
+     "title": 0.078,
+     "body": 0.02,
+     "nSizes": 5,
+     "step": 1.329,
+     "imgShare": 0.587,
+     "margin": null,
+     "fonts": [
+      "Roboto"
+     ],
+     "titleFont": "Roboto",
+     "titleStyle": "Black"
+    },
+    {
+     "aspect": 0.707,
+     "w": 595,
+     "h": 842,
+     "nText": 8,
+     "nImage": 1,
+     "nShape": 11,
+     "title": 0.078,
+     "body": 0.02,
+     "nSizes": 5,
+     "step": 1.329,
+     "imgShare": 0.587,
+     "margin": null,
+     "fonts": [
+      "Roboto"
+     ],
+     "titleFont": "Roboto",
+     "titleStyle": "Black"
+    }
+   ]
+  },
+  "info-00": {
+   "name": "Timeline Infographics Presentation Template (Community)",
+   "frames": [
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 7,
+     "nImage": 0,
+     "nShape": 13,
+     "title": 0.074,
+     "body": 0.03,
+     "nSizes": 3,
+     "step": 1.671,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 18,
+     "nImage": 0,
+     "nShape": 16,
+     "title": 0.074,
+     "body": 0.033,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 10,
+     "nImage": 0,
+     "nShape": 17,
+     "title": 0.074,
+     "body": 0.035,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0,
+     "margin": 0,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 18,
+     "nImage": 0,
+     "nShape": 16,
+     "title": 0.074,
+     "body": 0.033,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 21,
+     "nImage": 0,
+     "nShape": 13,
+     "title": 0.074,
+     "body": 0.037,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 24,
+     "nImage": 0,
+     "nShape": 13,
+     "title": 0.074,
+     "body": 0.037,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 14,
+     "nImage": 1,
+     "nShape": 13,
+     "title": 0.074,
+     "body": 0.035,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0.424,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 34,
+     "nImage": 0,
+     "nShape": 11,
+     "title": 0.074,
+     "body": 0.033,
+     "nSizes": 4,
+     "step": 1.121,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 8,
+     "title": 0.119,
+     "body": 0.059,
+     "nSizes": 3,
+     "step": 1.902,
+     "imgShare": 0.301,
+     "margin": null,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 3,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.222,
+     "body": 0.074,
+     "nSizes": 3,
+     "step": 2.733,
+     "imgShare": 0,
+     "margin": 0.028,
+     "fonts": [
+      "Inter",
+      "Montserrat"
+     ],
+     "titleFont": "Montserrat",
+     "titleStyle": "Bold"
+    }
+   ]
+  },
+  "info-01": {
+   "name": "Modern Infographic Template with Neon Glassmorphism (Community)",
+   "frames": [
+    {
+     "aspect": 0.983,
+     "w": 1616,
+     "h": 1644,
+     "nText": 5,
+     "nImage": 2,
+     "nShape": 10,
+     "title": 0.043,
+     "body": 0.018,
+     "nSizes": 5,
+     "step": 1.389,
+     "imgShare": 0.376,
+     "margin": null,
+     "fonts": [
+      "Arial",
+      "Audiowide",
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Extra Bold"
+    },
+    {
+     "aspect": 0.983,
+     "w": 1616,
+     "h": 1644,
+     "nText": 5,
+     "nImage": 2,
+     "nShape": 10,
+     "title": 0.043,
+     "body": 0.018,
+     "nSizes": 5,
+     "step": 1.389,
+     "imgShare": 0.376,
+     "margin": null,
+     "fonts": [
+      "Arial",
+      "Audiowide",
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Extra Bold"
+    },
+    {
+     "aspect": 0.983,
+     "w": 1616,
+     "h": 1644,
+     "nText": 7,
+     "nImage": 2,
+     "nShape": 11,
+     "title": 0.045,
+     "body": 0.018,
+     "nSizes": 6,
+     "step": 1.417,
+     "imgShare": 0.376,
+     "margin": 0.031,
+     "fonts": [
+      "Arial",
+      "Audiowide",
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.514,
+     "w": 1635,
+     "h": 1080,
+     "nText": 24,
+     "nImage": 2,
+     "nShape": 36,
+     "title": 0.047,
+     "body": 0.011,
+     "nSizes": 5,
+     "step": 1.881,
+     "imgShare": 0.076,
+     "margin": 0.021,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.769,
+     "w": 1910,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.029,
+     "body": 0.029,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 1,
+     "margin": 0.091,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 9,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.017,
+     "body": 0.01,
+     "nSizes": 2,
+     "step": 1.7,
+     "imgShare": 1,
+     "margin": 0.063,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 10,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.01,
+     "body": 0.01,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 1,
+     "margin": 0.123,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.769,
+     "w": 1910,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.029,
+     "body": 0.029,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 1,
+     "margin": 0.068,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.769,
+     "w": 1910,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.029,
+     "body": 0.029,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 1,
+     "margin": 0.054,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "SemiBold"
+    }
+   ]
+  },
+  "info-02": {
+   "name": "Essential Charts & Infographics (Community)",
+   "frames": [
+    {
+     "aspect": 0.553,
+     "w": 1678,
+     "h": 3034,
+     "nText": 11,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.02,
+     "body": 0.012,
+     "nSizes": 5,
+     "step": 1.353,
+     "imgShare": 0,
+     "margin": 0.021,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": "Proxima Nova",
+     "titleStyle": "Semibold"
+    },
+    {
+     "aspect": 1.034,
+     "w": 2048,
+     "h": 1981,
+     "nText": 98,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.05,
+     "body": 0.008,
+     "nSizes": 6,
+     "step": 1.562,
+     "imgShare": 0,
+     "margin": 0.031,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": "Proxima Nova",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 1.137,
+     "w": 1635,
+     "h": 1438,
+     "nText": 75,
+     "nImage": 0,
+     "nShape": 25,
+     "title": 0.018,
+     "body": 0.011,
+     "nSizes": 2,
+     "step": 1.636,
+     "imgShare": 0,
+     "margin": 0.039,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": "Proxima Nova",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 2.353,
+     "w": 1520,
+     "h": 646,
+     "nText": 25,
+     "nImage": 0,
+     "nShape": 11,
+     "title": 0.04,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.739,
+     "imgShare": 0,
+     "margin": 0.021,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 2.353,
+     "w": 1520,
+     "h": 646,
+     "nText": 25,
+     "nImage": 0,
+     "nShape": 95,
+     "title": 0.04,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.739,
+     "imgShare": 0,
+     "margin": 0.021,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 2.353,
+     "w": 1520,
+     "h": 646,
+     "nText": 25,
+     "nImage": 0,
+     "nShape": 9,
+     "title": 0.04,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.739,
+     "imgShare": 0,
+     "margin": 0.021,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 2.353,
+     "w": 1520,
+     "h": 646,
+     "nText": 25,
+     "nImage": 0,
+     "nShape": 10,
+     "title": 0.04,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.739,
+     "imgShare": 0,
+     "margin": 0.021,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 2.353,
+     "w": 1520,
+     "h": 646,
+     "nText": 25,
+     "nImage": 0,
+     "nShape": 11,
+     "title": 0.04,
+     "body": 0.023,
+     "nSizes": 2,
+     "step": 1.739,
+     "imgShare": 0,
+     "margin": 0.021,
+     "fonts": [
+      "Proxima Nova"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "info-04": {
+   "name": "HUD INFOGRAPHIC PACK (Community)",
+   "frames": [
+    {
+     "aspect": 1.667,
+     "w": 1600,
+     "h": 960,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 3,
+     "title": 0.05,
+     "body": 0.025,
+     "nSizes": 2,
+     "step": 2.0,
+     "imgShare": 1,
+     "margin": 0.04,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 2.248,
+     "w": 2028,
+     "h": 902,
+     "nText": 20,
+     "nImage": 0,
+     "nShape": 100,
+     "title": 0.053,
+     "body": 0.013,
+     "nSizes": 6,
+     "step": 1.231,
+     "imgShare": 0,
+     "margin": 0.024,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "invite-02": {
+   "name": "wedding invitation (Community)",
+   "frames": [
+    {
+     "aspect": 1.441,
+     "w": 1571,
+     "h": 1090,
+     "nText": 5,
+     "nImage": 4,
+     "nShape": 1,
+     "title": 0.07,
+     "body": 0.041,
+     "nSizes": 5,
+     "step": 1.315,
+     "imgShare": 0.368,
+     "margin": 0.036,
+     "fonts": [
+      "Jaldi",
+      "Jim Nightshade"
+     ],
+     "titleFont": "Jim Nightshade",
+     "titleStyle": "Regular"
+    }
+   ]
+  },
+  "invite-03": {
+   "name": "Wedding design kit (Community)",
+   "frames": [
+    {
+     "aspect": 0.113,
+     "w": 563,
+     "h": 4988,
+     "nText": 21,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.034,
+     "body": 0.032,
+     "nSizes": 3,
+     "step": 1.147,
+     "imgShare": 0,
+     "margin": 0.004,
+     "fonts": [
+      "Inria Serif",
+      "Inspiration"
+     ],
+     "titleFont": "Inria Serif",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 0.152,
+     "w": 471,
+     "h": 3093,
+     "nText": 49,
+     "nImage": 0,
+     "nShape": 7,
+     "title": 0.029,
+     "body": 0.012,
+     "nSizes": 3,
+     "step": 2.065,
+     "imgShare": 0,
+     "margin": 0.006,
+     "fonts": [
+      "Inria Serif",
+      "Inspiration",
+      "Inter"
+     ],
+     "titleFont": "Inspiration",
+     "titleStyle": "Regular"
+    },
+    {
+     "aspect": 1.017,
+     "w": 1766,
+     "h": 1736,
+     "nText": 24,
+     "nImage": 0,
+     "nShape": 19,
+     "title": 0.099,
+     "body": 0.021,
+     "nSizes": 6,
+     "step": 1.462,
+     "imgShare": 0,
+     "margin": 0.005,
+     "fonts": [
+      "Inria Serif",
+      "Inspiration",
+      "Inter"
+     ],
+     "titleFont": "Inria Serif",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 0.08,
+     "w": 873,
+     "h": 10906,
+     "nText": 56,
+     "nImage": 0,
+     "nShape": 7,
+     "title": 0.012,
+     "body": 0.005,
+     "nSizes": 3,
+     "step": 1.557,
+     "imgShare": 0,
+     "margin": 0.002,
+     "fonts": [
+      "Inria Serif",
+      "Inspiration"
+     ],
+     "titleFont": "Inspiration",
+     "titleStyle": "Regular"
+    },
+    {
+     "aspect": 0.727,
+     "w": 1280,
+     "h": 1760,
+     "nText": 8,
+     "nImage": 0,
+     "nShape": 9,
+     "title": 0.074,
+     "body": 0.029,
+     "nSizes": 3,
+     "step": 1.602,
+     "imgShare": 0,
+     "margin": 0.045,
+     "fonts": [
+      "Inria Serif",
+      "Inspiration"
+     ],
+     "titleFont": "Inspiration",
+     "titleStyle": "Regular"
+    }
+   ]
+  },
+  "invite-05": {
+   "name": "Wedding Invitation (Community)",
+   "frames": [
+    {
+     "aspect": 0.564,
+     "w": 828,
+     "h": 1469,
+     "nText": 16,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.016,
+     "body": 0.016,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0,
+     "margin": 0.039,
+     "fonts": [
+      "Lato"
+     ],
+     "titleFont": "Lato",
+     "titleStyle": "Regular"
+    },
+    {
+     "aspect": 1.908,
+     "w": 1679,
+     "h": 880,
+     "nText": 45,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.069,
+     "body": 0.028,
+     "nSizes": 9,
+     "step": 1.254,
+     "imgShare": 0,
+     "margin": 0.045,
+     "fonts": [
+      "Comfortaa"
+     ],
+     "titleFont": "Comfortaa",
+     "titleStyle": "Light"
+    }
+   ]
+  },
+  "invite-06": {
+   "name": "Birthday Card Template - Photo Timeline (Community)",
+   "frames": [
+    {
+     "aspect": 1.486,
+     "w": 2064,
+     "h": 1389,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 16,
+     "title": 0.086,
+     "body": 0.035,
+     "nSizes": 3,
+     "step": 1.832,
+     "imgShare": 0,
+     "margin": 0.004,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.289,
+     "w": 896,
+     "h": 695,
+     "nText": 18,
+     "nImage": 0,
+     "nShape": 9,
+     "title": 0.029,
+     "body": 0.026,
+     "nSizes": 2,
+     "step": 1.261,
+     "imgShare": 0,
+     "margin": 0.027,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.572,
+     "w": 830,
+     "h": 528,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 1,
+     "title": 0.227,
+     "body": 0.091,
+     "nSizes": 4,
+     "step": 1.33,
+     "imgShare": 0,
+     "margin": 0.029,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 4.712,
+     "w": 3694,
+     "h": 784,
+     "nText": 6,
+     "nImage": 5,
+     "nShape": 0,
+     "title": 0.082,
+     "body": 0.051,
+     "nSizes": 2,
+     "step": 1.608,
+     "imgShare": 0.534,
+     "margin": 0.011,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 2.874,
+     "w": 2466,
+     "h": 858,
+     "nText": 4,
+     "nImage": 4,
+     "nShape": 1,
+     "title": 0.075,
+     "body": 0.047,
+     "nSizes": 2,
+     "step": 1.596,
+     "imgShare": 0.461,
+     "margin": 0.016,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.866,
+     "w": 2592,
+     "h": 1389,
+     "nText": 5,
+     "nImage": 8,
+     "nShape": 11,
+     "title": 0.086,
+     "body": 0.035,
+     "nSizes": 2,
+     "step": 2.457,
+     "imgShare": 0.194,
+     "margin": 0.029,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "invite-09": {
+   "name": "Birthday Card Template (Community)",
+   "frames": []
+  },
+  "logo-27": {
+   "name": "FREE Animated & Interactive Logo Design Prototype - RLVNT (Community)",
+   "frames": [
+    {
+     "aspect": 0.495,
+     "w": 879,
+     "h": 1774,
+     "nText": 4,
+     "nImage": 3,
+     "nShape": 0,
+     "title": 0.059,
+     "body": 0.028,
+     "nSizes": 2,
+     "step": 2.107,
+     "imgShare": 0.494,
+     "margin": null,
+     "fonts": [
+      "Metropolis"
+     ],
+     "titleFont": "Metropolis",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 2.0,
+     "w": 1920,
+     "h": 960,
+     "nText": 2,
+     "nImage": 0,
+     "nShape": 6,
+     "title": 0.141,
+     "body": 0.089,
+     "nSizes": 2,
+     "step": 3.711,
+     "imgShare": 0,
+     "margin": null,
+     "fonts": [
+      "Metropolis",
+      "Montserrat"
+     ],
+     "titleFont": "Metropolis",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 4.0,
+     "w": 1584,
+     "h": 396,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 4,
+     "title": 0.172,
+     "body": 0.113,
+     "nSizes": 3,
+     "step": 1.672,
+     "imgShare": 0.685,
+     "margin": 0.069,
+     "fonts": [
+      "Metropolis"
+     ],
+     "titleFont": "Metropolis",
+     "titleStyle": "Semi Bold"
+    }
+   ]
+  },
+  "logo-30": {
+   "name": "Romana - Logo Design (Community)",
+   "frames": []
+  },
+  "logo-36": {
+   "name": "(typo)deep - Logo Design Presentation Template (Community)",
+   "frames": [
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 3,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.133,
+     "body": 0.133,
+     "nSizes": 2,
+     "step": 4.926,
+     "imgShare": 0,
+     "margin": 0.042,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 3,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.133,
+     "body": 0.133,
+     "nSizes": 2,
+     "step": 4.926,
+     "imgShare": 1,
+     "margin": 0.042,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.133,
+     "body": 0.09,
+     "nSizes": 3,
+     "step": 2.285,
+     "imgShare": 0,
+     "margin": 0.042,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 1,
+     "title": 0.133,
+     "body": 0.085,
+     "nSizes": 4,
+     "step": 1.565,
+     "imgShare": 0,
+     "margin": 0.0,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 3,
+     "nImage": 0,
+     "nShape": 1,
+     "title": 0.133,
+     "body": 0.085,
+     "nSizes": 3,
+     "step": 2.356,
+     "imgShare": 0,
+     "margin": 0.042,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 3,
+     "title": 0.133,
+     "body": 0.081,
+     "nSizes": 3,
+     "step": 2.894,
+     "imgShare": 0,
+     "margin": 0.0,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 1,
+     "title": 0.133,
+     "body": 0.109,
+     "nSizes": 3,
+     "step": 2.356,
+     "imgShare": 0,
+     "margin": 0.0,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 0,
+     "nShape": 3,
+     "title": 0.133,
+     "body": 0.085,
+     "nSizes": 3,
+     "step": 2.356,
+     "imgShare": 0,
+     "margin": 0.0,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 2,
+     "nImage": 3,
+     "nShape": 0,
+     "title": 0.133,
+     "body": 0.08,
+     "nSizes": 2,
+     "step": 4.926,
+     "imgShare": 0.579,
+     "margin": 0,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 0,
+     "title": 0.133,
+     "body": 0.081,
+     "nSizes": 3,
+     "step": 2.894,
+     "imgShare": 0,
+     "margin": 0.042,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 2,
+     "nImage": 1,
+     "nShape": 0,
+     "title": 0.133,
+     "body": 0.133,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 1,
+     "margin": 0.042,
+     "fonts": [
+      "Inter Tight"
+     ],
+     "titleFont": "Inter Tight",
+     "titleStyle": "Medium"
+    }
+   ]
+  },
+  "logo-51": {
+   "name": "Logo Design for Maeshk Perfume: Crafting Tradition with Elegance (Community)",
+   "frames": [
+    {
+     "aspect": 0.162,
+     "w": 1401,
+     "h": 8668,
+     "nText": 10,
+     "nImage": 2,
+     "nShape": 108,
+     "title": 0.015,
+     "body": 0.001,
+     "nSizes": 4,
+     "step": 2.5,
+     "imgShare": 0.143,
+     "margin": 0.005,
+     "fonts": [
+      "Kalnia",
+      "Krona One"
+     ],
+     "titleFont": "Kalnia",
+     "titleStyle": "Regular"
+    }
+   ]
+  },
+  "logo-53": {
+   "name": "Logo Design (Community)",
+   "frames": [
+    {
+     "aspect": 1.0,
+     "w": 1000,
+     "h": 1000,
+     "nText": 1,
+     "nImage": 0,
+     "nShape": 3,
+     "title": 0.036,
+     "body": 0.036,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0,
+     "margin": 0.043,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "menu-00": {
+   "name": "food resturent menu card design (Community)",
+   "frames": [
+    {
+     "aspect": 0.659,
+     "w": 1440,
+     "h": 2185,
+     "nText": 38,
+     "nImage": 3,
+     "nShape": 42,
+     "title": 0.059,
+     "body": 0.011,
+     "nSizes": 6,
+     "step": 1.455,
+     "imgShare": 0.26,
+     "margin": 0.0,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Bold"
+    }
+   ]
+  },
+  "menu-01": {
+   "name": "Restaurant Menu card design | A4 | 2 Pgs (Community)",
+   "frames": [
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 4,
+     "nImage": 2,
+     "nShape": 114,
+     "title": 0.091,
+     "body": 0.047,
+     "nSizes": 3,
+     "step": 1.702,
+     "imgShare": 0.691,
+     "margin": null,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Bold"
+    }
+   ]
+  },
+  "menu-02": {
+   "name": "quarantine menu design 🍝 (Community)",
+   "frames": [
+    {
+     "aspect": 0.707,
+     "w": 595,
+     "h": 842,
+     "nText": 23,
+     "nImage": 2,
+     "nShape": 10,
+     "title": 0.031,
+     "body": 0.014,
+     "nSizes": 5,
+     "step": 1.19,
+     "imgShare": 0.62,
+     "margin": 0.062,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
   },
   "menu-04": {
    "name": "Smart Food Menu (Community)",
@@ -926,630 +3633,6 @@
     }
    ]
   },
-  "card-03": {
-   "name": "Business Cards Design Kit | BRIX Agency (Community)",
-   "frames": [
-    {
-     "aspect": 0.382,
-     "w": 1631,
-     "h": 4268,
-     "nText": 12,
-     "nImage": 0,
-     "nShape": 3,
-     "title": 0.017,
-     "body": 0.009,
-     "nSizes": 3,
-     "step": 1.376,
-     "imgShare": 0,
-     "margin": 0.033,
-     "fonts": [
-      "Figtree"
-     ],
-     "titleFont": "Figtree",
-     "titleStyle": "SemiBold"
-    },
-    {
-     "aspect": 0.403,
-     "w": 861,
-     "h": 2136,
-     "nText": 20,
-     "nImage": 0,
-     "nShape": 13,
-     "title": 0.017,
-     "body": 0.013,
-     "nSizes": 3,
-     "step": 1.245,
-     "imgShare": 0,
-     "margin": 0.03,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.629,
-     "w": 662,
-     "h": 1052,
-     "nText": 6,
-     "nImage": 0,
-     "nShape": 7,
-     "title": 0.034,
-     "body": 0.023,
-     "nSizes": 2,
-     "step": 1.478,
-     "imgShare": 0,
-     "margin": 0.076,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.629,
-     "w": 662,
-     "h": 1052,
-     "nText": 4,
-     "nImage": 0,
-     "nShape": 35,
-     "title": 0.038,
-     "body": 0.023,
-     "nSizes": 2,
-     "step": 1.652,
-     "imgShare": 0,
-     "margin": 0.223,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.629,
-     "w": 662,
-     "h": 1052,
-     "nText": 8,
-     "nImage": 0,
-     "nShape": 4,
-     "title": 0.038,
-     "body": 0.023,
-     "nSizes": 3,
-     "step": 1.431,
-     "imgShare": 0,
-     "margin": 0.076,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.629,
-     "w": 662,
-     "h": 1052,
-     "nText": 6,
-     "nImage": 0,
-     "nShape": 10,
-     "title": 0.038,
-     "body": 0.023,
-     "nSizes": 2,
-     "step": 1.652,
-     "imgShare": 0,
-     "margin": 0.076,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.629,
-     "w": 662,
-     "h": 1052,
-     "nText": 5,
-     "nImage": 0,
-     "nShape": 31,
-     "title": 0.048,
-     "body": 0.023,
-     "nSizes": 2,
-     "step": 2.087,
-     "imgShare": 0,
-     "margin": 0.129,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.629,
-     "w": 662,
-     "h": 1052,
-     "nText": 4,
-     "nImage": 0,
-     "nShape": 37,
-     "title": 0.023,
-     "body": 0.023,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0,
-     "margin": 0.076,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "invite-06": {
-   "name": "Birthday Card Template - Photo Timeline (Community)",
-   "frames": [
-    {
-     "aspect": 1.486,
-     "w": 2064,
-     "h": 1389,
-     "nText": 5,
-     "nImage": 0,
-     "nShape": 16,
-     "title": 0.086,
-     "body": 0.035,
-     "nSizes": 3,
-     "step": 1.832,
-     "imgShare": 0,
-     "margin": 0.004,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.289,
-     "w": 896,
-     "h": 695,
-     "nText": 18,
-     "nImage": 0,
-     "nShape": 9,
-     "title": 0.029,
-     "body": 0.026,
-     "nSizes": 2,
-     "step": 1.261,
-     "imgShare": 0,
-     "margin": 0.027,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.572,
-     "w": 830,
-     "h": 528,
-     "nText": 5,
-     "nImage": 0,
-     "nShape": 1,
-     "title": 0.227,
-     "body": 0.091,
-     "nSizes": 4,
-     "step": 1.33,
-     "imgShare": 0,
-     "margin": 0.029,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 4.712,
-     "w": 3694,
-     "h": 784,
-     "nText": 6,
-     "nImage": 5,
-     "nShape": 0,
-     "title": 0.082,
-     "body": 0.051,
-     "nSizes": 2,
-     "step": 1.608,
-     "imgShare": 0.534,
-     "margin": 0.011,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 2.874,
-     "w": 2466,
-     "h": 858,
-     "nText": 4,
-     "nImage": 4,
-     "nShape": 1,
-     "title": 0.075,
-     "body": 0.047,
-     "nSizes": 2,
-     "step": 1.596,
-     "imgShare": 0.461,
-     "margin": 0.016,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.866,
-     "w": 2592,
-     "h": 1389,
-     "nText": 5,
-     "nImage": 8,
-     "nShape": 11,
-     "title": 0.086,
-     "body": 0.035,
-     "nSizes": 2,
-     "step": 2.457,
-     "imgShare": 0.194,
-     "margin": 0.029,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "flyer-01": {
-   "name": "Tri-fold brochure (Community)",
-   "frames": [
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 12,
-     "nImage": 1,
-     "nShape": 24,
-     "title": 0.138,
-     "body": 0.019,
-     "nSizes": 5,
-     "step": 1.949,
-     "imgShare": 0.019,
-     "margin": 0.0,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 15,
-     "nShape": 23,
-     "title": 0.113,
-     "body": 0.028,
-     "nSizes": 5,
-     "step": 2.15,
-     "imgShare": 2.209,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.328,
-     "w": 3300,
-     "h": 10076,
-     "nText": 2,
-     "nImage": 4,
-     "nShape": 4,
-     "title": 0.029,
-     "body": 0.019,
-     "nSizes": 2,
-     "step": 3.222,
-     "imgShare": 0.778,
-     "margin": 0.018,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "card-04": {
-   "name": "Name/business card template (Community)",
-   "frames": [
-    {
-     "aspect": 2.0,
-     "w": 1920,
-     "h": 960,
-     "nText": 14,
-     "nImage": 0,
-     "nShape": 26,
-     "title": 0.054,
-     "body": 0.018,
-     "nSizes": 4,
-     "step": 1.278,
-     "imgShare": 0,
-     "margin": 0.049,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.562,
-     "w": 375,
-     "h": 667,
-     "nText": 8,
-     "nImage": 0,
-     "nShape": 40,
-     "title": 0.072,
-     "body": 0.027,
-     "nSizes": 3,
-     "step": 1.667,
-     "imgShare": 0,
-     "margin": 0.09,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "banner-02": {
-   "name": "Social Media Banner Ads | BRIX Templates (Community)",
-   "frames": [
-    {
-     "aspect": 0.983,
-     "w": 1616,
-     "h": 1644,
-     "nText": 3,
-     "nImage": 4,
-     "nShape": 2,
-     "title": 0.043,
-     "body": 0.018,
-     "nSizes": 3,
-     "step": 1.757,
-     "imgShare": 1.551,
-     "margin": null,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Extra Bold"
-    },
-    {
-     "aspect": 0.741,
-     "w": 1379,
-     "h": 1861,
-     "nText": 78,
-     "nImage": 0,
-     "nShape": 15,
-     "title": 0.064,
-     "body": 0.0085,
-     "nSizes": 14,
-     "step": 1.154,
-     "imgShare": 0,
-     "margin": 0.043,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Semi Bold"
-    },
-    {
-     "aspect": 1.847,
-     "w": 1156,
-     "h": 626,
-     "nText": 17,
-     "nImage": 0,
-     "nShape": 15,
-     "title": 0.032,
-     "body": 0.019,
-     "nSizes": 2,
-     "step": 1.684,
-     "imgShare": 0,
-     "margin": 0.069,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Semi Bold"
-    },
-    {
-     "aspect": 0.902,
-     "w": 1156,
-     "h": 1281,
-     "nText": 47,
-     "nImage": 0,
-     "nShape": 31,
-     "title": 0.016,
-     "body": 0.009,
-     "nSizes": 3,
-     "step": 1.338,
-     "imgShare": 0,
-     "margin": 0.069,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Semi Bold"
-    },
-    {
-     "aspect": 0.906,
-     "w": 1006,
-     "h": 1110,
-     "nText": 13,
-     "nImage": 0,
-     "nShape": 24,
-     "title": 0.029,
-     "body": 0.018,
-     "nSizes": 6,
-     "step": 1.286,
-     "imgShare": 0,
-     "margin": 0.09,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Semi Bold"
-    }
-   ]
-  },
-  "menu-02": {
-   "name": "quarantine menu design 🍝 (Community)",
-   "frames": [
-    {
-     "aspect": 0.707,
-     "w": 595,
-     "h": 842,
-     "nText": 23,
-     "nImage": 2,
-     "nShape": 10,
-     "title": 0.031,
-     "body": 0.014,
-     "nSizes": 5,
-     "step": 1.19,
-     "imgShare": 0.62,
-     "margin": 0.062,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "card-01": {
-   "name": "Business Card Design (Community)",
-   "frames": []
-  },
-  "menu-01": {
-   "name": "Restaurant Menu card design | A4 | 2 Pgs (Community)",
-   "frames": [
-    {
-     "aspect": 1.778,
-     "w": 1920,
-     "h": 1080,
-     "nText": 4,
-     "nImage": 2,
-     "nShape": 114,
-     "title": 0.091,
-     "body": 0.047,
-     "nSizes": 3,
-     "step": 1.702,
-     "imgShare": 0.691,
-     "margin": null,
-     "fonts": [
-      "Inter"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Bold"
-    }
-   ]
-  },
-  "card-10": {
-   "name": "ITO — Business Card Design Template & Mockups (Community)",
-   "frames": [
-    {
-     "aspect": 1.778,
-     "w": 1920,
-     "h": 1080,
-     "nText": 36,
-     "nImage": 4,
-     "nShape": 46,
-     "title": 0.12,
-     "body": 0.014,
-     "nSizes": 6,
-     "step": 1.267,
-     "imgShare": 0.014,
-     "margin": null,
-     "fonts": [
-      "Satoshi"
-     ],
-     "titleFont": "Satoshi",
-     "titleStyle": "Bold"
-    },
-    {
-     "aspect": 1.778,
-     "w": 1920,
-     "h": 1080,
-     "nText": 9,
-     "nImage": 1,
-     "nShape": 8,
-     "title": 0.014,
-     "body": 0.014,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0.003,
-     "margin": 0.169,
-     "fonts": [
-      "Satoshi"
-     ],
-     "titleFont": "Satoshi",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.778,
-     "w": 1920,
-     "h": 1080,
-     "nText": 27,
-     "nImage": 3,
-     "nShape": 24,
-     "title": 0.017,
-     "body": 0.017,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0.013,
-     "margin": null,
-     "fonts": [
-      "Satoshi"
-     ],
-     "titleFont": "Satoshi",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.778,
-     "w": 1920,
-     "h": 1080,
-     "nText": 27,
-     "nImage": 3,
-     "nShape": 28,
-     "title": 0.017,
-     "body": 0.017,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0.021,
-     "margin": null,
-     "fonts": [
-      "Satoshi"
-     ],
-     "titleFont": "Satoshi",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.778,
-     "w": 1920,
-     "h": 1080,
-     "nText": 27,
-     "nImage": 3,
-     "nShape": 40,
-     "title": 0.017,
-     "body": 0.017,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0.021,
-     "margin": null,
-     "fonts": [
-      "Satoshi"
-     ],
-     "titleFont": "Satoshi",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.589,
-     "w": 1052,
-     "h": 662,
-     "nText": 9,
-     "nImage": 1,
-     "nShape": 4,
-     "title": 0.042,
-     "body": 0.042,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0.029,
-     "margin": 0.046,
-     "fonts": [
-      "Satoshi"
-     ],
-     "titleFont": "Satoshi",
-     "titleStyle": "Medium"
-    }
-   ]
-  },
   "menu-16": {
    "name": "Restaurant Menu Book Design (Community)",
    "frames": [
@@ -1709,920 +3792,835 @@
     }
    ]
   },
-  "banner-01": {
-   "name": "Instagram Post Template (Community)",
+  "ui-02": {
+   "name": "❖ Untitled UI – FREE Figma UI kit and design system v2.0 (Community)",
    "frames": [
     {
-     "aspect": 2.0,
-     "w": 1920,
-     "h": 960,
-     "nText": 3,
-     "nImage": 7,
-     "nShape": 1,
-     "title": 0.133,
-     "body": 0.042,
+     "aspect": 0.279,
+     "w": 1600,
+     "h": 5734,
+     "nText": 27,
+     "nImage": 22,
+     "nShape": 44,
+     "title": 0.01,
+     "body": 0.003,
      "nSizes": 3,
-     "step": 2.22,
-     "imgShare": 0.335,
-     "margin": 0.025,
+     "step": 1.833,
+     "imgShare": 0.132,
+     "margin": 0.014,
      "fonts": [],
      "titleFont": null,
      "titleStyle": null
     },
     {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 6,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.081,
-     "body": 0.028,
-     "nSizes": 4,
-     "step": 1.233,
-     "imgShare": 1,
-     "margin": 0.111,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 6,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.081,
-     "body": 0.028,
-     "nSizes": 4,
-     "step": 1.233,
-     "imgShare": 1,
-     "margin": 0.061,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 6,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.081,
-     "body": 0.028,
-     "nSizes": 4,
-     "step": 1.233,
-     "imgShare": 0.045,
-     "margin": 0.082,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 6,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.081,
-     "body": 0.028,
-     "nSizes": 4,
-     "step": 1.233,
-     "imgShare": 1,
-     "margin": 0.111,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 6,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.081,
-     "body": 0.028,
-     "nSizes": 4,
-     "step": 1.233,
-     "imgShare": 1,
-     "margin": 0.111,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 6,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.081,
-     "body": 0.028,
-     "nSizes": 4,
-     "step": 1.233,
-     "imgShare": 1,
-     "margin": 0.111,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.0,
-     "w": 1080,
-     "h": 1080,
-     "nText": 3,
-     "nImage": 1,
-     "nShape": 0,
-     "title": 0.081,
-     "body": 0.03,
-     "nSizes": 3,
-     "step": 1.927,
-     "imgShare": 0.088,
-     "margin": 0.0,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.778,
-     "w": 1280,
-     "h": 720,
-     "nText": 17,
-     "nImage": 0,
-     "nShape": 46,
-     "title": 0.033,
-     "body": 0.021,
-     "nSizes": 3,
-     "step": 1.274,
-     "imgShare": 0,
-     "margin": 0.031,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "flyer-12": {
-   "name": "A4 Size Fashion Flyer Print Templates (Community)",
-   "frames": [
-    {
-     "aspect": 0.707,
-     "w": 595,
-     "h": 842,
-     "nText": 8,
-     "nImage": 1,
-     "nShape": 11,
-     "title": 0.078,
-     "body": 0.02,
-     "nSizes": 5,
-     "step": 1.329,
-     "imgShare": 0.587,
-     "margin": null,
-     "fonts": [
-      "Roboto"
-     ],
-     "titleFont": "Roboto",
-     "titleStyle": "Black"
-    },
-    {
-     "aspect": 0.707,
-     "w": 595,
-     "h": 842,
-     "nText": 8,
-     "nImage": 1,
-     "nShape": 11,
-     "title": 0.078,
-     "body": 0.02,
-     "nSizes": 5,
-     "step": 1.329,
-     "imgShare": 0.587,
-     "margin": null,
-     "fonts": [
-      "Roboto"
-     ],
-     "titleFont": "Roboto",
-     "titleStyle": "Black"
-    },
-    {
-     "aspect": 0.707,
-     "w": 595,
-     "h": 842,
-     "nText": 8,
-     "nImage": 1,
-     "nShape": 11,
-     "title": 0.078,
-     "body": 0.02,
-     "nSizes": 5,
-     "step": 1.329,
-     "imgShare": 0.587,
-     "margin": null,
-     "fonts": [
-      "Roboto"
-     ],
-     "titleFont": "Roboto",
-     "titleStyle": "Black"
-    }
-   ]
-  },
-  "invite-03": {
-   "name": "Wedding design kit (Community)",
-   "frames": [
-    {
-     "aspect": 0.113,
-     "w": 563,
-     "h": 4988,
-     "nText": 21,
-     "nImage": 0,
-     "nShape": 0,
-     "title": 0.034,
-     "body": 0.032,
-     "nSizes": 3,
-     "step": 1.147,
-     "imgShare": 0,
-     "margin": 0.004,
-     "fonts": [
-      "Inria Serif",
-      "Inspiration"
-     ],
-     "titleFont": "Inria Serif",
-     "titleStyle": "Bold"
-    },
-    {
-     "aspect": 0.152,
-     "w": 471,
-     "h": 3093,
-     "nText": 49,
-     "nImage": 0,
-     "nShape": 7,
-     "title": 0.029,
-     "body": 0.012,
-     "nSizes": 3,
-     "step": 2.065,
-     "imgShare": 0,
-     "margin": 0.006,
-     "fonts": [
-      "Inria Serif",
-      "Inspiration",
-      "Inter"
-     ],
-     "titleFont": "Inspiration",
-     "titleStyle": "Regular"
-    },
-    {
-     "aspect": 1.017,
-     "w": 1766,
-     "h": 1736,
-     "nText": 24,
-     "nImage": 0,
-     "nShape": 19,
-     "title": 0.099,
-     "body": 0.021,
-     "nSizes": 6,
-     "step": 1.462,
-     "imgShare": 0,
-     "margin": 0.005,
-     "fonts": [
-      "Inria Serif",
-      "Inspiration",
-      "Inter"
-     ],
-     "titleFont": "Inria Serif",
-     "titleStyle": "Bold"
-    },
-    {
-     "aspect": 0.08,
-     "w": 873,
-     "h": 10906,
-     "nText": 56,
-     "nImage": 0,
-     "nShape": 7,
-     "title": 0.012,
-     "body": 0.005,
-     "nSizes": 3,
-     "step": 1.557,
-     "imgShare": 0,
-     "margin": 0.002,
-     "fonts": [
-      "Inria Serif",
-      "Inspiration"
-     ],
-     "titleFont": "Inspiration",
-     "titleStyle": "Regular"
-    },
-    {
-     "aspect": 0.727,
-     "w": 1280,
-     "h": 1760,
-     "nText": 8,
-     "nImage": 0,
-     "nShape": 9,
-     "title": 0.074,
-     "body": 0.029,
-     "nSizes": 3,
-     "step": 1.602,
-     "imgShare": 0,
-     "margin": 0.045,
-     "fonts": [
-      "Inria Serif",
-      "Inspiration"
-     ],
-     "titleFont": "Inspiration",
-     "titleStyle": "Regular"
-    }
-   ]
-  },
-  "card-00": {
-   "name": "Business Card Template (Community)",
-   "frames": [
-    {
-     "aspect": 2.0,
-     "w": 1920,
-     "h": 960,
-     "nText": 4,
-     "nImage": 4,
-     "nShape": 9,
-     "title": 0.082,
-     "body": 0.044,
-     "nSizes": 4,
-     "step": 1.514,
-     "imgShare": 0.53,
-     "margin": 0.064,
-     "fonts": [
-      "Figtree"
-     ],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.58,
-     "w": 612,
-     "h": 1056,
+     "aspect": 0.648,
+     "w": 1600,
+     "h": 2468,
      "nText": 12,
+     "nImage": 1,
+     "nShape": 10,
+     "title": 0.024,
+     "body": 0.008,
+     "nSizes": 4,
+     "step": 1.5,
+     "imgShare": 0.35,
+     "margin": 0.032,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.195,
+     "w": 1600,
+     "h": 8186,
+     "nText": 35,
+     "nImage": 8,
+     "nShape": 33,
+     "title": 0.007,
+     "body": 0.002,
+     "nSizes": 4,
+     "step": 1.5,
+     "imgShare": 0.234,
+     "margin": 0.009,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.672,
+     "w": 1600,
+     "h": 2380,
+     "nText": 14,
+     "nImage": 2,
+     "nShape": 20,
+     "title": 0.025,
+     "body": 0.008,
+     "nSizes": 3,
+     "step": 1.774,
+     "imgShare": 0.153,
+     "margin": 0.033,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.43,
+     "w": 1600,
+     "h": 3720,
+     "nText": 32,
      "nImage": 3,
-     "nShape": 89,
-     "title": 0.085,
+     "nShape": 38,
+     "title": 0.016,
+     "body": 0.004,
+     "nSizes": 6,
+     "step": 1.333,
+     "imgShare": 0.115,
+     "margin": 0.022,
+     "fonts": [
+      "Inter",
+      "Roboto Mono"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.613,
+     "w": 2784,
+     "h": 4544,
+     "nText": 109,
+     "nImage": 0,
+     "nShape": 11,
+     "title": 0.013,
+     "body": 0.004,
+     "nSizes": 3,
+     "step": 1.925,
+     "imgShare": 0,
+     "margin": 0.018,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.446,
+     "w": 2464,
+     "h": 1704,
+     "nText": 77,
+     "nImage": 0,
+     "nShape": 25,
+     "title": 0.035,
      "body": 0.011,
      "nSizes": 5,
-     "step": 1.601,
-     "imgShare": 0.159,
+     "step": 1.194,
+     "imgShare": 0,
      "margin": 0.032,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.094,
+     "w": 1600,
+     "h": 16958,
+     "nText": 79,
+     "nImage": 12,
+     "nShape": 29,
+     "title": 0.004,
+     "body": 0.001,
+     "nSizes": 3,
+     "step": 2.0,
+     "imgShare": 0.194,
+     "margin": 0.005,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.561,
+     "w": 2400,
+     "h": 4280,
+     "nText": 80,
+     "nImage": 0,
+     "nShape": 13,
+     "title": 0.026,
+     "body": 0.004,
+     "nSizes": 10,
+     "step": 1.25,
+     "imgShare": 0,
+     "margin": 0.019,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    }
+   ]
+  },
+  "ui-07": {
+   "name": "Landify – Free Landing Page UI Kit V2 (Community)",
+   "frames": [
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 16,
+     "nShape": 26,
+     "title": 0.111,
+     "body": 0.052,
+     "nSizes": 3,
+     "step": 1.983,
+     "imgShare": 0.594,
+     "margin": null,
      "fonts": [
-      "Karla",
-      "Manrope"
+      "Inter",
+      "Inter Display"
      ],
-     "titleFont": "Manrope",
+     "titleFont": "Inter Display",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.078,
+     "w": 880,
+     "h": 816,
+     "nText": 2,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.069,
+     "body": 0.049,
+     "nSizes": 2,
+     "step": 2.379,
+     "imgShare": 0,
+     "margin": 0.091,
+     "fonts": [
+      "Inter Display"
+     ],
+     "titleFont": "Inter Display",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 0.547,
+     "w": 880,
+     "h": 1608,
+     "nText": 8,
+     "nImage": 4,
+     "nShape": 5,
+     "title": 0.035,
+     "body": 0.015,
+     "nSizes": 2,
+     "step": 2.333,
+     "imgShare": 0.163,
+     "margin": 0.05,
+     "fonts": [
+      "Inter Display"
+     ],
+     "titleFont": "Inter Display",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 0.701,
+     "w": 880,
+     "h": 1256,
+     "nText": 36,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.045,
+     "body": 0.014,
+     "nSizes": 3,
+     "step": 1.863,
+     "imgShare": 0,
+     "margin": 0.063,
+     "fonts": [
+      "Inter Display"
+     ],
+     "titleFont": "Inter Display",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.0,
+     "w": 800,
+     "h": 800,
+     "nText": 5,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.07,
+     "body": 0.03,
+     "nSizes": 4,
+     "step": 1.4,
+     "imgShare": 0,
+     "margin": 0.1,
+     "fonts": [
+      "Inter Display"
+     ],
+     "titleFont": "Inter Display",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 1.0,
+     "w": 800,
+     "h": 800,
+     "nText": 4,
+     "nImage": 0,
+     "nShape": 5,
+     "title": 0.07,
+     "body": 0.035,
+     "nSizes": 3,
+     "step": 1.542,
+     "imgShare": 0,
+     "margin": 0.1,
+     "fonts": [
+      "Inter Display"
+     ],
+     "titleFont": "Inter Display",
+     "titleStyle": "SemiBold"
+    },
+    {
+     "aspect": 0.334,
+     "w": 1440,
+     "h": 4311,
+     "nText": 27,
+     "nImage": 2,
+     "nShape": 91,
+     "title": 0.014,
+     "body": 0.004,
+     "nSizes": 5,
+     "step": 1.452,
+     "imgShare": 0.06,
+     "margin": null,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.138,
+     "w": 768,
+     "h": 5585,
+     "nText": 26,
+     "nImage": 2,
+     "nShape": 92,
+     "title": 0.009,
+     "body": 0.003,
+     "nSizes": 4,
+     "step": 1.5,
+     "imgShare": 0.087,
+     "margin": null,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.053,
+     "w": 375,
+     "h": 7111,
+     "nText": 34,
+     "nImage": 2,
+     "nShape": 84,
+     "title": 0.005,
+     "body": 0.003,
+     "nSizes": 4,
+     "step": 1.333,
+     "imgShare": 0.14,
+     "margin": null,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.348,
+     "w": 1440,
+     "h": 4141,
+     "nText": 44,
+     "nImage": 8,
+     "nShape": 68,
+     "title": 0.014,
+     "body": 0.004,
+     "nSizes": 7,
+     "step": 1.31,
+     "imgShare": 0.299,
+     "margin": 0,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
      "titleStyle": "Bold"
     },
     {
-     "aspect": 0.284,
-     "w": 611,
-     "h": 2150,
-     "nText": 27,
+     "aspect": 0.179,
+     "w": 768,
+     "h": 4296,
+     "nText": 40,
+     "nImage": 8,
+     "nShape": 72,
+     "title": 0.011,
+     "body": 0.004,
+     "nSizes": 5,
+     "step": 1.354,
+     "imgShare": 0.309,
+     "margin": 0,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Bold"
+    },
+    {
+     "aspect": 0.059,
+     "w": 375,
+     "h": 6349,
+     "nText": 39,
+     "nImage": 8,
+     "nShape": 72,
+     "title": 0.006,
+     "body": 0.003,
+     "nSizes": 5,
+     "step": 1.292,
+     "imgShare": 0.385,
+     "margin": 0.0,
+     "fonts": [
+      "Inter"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Bold"
+    }
+   ]
+  },
+  "ui-12": {
+   "name": "Coffee Shop Mobile App Design (Community)",
+   "frames": [
+    {
+     "aspect": 1.187,
+     "w": 4416,
+     "h": 3720,
+     "nText": 5,
+     "nImage": 5,
+     "nShape": 1,
+     "title": 0.016,
+     "body": 0.006,
+     "nSizes": 3,
+     "step": 1.933,
+     "imgShare": 0.852,
+     "margin": 0.0,
+     "fonts": [
+      "Urbanist"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.077,
+     "w": 2472,
+     "h": 2296,
+     "nText": 5,
+     "nImage": 2,
+     "nShape": 1,
+     "title": 0.026,
+     "body": 0.01,
+     "nSizes": 3,
+     "step": 1.856,
+     "imgShare": 0.815,
+     "margin": 0.032,
+     "fonts": [
+      "Urbanist"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.906,
+     "w": 1200,
+     "h": 1324,
+     "nText": 5,
+     "nImage": 3,
+     "nShape": 1,
+     "title": 0.045,
+     "body": 0.018,
+     "nSizes": 3,
+     "step": 1.85,
+     "imgShare": 0.326,
+     "margin": 0.042,
+     "fonts": [
+      "Urbanist"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.906,
+     "w": 1200,
+     "h": 1324,
+     "nText": 5,
+     "nImage": 2,
+     "nShape": 1,
+     "title": 0.045,
+     "body": 0.018,
+     "nSizes": 3,
+     "step": 1.85,
+     "imgShare": 0.681,
+     "margin": 0.057,
+     "fonts": [
+      "Urbanist"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 1.346,
+     "w": 1333,
+     "h": 990,
+     "nText": 6,
+     "nImage": 6,
+     "nShape": 4,
+     "title": 0.136,
+     "body": 0.025,
+     "nSizes": 4,
+     "step": 1.778,
+     "imgShare": 0.172,
+     "margin": 0.084,
+     "fonts": [
+      "Inter",
+      "Plus Jakarta Sans",
+      "Urbanist"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Black"
+    },
+    {
+     "aspect": 1.346,
+     "w": 1333,
+     "h": 990,
+     "nText": 7,
+     "nImage": 3,
+     "nShape": 98,
+     "title": 0.136,
+     "body": 0.018,
+     "nSizes": 5,
+     "step": 1.639,
+     "imgShare": 0.001,
+     "margin": 0.084,
+     "fonts": [
+      "Inter",
+      "Plus Jakarta Sans",
+      "Urbanist"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Black"
+    },
+    {
+     "aspect": 1.346,
+     "w": 1333,
+     "h": 990,
+     "nText": 17,
+     "nImage": 0,
+     "nShape": 14,
+     "title": 0.136,
+     "body": 0.032,
+     "nSizes": 5,
+     "step": 1.685,
+     "imgShare": 0,
+     "margin": 0.084,
+     "fonts": [
+      "Inter",
+      "Plus Jakarta Sans",
+      "Sora",
+      "Urbanist"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Black"
+    },
+    {
+     "aspect": 1.346,
+     "w": 1333,
+     "h": 990,
+     "nText": 9,
+     "nImage": 0,
+     "nShape": 8,
+     "title": 0.136,
+     "body": 0.032,
+     "nSizes": 5,
+     "step": 1.639,
+     "imgShare": 0,
+     "margin": 0.084,
+     "fonts": [
+      "Inter",
+      "Plus Jakarta Sans",
+      "Sora",
+      "Urbanist"
+     ],
+     "titleFont": "Inter",
+     "titleStyle": "Black"
+    },
+    {
+     "aspect": 0.462,
+     "w": 375,
+     "h": 812,
+     "nText": 1,
+     "nImage": 0,
+     "nShape": 42,
+     "title": 0.02,
+     "body": 0.02,
+     "nSizes": 1,
+     "step": null,
+     "imgShare": 0,
+     "margin": 0.01,
+     "fonts": [
+      "Sora"
+     ],
+     "titleFont": "Sora",
+     "titleStyle": "SemiBold"
+    }
+   ]
+  },
+  "ui-23": {
+   "name": "eCommerce Website | Web Page Design | UI KIT | Interior Landing Page (Community)",
+   "frames": [
+    {
+     "aspect": 1.778,
+     "w": 1920,
+     "h": 1080,
+     "nText": 6,
+     "nImage": 5,
+     "nShape": 2,
+     "title": 0.089,
+     "body": 0.016,
+     "nSizes": 4,
+     "step": 2.118,
+     "imgShare": 0.68,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.609,
+     "w": 1440,
+     "h": 2365,
+     "nText": 48,
+     "nImage": 3,
+     "nShape": 25,
+     "title": 0.02,
+     "body": 0.007,
+     "nSizes": 8,
+     "step": 1.167,
+     "imgShare": 0.136,
+     "margin": 0.012,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 0.362,
+     "w": 1440,
+     "h": 3981,
+     "nText": 74,
      "nImage": 11,
-     "nShape": 45,
-     "title": 0.017,
+     "nShape": 35,
+     "title": 0.012,
+     "body": 0.004,
+     "nSizes": 7,
+     "step": 1.292,
+     "imgShare": 0.3,
+     "margin": 0.007,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 0.298,
+     "w": 1440,
+     "h": 4835,
+     "nText": 47,
+     "nImage": 40,
+     "nShape": 33,
+     "title": 0.011,
+     "body": 0.003,
+     "nSizes": 5,
+     "step": 1.367,
+     "imgShare": 1.068,
+     "margin": null,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": null,
+     "titleStyle": null
+    },
+    {
+     "aspect": 0.415,
+     "w": 1440,
+     "h": 3474,
+     "nText": 46,
+     "nImage": 39,
+     "nShape": 35,
+     "title": 0.014,
+     "body": 0.005,
+     "nSizes": 5,
+     "step": 1.3,
+     "imgShare": 0.883,
+     "margin": 0.008,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 0.36,
+     "w": 1440,
+     "h": 3998,
+     "nText": 88,
+     "nImage": 5,
+     "nShape": 27,
+     "title": 0.012,
      "body": 0.005,
      "nSizes": 7,
      "step": 1.268,
-     "imgShare": 0.17,
-     "margin": null,
+     "imgShare": 0.096,
+     "margin": 0.007,
      "fonts": [
-      "Figtree",
-      "Fira Code",
-      "Inter",
-      "Poppins",
-      "Vollkorn"
+      "Poppins"
      ],
-     "titleFont": "Vollkorn",
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
+    },
+    {
+     "aspect": 0.463,
+     "w": 1440,
+     "h": 3107,
+     "nText": 48,
+     "nImage": 21,
+     "nShape": 51,
+     "title": 0.014,
+     "body": 0.005,
+     "nSizes": 8,
+     "step": 1.167,
+     "imgShare": 0.532,
+     "margin": 0.009,
+     "fonts": [
+      "Poppins"
+     ],
+     "titleFont": "Poppins",
      "titleStyle": "Regular"
     },
     {
-     "aspect": 0.619,
-     "w": 561,
-     "h": 906,
-     "nText": 10,
-     "nImage": 0,
-     "nShape": 5,
-     "title": 0.022,
-     "body": 0.018,
-     "nSizes": 2,
-     "step": 1.571,
-     "imgShare": 0,
-     "margin": 0,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 0.768,
-     "w": 311,
-     "h": 405,
-     "nText": 11,
-     "nImage": 1,
-     "nShape": 108,
-     "title": 0.025,
-     "body": 0.02,
-     "nSizes": 2,
-     "step": 1.25,
-     "imgShare": 0.025,
-     "margin": 0.135,
+     "aspect": 0.463,
+     "w": 1440,
+     "h": 3107,
+     "nText": 46,
+     "nImage": 23,
+     "nShape": 51,
+     "title": 0.014,
+     "body": 0.005,
+     "nSizes": 7,
+     "step": 1.225,
+     "imgShare": 0.57,
+     "margin": 0.009,
      "fonts": [
-      "Inter"
+      "Poppins"
      ],
-     "titleFont": "Inter",
-     "titleStyle": "Semi Bold"
-    }
-   ]
-  },
-  "flyer-02": {
-   "name": "Ex-Out Brochure Templates (Community)",
-   "frames": [
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 1,
-     "nShape": 55,
-     "title": 0.138,
-     "body": 0.014,
-     "nSizes": 6,
-     "step": 1.327,
-     "imgShare": 0.0,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
+     "titleFont": "Poppins",
+     "titleStyle": "Regular"
     },
     {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 0,
-     "nShape": 49,
-     "title": 0.104,
-     "body": 0.016,
-     "nSizes": 6,
-     "step": 1.253,
-     "imgShare": 0,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 1,
-     "nShape": 54,
-     "title": 0.138,
-     "body": 0.014,
-     "nSizes": 6,
-     "step": 1.327,
-     "imgShare": 0.0,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 0,
-     "nShape": 49,
-     "title": 0.104,
-     "body": 0.016,
-     "nSizes": 6,
-     "step": 1.253,
-     "imgShare": 0,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 1,
-     "nShape": 54,
-     "title": 0.138,
-     "body": 0.014,
-     "nSizes": 6,
-     "step": 1.327,
-     "imgShare": 0.0,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 13,
-     "nImage": 0,
-     "nShape": 49,
-     "title": 0.104,
-     "body": 0.016,
-     "nSizes": 6,
-     "step": 1.253,
-     "imgShare": 0,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 19,
+     "aspect": 0.469,
+     "w": 1440,
+     "h": 3070,
+     "nText": 61,
      "nImage": 3,
-     "nShape": 61,
-     "title": 0.138,
-     "body": 0.016,
-     "nSizes": 7,
-     "step": 1.492,
-     "imgShare": 1.097,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 17,
-     "nImage": 1,
-     "nShape": 102,
-     "title": 0.086,
-     "body": 0.019,
-     "nSizes": 7,
-     "step": 1.218,
-     "imgShare": 1,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 19,
-     "nImage": 3,
-     "nShape": 60,
-     "title": 0.138,
-     "body": 0.016,
-     "nSizes": 7,
-     "step": 1.492,
-     "imgShare": 1.097,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 17,
-     "nImage": 1,
-     "nShape": 102,
-     "title": 0.086,
-     "body": 0.019,
-     "nSizes": 7,
-     "step": 1.218,
-     "imgShare": 1,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 19,
-     "nImage": 3,
-     "nShape": 60,
-     "title": 0.138,
-     "body": 0.016,
-     "nSizes": 7,
-     "step": 1.492,
-     "imgShare": 1.097,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    },
-    {
-     "aspect": 1.294,
-     "w": 3300,
-     "h": 2550,
-     "nText": 17,
-     "nImage": 1,
-     "nShape": 102,
-     "title": 0.086,
-     "body": 0.019,
-     "nSizes": 7,
-     "step": 1.218,
-     "imgShare": 1,
-     "margin": null,
-     "fonts": [],
-     "titleFont": null,
-     "titleStyle": null
-    }
-   ]
-  },
-  "invite-05": {
-   "name": "Wedding Invitation (Community)",
-   "frames": [
-    {
-     "aspect": 0.564,
-     "w": 828,
-     "h": 1469,
-     "nText": 16,
-     "nImage": 0,
-     "nShape": 0,
+     "nShape": 35,
      "title": 0.016,
-     "body": 0.016,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0,
-     "margin": 0.039,
+     "body": 0.005,
+     "nSizes": 7,
+     "step": 1.292,
+     "imgShare": 0.105,
+     "margin": 0.009,
      "fonts": [
-      "Lato"
+      "Poppins"
      ],
-     "titleFont": "Lato",
-     "titleStyle": "Regular"
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
     },
     {
-     "aspect": 1.908,
-     "w": 1679,
-     "h": 880,
+     "aspect": 0.802,
+     "w": 1440,
+     "h": 1796,
      "nText": 45,
-     "nImage": 0,
-     "nShape": 0,
-     "title": 0.069,
-     "body": 0.028,
-     "nSizes": 9,
-     "step": 1.254,
-     "imgShare": 0,
-     "margin": 0.045,
+     "nImage": 4,
+     "nShape": 22,
+     "title": 0.027,
+     "body": 0.009,
+     "nSizes": 8,
+     "step": 1.182,
+     "imgShare": 0.183,
+     "margin": 0.016,
      "fonts": [
-      "Comfortaa"
+      "Poppins"
      ],
-     "titleFont": "Comfortaa",
-     "titleStyle": "Light"
+     "titleFont": "Poppins",
+     "titleStyle": "Medium"
     }
    ]
   },
-  "flyer-05": {
-   "name": "Minimalist Design Brochure (Community)",
+  "ui-47": {
+   "name": "Travel Website Landing Page (Community)",
    "frames": [
+    {
+     "aspect": 0.302,
+     "w": 1440,
+     "h": 4774,
+     "nText": 45,
+     "nImage": 6,
+     "nShape": 69,
+     "title": 0.01,
+     "body": 0.004,
+     "nSizes": 6,
+     "step": 1.286,
+     "imgShare": 0.011,
+     "margin": null,
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
+    },
     {
      "aspect": 2.0,
      "w": 1920,
      "h": 960,
-     "nText": 3,
-     "nImage": 1,
-     "nShape": 2,
-     "title": 0.067,
-     "body": 0.025,
-     "nSizes": 3,
-     "step": 2.075,
-     "imgShare": 0.534,
+     "nText": 45,
+     "nImage": 6,
+     "nShape": 69,
+     "title": 0.026,
+     "body": 0.011,
+     "nSizes": 8,
+     "step": 1.13,
+     "imgShare": 0.01,
      "margin": null,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "SemiBold"
+     "fonts": [],
+     "titleFont": null,
+     "titleStyle": null
     },
     {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.053,
-     "body": 0.053,
-     "nSizes": 2,
-     "step": 2.524,
-     "imgShare": 0.497,
-     "margin": 0.055,
-     "fonts": [
-      "Inter",
-      "Poppins"
-     ],
-     "titleFont": "Inter",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
-     "nImage": 1,
-     "nShape": 2,
-     "title": 0.053,
-     "body": 0.047,
-     "nSizes": 3,
-     "step": 1.683,
-     "imgShare": 0.676,
-     "margin": 0.017,
-     "fonts": [
-      "Poppins",
-      "Satisfy"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "SemiBold"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 1,
-     "nImage": 1,
-     "nShape": 0,
-     "title": 0.047,
-     "body": 0.047,
-     "nSizes": 1,
-     "step": null,
-     "imgShare": 0.762,
-     "margin": 0.017,
-     "fonts": [
-      "Satisfy"
-     ],
-     "titleFont": "Satisfy",
-     "titleStyle": "Regular"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 8,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.037,
-     "body": 0.029,
-     "nSizes": 2,
-     "step": 1.762,
-     "imgShare": 0.42,
-     "margin": 0.0,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "Regular"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
-     "nImage": 1,
-     "nShape": 0,
-     "title": 0.037,
-     "body": 0.021,
-     "nSizes": 2,
-     "step": 1.762,
-     "imgShare": 0.42,
-     "margin": 0.034,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
-     "nImage": 2,
-     "nShape": 1,
-     "title": 0.037,
-     "body": 0.021,
-     "nSizes": 2,
-     "step": 1.762,
-     "imgShare": 0.365,
-     "margin": 0.017,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 9,
-     "nImage": 3,
-     "nShape": 0,
-     "title": 0.053,
-     "body": 0.026,
-     "nSizes": 3,
-     "step": 1.832,
-     "imgShare": 0.199,
-     "margin": 0.034,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
-     "nImage": 2,
-     "nShape": 1,
-     "title": 0.037,
-     "body": 0.021,
-     "nSizes": 2,
-     "step": 1.762,
-     "imgShare": 0.403,
-     "margin": 0.017,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
-     "nImage": 2,
-     "nShape": 0,
-     "title": 0.053,
-     "body": 0.021,
-     "nSizes": 2,
-     "step": 2.524,
-     "imgShare": 0.462,
-     "margin": 0.0,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 3,
+     "aspect": 0.823,
+     "w": 1600,
+     "h": 1944,
+     "nText": 13,
      "nImage": 0,
-     "nShape": 2,
-     "title": 0.053,
-     "body": 0.021,
-     "nSizes": 2,
-     "step": 2.524,
+     "nShape": 107,
+     "title": 0.051,
+     "body": 0.017,
+     "nSizes": 5,
+     "step": 1.499,
      "imgShare": 0,
-     "margin": 0.0,
+     "margin": 0.002,
      "fonts": [
-      "Poppins"
+      "Plus Jakarta Sans"
      ],
-     "titleFont": "Poppins",
-     "titleStyle": "Medium"
-    },
-    {
-     "aspect": 1.566,
-     "w": 595,
-     "h": 380,
-     "nText": 2,
-     "nImage": 1,
-     "nShape": 1,
-     "title": 0.053,
-     "body": 0.037,
-     "nSizes": 2,
-     "step": 2.524,
-     "imgShare": 0.5,
-     "margin": 0.034,
-     "fonts": [
-      "Poppins"
-     ],
-     "titleFont": "Poppins",
-     "titleStyle": "SemiBold"
+     "titleFont": "Plus Jakarta Sans",
+     "titleStyle": "ExtraBold"
     }
    ]
   }
