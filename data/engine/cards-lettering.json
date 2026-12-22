@@ -2,12 +2,13 @@
  "_설명": "글자 템플릿 카드. 글 자리는 그릴 때 remix.assign이 크기로 나눔(제목 · 부제 · 정보 · 낱말). fitsTopics는 data/remix/topics100.txt 주제 이름.",
  "skipped": {
   "no-fits": 12,
-  "photo": 47
+  "photo": 0
  },
  "cards": [
   {
    "id": "lt-t100",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -32,6 +33,7 @@
   {
    "id": "lt-t101",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -55,6 +57,7 @@
   {
    "id": "lt-t102",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -78,6 +81,7 @@
   {
    "id": "lt-t103",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 8,
    "fixedText": true,
@@ -101,6 +105,7 @@
   {
    "id": "lt-t104",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -124,6 +129,7 @@
   {
    "id": "lt-t105",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": true,
@@ -147,6 +153,7 @@
   {
    "id": "lt-t106",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -170,6 +177,7 @@
   {
    "id": "lt-t107",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -193,6 +201,7 @@
   {
    "id": "lt-t108",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -216,6 +225,7 @@
   {
    "id": "lt-t109",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -240,6 +250,7 @@
   {
    "id": "lt-t110",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -263,8 +274,30 @@
    "titleText": "밤"
   },
   {
+   "id": "lt-t111",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 7,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t111",
+   "doc": "data/layers/lettering/t111.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "반복 글자 기둥 + 가운데 본문",
+   "titleText": "건"
+  },
+  {
    "id": "lt-t112",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -288,6 +321,7 @@
   {
    "id": "lt-t113",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -311,6 +345,7 @@
   {
    "id": "lt-t114",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -337,6 +372,7 @@
   {
    "id": "lt-t115",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -360,6 +396,7 @@
   {
    "id": "lt-t116",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -383,6 +420,7 @@
   {
    "id": "lt-t117",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -408,6 +446,7 @@
   {
    "id": "lt-t118",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -431,6 +470,7 @@
   {
    "id": "lt-t119",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -454,6 +494,7 @@
   {
    "id": "lt-t11en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -480,6 +521,7 @@
   {
    "id": "lt-t11ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -506,6 +548,7 @@
   {
    "id": "lt-t11v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -532,6 +575,7 @@
   {
    "id": "lt-t120",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -557,6 +601,7 @@
   {
    "id": "lt-t121",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": true,
@@ -582,6 +627,7 @@
   {
    "id": "lt-t122",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": false,
@@ -606,6 +652,7 @@
   {
    "id": "lt-t123",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -631,6 +678,7 @@
   {
    "id": "lt-t124",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -657,6 +705,7 @@
   {
    "id": "lt-t125",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -680,6 +729,7 @@
   {
    "id": "lt-t126",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -703,6 +753,7 @@
   {
    "id": "lt-t127",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 10,
    "fixedText": false,
@@ -726,6 +777,7 @@
   {
    "id": "lt-t128",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 6,
    "fixedText": false,
@@ -749,6 +801,7 @@
   {
    "id": "lt-t129",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -774,6 +827,7 @@
   {
    "id": "lt-t12en",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 26,
    "fixedText": false,
@@ -798,6 +852,7 @@
   {
    "id": "lt-t12ko",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 26,
    "fixedText": false,
@@ -822,6 +877,7 @@
   {
    "id": "lt-t12v",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 26,
    "fixedText": false,
@@ -846,6 +902,7 @@
   {
    "id": "lt-t130",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 0,
    "fixedText": true,
@@ -871,6 +928,7 @@
   {
    "id": "lt-t131",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -896,6 +954,7 @@
   {
    "id": "lt-t132",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -921,6 +980,7 @@
   {
    "id": "lt-t133",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -944,6 +1004,7 @@
   {
    "id": "lt-t134",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -967,6 +1028,7 @@
   {
    "id": "lt-t135",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -990,6 +1052,7 @@
   {
    "id": "lt-t136",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -1013,6 +1076,7 @@
   {
    "id": "lt-t137",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -1036,6 +1100,7 @@
   {
    "id": "lt-t138",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 7,
    "fixedText": false,
@@ -1061,6 +1126,7 @@
   {
    "id": "lt-t139",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 7,
    "fixedText": false,
@@ -1083,6 +1149,7 @@
   {
    "id": "lt-t13en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -1110,6 +1177,7 @@
   {
    "id": "lt-t13ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -1137,6 +1205,7 @@
   {
    "id": "lt-t13v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -1164,6 +1233,7 @@
   {
    "id": "lt-t140",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 10,
    "fixedText": false,
@@ -1187,6 +1257,7 @@
   {
    "id": "lt-t141",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -1210,6 +1281,7 @@
   {
    "id": "lt-t142",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -1233,6 +1305,7 @@
   {
    "id": "lt-t143",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 7,
    "fixedText": false,
@@ -1258,6 +1331,7 @@
   {
    "id": "lt-t144",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -1281,6 +1355,7 @@
   {
    "id": "lt-t145",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 10,
    "fixedText": false,
@@ -1304,6 +1379,7 @@
   {
    "id": "lt-t146",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 15,
    "fixedText": false,
@@ -1326,6 +1402,7 @@
   {
    "id": "lt-t147",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 8,
    "fixedText": false,
@@ -1349,6 +1426,7 @@
   {
    "id": "lt-t148",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": true,
@@ -1372,6 +1450,7 @@
   {
    "id": "lt-t149",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 10,
    "fixedText": false,
@@ -1397,6 +1476,7 @@
   {
    "id": "lt-t14en",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 13,
    "fixedText": true,
@@ -1423,6 +1503,7 @@
   {
    "id": "lt-t14ko",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 13,
    "fixedText": true,
@@ -1449,6 +1530,7 @@
   {
    "id": "lt-t14v",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 13,
    "fixedText": true,
@@ -1475,6 +1557,7 @@
   {
    "id": "lt-t150",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": true,
@@ -1498,6 +1581,7 @@
   {
    "id": "lt-t151",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 7,
    "fixedText": false,
@@ -1521,6 +1605,7 @@
   {
    "id": "lt-t152",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 28,
    "fixedText": true,
@@ -1544,6 +1629,7 @@
   {
    "id": "lt-t153",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": false,
@@ -1569,6 +1655,7 @@
   {
    "id": "lt-t154",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 8,
    "fixedText": true,
@@ -1594,6 +1681,7 @@
   {
    "id": "lt-t155",
    "kind": "poster",
+   "photo": false,
    "use": "certificate",
    "infoSlots": 3,
    "fixedText": false,
@@ -1617,6 +1705,7 @@
   {
    "id": "lt-t156",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -1640,6 +1729,7 @@
   {
    "id": "lt-t157",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -1665,6 +1755,7 @@
   {
    "id": "lt-t158",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": false,
@@ -1688,6 +1779,7 @@
   {
    "id": "lt-t159",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -1711,6 +1803,7 @@
   {
    "id": "lt-t15a",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -1735,6 +1828,7 @@
   {
    "id": "lt-t15b",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -1759,6 +1853,7 @@
   {
    "id": "lt-t15v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -1783,6 +1878,7 @@
   {
    "id": "lt-t160",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 12,
    "fixedText": false,
@@ -1806,6 +1902,7 @@
   {
    "id": "lt-t161",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -1831,6 +1928,7 @@
   {
    "id": "lt-t162",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -1854,6 +1952,7 @@
   {
    "id": "lt-t163",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": true,
@@ -1879,6 +1978,7 @@
   {
    "id": "lt-t164",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 9,
    "fixedText": false,
@@ -1904,6 +2004,7 @@
   {
    "id": "lt-t165",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": true,
@@ -1927,6 +2028,7 @@
   {
    "id": "lt-t166",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -1950,6 +2052,7 @@
   {
    "id": "lt-t167",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -1975,6 +2078,7 @@
   {
    "id": "lt-t168",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -1998,6 +2102,7 @@
   {
    "id": "lt-t169",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 15,
    "fixedText": true,
@@ -2021,6 +2126,7 @@
   {
    "id": "lt-t16en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -2045,6 +2151,7 @@
   {
    "id": "lt-t16ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -2069,6 +2176,7 @@
   {
    "id": "lt-t16v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -2093,6 +2201,7 @@
   {
    "id": "lt-t170",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": false,
@@ -2116,6 +2225,7 @@
   {
    "id": "lt-t171",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -2141,6 +2251,7 @@
   {
    "id": "lt-t172",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -2164,6 +2275,7 @@
   {
    "id": "lt-t173",
    "kind": "poster",
+   "photo": false,
    "use": "feed",
    "infoSlots": 3,
    "fixedText": false,
@@ -2187,6 +2299,7 @@
   {
    "id": "lt-t174",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -2211,6 +2324,7 @@
   {
    "id": "lt-t175",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 13,
    "fixedText": false,
@@ -2235,6 +2349,7 @@
   {
    "id": "lt-t176",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 0,
    "fixedText": false,
@@ -2258,6 +2373,7 @@
   {
    "id": "lt-t177",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": false,
@@ -2281,6 +2397,7 @@
   {
    "id": "lt-t178",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -2305,6 +2422,7 @@
   {
    "id": "lt-t179",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -2330,6 +2448,7 @@
   {
    "id": "lt-t180",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": false,
@@ -2355,6 +2474,7 @@
   {
    "id": "lt-t181",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -2378,6 +2498,7 @@
   {
    "id": "lt-t182",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -2403,6 +2524,7 @@
   {
    "id": "lt-t183",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 6,
    "fixedText": false,
@@ -2426,6 +2548,7 @@
   {
    "id": "lt-t184",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 5,
    "fixedText": false,
@@ -2447,8 +2570,116 @@
    "titleText": "글꼴"
   },
   {
+   "id": "lt-t185",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t185",
+   "doc": "data/layers/lettering/t185.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "형광 바탕 + 거대 기울인 제목 + 하늘 뺀 콘크리트 계단",
+   "titleText": "야간"
+  },
+  {
+   "id": "lt-t186",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t186",
+   "doc": "data/layers/lettering/t186.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "classic"
+   ],
+   "name": "긴 세리프 줄 사이 사진 칸",
+   "titleText": "등나무"
+  },
+  {
+   "id": "lt-t187",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": true,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t187",
+   "doc": "data/layers/lettering/t187.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "필름 사진 + 세로 거대 글자",
+   "titleText": "느린"
+  },
+  {
+   "id": "lt-t188",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t188",
+   "doc": "data/layers/lettering/t188.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "산 뒤로 들어간 제목",
+   "titleText": "더 높이"
+  },
+  {
+   "id": "lt-t189",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t189",
+   "doc": "data/layers/lettering/t189.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "두 색 UFO 레트로 콜라주",
+   "titleText": "해질녘의"
+  },
+  {
    "id": "lt-t18en",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 33,
    "fixedText": false,
@@ -2473,6 +2704,7 @@
   {
    "id": "lt-t18ko",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 33,
    "fixedText": false,
@@ -2497,6 +2729,7 @@
   {
    "id": "lt-t18v",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 33,
    "fixedText": false,
@@ -2519,8 +2752,227 @@
    "titleText": "TACO TUESDAY"
   },
   {
+   "id": "lt-t190",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t190",
+   "doc": "data/layers/lettering/t190.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "레코드 라벨 둘레 글자",
+   "titleText": "A면"
+  },
+  {
+   "id": "lt-t191",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t191",
+   "doc": "data/layers/lettering/t191.json",
+   "level": "flat",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "y2k"
+   ],
+   "name": "금 간 벽 + 크롬 글자 + 형광 빛",
+   "titleText": "세일"
+  },
+  {
+   "id": "lt-t192",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t192",
+   "doc": "data/layers/lettering/t192.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [],
+   "styles": [
+    "y2k"
+   ],
+   "name": "크롬 물결 틀 + 빛 고리 안 글자",
+   "titleText": "2027"
+  },
+  {
+   "id": "lt-t193",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t193",
+   "doc": "data/layers/lettering/t193.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "눈 덮인 신문 띠 + 굵은 제호",
+   "titleText": "겨울"
+  },
+  {
+   "id": "lt-t194",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t194",
+   "doc": "data/layers/lettering/t194.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "흑백 눈·무용수 콜라주 + 빨간 면",
+   "titleText": "몸으로"
+  },
+  {
+   "id": "lt-t195",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t195",
+   "doc": "data/layers/lettering/t195.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "y2k"
+   ],
+   "name": "손에 든 컵 뒤 부푼 글자",
+   "titleText": "딸기"
+  },
+  {
+   "id": "lt-t196",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 5,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t196",
+   "doc": "data/layers/lettering/t196.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "원근 방 벽에 글자 + 가운데 두 사람",
+   "titleText": "1"
+  },
+  {
+   "id": "lt-t197",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t197",
+   "doc": "data/layers/lettering/t197.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "brutal"
+   ],
+   "name": "찢은 종이로 나눈 흑백 점프 + 파란 인물",
+   "titleText": "틈새빛"
+  },
+  {
+   "id": "lt-t198",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t198",
+   "doc": "data/layers/lettering/t198.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "흑백 판화 그림 + 굵은 손글씨 광고",
+   "titleText": "페이로"
+  },
+  {
+   "id": "lt-t199",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t199",
+   "doc": "data/layers/lettering/t199.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "비단 봉투 뉴스레터",
+   "titleText": "벨벳 편지"
+  },
+  {
    "id": "lt-t19en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 22,
    "fixedText": false,
@@ -2545,6 +2997,7 @@
   {
    "id": "lt-t19ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 22,
    "fixedText": false,
@@ -2569,6 +3022,7 @@
   {
    "id": "lt-t19v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 20,
    "fixedText": false,
@@ -2591,8 +3045,228 @@
    "titleText": "ROCKY"
   },
   {
+   "id": "lt-t200",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t200",
+   "doc": "data/layers/lettering/t200.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "vapor"
+   ],
+   "name": "노을 물 위 병 + 세일",
+   "titleText": "반짝"
+  },
+  {
+   "id": "lt-t201",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t201",
+   "doc": "data/layers/lettering/t201.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "빨간 연말 소품 + 굵은 글자 + 손글씨",
+   "titleText": "메리"
+  },
+  {
+   "id": "lt-t202",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 1,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t202",
+   "doc": "data/layers/lettering/t202.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "귤 장식 + 좁고 긴 제목",
+   "titleText": "작은"
+  },
+  {
+   "id": "lt-t203",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t203",
+   "doc": "data/layers/lettering/t203.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "털 카세트 + 제목",
+   "titleText": "포근한 테이프"
+  },
+  {
+   "id": "lt-t204",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t204",
+   "doc": "data/layers/lettering/t204.json",
+   "level": "half",
+   "lang": "en",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "얼음 조각 + 새해 큰 글자",
+   "titleText": "2027"
+  },
+  {
+   "id": "lt-t205",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t205",
+   "doc": "data/layers/lettering/t205.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "acid",
+    "y2k"
+   ],
+   "name": "애시드 분홍 + 별 모양 팝아트 입(-b: 원본 구성처럼 꽉 찬 길쭉한 제목 + 연기 바탕 + 부푼 크롬 별)",
+   "titleText": "멈추지 말고"
+  },
+  {
+   "id": "lt-t206",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t206",
+   "doc": "data/layers/lettering/t206.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "장난감 로봇 + 속 빈 글자 벽",
+   "titleText": "삐빅 뿌뽀"
+  },
+  {
+   "id": "lt-t207",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t207",
+   "doc": "data/layers/lettering/t207.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "스피커 우퍼를 도는 글자",
+   "titleText": "큰 소리 방"
+  },
+  {
+   "id": "lt-t208",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t208",
+   "doc": "data/layers/lettering/t208.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "classic"
+   ],
+   "name": "붓 띠 위 거리 인물 + 기운 손글씨",
+   "titleText": "쉬는 날"
+  },
+  {
+   "id": "lt-t209",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 8,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t209",
+   "doc": "data/layers/lettering/t209.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "classic"
+   ],
+   "name": "잡지 표지: 큰 세리프 제목 앞 모델",
+   "titleText": "모드"
+  },
+  {
    "id": "lt-t20en",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 17,
    "fixedText": false,
@@ -2617,6 +3291,7 @@
   {
    "id": "lt-t20ko",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 17,
    "fixedText": false,
@@ -2641,6 +3316,7 @@
   {
    "id": "lt-t20v",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 17,
    "fixedText": false,
@@ -2663,8 +3339,229 @@
    "titleText": "S"
   },
   {
+   "id": "lt-t210",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t210",
+   "doc": "data/layers/lettering/t210.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "하늘 덩크 + 인물 뒤 큰 글자",
+   "titleText": "날아"
+  },
+  {
+   "id": "lt-t211",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t211",
+   "doc": "data/layers/lettering/t211.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "노랑 바탕 찻주전자 + 둥근 배지",
+   "titleText": "느린 차"
+  },
+  {
+   "id": "lt-t212",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t212",
+   "doc": "data/layers/lettering/t212.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "파란 두 손 사이 한 단어",
+   "titleText": "가까이"
+  },
+  {
+   "id": "lt-t213",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t213",
+   "doc": "data/layers/lettering/t213.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "흑백 인물 + 종이테이프 글 + 스텐실 제목",
+   "titleText": "이름 없는"
+  },
+  {
+   "id": "lt-t214",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t214",
+   "doc": "data/layers/lettering/t214.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "y2k"
+   ],
+   "name": "크롬 캔 + 물결 제목",
+   "titleText": "피즈웨이브"
+  },
+  {
+   "id": "lt-t215",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t215",
+   "doc": "data/layers/lettering/t215.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "acid",
+    "y2k"
+   ],
+   "name": "사이키델릭 바탕 + 검은 원 속 녹는 크롬 얼굴",
+   "titleText": "녹는 꿈"
+  },
+  {
+   "id": "lt-t216",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t216",
+   "doc": "data/layers/lettering/t216.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "레코드 꺼내는 손 + 둥근 굵은 제목",
+   "titleText": "B면"
+  },
+  {
+   "id": "lt-t217",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t217",
+   "doc": "data/layers/lettering/t217.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "neon",
+    "pixel"
+   ],
+   "name": "아케이드 도시 + 네온 픽셀 제목",
+   "titleText": "게임의"
+  },
+  {
+   "id": "lt-t218",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t218",
+   "doc": "data/layers/lettering/t218.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "검은 고무에 눌러 찍은 글자",
+   "titleText": "날것"
+  },
+  {
+   "id": "lt-t219",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t219",
+   "doc": "data/layers/lettering/t219.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "y2k"
+   ],
+   "name": "사탕 테두리 + 부푼 제목",
+   "titleText": "사탕"
+  },
+  {
    "id": "lt-t21en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 16,
    "fixedText": false,
@@ -2692,6 +3589,7 @@
   {
    "id": "lt-t21ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 16,
    "fixedText": false,
@@ -2719,6 +3617,7 @@
   {
    "id": "lt-t21v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 16,
    "fixedText": false,
@@ -2744,8 +3643,225 @@
    "titleText": "Happy Day"
   },
   {
+   "id": "lt-t220",
+   "kind": "poster",
+   "photo": true,
+   "use": "feed",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t220",
+   "doc": "data/layers/lettering/t220.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "빈 잡지 펼침면 목업",
+   "titleText": "천천히"
+  },
+  {
+   "id": "lt-t221",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t221",
+   "doc": "data/layers/lettering/t221.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "슬라임 + 흘러내리는 제목",
+   "titleText": "끈적"
+  },
+  {
+   "id": "lt-t222",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t222",
+   "doc": "data/layers/lettering/t222.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "흑백 망점 구슬 + 주황 점",
+   "titleText": "부드러운 물질"
+  },
+  {
+   "id": "lt-t223",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 4,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t223",
+   "doc": "data/layers/lettering/t223.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "classic"
+   ],
+   "name": "비단 + 금빛 세리프",
+   "titleText": "오렐"
+  },
+  {
+   "id": "lt-t224",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t224",
+   "doc": "data/layers/lettering/t224.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "눈밭 사람 + 얇은 큰 글자",
+   "titleText": "고요"
+  },
+  {
+   "id": "lt-t225",
+   "kind": "poster",
+   "photo": true,
+   "use": "feed",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t225",
+   "doc": "data/layers/lettering/t225.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "티셔츠 목업 + 해골 그림",
+   "titleText": "나쁜 징조 클럽"
+  },
+  {
+   "id": "lt-t226",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 6,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t226",
+   "doc": "data/layers/lettering/t226.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "분홍 사막 라인업",
+   "titleText": "모래언덕 너머"
+  },
+  {
+   "id": "lt-t227",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t227",
+   "doc": "data/layers/lettering/t227.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "brutal"
+   ],
+   "name": "찢어진 틈 사이 판화 눈",
+   "titleText": "자세히 보기"
+  },
+  {
+   "id": "lt-t228",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 2,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t228",
+   "doc": "data/layers/lettering/t228.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "빈 금 액자 속 제목",
+   "titleText": "빈"
+  },
+  {
+   "id": "lt-t229",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t229",
+   "doc": "data/layers/lettering/t229.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [
+    "neon"
+   ],
+   "name": "빛나는 양 새해 엽서",
+   "titleText": "새해 복 많이"
+  },
+  {
    "id": "lt-t22en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -2770,6 +3886,7 @@
   {
    "id": "lt-t22ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -2794,6 +3911,7 @@
   {
    "id": "lt-t22v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -2816,8 +3934,30 @@
    "titleText": "캠핑장비"
   },
   {
+   "id": "lt-t230",
+   "kind": "poster",
+   "photo": true,
+   "use": "event",
+   "infoSlots": 3,
+   "fixedText": false,
+   "size": {
+    "w": 1200,
+    "h": 1600
+   },
+   "engine": "py-lettering",
+   "tpl": "t230",
+   "doc": "data/layers/lettering/t230.json",
+   "level": "half",
+   "lang": "ko",
+   "fitsTopics": [],
+   "styles": [],
+   "name": "수놓은 하트 패치 + 바느질 글자",
+   "titleText": "한 땀 한 땀"
+  },
+  {
    "id": "lt-t23en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -2844,6 +3984,7 @@
   {
    "id": "lt-t23ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -2870,6 +4011,7 @@
   {
    "id": "lt-t23v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": false,
@@ -2896,6 +4038,7 @@
   {
    "id": "lt-t24en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 7,
    "fixedText": false,
@@ -2920,6 +4063,7 @@
   {
    "id": "lt-t24ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 8,
    "fixedText": false,
@@ -2944,6 +4088,7 @@
   {
    "id": "lt-t24v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 7,
    "fixedText": false,
@@ -2968,6 +4113,7 @@
   {
    "id": "lt-t25en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -2994,6 +4140,7 @@
   {
    "id": "lt-t25ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -3020,6 +4167,7 @@
   {
    "id": "lt-t25v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -3046,6 +4194,7 @@
   {
    "id": "lt-t26en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 4,
    "fixedText": true,
@@ -3070,6 +4219,7 @@
   {
    "id": "lt-t26ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -3094,6 +4244,7 @@
   {
    "id": "lt-t26v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": true,
@@ -3118,6 +4269,7 @@
   {
    "id": "lt-t39",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 12,
    "fixedText": true,
@@ -3144,6 +4296,7 @@
   {
    "id": "lt-t40",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": true,
@@ -3168,6 +4321,7 @@
   {
    "id": "lt-t41",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 20,
    "fixedText": false,
@@ -3192,6 +4346,7 @@
   {
    "id": "lt-t42",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -3218,6 +4373,7 @@
   {
    "id": "lt-t43",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -3241,6 +4397,7 @@
   {
    "id": "lt-t44",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 5,
    "fixedText": true,
@@ -3264,6 +4421,7 @@
   {
    "id": "lt-t45",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 15,
    "fixedText": false,
@@ -3288,6 +4446,7 @@
   {
    "id": "lt-t46",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 10,
    "fixedText": false,
@@ -3312,6 +4471,7 @@
   {
    "id": "lt-t47",
    "kind": "poster",
+   "photo": false,
    "use": "menu",
    "infoSlots": 4,
    "fixedText": false,
@@ -3335,6 +4495,7 @@
   {
    "id": "lt-t48",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 9,
    "fixedText": false,
@@ -3358,6 +4519,7 @@
   {
    "id": "lt-t51",
    "kind": "poster",
+   "photo": false,
    "use": "calendar",
    "infoSlots": 39,
    "fixedText": false,
@@ -3381,6 +4543,7 @@
   {
    "id": "lt-t52",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 12,
    "fixedText": false,
@@ -3405,6 +4568,7 @@
   {
    "id": "lt-t53",
    "kind": "poster",
+   "photo": false,
    "use": "quote",
    "infoSlots": 3,
    "fixedText": false,
@@ -3429,6 +4593,7 @@
   {
    "id": "lt-t54",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 6,
    "fixedText": false,
@@ -3452,6 +4617,7 @@
   {
    "id": "lt-t55",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 34,
    "fixedText": true,
@@ -3478,6 +4644,7 @@
   {
    "id": "lt-t56",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -3504,6 +4671,7 @@
   {
    "id": "lt-t57",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 15,
    "fixedText": false,
@@ -3528,6 +4696,7 @@
   {
    "id": "lt-t58",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -3551,6 +4720,7 @@
   {
    "id": "lt-t59",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -3574,6 +4744,7 @@
   {
    "id": "lt-t60",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -3600,6 +4771,7 @@
   {
    "id": "lt-t61",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -3624,6 +4796,7 @@
   {
    "id": "lt-t62",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 13,
    "fixedText": false,
@@ -3647,6 +4820,7 @@
   {
    "id": "lt-t63",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -3670,6 +4844,7 @@
   {
    "id": "lt-t64",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -3695,6 +4870,7 @@
   {
    "id": "lt-t65",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -3721,6 +4897,7 @@
   {
    "id": "lt-t66",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -3744,6 +4921,7 @@
   {
    "id": "lt-t67",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -3770,6 +4948,7 @@
   {
    "id": "lt-t68",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -3795,6 +4974,7 @@
   {
    "id": "lt-t6en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 6,
    "fixedText": false,
@@ -3819,6 +4999,7 @@
   {
    "id": "lt-t6ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 6,
    "fixedText": false,
@@ -3843,6 +5024,7 @@
   {
    "id": "lt-t6v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 6,
    "fixedText": false,
@@ -3867,6 +5049,7 @@
   {
    "id": "lt-t72",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -3892,6 +5075,7 @@
   {
    "id": "lt-t73",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 11,
    "fixedText": false,
@@ -3914,6 +5098,7 @@
   {
    "id": "lt-t74",
    "kind": "poster",
+   "photo": false,
    "use": "menu",
    "infoSlots": 26,
    "fixedText": false,
@@ -3938,6 +5123,7 @@
   {
    "id": "lt-t75",
    "kind": "poster",
+   "photo": false,
    "use": "certificate",
    "infoSlots": 7,
    "fixedText": false,
@@ -3961,6 +5147,7 @@
   {
    "id": "lt-t77",
    "kind": "poster",
+   "photo": false,
    "use": "calendar",
    "infoSlots": 13,
    "fixedText": false,
@@ -3984,6 +5171,7 @@
   {
    "id": "lt-t79",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -4009,6 +5197,7 @@
   {
    "id": "lt-t7en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -4035,6 +5224,7 @@
   {
    "id": "lt-t7ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -4061,6 +5251,7 @@
   {
    "id": "lt-t7v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -4087,6 +5278,7 @@
   {
    "id": "lt-t80",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": true,
@@ -4111,6 +5303,7 @@
   {
    "id": "lt-t81",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -4134,6 +5327,7 @@
   {
    "id": "lt-t82",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -4157,6 +5351,7 @@
   {
    "id": "lt-t83",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 15,
    "fixedText": false,
@@ -4180,6 +5375,7 @@
   {
    "id": "lt-t84",
    "kind": "poster",
+   "photo": false,
    "use": "specimen",
    "infoSlots": 8,
    "fixedText": false,
@@ -4203,6 +5399,7 @@
   {
    "id": "lt-t85",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -4228,6 +5425,7 @@
   {
    "id": "lt-t87",
    "kind": "poster",
+   "photo": false,
    "use": "calendar",
    "infoSlots": 15,
    "fixedText": true,
@@ -4251,6 +5449,7 @@
   {
    "id": "lt-t88",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -4275,6 +5474,7 @@
   {
    "id": "lt-t89",
    "kind": "poster",
+   "photo": false,
    "use": "menu",
    "infoSlots": 14,
    "fixedText": false,
@@ -4298,6 +5498,7 @@
   {
    "id": "lt-t8en",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 9,
    "fixedText": false,
@@ -4324,6 +5525,7 @@
   {
    "id": "lt-t8ko",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 9,
    "fixedText": false,
@@ -4350,6 +5552,7 @@
   {
    "id": "lt-t8v",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 9,
    "fixedText": false,
@@ -4376,6 +5579,7 @@
   {
    "id": "lt-t90",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -4401,6 +5605,7 @@
   {
    "id": "lt-t91",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 1,
    "fixedText": false,
@@ -4424,6 +5629,7 @@
   {
    "id": "lt-t93",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -4447,6 +5653,7 @@
   {
    "id": "lt-t94",
    "kind": "poster",
+   "photo": false,
    "use": "info",
    "infoSlots": 0,
    "fixedText": false,
@@ -4470,6 +5677,7 @@
   {
    "id": "lt-t95",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 3,
    "fixedText": false,
@@ -4493,6 +5701,7 @@
   {
    "id": "lt-t96",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 0,
    "fixedText": false,
@@ -4516,6 +5725,7 @@
   {
    "id": "lt-t97",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
@@ -4541,6 +5751,7 @@
   {
    "id": "lt-t98",
    "kind": "poster",
+   "photo": false,
    "use": "calendar",
    "infoSlots": 11,
    "fixedText": false,
@@ -4564,6 +5775,7 @@
   {
    "id": "lt-t99",
    "kind": "poster",
+   "photo": false,
    "use": "event",
    "infoSlots": 2,
    "fixedText": false,
