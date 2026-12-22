@@ -6,7 +6,7 @@
 준비:
   1) 대표님 Figma 계정으로 커뮤니티 파일을 "Figma에서 열기"(내 초안으로 복사) → 주소창의 파일 키
      (https://www.figma.com/design/<파일키>/...)를 workspace/figma/pilot-keys.json 에 {"menu-02": "<파일키>", ...}로 적는다.
-  2) Figma 개인 접근 토큰(읽기 전용: file_content:read)을 data/keys.json 의 "figma" 에 넣는다.
+  2) Figma 개인 접근 토큰(읽기 전용: file_content:read)을 저장소 맨 위 keys.json 의 "figma" 에 넣는다(사진 열쇠와 같은 파일).
      토큰은 출력하지 않고, 커밋하지 않는다(CLAUDE.md · keys.json 규칙).
      커뮤니티 파일 번호로 바로 읽히는지는 확인 필요 — 안 되면 위 1)의 복사본 키를 쓴다.
 
@@ -24,9 +24,9 @@ API = 'https://api.figma.com/v1'
 
 
 def token():
-    k = json.load(open(os.path.join(ROOT, 'data/keys.json')))
+    k = json.load(open(os.path.join(ROOT, 'keys.json')))
     t = k.get('figma') or k.get('FIGMA_TOKEN')
-    if not t: sys.exit('data/keys.json 에 "figma" 토큰이 없습니다')
+    if not t: sys.exit('keys.json(저장소 맨 위)에 "figma" 토큰이 없습니다')
     return t
 
 
