@@ -16,8 +16,8 @@ const rdiaPoly = (k = .18, n = 14) => { const pts = [], h = .5, r = k; // 한 �
 const diaPhoto = (src, size, extra = '') => { const D = Math.round(size * 1.414), m = -Math.round((D - size) / 2), C = rdiaPoly();
   return `<div style="width:${D}px;height:${D}px;margin:${m}px;${extra}"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 20px 30px rgba(0,0,0,.15))"></div><div style="position:absolute;inset:18px;overflow:hidden;${C}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div></div>`; };
 // 중심 · 반대각선 길이로 놓는 둥근 마름모 사진(흰 테 bw). img = [left, top, w, h] 를 주면 보이는 부분에만 사진을 맞춤(마름모가 판 밖으로 나갈 때)
-const diaAt = (src, cx, cy, R, bw = 14, img) => { const D = 2 * R, C = rdiaPoly(); const im = img ? `position:absolute;left:${img[0]}px;top:${img[1]}px;width:${img[2]}px;height:${img[3]}px` : 'width:100%;height:100%';
-  return `<div style="position:absolute;left:${cx - R}px;top:${cy - R}px;width:${D}px;height:${D}px"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 16px 26px rgba(0,0,0,.13))"></div><div style="position:absolute;inset:${bw}px;overflow:hidden;${C}"><img src="file://${src}" style="${im};object-fit:cover"></div></div>`; };
+const diaAt = (src, cx, cy, R, bw = 14, img, veil = '') => { const D = 2 * R, C = rdiaPoly(); const im = img ? `position:absolute;left:${img[0]}px;top:${img[1]}px;width:${img[2]}px;height:${img[3]}px` : 'width:100%;height:100%';
+  return `<div style="position:absolute;left:${cx - R}px;top:${cy - R}px;width:${D}px;height:${D}px"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 16px 26px rgba(0,0,0,.13))"></div><div style="position:absolute;inset:${bw}px;overflow:hidden;${C}"><img src="file://${src}" style="${im};object-fit:cover${veil ? ';filter:blur(2.5px) saturate(.75) contrast(.85) brightness(1.06)' : ''}">${veil ? `<div style="position:absolute;inset:0;background:${veil}"></div>` : ''}</div></div>`; };
 const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 
 // 판 + 왼쪽 띠 + 귀퉁이 삼각형
@@ -50,9 +50,9 @@ const PAGES = {
     <h1 style="position:absolute;left:112px;top:400px;font:400 112px/1.22 '${t.head}';color:${t.ink}">${esc(p.t1)}<br><span style="color:${t.dark}">${esc(p.t2)}</span></h1>
     <div style="position:absolute;left:120px;bottom:120px;display:flex;gap:30px;font:400 28px/1.5 '${t.body}';color:${t.main}"><p>${esc(p.who[0])}<br>${esc(p.who[1])}</p><p style="border-left:2px solid #ccd;padding-left:30px;color:#667">${esc(p.meta[0])}<br>${esc(p.meta[1])}</p></div>${cr(p)}`,
   contents: (t, p) => `${sheet(t)}<div style="position:absolute;left:52px;right:40px;top:40px;height:330px;background:linear-gradient(90deg,${t.pale},#fff);border-top-right-radius:28px;overflow:hidden">
-      <!-- 목차 사진(12/22 대표님 '이 부분 잡아줘'): 원본은 위가 판 밖으로 나간 둥근 마름모의 아래쪽(V자, 아래 꼭짓점 둥글게)에 흰 테, 그 뒤 오른쪽 아래에 본색 직각 세모. -->
+      <!-- 목차 사진은 흐릿하게(12/22 16:48 대표님: 쨍한 사진보다 흐려서, 배경 그림인지 사진인지 자세히 봐야 보이게 — 흐림 · 채도 낮춤 · 옅은 바탕색 막) / 목차 사진(12/22 대표님 '이 부분 잡아줘'): 원본은 위가 판 밖으로 나간 둥근 마름모의 아래쪽(V자, 아래 꼭짓점 둥글게)에 흰 테, 그 뒤 오른쪽 아래에 본색 직각 세모. -->
       <svg style="position:absolute;left:-52px;top:-40px" width="1920" height="380"><polygon points="1560,${40 + 330} 1900,${40 + 330} 1900,190" fill="${t.main}" opacity=".75"/></svg>
-      ${diaAt(p.photo, 1680 - 52, 330 - 40 - 536, 600, 13, [260, 830, 660, 340])}</div>
+      ${diaAt(p.photo, 1680 - 52, 330 - 40 - 536, 600, 13, [260, 830, 660, 340], `linear-gradient(200deg,${t.pale}55,${t.pale}aa)`)}</div>
     <h2 style="position:absolute;left:120px;top:120px;font:400 96px '${t.head}';color:${t.main};letter-spacing:.02em">CONTENTS</h2><p class="desc" style="left:126px;top:250px;text-align:left">${esc(p.sub)}</p>
     <div style="position:absolute;left:120px;right:110px;top:440px;bottom:110px;display:flex;gap:36px">${p.items.map((x, i) => `<div style="flex:1;background:${t.pale};padding:56px 44px">
       <p style="font:300 86px '${t.head}';color:${t.main}">${String(i + 1).padStart(2, '0')}</p><p style="font:700 44px '${t.head}';color:${t.ink};margin:26px 0 30px">${esc(x[0])}</p>
