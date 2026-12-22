@@ -1,0 +1,162 @@
+{
+ "note": "PT 합성기 짝 기록(12/22). 원본에 없던 판 × 도형 + 주제에서 고른 색 · 글꼴.",
+ "original_pairs": [
+  "folder|polaroid",
+  "sheet|diamond",
+  "slash|slant",
+  "bar|pill",
+  "glass|orb",
+  "halo|arch",
+  "bracket|chevron",
+  "pillars|ring",
+  "streak|block"
+ ],
+ "recipes": [
+  {
+   "id": "h1",
+   "frame": "glass",
+   "frameFrom": "c21",
+   "shape": "diamond",
+   "shapeFrom": "c18",
+   "topic": "동네 수영장 여름 안전 교육",
+   "why": "물 · 여름 → 유리 물결 판, 안전 단계는 또렷한 마름모",
+   "theme": {
+    "brand": "물결수영장",
+    "main": "#0f6e8c",
+    "mid": "#2fa3c4",
+    "soft": "#bfe6f2",
+    "soft2": "#9fd3e6",
+    "pale": "#eaf7fb",
+    "ink": "#0c2a36",
+    "ink2": "#3d5a66",
+    "accent": "#f2a33a",
+    "head": "Gothic A1",
+    "body": "Noto Sans KR"
+   }
+  },
+  {
+   "id": "h2",
+   "frame": "folder",
+   "frameFrom": "c17",
+   "shape": "slant",
+   "shapeFrom": "c19",
+   "topic": "작은 출판사 2027 출간 계획",
+   "why": "책 → 서류 폴더 탭(원고 묶음), 사선 띠는 책등 기울기",
+   "theme": {
+    "brand": "여름책방 출판",
+    "main": "#24365c",
+    "mid": "#4b6596",
+    "soft": "#c9d3e6",
+    "soft2": "#aab8d4",
+    "pale": "#eef1f7",
+    "paper": "#f7f3ea",
+    "tab": "#e3dccb",
+    "bgOut": "#d9d3c4",
+    "ink": "#1b2335",
+    "ink2": "#4a5163",
+    "accent": "#b8472f",
+    "head": "Hahmlet",
+    "body": "Noto Sans KR",
+    "coverW": 500
+   }
+  },
+  {
+   "id": "h3",
+   "frame": "halo",
+   "frameFrom": "c22",
+   "shape": "polaroid",
+   "shapeFrom": "c17",
+   "topic": "동네 플리마켓 가을 결산",
+   "why": "장터 사진 · 추억 → 폴라로이드, 부드러운 둥근 빛 판이 사진을 돋보이게",
+   "theme": {
+    "brand": "골목장터",
+    "url": "golmok.example",
+    "main": "#c0592f",
+    "mid": "#d98a3d",
+    "soft": "#f3d9c2",
+    "soft2": "#efc9a6",
+    "pale": "#fbf3ec",
+    "paper": "#fdf9f4",
+    "bgOut": "#efe6dc",
+    "ink": "#2e2018",
+    "ink2": "#6b5a4e",
+    "accent": "#e0a83c",
+    "head": "Jua",
+    "body": "Noto Sans KR",
+    "coverW": 400
+   }
+  },
+  {
+   "id": "h4",
+   "frame": "bracket",
+   "frameFrom": "c23",
+   "shape": "pill",
+   "shapeFrom": "c20",
+   "topic": "러닝 크루 상반기 결산",
+   "why": "달리기 기록표 → 대괄호 제목 · 바닥 화살 선(앞으로), 알약은 운동화 밑창처럼 둥글게",
+   "theme": {
+    "brand": "DAWN RUNNERS",
+    "main": "#e2542b",
+    "mid": "#f08a4b",
+    "soft": "#fbd3bd",
+    "soft2": "#f6b896",
+    "pale": "#fff3ec",
+    "paper": "#fffaf6",
+    "bgOut": "#f6ebe4",
+    "ink": "#2a1a14",
+    "ink2": "#6d5a52",
+    "accent": "#2b6fd6",
+    "head": "Do Hyeon",
+    "body": "Noto Sans KR",
+    "coverW": 400
+   }
+  },
+  {
+   "id": "h5",
+   "frame": "sheet",
+   "frameFrom": "c18",
+   "shape": "orb",
+   "shapeFrom": "c21",
+   "topic": "실내 식물 가게 정기 구독 제안",
+   "why": "식물 · 물방울 → 유리 구슬 도형, 차분한 흰 판(기관 서류 느낌)으로 제안서의 신뢰",
+   "theme": {
+    "brand": "초록창고",
+    "main": "#2f7a4f",
+    "mid": "#5aa67a",
+    "soft": "#cfe8d8",
+    "soft2": "#b3dbc2",
+    "pale": "#eef7f1",
+    "bgOut": "#e5eee8",
+    "ink": "#16281e",
+    "ink2": "#4d6155",
+    "accent": "#d9a441",
+    "head": "IBM Plex Sans KR",
+    "body": "Noto Sans KR"
+   }
+  },
+  {
+   "id": "h6",
+   "frame": "slash",
+   "frameFrom": "c19",
+   "shape": "arch",
+   "shapeFrom": "c22",
+   "topic": "젤라또 가게 여름 신메뉴 제안",
+   "why": "아이스크림 콘 · 둥근 컵 → 아치 도형, 사선 띠로 여름의 속도감. 색은 초콜릿 + 피스타치오",
+   "theme": {
+    "brand": "GELATO LUNA",
+    "main": "#5a3324",
+    "mid": "#7fae8a",
+    "soft": "#d8ead9",
+    "soft2": "#c4dfc7",
+    "pale": "#f6f9f3",
+    "bgOut": "#ece6df",
+    "ink": "#2a1a12",
+    "ink2": "#6a5a50",
+    "accent": "#f0a3b5",
+    "head": "Gowun Dodum",
+    "body": "Noto Sans KR",
+    "coverW": 400
+   }
+  }
+ ]
+}

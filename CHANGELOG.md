@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 12/22 오후 — PT 세트 c17~c25 · 합성기 · 랜덤 합성 · 레이어화
+- 미리캔버스 PT 레퍼런스 9세트 받음(c17 3장 · c18 15 · c19 18 · c20 19 · c21 17 · c22 34 · c23 30 · c24 18 · c25 18, 원본은 workspace/pt-ref). `data/pt/concepts.json`에 말로 정리(25개).
+- 세트 따라 만들기: `scripts/pt/c18.mjs`(마름모 · 왼쪽 띠 홈, 3덱 23장) · `c19.mjs`(사선 띠 · 평행사변형, 3덱 30장), 넘침 0. c17 · c20~c25는 이어서.
+- 대표님(14:00): "세트로만 묶지 말고, 다 종합해서 기존에 없는 디자인을 유추해 생성". → `scripts/pt/synth.mjs` 합성기: 판 9개(c17~c25에서 배움) × 상징 도형 9개 × 쪽 구조 10개. 원본에 있던 (판, 도형) 짝은 막음(ORIGINAL).
+  - `synth-topics.mjs` 새 주제 6개(수영장 안전 · 작은 출판사 · 플리마켓 결산 · 러닝크루 · 식물 구독 · 젤라또) + `synth-run.mjs` 손으로 고른 짝 6덱 38장 → 짝 기록 `data/pt/synth-recipes.json`.
+  - 대표님(14:08): 레이어화 + 랜덤 응용까지. → `synth-random.mjs [개수] [씨앗]`: 주제 × 판 × 도형 × 창고 배색(palettes-pt + 분위기 카드 916, 주제 색과 hue 35° 안만) × 주제에 맞는 글꼴 × 쪽 고르기. 기록 `data/pt/synth-random.jsonl`. 씨앗 7로 8덱 넘침 0.
+  - 레이어화: `node scripts/layer/batch.mjs synth`(workspace/pt/synth*/). 82장, 원본과 다시 그린 것의 차이 평균 0.2%(돌린 마름모 사진이 어긋나 clip-path로 바꾼 뒤).
+  - 좋아요판(덱마다 5점 + 메모): https://claude.ai/artifact/WrWda9iBumvjv5YBqswebc · 만드는 스크립트 `scripts/pt/synth_board.py`.
+- 고친 것: 넘침 검사가 overflow:hidden 안 장식을 넘침으로 셈 → 잘린 부모가 화면 안이면 뺌(ptkit). 꼬리표+글을 한 문단에 섞으면 레이어 문서에서 겹침 → 따로 놓음. 긴 꼬리표는 마름모 · 원 대신 알약꼴로.
+- 배색 창고: `palettes_pt.py` 받은 날짜를 concepts.json에서 읽게 고침. c17~c25 중 새 조합은 c20 하나(나머지는 하늘 · 파랑 계열이 이미 있음).
+
 ## 12/22 아침 — Figma 썸네일 468장 · 전체 투표
 - 크롬에서 천천히 받기로 469장 중 468장 확보(logo-28은 계속 실패해 제외). 모음판을 눈으로 보고 75장 뺌(실제 브랜드 · 남의 캐릭터 · 실존 유명인 사진 · 빈 작업판 · 엠블럼 아닌 아이콘 세트 등, 이유는 workspace/figma/drop-why.json).
 - 투표판에 393장 → 대표님 투표 395표를 `data/refs/figma-votes.jsonl`에 옮김. 5점 94%, 낮은 점수는 메뉴판(앱 화면 · 흐림 · 그림 음식)에 몰림. 정리는 `docs/느낌-사전.md`.

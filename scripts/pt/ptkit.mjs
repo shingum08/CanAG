@@ -183,7 +183,7 @@ export async function renderWith(htmlOf, pages, outDir) {
   for (const [i, p] of pages.entries()) {
     const f = path.join(outDir, `${String(i + 1).padStart(2, '0')}-${p.type}.html`); fs.writeFileSync(f, htmlOf(p));
     await pg.goto('file://' + f); await pg.waitForTimeout(250);
-    const over = await pg.evaluate(() => [...document.querySelectorAll('body *')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > 1922 || r.bottom > 1082) && !e.closest('svg'); }).map((e) => e.className || e.tagName).slice(0, 3));
+    const over = await pg.evaluate(() => { const clipped = (x) => { for (let a = x.parentElement; a && a !== document.body; a = a.parentElement) { if (getComputedStyle(a).overflow !== 'visible') { const q = a.getBoundingClientRect(); if (q.right <= 1922 && q.bottom <= 1082) return true; } } return false; }; return [...document.querySelectorAll('body *')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > 1922 || r.bottom > 1082) && !e.closest('svg') && !clipped(e); }).map((e) => e.className || e.tagName).slice(0, 3); });
     const png = f.replace('.html', '.png'); await pg.screenshot({ path: png }); out.push({ png, over: over.length ? over : 0 });
   }
   await b.close(); return out;
@@ -195,7 +195,7 @@ export async function renderDeck(t, pages, outDir) {
   for (const [i, p] of pages.entries()) {
     const f = path.join(outDir, `${String(i + 1).padStart(2, '0')}-${p.type}.html`); fs.writeFileSync(f, pageHtml(t, p));
     await pg.goto('file://' + f); await pg.waitForTimeout(250);
-    const over = await pg.evaluate(() => [...document.querySelectorAll('body *')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > 1920 || r.bottom > 1080) && !e.closest('svg'); }).length);
+    const over = await pg.evaluate(() => { const clipped = (x) => { for (let a = x.parentElement; a && a !== document.body; a = a.parentElement) { if (getComputedStyle(a).overflow !== 'visible') { const q = a.getBoundingClientRect(); if (q.right <= 1922 && q.bottom <= 1082) return true; } } return false; }; return [...document.querySelectorAll('body *')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > 1920 || r.bottom > 1080) && !e.closest('svg') && !clipped(e); }).length; });
     const png = f.replace('.html', '.png'); await pg.screenshot({ path: png }); out.push({ png, over });
   }
   await b.close(); return out;

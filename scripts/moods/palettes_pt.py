@@ -123,7 +123,7 @@ for d in sorted(glob.glob(os.path.join(ROOT, 'workspace/pt-ref/c*'))):
     name = cards.get(cid, {}).get('name', cid)
     out.append({'id': f'pt-{cid}', 'query': f'PT 레퍼런스 {cid}', 'colors': colors, 'roles': roles(cols),
                 'meanSat': round(sum(sat(c) * s for c, s in cols), 2), 'nearest': {'id': near_id, 'deltaE': round(near, 1)},
-                'artwork': {'id': cid, 'title': f'PT 레퍼런스 {cid} · {name}', 'artist': '원본 제작자 확인 필요', 'date': '2026-12-18 받음',
+                'artwork': {'id': cid, 'title': f'PT 레퍼런스 {cid} · {name}', 'artist': '원본 제작자 확인 필요', 'date': cards.get(cid, {}).get('received', '2026-12-18') + ' 받음',
                             'url': None, 'license': '확인 필요 — 운영자가 보낸 캡처(miricanvas.com 표시)의 배색 값만 기록. 글 · 그림 · 로고는 넣지 않음',
                             'credit': f'운영자 제공 PT 템플릿 캡처 {cid}에서 평평한 면의 색을 코드로 잼'}})
 

@@ -1,5 +1,6 @@
 // 그려진 HTML 여러 장 → 레이어 문서 + 다시 그린 PNG (12/19)
 //   node scripts/layer/batch.mjs pt            # workspace/pt/cNN/<덱>/NN-type.html 534장
+//   node scripts/layer/batch.mjs synth         # PT 합성 · 랜덤 합성 workspace/pt/synth*/<덱>/NN-type.html (12/22)
 //   node scripts/layer/batch.mjs street        # 핀1 포스터 workspace/street/nc/out/*.html
 // 결과: workspace/layer/<set>/<…>.json · .png, 목록 workspace/layer/<set>/index.json
 import fs from 'node:fs'; import path from 'node:path';
@@ -10,6 +11,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..');
 const set = process.argv[2] || 'pt';
 const SETS = {
   pt: () => fs.globSync('workspace/pt/c*/*/*.html', { cwd: ROOT }).sort().map((f) => ({ f, vp: { width: 1920, height: 1080 }, src: { kind: 'pt', concept: f.split('/')[2], deck: f.split('/')[3], page: path.basename(f, '.html') } })),
+  synth: () => fs.globSync('workspace/pt/synth*/*/*.html', { cwd: ROOT }).sort().map((f) => ({ f, vp: { width: 1920, height: 1080 }, src: { kind: 'pt-synth', set: f.split('/')[2], deck: f.split('/')[3], page: path.basename(f, '.html') } })),
   street: () => fs.globSync('workspace/street/nc/out/*.html', { cwd: ROOT }).sort().map((f) => ({ f, vp: { width: 1080, height: 1620 }, src: { kind: 'pin1-poster', page: path.basename(f, '.html') } })),
 };
 const items = SETS[set](); const OUT = path.join(ROOT, 'workspace/layer', set); const index = [];
