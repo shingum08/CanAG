@@ -4,6 +4,7 @@
 - 크롬에서 천천히 받기로 469장 중 468장 확보(logo-28은 계속 실패해 제외). 모음판을 눈으로 보고 75장 뺌(실제 브랜드 · 남의 캐릭터 · 실존 유명인 사진 · 빈 작업판 · 엠블럼 아닌 아이콘 세트 등, 이유는 workspace/figma/drop-why.json).
 - 투표판에 393장 → 대표님 투표 395표를 `data/refs/figma-votes.jsonl`에 옮김. 5점 94%, 낮은 점수는 메뉴판(앱 화면 · 흐림 · 그림 음식)에 몰림. 정리는 `docs/느낌-사전.md`.
 - 대표님 결정(10:17): 전부 채용 → `data/refs/figma-adopted.json` 412장(본보기 400 · 반면교사 12). 브랜드가 들어간 19장도 되살림(15장 구조만, 구단 문장 4장 느낌만). 모델 지침 2줄 추가.
+- 시험 40장(종류마다 5장, workspace/figma/pilot40.json) → `scripts/refs/figma_struct.py`: Figma 원본 파일(공식 데이터 창구)에서 프레임마다 요소 상자 비율 · 글자 크기 단계 · 사진 면적 · 여백 · 글꼴 이름을 재서 `data/refs/figma-struct.json`(숫자만)에. 필요: 대표님 Figma 로그인 + 읽기 전용 토큰(data/keys.json "figma"). 커뮤니티 파일 번호로 바로 읽히는지는 확인 필요(안 되면 내 초안으로 복사한 키).
 
 ## 12/21 새벽 — 느낌 사전 시작 · Figma 후보 469개
 - `docs/느낌-사전.md`: 멋있다 / 별로다를 축(빛 · 포인트 색 · 재질 · 비대칭 · 글자 결합 · 감정)으로 같이 정의하는 문서. `scripts/taste/feel_measure.py` → `data/taste/feel-groups.json`(묶음별 중앙값). 사선 방향 자는 원형에 속아서 버림.
