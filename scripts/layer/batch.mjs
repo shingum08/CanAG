@@ -14,7 +14,8 @@ const SETS = {
   synth: () => fs.globSync('workspace/pt/synth*/*/*.html', { cwd: ROOT }).sort().map((f) => ({ f, vp: { width: 1920, height: 1080 }, src: { kind: 'pt-synth', set: f.split('/')[2], deck: f.split('/')[3], page: path.basename(f, '.html') } })),
   street: () => fs.globSync('workspace/street/nc/out/*.html', { cwd: ROOT }).sort().map((f) => ({ f, vp: { width: 1080, height: 1620 }, src: { kind: 'pin1-poster', page: path.basename(f, '.html') } })),
 };
-const items = SETS[set](); const OUT = path.join(ROOT, 'workspace/layer', set); const index = [];
+const only = (process.argv[3] || '').split(',').filter(Boolean); // 콘셉트만 골라 레이어화: node scripts/layer/batch.mjs pt c20,c21
+const items = SETS[set]().filter((it) => !only.length || only.includes(it.src.concept)); const OUT = path.join(ROOT, 'workspace/layer', set); const index = [];
 const srv = set === 'street' ? await serve() : null;
 const b = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome' });
 for (const [i, it] of items.entries()) {
@@ -29,5 +30,6 @@ for (const [i, it] of items.entries()) {
   if (i % 50 === 0) console.log(i, '/', items.length, rel);
 }
 await b.close(); if (srv) srv.srv.close();
-fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index, null, 1));
+const idxPath = path.join(OUT, 'index.json'); const prev = only.length && fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath)).filter((x) => !index.some((y) => y.id === x.id)) : [];
+fs.writeFileSync(idxPath, JSON.stringify([...prev, ...index], null, 1));
 console.log('done', index.length, 'errors', index.filter((x) => x.error).length);

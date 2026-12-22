@@ -8,8 +8,8 @@ const dia = (size, inner, extra = '') => `<div style="width:${size}px;height:${s
   <div style="width:100%;height:100%;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center">${inner}</div></div>`;
 const diaIcon = (t, k, size = 130, fill = false) => `<div style="width:${size * 1.45}px;height:${size * 1.45}px;display:flex;align-items:center;justify-content:center;flex:none">
   ${dia(size, icon(t, k, size * 0.5, fill ? '#fff' : t.main), `border:3px solid ${t.main};background:${fill ? t.main : '#fff'}`)}</div>`;
-const diaPhoto = (src, size, extra = '') => `<div style="width:${size}px;height:${size}px;transform:rotate(45deg);border-radius:${size * 0.1}px;overflow:hidden;border:10px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.18);${extra}">
-  <img src="file://${src}" style="width:142%;height:142%;margin:-21%;object-fit:cover;transform:rotate(-45deg)"></div>`;
+const diaPhoto = (src, size, extra = '') => { const D = Math.round(size * 1.414), m = -Math.round((D - size) / 2), C = 'clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)'; // 돌리지 않고 마름모로 자름(레이어 문서가 그대로 다시 그림, 12/22)
+  return `<div style="width:${D}px;height:${D}px;margin:${m}px;${extra}"><div style="position:absolute;inset:0;background:#fff;${C};filter:drop-shadow(0 20px 30px rgba(0,0,0,.15))"></div><div style="position:absolute;inset:16px;overflow:hidden;${C}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div></div>`; };
 const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 
 // 판 + 왼쪽 띠 + 귀퉁이 삼각형
