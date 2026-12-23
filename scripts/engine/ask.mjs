@@ -5,9 +5,9 @@ const ROOT = path.resolve(import.meta.dirname, '../..'), b = process.argv[2], ci
 // 지금 엔진이 실제로 만들 수 있는 종류만 적는다. 새로 되면 여기에 더한다
 const CAN = { PT: 'pt-deck.mjs', '포스터': 'canvaag.mjs --kind poster', '전단': 'canvaag.mjs --kind leaflet', '카드뉴스': 'canvaag.mjs --kind cardnews' };
 const NEED = { '엠블럼': '그림 모델을 부르는 길', '캐릭터 말': '그림 모델을 부르는 길' };
-const u = understand(b), why = [];
+const u = understand(b), why = []; let r0 = '';
 if (!u.kind) why.push('무엇을 만들어 달라는 건지 못 알아들었어요'); else if (!CAN[u.kind]) why.push(`'${u.kind}'은(는) 만드는 기능이 없어요${NEED[u.kind] ? ` (필요한 것: ${NEED[u.kind]})` : ' (필요한 것: 이 종류의 틀)'}`);
-else if (!content) why.push('디자인은 할 수 있지만, 들어갈 글을 스스로 못 써요 (필요한 것: 글 쓰는 언어 모델)');
+else if (!content) r0 = '부르는 쪽(Claude · GPT)이 글을 써서 --content로 넘기면 됨';
 const r = { brief: b, kind: u.kind || null, feel: u.feel, guess: u.guess, hue: u.hue || null, ok: !why.length, why };
-console.log(`의뢰: ${b}\n알아들은 것: 종류 ${u.kind || '모름'} · 느낌 ${u.feel.join('·') || '모름'}${u.guess ? '(짐작)' : ''}\nAG: ${r.ok ? `만들 수 있어요 → ${CAN[u.kind]}` : '못 만들어요. ' + why.join(' / ')}\n`);
+console.log(`의뢰: ${b}\n알아들은 것: 종류 ${u.kind || '모름'} · 느낌 ${u.feel.join('·') || '모름'}${u.guess ? '(짐작)' : ''}\nAG: ${r.ok ? `만들 수 있어요 → ${CAN[u.kind]}${r0 ? ` (${r0})` : ''}` : '못 만들어요. ' + why.join(' / ')}\n`);
 fs.appendFileSync(path.join(ROOT, 'data/engine/asks.jsonl'), JSON.stringify({ at: new Date().toISOString(), ...r }) + '\n');
