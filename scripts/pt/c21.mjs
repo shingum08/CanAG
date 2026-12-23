@@ -9,7 +9,7 @@ const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 const ic = (t, k, s, c) => icon(t, k, s, c);
 let RID = 0;
 // 비단 리본: 1000×600 안에서 그린 띠 세 겹을 늘려 붙인다(flip: 좌우 뒤집기)
-const ribbon = (t, x, y, w, h, o = {}) => { const id = 'rb' + RID++; const f = o.flip ? `transform="translate(1000,0) scale(-1,1)"` : '';
+export const ribbon = (t, x, y, w, h, o = {}) => { const id = 'rb' + RID++; const f = o.flip ? `transform="translate(1000,0) scale(-1,1)"` : '';
   return `<svg style="position:absolute;left:${x}px;top:${y}px;opacity:${o.op ?? 1}" width="${w}" height="${h}" viewBox="0 0 1000 600" preserveAspectRatio="none"><defs>
     <linearGradient id="${id}a" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset=".35" stop-color="${t.c1}" stop-opacity=".55"/><stop offset=".55" stop-color="#fff" stop-opacity=".95"/><stop offset=".75" stop-color="${t.c2}" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
     <linearGradient id="${id}b" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="${t.c2}" stop-opacity="0"/><stop offset=".45" stop-color="${t.c2}" stop-opacity=".45"/><stop offset=".7" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="${t.c1}" stop-opacity=".2"/></linearGradient>
