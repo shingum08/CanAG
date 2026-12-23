@@ -9,7 +9,7 @@ const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 const ic = (t, k, s, c) => icon(t, k, s, c);
 const logo = (t, x, y, s = 22) => `<p style="position:absolute;left:${x}px;top:${y}px;font:800 ${s}px 'Poppins','${t.body}';color:${t.ink}"><span style="color:${t.c2};margin-right:10px">✳</span>${esc(t.brand)}</p>`;
 // 빛 기둥: [x, 높이] 목록, 바닥 y, 기둥 폭, 진하기
-const pillars = (t, list, baseY, w = 52, op = .8, blur = 1.2) => list.map(([x, h], i) => `<div style="position:absolute;left:${x}px;top:${baseY - h}px;width:${w}px;height:${h}px;background:repeating-linear-gradient(180deg,${i % 3 ? t.c1 : t.c2} 0 6px,transparent 6px 11px);opacity:${op};filter:blur(${blur}px);-webkit-mask:linear-gradient(180deg,transparent,#000 35%,#000 70%,transparent)"></div>`).join('');
+export const pillars = (t, list, baseY, w = 52, op = .8, blur = 1.2) => list.map(([x, h], i) => `<div style="position:absolute;left:${x}px;top:${baseY - h}px;width:${w}px;height:${h}px;background:repeating-linear-gradient(180deg,${i % 3 ? t.c1 : t.c2} 0 6px,transparent 6px 11px);opacity:${op};filter:blur(${blur}px);-webkit-mask:linear-gradient(180deg,transparent,#000 35%,#000 70%,transparent)"></div>`).join('');
 // 안쪽 쪽 빛 테(12/22 대표님: "다음 쪽으로 넘어가며 빛 기둥이 너무 약해져 흰 백지 같다 — 색은 연해도 된다"):
 // 원본 안쪽 쪽은 양 옆 가장자리가 옅은 빛으로 번지고(오른쪽은 위에서 아래까지, 왼쪽은 가운데부터 아래), 그 안에 흐린 빛 기둥이 선다. 위 왼쪽 모서리도 옅게 물든다.
 const corners = (t) => `<div style="position:absolute;inset:0;overflow:hidden">` + `<div style="position:absolute;inset:0;background:linear-gradient(90deg,${t.c1}66,${t.c0}00 13%,${t.c0}00 85%,${t.c1}77),radial-gradient(70% 45% at 0 0,${t.c0},${t.c0}00)"></div>

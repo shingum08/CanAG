@@ -3,9 +3,9 @@
 import { fontFaces, esc, icon, photo } from './ptkit.mjs';
 const ph = (t, src, w, h, extra = '') => `<div style="width:${w}px;height:${h}px;background:url('file://${src}') center/cover;${t.color ? '' : 'filter:grayscale(1) contrast(1.05);'}${extra}"></div>`;
 const blob = (t, x, y, w, h, o = .9) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:50%;background:${t.ac};filter:blur(60px);opacity:${o}"></div>`;
-const star = (t, x, y, s, pts = 12) => { let d = ''; for (let i = 0; i < pts * 2; i++) { const r = i % 2 ? s * .55 : s, a = i * Math.PI / pts; d += `${i ? 'L' : 'M'}${(x + r * Math.cos(a)).toFixed(1)},${(y + r * Math.sin(a)).toFixed(1)} `; } return `<path d="${d}Z" fill="${t.ac}"/>`; };
-const burst = (x, y, r) => `<g stroke="#fff" stroke-opacity=".35" stroke-width="1.5">${Array.from({ length: 16 }, (_, i) => { const a = i * Math.PI / 8; return `<line x1="${x}" y1="${y}" x2="${x + r * Math.cos(a)}" y2="${y + r * Math.sin(a)}"/>`; }).join('')}</g>`;
-const spark = (x, y, s = 22) => `<path d="M${x},${y - s} Q${x},${y} ${x + s},${y} Q${x},${y} ${x},${y + s} Q${x},${y} ${x - s},${y} Q${x},${y} ${x},${y - s}Z" fill="#fff"/>`;
+export const star = (t, x, y, s, pts = 12) => { let d = ''; for (let i = 0; i < pts * 2; i++) { const r = i % 2 ? s * .55 : s, a = i * Math.PI / pts; d += `${i ? 'L' : 'M'}${(x + r * Math.cos(a)).toFixed(1)},${(y + r * Math.sin(a)).toFixed(1)} `; } return `<path d="${d}Z" fill="${t.ac}"/>`; };
+export const burst = (x, y, r) => `<g stroke="#fff" stroke-opacity=".35" stroke-width="1.5">${Array.from({ length: 16 }, (_, i) => { const a = i * Math.PI / 8; return `<line x1="${x}" y1="${y}" x2="${x + r * Math.cos(a)}" y2="${y + r * Math.sin(a)}"/>`; }).join('')}</g>`;
+export const spark = (x, y, s = 22) => `<path d="M${x},${y - s} Q${x},${y} ${x + s},${y} Q${x},${y} ${x},${y + s} Q${x},${y} ${x - s},${y} Q${x},${y} ${x},${y - s}Z" fill="#fff"/>`;
 const nav = (t) => `<div class="nav"><span>☰</span><p>${t.nav.map(esc).join('  •  ')}</p><span>✕</span></div>`;
 const PAGES = {
   cover: (t, p) => `<div class="bg"></div>${nav(t)}${blob(t, 520, 340, 620, 360)}<svg class="ov" width="1920" height="1080"><rect x="460" y="270" width="1000" height="520" rx="260" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>${spark(1240, 270)}${spark(740, 790)}${star(t, 1440, 40, 70)}${burst(1540, 760, 120)}${burst(360, 310, 70)}

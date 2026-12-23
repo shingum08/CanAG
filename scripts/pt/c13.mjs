@@ -5,13 +5,13 @@ const PX = "'Galmuri11','Galmuri11 Bold',monospace";
 // 픽셀 그림: 문자열 격자 → 네모 칸
 const grid = (rows, s, map) => rows.map((r, y) => [...r].map((c, x) => (map[c] ? `<rect x="${x * s}" y="${y * s}" width="${s}" height="${s}" fill="${map[c]}"/>` : '')).join('')).join('');
 const HEART = ['..##...##..', '.#ww#.#ii#.', '#wwii#iiii#', '#wiiiiiiii#', '#iiiiiiiii#', '.#iiiiiii#.', '..#iiiii#..', '...#iii#...', '....#i#....', '.....#.....'];
-const heart = (t, n, s = 9) => `<span style="position:relative;display:inline-block;width:${11 * s}px;height:${10 * s}px;flex:none"><svg width="${11 * s}" height="${10 * s}">${grid(HEART, s, { '#': '#222', i: t.heart, w: '#fff' })}</svg>${n ? `<b style="position:absolute;left:0;right:0;top:${s * 2.4}px;text-align:center;font:700 ${s * 3}px ${PX};color:#fff">${n}</b>` : ''}</span>`;
+export const heart = (t, n, s = 9) => `<span style="position:relative;display:inline-block;width:${11 * s}px;height:${10 * s}px;flex:none"><svg width="${11 * s}" height="${10 * s}">${grid(HEART, s, { '#': '#222', i: t.heart, w: '#fff' })}</svg>${n ? `<b style="position:absolute;left:0;right:0;top:${s * 2.4}px;text-align:center;font:700 ${s * 3}px ${PX};color:#fff">${n}</b>` : ''}</span>`;
 const SPARK = ['...#...', '...#...', '..#y#..', '##yyy##', '..#y#..', '...#...', '...#...'];
-const spark = (x, y, s = 7, c = '#ffe14d') => `<svg style="position:absolute;left:${x}px;top:${y}px" width="${7 * s}" height="${7 * s}">${grid(SPARK, s, { '#': c, y: '#fff7b0' })}</svg>`;
+export const spark = (x, y, s = 7, c = '#ffe14d') => `<svg style="position:absolute;left:${x}px;top:${y}px" width="${7 * s}" height="${7 * s}">${grid(SPARK, s, { '#': c, y: '#fff7b0' })}</svg>`;
 const CUR = ['#..........', '##.........', '#w#........', '#ww#.......', '#www#......', '#wwww#.....', '#wwwww#....', '#wwwwww#...', '#wwwwwww#..', '#wwwwwwww#.', '#wwww#####.', '#ww#ww#....', '#w#.#ww#...', '##..#ww#...', '#....#ww#..', '.....#ww#..', '......##...'];
-const cursor = (x, y, s = 8) => `<svg style="position:absolute;left:${x}px;top:${y}px" width="${11 * s}" height="${17 * s}">${grid(CUR, s, { '#': '#111', w: '#fff' })}</svg>`;
+export const cursor = (x, y, s = 8) => `<svg style="position:absolute;left:${x}px;top:${y}px" width="${11 * s}" height="${17 * s}">${grid(CUR, s, { '#': '#111', w: '#fff' })}</svg>`;
 // 얼굴 캐릭터: 모양만 바꿔 쓴다(구름 · 빵 · 새싹 · 책)
-function buddy(kind, col, size) {
+export function buddy(kind, col, size) {
   const face = (cx, cy, k = 1) => `<circle cx="${cx - 26 * k}" cy="${cy}" r="${7 * k}" fill="#222"/><circle cx="${cx + 26 * k}" cy="${cy}" r="${7 * k}" fill="#222"/><path d="M${cx - 12 * k},${cy + 14 * k} q${12 * k},${14 * k} ${24 * k},0" fill="none" stroke="#222" stroke-width="${5 * k}" stroke-linecap="round"/><ellipse cx="${cx - 46 * k}" cy="${cy + 16 * k}" rx="${12 * k}" ry="${7 * k}" fill="#ff9fb4" opacity=".7"/><ellipse cx="${cx + 46 * k}" cy="${cy + 16 * k}" rx="${12 * k}" ry="${7 * k}" fill="#ff9fb4" opacity=".7"/>`;
   const S = { stroke: '#222', 'stroke-width': 5 }; const st = `stroke="#222" stroke-width="5"`;
   const body = {
@@ -22,7 +22,7 @@ function buddy(kind, col, size) {
   }[kind];
   return `<svg width="${size}" height="${size * 0.65}" viewBox="0 0 320 210">${body}</svg>`;
 }
-const handles = (w, h) => [[0, 0], [w, 0], [0, h], [w, h], [w / 2, 0], [w / 2, h]].map(([x, y]) => `<i style="position:absolute;left:${x - 9}px;top:${y - 9}px;width:18px;height:18px;background:#fff;border:3px solid #333"></i>`).join('');
+export const handles = (w, h) => [[0, 0], [w, 0], [0, h], [w, h], [w / 2, 0], [w / 2, h]].map(([x, y]) => `<i style="position:absolute;left:${x - 9}px;top:${y - 9}px;width:18px;height:18px;background:#fff;border:3px solid #333"></i>`).join('');
 const frame = (t, p, active) => `<div class="out"></div>
   ${t.tabs.map((c, i) => `<div class="tab${i === active ? ' on' : ''}" style="left:${70 + i * 340}px;background:${i === active ? '#fff' : c}">${i === active ? `<span>${p.tabIcon ? icon(t, p.tabIcon, 40, '#222') : ''}</span><em>${esc(p.tab)}</em>` : ''}</div>`).join('')}
   <div class="win"></div>
