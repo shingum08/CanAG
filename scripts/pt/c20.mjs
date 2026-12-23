@@ -7,6 +7,9 @@ import { fontFaces, esc, icon } from './ptkit.mjs';
 
 const cr = (p) => (p.credit ? `<p class="cr">${esc(p.credit)}</p>` : '');
 const ph = (src, x, y, w, h, extra = '') => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;overflow:hidden;${extra}"><img src="file://${src}" style="width:100%;height:100%;object-fit:cover"></div>`;
+// 칸 바탕이 옅으면 글자를 가장 짙은 색으로(12/23: 옅은 칸의 흰 글자가 흐려 안 읽힘)
+const lumi = (h) => { const [r, g, b] = [1, 3, 5].map((i) => { const v = parseInt(h.slice(i, i + 2), 16) / 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+const on = (t, bg) => (/^#[0-9a-f]{6}$/i.test(bg) && 1.05 / (lumi(bg) + .05) < 2.4 ? t.c4 : '#fff');
 const num = (t, n, col) => `<span style="display:inline-block;width:40px;height:40px;background:${col || t.c2};color:#fff;font:700 22px/40px 'Poppins';text-align:center;flex:none">${n}</span>`;
 const ic = (t, k, s, c) => icon(t, k, s, c);
 // 쪽마다 같은 틀: 옅은 바탕 · 왼쪽 막대 · 꼬리표 · 세로 브랜드
@@ -18,7 +21,7 @@ const brandMark = (t, x, y, col) => `<p style="position:absolute;left:${x}px;top
 // 사진 격자(표지 · 마무리): 한 장을 흰 줄로 3×3 자르고 색 칸 두 개를 겹친다
 const grid = (t, src, x, y, w, h, blocks) => { const g = 10, cw = (w - 2 * g) / 3, chh = (h - 2 * g) / 3;
   return `${ph(src, x, y, w, h)}${[1, 2].map((i) => `<div style="position:absolute;left:${x + i * cw + (i - 1) * g}px;top:${y}px;width:${g}px;height:${h}px;background:${t.bg}"></div><div style="position:absolute;left:${x}px;top:${y + i * chh + (i - 1) * g}px;width:${w}px;height:${g}px;background:${t.bg}"></div>`).join('')}
-  ${blocks.map(([bx, by, bw, bh, col, txt]) => `<div style="position:absolute;left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px;background:${col};padding:24px"><p style="font:600 17px/1.4 'Poppins';color:#fff;letter-spacing:.04em">${txt}</p></div>`).join('')}`; };
+  ${blocks.map(([bx, by, bw, bh, col, txt]) => `<div style="position:absolute;left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px;background:${col};padding:24px"><p style="font:600 17px/1.4 'Poppins';color:${on(t, col)};letter-spacing:.04em">${txt}</p></div>`).join('')}`; };
 
 const PAGES = {
   cover: (t, p) => `${chrome(t, {})}
@@ -61,7 +64,7 @@ const PAGES = {
       ${num(t, i + 1)}<div style="margin:26px 0 18px">${ic(t, x[2], 62, t.c2)}</div><b style="display:inline-block;background:${t.bg};padding:8px 26px;border-radius:30px;font:700 28px '${t.head}';color:${t.ink}">${esc(x[0])}</b>
       <p style="font:400 22px/1.6 '${t.body}';color:#666;margin-top:20px">${esc(x[1])}</p></div>
       <span style="position:absolute;left:${L + 236}px;top:738px;border-left:24px solid transparent;border-right:24px solid transparent;border-top:22px solid ${t.c1};opacity:.6"></span>
-      <div style="position:absolute;left:${L}px;top:782px;width:520px;height:185px;background:${col};color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 40px;font:700 26px/1.5 '${t.head}'">${esc(x[3])}</div>`; }).join('')}`,
+      <div style="position:absolute;left:${L}px;top:782px;width:520px;height:185px;background:${col};color:${on(t, col)};display:flex;align-items:center;justify-content:center;text-align:center;padding:0 40px;font:700 26px/1.5 '${t.head}'">${esc(x[3])}</div>`; }).join('')}`,
   capsules: (t, p) => `${chrome(t, p)}${title(t, esc(p.title))}
     ${p.items.map((x, i) => { const mid = i === 1, L = [168, 772, 1310][i], w = mid ? 410 : 400, top = mid ? 290 : 320;
       return `<div style="position:absolute;left:${L}px;top:${top}px;width:${w}px;height:${984 - top}px;border-radius:${w / 2}px;background:${mid ? `linear-gradient(180deg,${t.c2},${t.c3})` : `linear-gradient(180deg,#fff,${t.bg})`};box-shadow:0 0 0 14px rgba(255,255,255,.7)"></div>
@@ -102,7 +105,7 @@ const PAGES = {
   cycle: (t, p) => { const B = [[185, 329, t.c1], [1276, 329, t.c2], [185, 648, t.c3], [1276, 648, t.c4]];
     const arc = (a0, a1, col) => { const r = 200, c = 230, P = (a) => `${c + r * Math.cos(a * Math.PI / 180)},${c + r * Math.sin(a * Math.PI / 180)}`; return `<path d="M${P(a0)} A${r},${r} 0 0 1 ${P(a1)}" fill="none" stroke="${col}" stroke-width="64"/>`; };
     return `${chrome(t, p)}${title(t, esc(p.title))}
-    ${p.items.map((x, i) => `<div style="position:absolute;left:${B[i][0]}px;top:${B[i][1]}px;width:493px;height:292px;background:${B[i][2]};padding:34px 40px;color:#fff"><b style="font:700 30px '${t.head}'">${esc(x[0])}</b><p style="font:400 22px/1.7 '${t.body}';margin-top:16px">• ${esc(x[1])}<br>• ${esc(x[2])}</p><span style="position:absolute;right:30px;bottom:24px">${ic(t, x[3], 46, '#fff')}</span></div>`).join('')}
+    ${p.items.map((x, i) => `<div style="position:absolute;left:${B[i][0]}px;top:${B[i][1]}px;width:493px;height:292px;background:${B[i][2]};padding:34px 40px;color:${on(t, B[i][2])}"><b style="font:700 30px '${t.head}'">${esc(x[0])}</b><p style="font:400 22px/1.7 '${t.body}';margin-top:16px">• ${esc(x[1])}<br>• ${esc(x[2])}</p><span style="position:absolute;right:30px;bottom:24px">${ic(t, x[3], 46, on(t, B[i][2]))}</span></div>`).join('')}
     <svg style="position:absolute;left:730px;top:400px" width="460" height="460">${arc(-80, -10, t.c2)}${arc(10, 80, t.c4)}${arc(100, 170, t.c3)}${arc(190, 260, t.c1)}
       ${[[-10, t.c2], [80, t.c4], [170, t.c3], [260, t.c1]].map(([a, col]) => { const r = 200, x = 230 + r * Math.cos(a * Math.PI / 180), y = 230 + r * Math.sin(a * Math.PI / 180); return `<polygon points="-22,-40 26,0 -22,40" fill="${col}" transform="translate(${x},${y}) rotate(${a + 90})"/>`; }).join('')}</svg>
     ${brandMark(t, 812, 612)}`; },
