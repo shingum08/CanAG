@@ -1,0 +1,3 @@
+import { chromium } from 'playwright-core'; import path from 'node:path';
+const O = path.resolve(import.meta.dirname, '../../workspace/piece'); const b = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome' }); const p = await b.newPage({ viewport: { width: 1200, height: 1440 } });
+for (const n of ['piece', 'piece-aura']) { await p.setContent(`<body style="margin:0;background:transparent"><img src="data:image/svg+xml;base64,${(await import('node:fs')).readFileSync(O + '/' + n + '.svg').toString('base64')}" style="display:block">`); await p.waitForTimeout(400); await p.screenshot({ path: `${O}/${n}.png`, omitBackground: true }); } await b.close();
