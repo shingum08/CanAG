@@ -4,6 +4,7 @@ CanAG에서 쓰는 Claude 스킬을 모은다. 여기서 쓰고 고치며, 스�
 
 | 스킬 | 하는 일 | 개별 저장소 |
 |---|---|---|
+| `canvaag` | Claude · GPT가 AG를 불러 한국어 PPT를 만드는 사용 설명서(`scripts/ag.mjs`) | 아직 없음 |
 | `pin-study` | 핀(참고 디자인)을 분석해 새 내용에 쓰는 템플릿 재료를 뽑고 원본에 없는 내용으로 검증 (FLUX 제목 3단계, 핀1·핀2 사례집) | https://github.com/shingum08/PinStudy |
 
 ## 개별 저장소로 복사하기

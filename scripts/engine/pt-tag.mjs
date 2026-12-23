@@ -3,8 +3,8 @@
 // 이름표 = 쓰임새(role) · 묶음 수(n) · 사진 수 · 글 자리(자리 이름 → 넣을 수 있는 글자 수). 원본 글은 넣지 않고 숫자만.
 import fs from 'node:fs'; import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '../..');
-const dump = JSON.parse(fs.readFileSync(path.join(ROOT, 'workspace/engine/pt-dump.json')));
-const layer = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'workspace/layer/pt/index.json'))).map((r) => [r.id, r]));
+const dump = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/engine/pt-decks.json'), 'utf8').replaceAll('@photo/', path.join(ROOT, 'workspace/photos') + '/'));
+const LX = path.join(ROOT, 'workspace/layer/pt/index.json'); const layer = new Map((fs.existsSync(LX) ? JSON.parse(fs.readFileSync(LX)) : []).map((r) => [r.id, r]));
 const ROLES = { // 쪽 종류 → 쓰임새. 여러 개면 앞이 으뜸
   cover: 'cover', contents: 'contents', toc: 'contents', index: 'contents', agenda: 'contents', welcome: 'contents', section: 'section', chapter: 'section',
   thanks: 'closing', closing: 'closing', end: 'closing', contact: 'closing', question: 'closing', qa: 'closing',

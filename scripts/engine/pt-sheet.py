@@ -3,7 +3,8 @@ import sys, glob, os
 from PIL import Image
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for n in sys.argv[1:]:
-    for d in sorted(glob.glob(f'{R}/workspace/engine/pt/{n}/c*/')):
+    base = n if os.path.isdir(n) else f'{R}/workspace/engine/pt/{n}'
+    for d in sorted(glob.glob(f'{base}/c*/')):
         fs = sorted(glob.glob(d + '*.png')); W, H, c = 640, 360, 3
         if not fs: continue
         S = Image.new('RGB', (W * c + 10 * (c - 1), (H + 10) * ((len(fs) + c - 1) // c) - 10), '#999')
