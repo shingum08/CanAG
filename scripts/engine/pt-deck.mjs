@@ -3,23 +3,16 @@
 // 지키는 것: ① 한 벌은 한 세트로만(개성 유지) ② 글 자리를 다 못 채우면 그 쪽은 안 씀(원본 글이 남는 일 없음) ③ 내용의 항목을 빠뜨리지 않음 ④ 주제에 맞는 사진이 없으면 사진 쪽을 안 씀
 //            ⑤ 색은 주제 본색으로 색조만 돌림(밝기 단계는 세트 그대로 → 글자 대비 유지) ⑥ 그린 뒤 넘침 · 글 겹침이 있으면 다음 후보로
 import fs from 'node:fs'; import path from 'node:path'; import { chromium } from 'playwright-core';
-import { toLab, fromLab } from '../../src/layer/recolor.mjs'; import { fromHtmlFile, renderDoc, portable } from '../../src/layer/doc.mjs'; import { ICONS } from './pt-tag.mjs';
+import { toLab, fromLab } from '../../src/layer/recolor.mjs'; import { fromHtmlFile, renderDoc, portable } from '../../src/layer/doc.mjs'; import { ICONS } from './pt-tag.mjs'; import { understand } from './understand.mjs';
 const ROOT = path.resolve(import.meta.dirname, '../..'), rd = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f)));
 const arg = (k, d) => (process.argv.includes('--' + k) ? process.argv[process.argv.indexOf('--' + k) + 1] : d);
 const S = rd('data/engine/pt-sets.json'), dump = rd('workspace/engine/pt-dump.json'), tags = rd('data/engine/pt-tags.json').pages;
 const C = JSON.parse(fs.readFileSync(path.resolve(process.argv[2]))), name = path.basename(process.argv[2], '.json');
 
-// ── 1. 문장 이해(낱말 규칙판) — '튀지 않게'처럼 뒤집는 말은 뒤집어 읽는다
-export function understand(b) {
-  const neg = (w) => new RegExp(w.trim() + '[^,.·]{0,4}(지 ?않|지 ?말|없이|는 ?말고)').test(b);
-  const hit = (M) => Object.entries(M).filter(([, ws]) => ws.some((w) => (b + ' ').includes(w) && !neg(w.replace(/(하|한|게|지)$/, '')) || (/않/.test(w) && b.includes(w)))).map(([k]) => k);
-  const h = S.hues, col = Object.entries(h.colors).find(([w]) => b.includes(w)) || Object.entries(h.topics).find(([w]) => b.includes(w));
-  const ph = Object.entries(S.photos).find(([w]) => b.includes(w));
-  return { feel: hit(S.feelWords), use: hit(S.useWords), hue: col?.[1], hueFrom: col?.[0], photo: ph?.[1] };
-}
+// ── 1. 문장 이해 → scripts/engine/understand.mjs
 const U = understand(C.brief);
 // ── 2. 세트 고르기
-const V = {}; for (const l of fs.readFileSync(path.join(ROOT, 'data/pt/follow-votes.jsonl'), 'utf8').split('\n').filter(Boolean)) { const v = JSON.parse(l); (V[v.concept] ||= []).push(v.score); }
+const V = {}; for (const l of ['data/pt/follow-votes.jsonl', 'data/engine/deck-votes.jsonl'].flatMap((f) => fs.readFileSync(path.join(ROOT, f), 'utf8').split('\n')).filter(Boolean)) { const v = JSON.parse(l); (V[v.concept] ||= []).push(v.score); }
 const vote = (c) => (V[c] ? V[c].reduce((a, x) => a + x, 0) / V[c].length : null);
 const rank = Object.entries(S.sets).filter(([, s]) => !s.only || s.only.some((w) => C.brief.includes(w))).map(([c, s]) => { const f = s.feel.filter((x) => U.feel.includes(x)), u = s.use.filter((x) => U.use.includes(x)); return { c, f, u, v: vote(c), s: f.length * 3 + u.length * 2.5 + (vote(c) == null ? 0 : (vote(c) - 3) * 1.5) }; }).sort((a, b) => b.s - a.s);
 
